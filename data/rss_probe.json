@@ -1,5 +1,5 @@
 {
- "probed_at": "2026-11-29T19:03:29.664971Z",
+ "probed_at": "2026-11-29T19:03:51.355219Z",
  "results": [
   {
    "name": "GNEWS-路透",
@@ -676,10 +676,9 @@
   {
    "name": "BreakingDefense",
    "url": "https://breakingdefense.com/feed/",
-   "status": 200,
-   "items": 15,
-   "is_feed": true,
-   "sample": "BAE Hägglunds lands record $6B deal for 400+ CV90s from five NATO nations"
+   "status": 403,
+   "items": 0,
+   "is_feed": false
   },
   {
    "name": "MiningWeekly",
