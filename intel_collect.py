@@ -1480,7 +1480,13 @@ def main():
     if _tx_n:
         print(f"[intel] 英文硬新闻补译中文 {_tx_n} 篇", flush=True)
     lead_items = [x for x in feed if x.get("lead_tag")]  # 隐蔽线索不受 MAX_FEED 截断
-    feed = feed[:MAX_FEED]
+    # 封顶时优先保住带正文的直连条目，gnews 索引只作为填充位，避免 usable 被整体挤空
+    _rest = [x for x in feed if x.get("route") != "gnews_topic"]
+    _gn = [x for x in feed if x.get("route") == "gnews_topic"]
+    if len(_rest) > MAX_FEED:
+        _rest = _rest[:MAX_FEED]
+    _gn_room = max(0, MAX_FEED - len(_rest))
+    feed = _rest + (_gn[:_gn_room] if _gn_room else [])
     have_ids = {x["id"] for x in feed}
     for x in lead_items:
         if x["id"] not in have_ids:
