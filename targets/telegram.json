@@ -527,7 +527,12 @@
     "keep_max": 200
   },
   "watch_max_per_channel": 25,
-  "watch_channels": [],
+  "watch_channels": [
+    {
+      "name": "hkaiduk",
+      "alias": "港援 Hong Kong Aid"
+    }
+  ],
   "archived_channels": [
     {
       "name": "DemosistoOfficial",
