@@ -628,6 +628,12 @@ def _sm_parse(body, cut, cap=60):
                 ds = "%s%s-%02d-01" % (ym.group(1), ym.group(2), int(ym.group(3)))
         if ds and ds < cut:
             continue
+        if not ds:
+            continue
+        # URL 自带年月比 lastmod 旧很多的（如 /2024/02/）一律剔除：那是站点的历史归档页。
+        _ym = re.search(r"/(19|20)(\d{2})[/_-](\d{1,2})(?:[/_-]|$)", u)
+        if _ym and ("%s%s-%02d" % (_ym.group(1), _ym.group(2), int(_ym.group(3)))) < cut[:7]:
+            continue
         if _SM_SKIP_RE.search(u) or len(u) < 30 or u.count("/") < 3:
             continue
         if not _sm_is_article(u):
