@@ -1,75 +1,418 @@
 {
- "probed_at": "2026-12-01T12:16:55.642046Z",
+ "probed_at": "2026-12-01T14:00:37.051050Z",
  "results": [
   {
    "name": "GNEWS-路透",
    "url": "https://news.google.com/rss/search?q=site%3Areuters.com%20%28china%20OR%20chinese%29&hl=en-US&gl=US&ceid=US:en",
-   "status": 503,
-   "items": 0,
-   "is_feed": false
+   "status": 200,
+   "items": 100,
+   "is_feed": true,
+   "sample": "China extends visa-free policy to end-2028 - Reuters",
+   "diag": [
+    {
+     "title": "China extends visa-free policy to end-2028 - Reuters",
+     "date": "2026-12-01",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdmYzcVU3cVZDQU5rV",
+     "real": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdmYzcVU3cVZDQU5rV3dpWE9LaDY4SXpMX0FTd",
+     "resolved": false
+    },
+    {
+     "title": "North Korean leader Kim makes first state visit to China aft",
+     "date": "2026-12-01",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaW9ZYWlzamM4anBRa",
+     "real": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaW9ZYWlzamM4anBRaUs4eU5KZ2NCbmJRemFMa",
+     "resolved": false
+    },
+    {
+     "title": "EXCLUSIVE: Megaspeed records reveal $13 billion in Nvidia de",
+     "date": "2026-12-01",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcHF4NC1zb0E2aFFBR",
+     "real": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcHF4NC1zb0E2aFFBRk9EbjBuNGZVRjd2S3FaM",
+     "resolved": false
+    },
+    {
+     "title": "Greek agency says Chinese group may be behind cyberattack on",
+     "date": "2026-12-01",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTnBfMFN5T05HTkRMb",
+     "real": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTnBfMFN5T05HTkRMbUFDVkkyRkdFZE96Y0hpd",
+     "resolved": false
+    },
+    {
+     "title": "China hosts Taiwan opposition after election setback, repeat",
+     "date": "2026-11-30",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQTFBNDBpNXR1UFdkd",
+     "real": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQTFBNDBpNXR1UFdkdTdwUlZVMS1jN2VvZDJKa",
+     "resolved": false
+    }
+   ]
   },
   {
    "name": "GNEWS-AP",
    "url": "https://news.google.com/rss/search?q=site%3Aapnews.com%20%28china%20OR%20chinese%29&hl=en-US&gl=US&ceid=US:en",
-   "status": 503,
-   "items": 0,
-   "is_feed": false
+   "status": 200,
+   "items": 100,
+   "is_feed": true,
+   "sample": "Trump administration issues new warning to US companies about risks in China - AP News",
+   "diag": [
+    {
+     "title": "Trump administration issues new warning to US companies abou",
+     "date": "2026-11-30",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcHdKRmdlVEVKMWxZN",
+     "real": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcHdKRmdlVEVKMWxZN1dZLUxobW03VVFlb1dsa",
+     "resolved": false
+    },
+    {
+     "title": "Xi gives North Korea’s Kim a lavish welcome in Beijing, pled",
+     "date": "2026-12-01",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeFk4aXR3bVFaNkVMd",
+     "real": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeFk4aXR3bVFaNkVMdF9MZVlWUk9UZkRZcVJBS",
+     "resolved": false
+    },
+    {
+     "title": "The Nvidia scandal brings scrutiny of Chinese access to Amer",
+     "date": "2026-11-30",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdlU0ZEZhbEdsdi1FS",
+     "real": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdlU0ZEZhbEdsdi1FSEVjV09lZEpidXhtS0plc",
+     "resolved": false
+    },
+    {
+     "title": "What to know about North Korean leader’s latest visit to Chi",
+     "date": "2026-12-01",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTnZVYlRaRXRBbUw4d",
+     "real": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTnZVYlRaRXRBbUw4dkFyQzIyVVI2ck45ckZpU",
+     "resolved": false
+    },
+    {
+     "title": "North Korean leader’s visit to China is his latest bid to ex",
+     "date": "2026-12-01",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcHgxMjhDZTg5OFNKQ",
+     "real": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcHgxMjhDZTg5OFNKQmFLWDdyRWVjYk8yMWpVT",
+     "resolved": false
+    }
+   ]
   },
   {
    "name": "GNEWS-AFP",
    "url": "https://news.google.com/rss/search?q=site%3Afrance24.com%20%28china%20OR%20chinese%29&hl=en-US&gl=US&ceid=US:en",
-   "status": 503,
-   "items": 0,
-   "is_feed": false
+   "status": 200,
+   "items": 100,
+   "is_feed": true,
+   "sample": "North Korea's Kim Jong-un arrives in China for first state visit with Xi Jinping - France 24",
+   "diag": [
+    {
+     "title": "North Korea's Kim Jong-un arrives in China for first state v",
+     "date": "2026-12-01",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWVRJMDNQVUM2dXFzS",
+     "real": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWVRJMDNQVUM2dXFzSVVkZ180OWFCb1FKdVJQe",
+     "resolved": false
+    },
+    {
+     "title": "EU pushes back on proposed US curbs on chip sales to China -",
+     "date": "2026-12-01",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZGljY1lLNGxobkVFc",
+     "real": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZGljY1lLNGxobkVFcnNOd1NEZ1ZwTWZrY3ZMd",
+     "resolved": false
+    },
+    {
+     "title": "North Korea’s Kim to meet with Xi on first official state vi",
+     "date": "2026-11-30",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPd2VkNlRvcVo0THVCd",
+     "real": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPd2VkNlRvcVo0THVCdklvVzlLR2xaaU1hU2o1N",
+     "resolved": false
+    },
+    {
+     "title": "Pakistani astronaut returns to Earth after landmark mission ",
+     "date": "2026-11-30",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWTlVWTdubTZ4cmxwV",
+     "real": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWTlVWTdubTZ4cmxwVk5CNVJNUFR0ZEZhTFN6Z",
+     "resolved": false
+    },
+    {
+     "title": "China shuts down golf courses in apparent new clampdown - Fr",
+     "date": "2026-11-26",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPLXlQZUlWeVU0cW9xa",
+     "real": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPLXlQZUlWeVU0cW9xaEpVVmVYWEFVS2p0YnZae",
+     "resolved": false
+    }
+   ]
   },
   {
    "name": "GNEWS-彭博",
    "url": "https://news.google.com/rss/search?q=site%3Abloomberg.com%20%28china%20OR%20chinese%29&hl=en-US&gl=US&ceid=US:en",
-   "status": 503,
-   "items": 0,
-   "is_feed": false
+   "status": 200,
+   "items": 100,
+   "is_feed": true,
+   "sample": "China Warned Funds Against Heavy Selling After Stock Market Rout - Bloomberg.com",
+   "diag": [
+    {
+     "title": "China Warned Funds Against Heavy Selling After Stock Market ",
+     "date": "2026-12-01",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbjM0Q2RNRVVWM2lIR",
+     "real": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbjM0Q2RNRVVWM2lIRWJBSWVXWHpNZFNlVXFPY",
+     "resolved": false
+    },
+    {
+     "title": "Xi’s Robot Curbs Show Trump That China Has More Cards to Pla",
+     "date": "2026-12-01",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTHVaQS14RHY0d1AyT",
+     "real": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTHVaQS14RHY0d1AyT3ZOdEg1aDJ6WmNCQWhkZ",
+     "resolved": false
+    },
+    {
+     "title": "Chinese Property Stocks Soar as Traders Eye Fresh Stimulus -",
+     "date": "2026-12-01",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNV25sZ29BdFdKLVV2N",
+     "real": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNV25sZ29BdFdKLVV2NGpIelRTTERzekpwMFFCR",
+     "resolved": false
+    },
+    {
+     "title": "Why China and North Korea Are Rebuilding Their Ties - Bloomb",
+     "date": "2026-12-01",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOT2lFTkgtVTRxQTZNM",
+     "real": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOT2lFTkgtVTRxQTZNMV9ENENfWGloSy1KX0phN",
+     "resolved": false
+    },
+    {
+     "title": "China Manufacturing Gauge Shows Slowest Activity in Three Mo",
+     "date": "2026-12-01",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdFFYbWRsd1JaeTloM",
+     "real": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdFFYbWRsd1JaeTloMUllOThMZnpJNmlOczhvV",
+     "resolved": false
+    }
+   ]
   },
   {
    "name": "GNEWS-日经",
    "url": "https://news.google.com/rss/search?q=site%3Aasia.nikkei.com%20%28china%20OR%20chinese%29&hl=en-US&gl=US&ceid=US:en",
-   "status": 503,
-   "items": 0,
-   "is_feed": false
+   "status": 200,
+   "items": 100,
+   "is_feed": true,
+   "sample": "Nvidia chief faces Congress over Alice Huang and China chip flows - Nikkei Asia",
+   "diag": [
+    {
+     "title": "Nvidia chief faces Congress over Alice Huang and China chip ",
+     "date": "2026-12-01",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNb0ItN01icnpEUlVEa",
+     "real": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNb0ItN01icnpEUlVEa3pwazk0VkRfT3BVODdUY",
+     "resolved": false
+    },
+    {
+     "title": "How will Spain's new leaders treat China ties? 4 things to k",
+     "date": "2026-12-01",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPd3dNYnduX1hiOWZHM",
+     "real": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPd3dNYnduX1hiOWZHMk1TMjExbFBoRHdvOWJwR",
+     "resolved": false
+    },
+    {
+     "title": "China's Gotion reaches deal with Michigan over failed EV bat",
+     "date": "2026-11-30",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVk5zZ0dDMUhjOFNZY",
+     "real": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVk5zZ0dDMUhjOFNZY0dtOHRFUmQ1Sk1aV2I4b",
+     "resolved": false
+    },
+    {
+     "title": "China to impose export controls on certain robots - Nikkei A",
+     "date": "2026-11-30",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNlBwek95RVVMamxUb",
+     "real": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNlBwek95RVVMamxUbHZUWGZGY1FBQ3paX1dxL",
+     "resolved": false
+    },
+    {
+     "title": "Nissan to sell Mexico assembly plant to Vietnam EV maker Vin",
+     "date": "2026-11-30",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQalR1anpKYzhkTXpDd",
+     "real": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQalR1anpKYzhkTXpDd0JYdDJqekFJeHM2WmdNe",
+     "resolved": false
+    }
+   ]
   },
   {
    "name": "GNEWS-金融时报",
    "url": "https://news.google.com/rss/search?q=site%3Aft.com%20%28china%20OR%20chinese%29&hl=en-US&gl=US&ceid=US:en",
-   "status": 503,
-   "items": 0,
-   "is_feed": false
+   "status": 200,
+   "items": 100,
+   "is_feed": true,
+   "sample": "Nscale’s Chinese AI deals face scrutiny amid new US chip controls - Financial Times",
+   "diag": [
+    {
+     "title": "Nscale’s Chinese AI deals face scrutiny amid new US chip con",
+     "date": "2026-12-01",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOXlNVk9YYWlJXzlFd",
+     "real": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOXlNVk9YYWlJXzlFdnltc2Q2eEZuNG9faHo2a",
+     "resolved": false
+    },
+    {
+     "title": "North Korea’s Kim Jong Un holds talks with Xi Jinping in Chi",
+     "date": "2026-12-01",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9VaVJwV3BpRHRGT2gzS",
+     "real": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9VaVJwV3BpRHRGT2gzS0hqX2Q5NHVvVVM0eFpVO",
+     "resolved": false
+    },
+    {
+     "title": "US warns American companies of ‘heightened’ business risks i",
+     "date": "2026-11-30",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUkpvYjRBMnU1YnZkd",
+     "real": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUkpvYjRBMnU1YnZkdFhnYkQtU2ZiOUlfcW5fW",
+     "resolved": false
+    },
+    {
+     "title": "China controls export of ‘legged’ robots with possible milit",
+     "date": "2026-11-30",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOVhEWG1oZ19FOV9ld",
+     "real": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOVhEWG1oZ19FOV9ldURmYlZBcHJWQVpCdUtkU",
+     "resolved": false
+    },
+    {
+     "title": "Europe can beat US and China in industrial AI race, says EU ",
+     "date": "2026-11-30",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMEtYTS1IS25Jb1Bqc",
+     "real": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMEtYTS1IS25Jb1Bqc0xvVjVkTDNTazcwbGt0d",
+     "resolved": false
+    }
+   ]
   },
   {
    "name": "GNEWS-华尔街日报",
    "url": "https://news.google.com/rss/search?q=site%3Awsj.com%20%28china%20OR%20chinese%29&hl=en-US&gl=US&ceid=US:en",
-   "status": 503,
+   "status": 200,
    "items": 0,
-   "is_feed": false
+   "is_feed": false,
+   "sample": ""
   },
   {
    "name": "GNEWS-纽约时报",
    "url": "https://news.google.com/rss/search?q=site%3Anytimes.com%20%28china%20OR%20chinese%29&hl=en-US&gl=US&ceid=US:en",
-   "status": 429,
-   "items": 0,
-   "is_feed": false
+   "status": 200,
+   "items": 100,
+   "is_feed": true,
+   "sample": "Nvidia Ignored Warning Signs as Chinese Chip Smuggling Fears Rose - The New York Times",
+   "diag": [
+    {
+     "title": "Nvidia Ignored Warning Signs as Chinese Chip Smuggling Fears",
+     "date": "2026-12-01",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNlYwcy1vNzRlTmpDS",
+     "real": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNlYwcy1vNzRlTmpDSC1rSG91TFhxaWYyRXFSR",
+     "resolved": false
+    },
+    {
+     "title": "Why Is Kim Jong-un in China, and What’s in It for Xi Jinping",
+     "date": "2026-12-01",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOalh3MDY5OU9Felk4b",
+     "real": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOalh3MDY5OU9Felk4bzQzX3JSZ0ZpV0FKblpqV",
+     "resolved": false
+    },
+    {
+     "title": "‘Cars Are Cheaper Now’: How Chinese Brands Are Shaking Up Ar",
+     "date": "2026-11-30",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaFBZU0xfSzNiRmpSN",
+     "real": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaFBZU0xfSzNiRmpSNzgzWVdlODNKOEoxdHpmR",
+     "resolved": false
+    },
+    {
+     "title": "Lawmakers to Grill Jensen Huang Over Affair and Diversion of",
+     "date": "2026-12-01",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNmVVYzR1SkExTGg1W",
+     "real": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNmVVYzR1SkExTGg1WDBlYXRKcUNlVTVEMS1Rc",
+     "resolved": false
+    },
+    {
+     "title": "North Korean Leader Kim Jong Un to Visit China - The New Yor",
+     "date": "2026-11-30",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSXZ6ZDg2OFY0Nmd0T",
+     "real": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSXZ6ZDg2OFY0Nmd0TnJ2d3h2V1ZidUR3Qm5XQ",
+     "resolved": false
+    }
+   ]
   },
   {
    "name": "GNEWS-经济学人",
    "url": "https://news.google.com/rss/search?q=site%3Aeconomist.com%20%28china%20OR%20chinese%29&hl=en-US&gl=US&ceid=US:en",
-   "status": 503,
-   "items": 0,
-   "is_feed": false
+   "status": 200,
+   "items": 100,
+   "is_feed": true,
+   "sample": "China’s AI entrepreneurs are trying to leave the country - The Economist",
+   "diag": [
+    {
+     "title": "China’s AI entrepreneurs are trying to leave the country - T",
+     "date": "2026-11-30",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNHBta0ZXaFpMdW85N",
+     "real": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNHBta0ZXaFpMdW85NUUxLURCRVlxVlh5OE5QM",
+     "resolved": false
+    },
+    {
+     "title": "The fall of China’s most trusted wealth manager - The Econom",
+     "date": "2026-11-26",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdVM4MzdwZzRuOTBMQ",
+     "real": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdVM4MzdwZzRuOTBMQUJqTUc2Tk53VmFmRm9wQ",
+     "resolved": false
+    },
+    {
+     "title": "Xi Jinping’s purges unnerve officials and puzzle everyone el",
+     "date": "2026-11-30",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZzN5a1BRQTQyVWtKX",
+     "real": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZzN5a1BRQTQyVWtKX19xMG1GLWpvbEtvRmxYN",
+     "resolved": false
+    },
+    {
+     "title": "Taiwan’s ruling party gains ground in local elections - The ",
+     "date": "2026-11-29",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcERnb0JmWmdLZVRIO",
+     "real": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcERnb0JmWmdLZVRIOGJ2Uk55ZnZCRVllZnhSS",
+     "resolved": false
+    },
+    {
+     "title": "China releases the first-ever AI-generated movie - The Econo",
+     "date": "2026-11-26",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSm9KQ0JTZUZ3V2hXd",
+     "real": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSm9KQ0JTZUZ3V2hXdmFjMEg1YlljRTVHZmFHZ",
+     "resolved": false
+    }
+   ]
   },
   {
    "name": "GNEWS-路透-China",
    "url": "https://news.google.com/rss/search?q=reuters.com%20china%20technology%20OR%20rare%20earth%20OR%20tariff%20OR%20military&hl=en-US&gl=US&ceid=US:en",
-   "status": 503,
-   "items": 0,
-   "is_feed": false
+   "status": 200,
+   "items": 100,
+   "is_feed": true,
+   "sample": "China imposes export controls on certain robots, Unitree shares plunge - Reuters",
+   "diag": [
+    {
+     "title": "China imposes export controls on certain robots, Unitree sha",
+     "date": "2026-11-30",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTVZIREpLQmpWOXkyU",
+     "real": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTVZIREpLQmpWOXkyU2cyTUhIUVZYOFFVNDQ3a",
+     "resolved": false
+    },
+    {
+     "title": "Thailand to issue ban on exports of chemicals used in Myanma",
+     "date": "2026-11-28",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOTh2aUpIME00UE9BM",
+     "real": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOTh2aUpIME00UE9BMk9jdEh5WmNqWHl2RGxsT",
+     "resolved": false
+    },
+    {
+     "title": "China extends suspension of new rare earth controls until Ja",
+     "date": "2026-11-09",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMVo4bzYyXzJlM0RUa",
+     "real": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMVo4bzYyXzJlM0RUaEJCaDNDQWZ2bzhKOFNmb",
+     "resolved": false
+    },
+    {
+     "title": "Myanmar lobbies US to invest in its rare earths sector, domi",
+     "date": "2026-11-11",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQd2E3bkIwOEYwbTlEW",
+     "real": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQd2E3bkIwOEYwbTlEWXRUaWhDWUl1bEpxYUIte",
+     "resolved": false
+    },
+    {
+     "title": "China October rare earth exports jump 2.7% from prior month ",
+     "date": "2026-11-09",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOY2R4MWtXbG9EU29XQ",
+     "real": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOY2R4MWtXbG9EU29XQnhyckVGMGIwXzNkWWwyW",
+     "resolved": false
+    }
+   ]
   },
   {
    "name": "AP直接feed",
@@ -123,7 +466,7 @@
    "status": 200,
    "items": 20,
    "is_feed": true,
-   "sample": "USFJ, JSDF modernize the alliance"
+   "sample": "PaCER recent graduate spotlight: Zack Rodriguez"
   },
   {
    "name": "商务部新闻",
@@ -188,7 +531,7 @@
    "status": 200,
    "items": 10,
    "is_feed": true,
-   "sample": "‘Not an accident’: Russian missiles hit Poland as Ukraine’s allies wrap first major postwar force drill"
+   "sample": "&#8216;Blue Homeland’ stakes a broader vision for Turkey’s surrounding waters"
   },
   {
    "name": "Mining",
@@ -196,7 +539,7 @@
    "status": 200,
    "items": 36,
    "is_feed": true,
-   "sample": "Glomar Minerals strikes deal with Cobalt Blue on processing technology, refinery "
+   "sample": "AI boom opens new front in US-China critical minerals race"
   },
   {
    "name": "OilPrice",
@@ -204,7 +547,7 @@
    "status": 200,
    "items": 15,
    "is_feed": true,
-   "sample": "India’s Central Bank Rolls Back Special Dollar Support for Oil Refiners"
+   "sample": "TTF Falls to $91 as Spot LNG Arbitrage Favors Europe Over Asia"
   },
   {
    "name": "IMF",
@@ -248,7 +591,7 @@
    "status": 200,
    "items": 24,
    "is_feed": true,
-   "sample": "Rutte warns Russia, but where is NATO's 'red line'?"
+   "sample": "Estonia closes its border with Russia over alleged sabotage"
   },
   {
    "name": "JapanTimes",
@@ -299,7 +642,7 @@
    "status": 200,
    "items": 15,
    "is_feed": true,
-   "sample": "Italy assessing the M-346F light fighter for drone warfare"
+   "sample": "Leonardo DRS-Raft merger targets growing demand for integrated military systems"
   },
   {
    "name": "MiningWeekly",
