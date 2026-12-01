@@ -471,6 +471,19 @@ def feed_get(url, timeout=12):
         return None, ""
 
 
+def plain_get(url, timeout=12, accept="text/html,application/xhtml+xml,*/*"):
+    """零 Jina 直连（不过限速闸门）。用于栏目页 HTML 抽取，绕开匿名层 20RPM 瓶颈。"""
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": accept,
+                                                   "Accept-Language": "en-US,en;q=0.9,zh-CN;q=0.8"})
+        with urllib.request.urlopen(req, timeout=timeout, context=CTX) as r:
+            return r.status, r.read(1_500_000).decode("utf-8", "ignore")
+    except urllib.error.HTTPError as e:
+        return e.code, ""
+    except Exception:
+        return None, ""
+
+
 class _ParaExtractor(HTMLParser):
     """轻量正文提取：跳过脚本/导航/页脚等，按块级标签切分，收集候选段落。"""
     _SKIP = ("script", "style", "nav", "footer", "header", "aside", "form", "noscript")
@@ -1036,6 +1049,27 @@ def main():
 
     # 1) 栏目/首页轮询（每 6 小时）：线程池并发抓栏目页（http 层全局节流限速），主线程统一登记候选
     def fetch_sec(sec):
+        # 2026-12-01 直连优先：HTML 抽 a[href] 用 pat 过滤，零 Jina 请求；
+        # Jina 付费额度耗尽后匿名层只有 20RPM，354 个栏目全走 Jina 必然撞 60 分钟超时。
+        _pat = re.compile(sec["pat"]) if sec.get("pat") else None
+        _links, _anchors = [], {}
+        try:
+            _st, _hb = plain_get(sec["url"])
+            if _st == 200 and _hb:
+                for _m in re.finditer(r'<a[^>]+href=["\']([^"\']+)["\'][^>]*>([^<]{4,200})', _hb):
+                    _u = norm(sec["url"], _m.group(1).strip())
+                    _t = html.unescape(re.sub(r"<[^>]+>", "", _m.group(2))).strip()
+                    if not _u or not _u.startswith("http"):
+                        continue
+                    if _pat and not _pat.search(_u):
+                        continue
+                    if _u not in _anchors:
+                        _links.append(_u); _anchors[_u] = _t
+                if len(_links) >= 3:
+                    return sec, _links[:200], _anchors, 0, ""
+        except Exception:
+            pass
+        # 直连抽不到链接：退回 Jina Markdown
         st, body, tok = reader(sec["url"], force_engine=(sec.get("engine") == "browser"))
         if st != 200:
             return sec, [], {}, tok, f"HTTP {st}"
@@ -1086,6 +1120,14 @@ def main():
 
     # 2)+3) 议题检索 + watch 追踪（每天 UTC0/12；手动 dispatch 强制）
     if do_search:
+        # 2026-12-01 Jina 付费额度耗尽(402)后匿名层限速 20RPM，535 条议题全跑必撞 60 分钟超时；
+        # 改为分片轮换（每轮 1/3，按半小时序号偏移），保证每轮跑完、三天内全覆盖。
+        if _BALANCE_DEAD and not os.environ.get("INTEL_TOPIC_FULL"):
+            _slot3 = (datetime.datetime.utcnow().hour * 2
+                      + (1 if datetime.datetime.utcnow().minute >= 30 else 0)) % 3
+            topics = topics[_slot3::3]
+            print(f"[topic] 付费额度耗尽，本轮只跑 1/3 议题分片（第{_slot3 + 1}/3 片，{len(topics)}条）",
+                  flush=True)
         for tp in topics:
             items, tok = search(tp["q"], after_news)
             n = 0
@@ -1321,8 +1363,7 @@ def main():
                     k += 1; site_n += 1
                     if k >= INST_PER_FEED:
                         break
-                if k:
-                    print(f"[site] {ent['host'][:26]}: +{k}", flush=True)
+                print(f"[site] {ent['host'][:26]}: items={len(items)} resolve/过滤后 +{k}", flush=True)
         print(f"[site] 本轮站点索引补采 {site_n}（抽到 {len(_pick)}/{len(_si)} 个域名）", flush=True)
 
     # 4) 正文 / 快照 + 质量过滤（按日期新->旧，限量控成本）
