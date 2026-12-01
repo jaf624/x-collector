@@ -582,6 +582,93 @@ def direct_fetch(url, timeout=20):
         return (0, "")
 
 
+# ==== sitemap 通道（2026-12-01）====
+# 动因：Jina 付费额度耗尽(402)后，GNews 的 articles 跳转链已无法还原（resolve 全失败），
+# Bing site: 只在部分站生效、Mojeek 403、Yahoo 500、GDELT 共享 IP 429 限速，
+# 搜索类通道全部不可用。改为直接读站点自带的 news-sitemap/sitemap：
+# 返回真实原文 URL + publication_date/lastmod，免费无限、无需跳转还原，403 反爬站也常不挡 sitemap。
+_SM_PATHS = ("/news-sitemap.xml", "/sitemap.xml", "/sitemap-news.xml",
+             "/sitemap_index.xml", "/wp-sitemap-posts-post-1.xml", "/post-sitemap.xml",
+             "/sitemap/news.xml", "/news/sitemap.xml", "/sitemap-index.xml", "/sitemap.xml.gz")
+_SM_SKIP_RE = re.compile(
+    r"/(tag|tags|category|categories|author|authors|page|pages|search|topic|topics|label|"
+    r"labels|archive|archives|about|contact|privacy|terms|feed|rss|shop|cart|login|"
+    r"centers|center|programs|programmes|projects|staff|people|team|events|careers|"
+    r"subscribe|newsletter|podcast|video|videos|gallery|index\.html?)(/|$)|\.(jpg|png|pdf|mp4|zip)$", re.I)
+
+
+def _sm_is_article(u):
+    """判断 sitemap 里的 URL 是不是文章页：带年月路径、或长标题 slug、或纯数字文章 ID。"""
+    p = urllib.parse.urlparse(u).path
+    if re.search(r"/(19|20)\d{2}[/_-](\d{1,2})?[/_-]?", p):
+        return True
+    seg = [x for x in p.split("/") if x]
+    last = seg[-1] if seg else ""
+    last = re.sub(r"\.(html?|php|shtml|aspx)$", "", last)
+    if len(seg) >= 3 and len(last) >= 26:
+        return True
+    if re.search(r"\d{5,}", last):
+        return True
+    return False
+
+
+def _sm_parse(body, cut, cap=60):
+    """从 sitemap XML 抽 (url, date) 列表：优先 news:publication_date，回退 lastmod。"""
+    out, seen_ = [], set()
+    for blk in re.findall(r"<url>[\s\S]{0,1500}?</url>", body):
+        m = re.search(r"<loc>\s*([^<\s]+)\s*</loc>", blk)
+        if not m:
+            continue
+        u = m.group(1).strip().replace("&amp;", "&")
+        dm = re.search(r"<(?:[a-z]+:)?(?:publication_date|lastmod)>\s*([0-9T:\-+Z ]+)", blk)
+        ds = dm.group(1).strip()[:10] if dm else ""
+        if not ds:                      # sitemap 没写日期时从 URL 的 /YYYY/MM/ 反推（旧稿直接剔掉）
+            ym = re.search(r"/(19|20)(\d{2})[/_-](\d{1,2})(?:[/_-]|$)", u)
+            if ym:
+                ds = "%s%s-%02d-01" % (ym.group(1), ym.group(2), int(ym.group(3)))
+        if ds and ds < cut:
+            continue
+        if _SM_SKIP_RE.search(u) or len(u) < 30 or u.count("/") < 3:
+            continue
+        if not _sm_is_article(u):
+            continue
+        if u in seen_:
+            continue
+        seen_.add(u)
+        out.append((u, ds))
+    out.sort(key=lambda x: x[1], reverse=True)
+    return out[:cap]
+
+
+def site_sitemap_urls(host, days=None, cap=40):
+    """读站点 sitemap 拿最新原文链接。返回 [(url, 'YYYY-MM-DD')]，按日期新→旧。"""
+    days = days or INST_DAYS
+    cut = (datetime.datetime.utcnow().date() - datetime.timedelta(days=days)).isoformat()
+    for p in _SM_PATHS:
+        st, body = plain_get("https://" + host + p, timeout=12,
+                             accept="application/xml,text/xml,*/*")
+        if st != 200 or not body or "<loc>" not in body[:20000]:
+            continue
+        if "sitemapindex" in body[:3000]:
+            _allsub = re.findall(r"<loc>\s*([^<\s]+)\s*</loc>", body)
+            subs = [x for x in _allsub
+                    if re.search(r"(news|post|article|report|20\d{2})", x, re.I)][:4]
+            if not subs:
+                subs = _allsub[-2:]
+            for su in subs:
+                st2, b2 = plain_get(su, timeout=12,
+                                    accept="application/xml,text/xml,*/*")
+                if st2 == 200 and b2 and "<loc>" in b2[:20000]:
+                    got = _sm_parse(b2, cut, cap)
+                    if got:
+                        return got
+            continue
+        got = _sm_parse(body, cut, cap)
+        if got:
+            return got
+    return []
+
+
 class _GNR(urllib.request.HTTPRedirectHandler):
     """拦截 Google News 跳转，直接取 Location 真实原文 URL（不跟随）。"""
     def __init__(self):
@@ -1164,77 +1251,82 @@ def main():
         print(f"[pinned] 指定文章 {len(pinned)} 条已列候选", flush=True)
 
     # 2)+3) 议题检索 + watch 追踪（每天 UTC0/12；手动 dispatch 强制）
+    # 议题/动向池内归类共用的停用词表（do_search/do_watch 任一为真都要用到，故置于块外）
+    _stop = set("the and for with from that this than then into over after about its has have are was "
+                "were not but all any can will would could should more most new news says said report "
+                "reports according amid china chinese be by in on to of a an is it as at or".split())
     if do_search:
-        # 2026-12-01 Jina 付费额度耗尽(402)后匿名层限速 20RPM，535 条议题全跑必撞 60 分钟超时；
-        # 改为分片轮换（每轮 1/3，按半小时序号偏移），保证每轮跑完、三天内全覆盖。
-        if (_BALANCE_DEAD and not os.environ.get("INTEL_TOPIC_FULL")
-                and os.environ.get("INTEL_SEARCH_ENGINE", "free").lower() == "jina"):
-            _slot3 = (datetime.datetime.utcnow().hour * 2
-                      + (1 if datetime.datetime.utcnow().minute >= 30 else 0)) % 3
-            topics = topics[_slot3::3]
-            print(f"[topic] 付费额度耗尽，本轮只跑 1/3 议题分片（第{_slot3 + 1}/3 片，{len(topics)}条）",
-                  flush=True)
+        # 2026-12-01 通道改造：GNews 的 articles 跳转链已无法还原真实 URL（resolve 全失败，183 条采纳 0），
+        # Bing site: 部分失效、Mojeek 403、Yahoo 500、GDELT 共享 IP 429 限速，搜索类通道全部停用。
+        # 议题检索改为对已抓栏目/机构条目做池内议题归类：零网络、零失败，专题补量交给 sitemap 通道。
+        _cats = {}
         for tp in topics:
-            items, tok = search(tp["q"], after_news)
+            _cats.setdefault(tp["cat"], []).append(tp["q"])
+        for _cat, _qs in _cats.items():
+            kws = []
+            for q in _qs:
+                for w in re.findall(r"[A-Za-z][A-Za-z\-]{3,}", q):
+                    lw = w.lower()
+                    if lw not in _stop and lw not in kws:
+                        kws.append(lw)
+            kws = kws[:36]
             n = 0
-            for it in items:
-                u = it.get("url", "")
-                blob = " ".join([it.get("title", ""), it.get("description", ""), it.get("content", "")])
-                d = pick_date(it.get("date", ""), it.get("publishedTime", ""), u)
-                if not rel.search(blob) or (d and not fresh(d, DAYS)):
+            for c in candidates.values():
+                if c.get("topic_cat"):
                     continue
-                # L类域名自动打标：搜索命中的活动/筹款/论坛域名 -> 按域映射 lead 类别，绕过质量门存档
-                h = host_of(u)
+                blob = ((c.get("hint_title") or "") + " " + (c.get("snippet") or ""))[:600].lower()
+                if len(blob) < 10:
+                    continue
+                if sum(1 for w in kws if w in blob) >= 2:
+                    c["topic_cat"] = _cat
+                    n += 1
+            print(f"[topic] {_cat}: 归类{n}（关键词{len(kws)}）", flush=True)
+        print("[topic] 本轮议题改为池内归类（零网络；搜索通道已停用，不再空跑 Jina/GNews）", flush=True)
+    else:
+        print(f"[topic] UTC {hour} 点本轮不跑议题归类（每天 UTC 0/12）", flush=True)
+
+    if do_watch:
+        # 2026-12-01 同 topic：反华动向追踪原依赖搜索发现 L 类线索，搜索通道停用后改为
+        # 对池内条目做动向归类（零网络），并对命中社媒壳域的条目自动打 lead 标签。
+        _lead_doms = {"eventbrite.com": "L1", "meetup.com": "L1", "reddit.com": "L1",
+                      "change.org": "L1", "gofundme.com": "L3", "disboard.org": "L3",
+                      "tgstat.com": "L3", "bluelight.org": "L2", "mitbbs.com": "L3",
+                      "6parkbbs.com": "L3", "wenxuecity.com": "L3", "rumble.com": "L4",
+                      "bitchute.com": "L4", "archive.ph": "L3", "archive.today": "L3",
+                      "patreon.com": "L3", "ko-fi.com": "L3", "buymeacoffee.com": "L3",
+                      "discords.com": "L3", "top.gg": "L3", "boards.4chan.org": "L4"}
+        for wc in watches:
+            kws = []
+            for q in wc["queries"]:
+                for w in re.findall(r"[A-Za-z][A-Za-z\-]{3,}", q):
+                    lw = w.lower()
+                    if lw not in _stop and lw not in kws:
+                        kws.append(lw)
+            kws = kws[:30]
+            wn = 0
+            for c in candidates.values():
+                if c.get("watch_cat"):
+                    continue
+                blob = ((c.get("hint_title") or "") + " " + (c.get("snippet") or ""))[:600].lower()
+                h = host_of(c.get("url", ""))
                 lead = None
-                for dom, lc in (("eventbrite.com", "L1"), ("meetup.com", "L1"),
-                                ("reddit.com", "L1"), ("change.org", "L1"),
-                                ("gofundme.com", "L3"), ("disboard.org", "L3"),
-                                ("tgstat.com", "L3"), ("bluelight.org", "L2"),
-                                ("mitbbs.com", "L3"), ("6parkbbs.com", "L3"),
-                                ("wenxuecity.com", "L3"), ("rumble.com", "L4"),
-                                ("bitchute.com", "L4"), ("archive.ph", "L3"),
-                                ("archive.today", "L3"), ("patreon.com", "L3"),
-                                ("ko-fi.com", "L3"), ("buymeacoffee.com", "L3"),
-                                ("discords.com", "L3"), ("top.gg", "L3"),
-                                ("boards.4chan.org", "L4")):
+                for dom, lc in _lead_doms.items():
                     if h == dom or h.endswith("." + dom):
                         lead = lc
                         break
-                if not lead and (not rel.search(blob) or (d and not fresh(d, DAYS))):
-                    continue
-                add(u, tp["cat"], "en", tp["cat"], "topic", "news", news_block,
-                    hint_date=d, hint_title=it.get("title", ""), lead=lead); n += 1
-            print(f"[topic] {tp['cat']}: 采纳{n} tokens={tok}", flush=True)
-            time.sleep(0.4)
-    else:
-        print(f"[topic] UTC {hour} 点本轮不跑议题检索（每天 UTC 0/12）", flush=True)
-
-    if do_watch:
-        for wc in watches:
-            wn = 0
-            for q in wc["queries"]:
-                items, tok = search(q, after_watch, num=NUM)
-                for it in items:
-                    u = it.get("url", "")
-                    blob = " ".join([it.get("title", ""), it.get("description", ""), it.get("content", "")])
-                    d = pick_date(it.get("date", ""), it.get("publishedTime", ""), u)
-                    if not rel.search(blob) or (d and not fresh(d, WATCH_DAYS)):
-                        continue
-                    title = (it.get("title", "") or "").strip()
-                    if in_any(u, shell):  # 抓不到正文的社媒壳：只存线索快照
-                        snip = (title + "\n\n" + (it.get("description", "") or it.get("content", "")[:600])).strip()
-                        if len(snip) < 60:
-                            continue
-                        add(u, wc["cat"], "?", wc["cat"], "watch", "watch", block_global,
-                            body_from="snippet", snippet=snip, hint_date=d, hint_title=title)
-                    else:                  # Reddit / change.org / 新闻报告站：深抓全文
-                        add(u, wc["cat"], "?", wc["cat"], "watch", "watch", block_global,
-                            hint_date=d, hint_title=title)
+                if lead:
+                    c["lead"] = c.get("lead") or lead
+                    c["watch_cat"] = wc["cat"]
                     wn += 1
-                time.sleep(0.3)
-            print(f"[watch] {wc['cat']}: 采纳{wn}", flush=True)
+                    continue
+                if len(blob) < 10:
+                    continue
+                if sum(1 for w in kws if w in blob) >= 2:
+                    c["watch_cat"] = wc["cat"]
+                    wn += 1
+            print(f"[watch] {wc['cat']}: 归类{wn}（关键词{len(kws)}）", flush=True)
     else:
-        print(f"[watch] UTC {hour} 点本轮不跑反华追踪（每天 UTC 0 一次）", flush=True)
+        print(f"[watch] UTC {hour} 点本轮不跑反华动向归类（每天 UTC 0 一次）", flush=True)
 
     # 3.5) 收藏夹公开机构 RSS（智库/政府/国际媒体/NGO/OSINT）：美国节点直连、零 Jina，每轮都跑
     inst_n = 0
@@ -1355,61 +1447,43 @@ def main():
             if _st != 200 or _ni == 0:
                 print("[inst-diag] 权威源0条 %s HTTP=%s 解析=%s %s" % (_nm, _st, _ni, _add), flush=True)
 
-    # 3.6) site_index：RSS/JSON 都抓不动的站，用免费 GNews RSS 按域名检索补采（2026-12-01）
-    # 动因：Jina 付费额度耗尽(402)只能降级匿名 20RPM 层，搜索通道吞吐骤降；
-    # news.google.com/rss 免费不限速，对 403 反爬/无 RSS 的站可用 site: 稳定拿最新报道。
+    # 3.6) site_index：RSS/JSON 都抓不动的站，改读站点自带 sitemap 补采（2026-12-01 二次改造）
+    # 一轮实测：GNews 的 articles 跳转链已无法还原真实 URL（6 站 items 132 条、resolve 后 0 条），
+    # Bing site: 仅部分站生效、Mojeek 403、Yahoo 500、GDELT 共享 IP 429，搜索类通道全废。
+    # sitemap（news-sitemap/sitemap/sitemap_index）直接给真实原文 URL + publication_date，
+    # 免费无限、无需跳转还原，403 反爬站也常不挡 sitemap。
     site_n = 0
     _si = cfg.get("site_index") or []
     if _si and not rss_only and (hour in (0, 12) or force):
         _now2 = datetime.datetime.utcnow()
         _slot = _now2.hour * 2 + (1 if _now2.minute >= 30 else 0)
-        _k = int(os.environ.get("INTEL_SITE_INDEX_N", "6"))
+        _k = int(os.environ.get("INTEL_SITE_INDEX_N", "10"))
         _pick = [_si[(_slot * _k + i) % len(_si)] for i in range(_k)]
-        _after_si = (datetime.datetime.utcnow().date()
-                     - datetime.timedelta(days=INST_DAYS)).isoformat()
 
         def _fetch_site(ent):
-            _h = ent["host"].replace("www.", "")
-            q = f"site:{_h} when:{INST_DAYS}d"
-            u = "https://news.google.com/rss/search?" + urllib.parse.urlencode(
-                {"q": q, "hl": "en-US", "gl": "US", "ceid": "US:en"})
-            st, body = feed_get(u)
-            if st != 200 or not body:
-                return ent, [], st
-            try:
-                items = parse_rss_items(body, u)
-            except Exception:
-                items = []
-            return ent, items, st
+            return ent, site_sitemap_urls(ent["host"].replace("www.", ""), INST_DAYS, cap=30)
 
-        with ThreadPoolExecutor(max_workers=4) as _sx:
-            for ent, items, st in _sx.map(_fetch_site, _pick):
+        with ThreadPoolExecutor(max_workers=6) as _sx:
+            for ent, got in _sx.map(_fetch_site, _pick):
                 k = 0
-                for it in items[:INST_PER_FEED]:
-                    real = resolve_gnews_url(it["link"]) or it["link"]
-                    if not real or "news.google.com" in real:
-                        continue
+                for real, ds in got:
                     if real in seen or real in candidates:
                         continue
-                    if str(it["date"] or "") < _after_si:
+                    _slug = urllib.parse.unquote(real.rsplit("/", 1)[-1]).replace("-", " ").replace("_", " ")
+                    _slug = re.sub(r"\s+", " ", re.sub(r"\.(html|htm|php|shtml|aspx)$", "", _slug)).strip()
+                    if len(_slug) < 6 or soft_news(_slug) or link_noise(_slug):
                         continue
-                    blob = it["title"] + " " + it["text"][:1500]
-                    if soft_news(it["title"]) or link_noise(it["text"]):
-                        continue
-                    if not (topic.search(blob) and _china_ok(ent["host"], it["title"], it["text"][:800], blob)):
-                        continue
+                    _d = datetime.date(*map(int, ds.split("-"))) if ds else None
                     candidates[real] = {"url": real, "source": ent.get("name") or ent["host"],
-                                        "lang": lang_of(blob), "cat": ent.get("cat", "institute"),
+                                        "lang": "en", "cat": ent.get("cat", "institute"),
                                         "via": "site_index", "route": "institute",
-                                        "lead": None, "hint_date": it["date"],
-                                        "hint_title": it["title"],
-                                        "body_from": ("feed" if len(it["text"]) >= MIN_BODY else "full"),
-                                        "snippet": (it["text"] if len(it["text"]) >= MIN_BODY else None),
-                                        "content": (it["text"] if len(it["text"]) >= MIN_BODY else None)}
+                                        "lead": None, "hint_date": _d,
+                                        "hint_title": _slug[:120].capitalize(),
+                                        "body_from": "full", "snippet": None, "content": None}
                     k += 1; site_n += 1
                     if k >= INST_PER_FEED:
                         break
-                print(f"[site] {ent['host'][:26]}: items={len(items)} resolve/过滤后 +{k}", flush=True)
+                print(f"[site] {ent['host'][:26]}: sitemap={len(got)} 采纳+{k}", flush=True)
         print(f"[site] 本轮站点索引补采 {site_n}（抽到 {len(_pick)}/{len(_si)} 个域名）", flush=True)
 
     # 4) 正文 / 快照 + 质量过滤（按日期新->旧，限量控成本）

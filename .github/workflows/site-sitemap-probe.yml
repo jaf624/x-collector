@@ -1,29 +1,29 @@
-name: bing-probe-tmp
+name: site-sitemap-probe
 
-# 一次性诊断：GDELT API / Yahoo / Mojeek 能不能替代 GNews 通道
+# 一次性/可复跑：验证 site_index 全量域名的 sitemap 通道命中率（境外节点）
 on:
   workflow_dispatch:
   push:
     paths:
-      - gdelt_probe.py
+      - site-sitemap-probe.py
 
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
       - run: pip install requests
-      - run: python3 gnews_desc_probe.py
+      - run: python3 site-sitemap-probe.py
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/gdelt_probe.json data/gnews_desc_probe.json || echo none
-          git commit -m "chore(sources): gnews desc probe $(date -u +%F)" || echo nochange
+          git add data/site_sitemap.json || echo none
+          git commit -m "chore(sources): sitemap hit-rate probe $(date -u +%F)" || echo nochange
           for i in 1 2 3; do
             git pull --rebase --autostash origin main >/dev/null 2>&1 && git push >/dev/null 2>&1 && break || sleep 5
           done
