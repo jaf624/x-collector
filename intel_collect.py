@@ -587,6 +587,23 @@ def direct_fetch(url, timeout=20):
 # Bing site: 只在部分站生效、Mojeek 403、Yahoo 500、GDELT 共享 IP 429 限速，
 # 搜索类通道全部不可用。改为直接读站点自带的 news-sitemap/sitemap：
 # 返回真实原文 URL + publication_date/lastmod，免费无限、无需跳转还原，403 反爬站也常不挡 sitemap。
+# 区域/国别源准入词表（site_index 专用）：政军经动向 + 涉华词，替代过严的主题安全化门。
+# 2026-12-01 实测：68 条 sitemap/首页候选里，拉美社会新闻（球赛/地震/车祸）与纯地方消息
+# 过不了 topic.search，但也把"政变/军演/制裁/矿产/选举"这类真材料一起拦掉了（最终仅 1 条入库）。
+SITE_TOPIC_RE = re.compile(
+    r"coup|junta|martial law|military exercise|drill|troops|deploy|missile|warship|naval|"
+    r"air strike|ceasefire|militant|insurgent|terror|attack|border|incursion|clash|conflict|"
+    r"sanction|embargo|tariff|export control|rare earth|mineral|lithium|cobalt|copper|nickel|"
+    r"oil|gas pipeline|refinery|port|strait|blockade|election|referendum|protest|opposition|"
+    r"parliament|impeach|corruption|surveillance|censorship|cyberattack|ransomware|espionage|"
+    r"spy|intelligence|semiconductor|chip|satellite|nuclear|uranium|arms sale|defense|"
+    r"procurement|NATO|BRICS|SCO|ASEAN|Belt and Road|infrastructure|debt|IMF|currency|"
+    r"central bank|inflation|strike|union|migrant|refugee|"
+    r"政变|军演|军售|导弹|军舰|冲突|制裁|关税|出口管制|稀土|矿产|锂|钴|铜|镍|石油|天然气|"
+    r"管道|炼厂|港口|海峡|封锁|选举|公投|抗议|反对派|议会|弹劾|腐败|监控|审查|网络攻击|"
+    r"间谍|情报|芯片|半导体|卫星|核|铀|采购|北约|金砖|上合|东盟|一带一路|债务|货币|央行|"
+    r"通胀|边境|恐袭|武装|中国|中共|中国|china|chinese|北京|华为|台海|新疆|西藏|香港", re.I)
+
 _SM_PATHS = ("/news-sitemap.xml", "/sitemap.xml", "/sitemap-news.xml",
              "/sitemap_index.xml", "/wp-sitemap-posts-post-1.xml", "/post-sitemap.xml",
              "/sitemap/news.xml", "/news/sitemap.xml", "/sitemap-index.xml", "/sitemap.xml.gz")
@@ -1489,7 +1506,7 @@ def main():
     if _si and not rss_only and (hour in (0, 12) or force):
         _now2 = datetime.datetime.utcnow()
         _slot = _now2.hour * 2 + (1 if _now2.minute >= 30 else 0)
-        _k = int(os.environ.get("INTEL_SITE_INDEX_N", "10"))
+        _k = int(os.environ.get("INTEL_SITE_INDEX_N", "14"))
         _pick = [_si[(_slot * _k + i) % len(_si)] for i in range(_k)]
 
         def _fetch_site(ent):
@@ -1625,7 +1642,7 @@ def main():
                 # 中东/以色列/非洲/拉美/军事OSINT 当日稿件多数提中国很少，套涉华门等于白采
                 # （实测 60 条入选全栽在此，机构复检未过 81 条）。改按区域安全/军事/供应链主题词放行。
                 _blob = title + " " + _w_topic
-                if soft_news(title) or not topic.search(_blob):
+                if soft_news(title) or not SITE_TOPIC_RE.search(_blob):
                     f["not_rel"] += 1
                     print(f"  x 机构复检未过[site] 正文{len(text)}字 {(title or c['url'])[:42]}", flush=True)
                     continue
