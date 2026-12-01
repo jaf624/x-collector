@@ -1620,6 +1620,15 @@ def main():
                     _why = "soft" if _soft else ("topic" if not _ontop else "china")
                     print(f"  x 机构复检未过[{_why}] 正文{len(text)}字 {(title or c['url'])[:42]}", flush=True)
                     continue
+            elif c.get("via") == "site_index":
+                # 2026-12-01 区域/国别源（site_index 的 sitemap 补采）不过涉华复检：
+                # 中东/以色列/非洲/拉美/军事OSINT 当日稿件多数提中国很少，套涉华门等于白采
+                # （实测 60 条入选全栽在此，机构复检未过 81 条）。改按区域安全/军事/供应链主题词放行。
+                _blob = title + " " + _w_topic
+                if soft_news(title) or not topic.search(_blob):
+                    f["not_rel"] += 1
+                    print(f"  x 机构复检未过[site] 正文{len(text)}字 {(title or c['url'])[:42]}", flush=True)
+                    continue
             elif soft_news(title) \
                     or not _china_ok(host_of(c["url"]), title, _w_head, _w_topic) \
                     or not topic.search(title + " " + _w_topic):
