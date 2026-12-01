@@ -646,6 +646,32 @@ def _sm_parse(body, cut, cap=60):
     return out[:cap]
 
 
+def site_home_links(host, cap=24):
+    """sitemap 拿不到时的兜底：抓站点首页 HTML，用锚文本当标题抽文章链接（同域、排除栏目页）。"""
+    st, body = plain_get("https://" + host + "/", timeout=12)
+    if st != 200 or len(body) < 2000:
+        return []
+    host_re = re.compile(r"(?:https?://)?(?:www\.)?%s/" % re.escape(host), re.I)
+    out, seen_ = [], set()
+    for m in re.finditer(r'<a\s[^>]*href="([^"#]+)"[^>]*>([\s\S]{0,220}?)</a>', body):
+        u = m.group(1).strip()
+        txt = re.sub(r"<[^>]+>", " ", m.group(2))
+        txt = re.sub(r"\s+", " ", txt).strip()
+        if txt.startswith(("http", "/")) or len(txt) < 18:
+            continue
+        if u.startswith("/"):
+            u = "https://" + host + u
+        if not host_re.search(u) or _SM_SKIP_RE.search(u) or not _sm_is_article(u):
+            continue
+        if u in seen_:
+            continue
+        seen_.add(u)
+        out.append((u, txt[:120]))
+        if len(out) >= cap:
+            break
+    return out
+
+
 def site_sitemap_urls(host, days=None, cap=40):
     """读站点 sitemap 拿最新原文链接。返回 [(url, 'YYYY-MM-DD')]，按日期新→旧。"""
     days = days or INST_DAYS
@@ -1467,12 +1493,17 @@ def main():
         _pick = [_si[(_slot * _k + i) % len(_si)] for i in range(_k)]
 
         def _fetch_site(ent):
-            return ent, site_sitemap_urls(ent["host"].replace("www.", ""), INST_DAYS, cap=30)
+            _h = ent["host"].replace("www.", "")
+            got = site_sitemap_urls(_h, INST_DAYS, cap=30)
+            if got:
+                return ent, [(u, d, "") for u, d in got], "sitemap"
+            hl = site_home_links(_h, cap=24)
+            return ent, [(u, "", t) for u, t in hl], "home"
 
         with ThreadPoolExecutor(max_workers=6) as _sx:
-            for ent, got in _sx.map(_fetch_site, _pick):
+            for ent, got, _how in _sx.map(_fetch_site, _pick):
                 k = 0
-                for real, ds in got:
+                for real, ds, _tt in got:
                     if real in seen or real in candidates:
                         continue
                     _slug = urllib.parse.unquote(real.rsplit("/", 1)[-1]).replace("-", " ").replace("_", " ")
@@ -1484,12 +1515,12 @@ def main():
                                         "lang": "en", "cat": ent.get("cat", "institute"),
                                         "via": "site_index", "route": "institute",
                                         "lead": None, "hint_date": _d,
-                                        "hint_title": _slug[:120].capitalize(),
+                                        "hint_title": (_tt or _slug[:120]).strip(),
                                         "body_from": "full", "snippet": None, "content": None}
                     k += 1; site_n += 1
                     if k >= INST_PER_FEED:
                         break
-                print(f"[site] {ent['host'][:26]}: sitemap={len(got)} 采纳+{k}", flush=True)
+                print(f"[site] {ent['host'][:26]}: {_how}={len(got)} 采纳+{k}", flush=True)
         print(f"[site] 本轮站点索引补采 {site_n}（抽到 {len(_pick)}/{len(_si)} 个域名）", flush=True)
 
     # 4) 正文 / 快照 + 质量过滤（按日期新->旧，限量控成本）
