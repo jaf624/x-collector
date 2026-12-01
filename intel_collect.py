@@ -285,7 +285,52 @@ def reader(target_url, accept="text/plain", browser_retry=True, force_engine=Fal
     return st, body, tok
 
 
+def gnews_search_free(query, after, num=None, resolve_cap=6):
+    """免费议题检索：Google News RSS（零 token、不受 Jina 额度约束）。
+
+    2026-12-01 新增：JINA_KEY 欠费(402)后 s.jina.ai 只能走 20RPM 匿名层，535 条议题每轮必超时。
+    这里用 news.google.com/rss/search 免费拿标题+摘要，再逐条还原原文 URL（还原失败的丢弃，
+    不留 news.google.com 死链）。返回结构与 s.jina.ai 的 data 项对齐，供现有循环直接消费。
+    """
+    num = num or NUM
+    q = f"{query} after:{after}" if after else query
+    u = "https://news.google.com/rss/search?" + urllib.parse.urlencode(
+        {"q": q, "hl": "en-US", "gl": "US", "ceid": "US:en"})
+    st, body = feed_get(u, timeout=18)
+    if st != 200 or not body:
+        return [], "?"
+    try:
+        its = parse_rss_items(body, u)[:num]
+    except Exception:
+        return [], "?"
+    if not its:
+        return [], "0"
+    _cap = min(num, resolve_cap)
+
+    def _one(it):
+        real = resolve_gnews_url(it["link"]) or ""
+        return real if real and "news.google.com" not in real else ""
+
+    with ThreadPoolExecutor(max_workers=4) as _ex:
+        reals = list(_ex.map(_one, its[:_cap]))
+    out = []
+    for it, real in zip(its[:_cap], reals):
+        if not real:
+            continue
+        out.append({"url": real, "title": it["title"],
+                    "description": (it["text"] or "")[:3000],
+                    "content": (it["text"] or "")[:3000],
+                    "date": str(it["date"] or ""), "publishedTime": ""})
+    return out, "0(gnews)"
+
+
 def search(query, after, num=NUM):
+    """议题检索：默认走免费 GNews RSS；显式 INTEL_SEARCH_ENGINE=jina 或免费通道空结果时回退 Jina。"""
+    _eng = os.environ.get("INTEL_SEARCH_ENGINE", "free").lower()
+    if _eng != "jina":
+        items, tok = gnews_search_free(query, after, num)
+        if items:
+            return items, tok
     q = urllib.parse.quote(f"{query} after:{after}")
     try:
         st, body, hdr = http(f"https://s.jina.ai/{q}?num={num}", "application/json", timeout=90)
@@ -1122,7 +1167,8 @@ def main():
     if do_search:
         # 2026-12-01 Jina 付费额度耗尽(402)后匿名层限速 20RPM，535 条议题全跑必撞 60 分钟超时；
         # 改为分片轮换（每轮 1/3，按半小时序号偏移），保证每轮跑完、三天内全覆盖。
-        if _BALANCE_DEAD and not os.environ.get("INTEL_TOPIC_FULL"):
+        if (_BALANCE_DEAD and not os.environ.get("INTEL_TOPIC_FULL")
+                and os.environ.get("INTEL_SEARCH_ENGINE", "free").lower() == "jina"):
             _slot3 = (datetime.datetime.utcnow().hour * 2
                       + (1 if datetime.datetime.utcnow().minute >= 30 else 0)) % 3
             topics = topics[_slot3::3]

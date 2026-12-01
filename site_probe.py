@@ -52,11 +52,16 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--window", type=int, default=30)
     ap.add_argument("--limit", type=int, default=0)
+    ap.add_argument("--candidates", default="", help="改探候选域名清单，如 data/site_candidates.json")
     a = ap.parse_args()
 
-    d = json.load(open(FEEDREC, encoding="utf-8"))
-    hosts = list(dict.fromkeys(
-        x["host"] for x in d["results"] if not x.get("new_feed")))
+    if a.candidates:
+        hosts = list(dict.fromkeys(json.load(open(a.candidates, encoding="utf-8"))["hosts"]))
+        print(f"[candidates] {a.candidates} {len(hosts)} 个域名", flush=True)
+    else:
+        d = json.load(open(FEEDREC, encoding="utf-8"))
+        hosts = list(dict.fromkeys(
+            x["host"] for x in d["results"] if not x.get("new_feed")))
     if a.limit:
         hosts = hosts[: a.limit]
     print(f"待验证 {len(hosts)} 个站", flush=True)

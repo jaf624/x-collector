@@ -10,6 +10,9 @@ on:
       limit:
         description: "只测前 N 个站（留空=全部）"
         default: ""
+      candidates:
+        description: "改探候选清单(如 data/site_candidates.json)，留空=探 feed_recover 里失败的站"
+        default: ""
   schedule:
     - cron: "0 6 * * 3"
 
@@ -23,7 +26,12 @@ jobs:
         with:
           python-version: "3.11"
       - run: pip install requests
-      - run: python3 site_probe.py --window ${{ github.event.inputs.window || 30 }} ${{ github.event.inputs.limit && format('--limit {0}', github.event.inputs.limit) || '' }}
+      - name: Probe coverage
+        run: |
+          WIN="${{ github.event.inputs.window }}"
+          LIM="${{ github.event.inputs.limit }}"
+          CANDS="${{ github.event.inputs.candidates }}"
+          python3 site_probe.py --window ${WIN:-30} ${LIM:+--limit $LIM} ${CANDS:+--candidates $CANDS}
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
