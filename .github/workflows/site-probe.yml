@@ -1,0 +1,35 @@
+name: site-probe
+
+# 验证 Google News site: 索引对"RSS 抓不动"的站是否可用（借道搜索引擎打开渠道）
+on:
+  workflow_dispatch:
+    inputs:
+      window:
+        description: "检索窗口天数"
+        default: "30"
+      limit:
+        description: "只测前 N 个站（留空=全部）"
+        default: ""
+  schedule:
+    - cron: "0 6 * * 3"
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install requests
+      - run: python3 site_probe.py --window ${{ github.event.inputs.window || 30 }} ${{ github.event.inputs.limit && format('--limit {0}', github.event.inputs.limit) || '' }}
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/site_probe.json
+          git commit -m "chore(sources): site index probe $(date -u +%F)" || echo nochange
+          for i in 1 2 3; do
+            git pull --rebase --autostash origin main >/dev/null 2>&1 && git push >/dev/null 2>&1 && break || sleep 6
+          done
