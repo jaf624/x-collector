@@ -1,0 +1,50 @@
+{
+ "probed_at": "2026-12-01T14:30:50Z",
+ "gnews": {
+  "http": 200,
+  "items": 39,
+  "samples": [
+   {
+    "has_href": true,
+    "href_host": "news.google.com",
+    "src_host": "https://casrai.org",
+    "link_kind": "gnews"
+   },
+   {
+    "has_href": true,
+    "href_host": "news.google.com",
+    "src_host": "https://saisreview.sais.jhu.edu",
+    "link_kind": "gnews"
+   },
+   {
+    "has_href": true,
+    "href_host": "news.google.com",
+    "src_host": "https://english.kyodonews.net",
+    "link_kind": "gnews"
+   },
+   {
+    "has_href": true,
+    "href_host": "news.google.com",
+    "src_host": "https://www.japantimes.co.jp",
+    "link_kind": "gnews"
+   },
+   {
+    "has_href": true,
+    "href_host": "news.google.com",
+    "src_host": "https://www.bbc.com",
+    "link_kind": "gnews"
+   },
+   {
+    "has_href": true,
+    "href_host": "news.google.com",
+    "src_host": "https://m.rediff.com",
+    "link_kind": "gnews"
+   }
+  ]
+ },
+ "gdelt": {
+  "http": 429,
+  "n": 0,
+  "head": "Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic us"
+ }
+}
