@@ -456,11 +456,13 @@ def load_json(path):
 
 
 def feed_get(url, timeout=12):
-    """直连公开 RSS/Atom（不走 Jina，零 token）。"""
+    """直连公开 RSS/Atom（不走 Jina，零 token）。wp-json 源按 JSON 协商。"""
+    ua_hdr = {
+        "User-Agent": UA,
+        "Accept": ("application/json, */*" if "wp-json" in (url or "")
+                   else "application/rss+xml, application/atom+xml, application/xml, */*")}
     try:
-        req = urllib.request.Request(url, headers={
-            "User-Agent": UA,
-            "Accept": "application/rss+xml, application/atom+xml, application/xml, */*"})
+        req = urllib.request.Request(url, headers=ua_hdr)
         with urllib.request.urlopen(req, timeout=timeout, context=CTX) as r:
             return r.status, r.read(2_000_000).decode("utf-8", "ignore")
     except urllib.error.HTTPError as e:
@@ -731,6 +733,39 @@ def rss_date(s):
             except Exception:
                 return None
     return None
+
+
+def parse_json_posts(body, feed_url):
+    """WordPress REST（/wp-json/wp/v2/posts）转统一条目结构。
+
+    2026-12-01 新增：feed_recover 把 8 个无 RSS 的智库恢复成 wp-json 接口源，
+    采集端必须能消化 JSON，否则等于假活。
+    """
+    try:
+        arr = json.loads(body)
+    except Exception:
+        return []
+    if not isinstance(arr, list):
+        return []
+    out = []
+    for p in arr:
+        if not isinstance(p, dict):
+            continue
+        t = p.get("title")
+        t = t.get("rendered") if isinstance(t, dict) else (t or "")
+        t = html.unescape(re.sub(r"<[^>]+>", "", str(t))).strip()
+        link = p.get("link") or ""
+        d = rss_date(str(p.get("date") or p.get("date_gmt") or ""))
+        txt = ""
+        for k in ("content", "excerpt"):
+            v = p.get(k)
+            v = v.get("rendered") if isinstance(v, dict) else (v or "")
+            v = html.unescape(re.sub(r"<[^>]+>", " ", str(v)))
+            v = re.sub(r"\s+", " ", v).strip()
+            if len(v) > len(txt):
+                txt = v
+        out.append({"title": t[:200], "link": link, "date": d, "text": txt})
+    return out
 
 
 def parse_rss_items(body, feed_url):
@@ -1151,14 +1186,18 @@ def main():
             items, ftitle = [], ""
             if st == 200 and body and not body.startswith("EXC"):
                 try:
-                    items = parse_rss_items(body, s["feed_url"])
-                    root = ET.fromstring(body)
-                    for ch in root:
-                        if _lc(ch.tag) in ("channel", "feed"):
-                            t = _child(ch, "title")
-                            if t is not None:
-                                ftitle = _all_text(t)[:48]
-                            break
+                    if "wp-json" in s["feed_url"] or body.lstrip()[:1] in ("[", "{"):
+                        items = parse_json_posts(body, s["feed_url"])
+                        ftitle = s.get("name", "")[:48]
+                    else:
+                        items = parse_rss_items(body, s["feed_url"])
+                        root = ET.fromstring(body)
+                        for ch in root:
+                            if _lc(ch.tag) in ("channel", "feed"):
+                                t = _child(ch, "title")
+                                if t is not None:
+                                    ftitle = _all_text(t)[:48]
+                                break
                 except Exception:
                     items = []
             # 诊断：权威源（china_hits>=5 或10-19新增）HTTP失败/解析0条要留痕，便于修 feed
