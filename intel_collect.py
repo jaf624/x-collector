@@ -1506,7 +1506,7 @@ def main():
     if _si and not rss_only and (hour in (0, 12) or force):
         _now2 = datetime.datetime.utcnow()
         _slot = _now2.hour * 2 + (1 if _now2.minute >= 30 else 0)
-        _k = int(os.environ.get("INTEL_SITE_INDEX_N", "14"))
+        _k = int(os.environ.get("INTEL_SITE_INDEX_N", "30"))
         _pick = [_si[(_slot * _k + i) % len(_si)] for i in range(_k)]
 
         def _fetch_site(ent):
