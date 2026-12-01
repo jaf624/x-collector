@@ -1,0 +1,26 @@
+name: bing-probe-tmp
+
+# 一次性诊断：验证 Bing（境外节点）对议题检索和 site: 补采的可用性
+on:
+  workflow_dispatch: {}
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install requests
+      - run: python3 bing_probe.py
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/bing_probe.json
+          git commit -m "chore(sources): bing probe $(date -u +%F)" || echo nochange
+          for i in 1 2 3; do
+            git pull --rebase --autostash origin main >/dev/null 2>&1 && git push >/dev/null 2>&1 && break || sleep 5
+          done
