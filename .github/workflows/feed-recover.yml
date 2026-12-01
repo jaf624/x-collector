@@ -1,0 +1,74 @@
+name: feed-recover
+
+# 复活探测：对 probe 失败的源（404 路径失效 / 403 反爬 / 超时）做多路重探，
+# 在境外 runner 上跑，能区分"源真死"和"本地出网不通"。
+on:
+  workflow_dispatch:
+    inputs:
+      apply:
+        description: "勾选后把找到的新 feed_url 回写 targets/institute_sources.json"
+        type: boolean
+        default: true
+      only:
+        description: "只探这些状态码，逗号分隔（留空=全部失败源）"
+        default: ""
+  schedule:
+    - cron: "40 3 * * 1"
+
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install requests
+      - name: Recover dead feeds
+        env:
+          JINA_KEY: ${{ secrets.JINA_KEY }}
+        run: |
+          ONLY="${{ github.event.inputs.only }}"
+          if [ "${{ github.event.inputs.apply }}" = "true" ] || [ "${{ github.event_name }}" = "schedule" ]; then
+            python3 feed_recover.py --all --apply ${ONLY:+--only $ONLY}
+          else
+            python3 feed_recover.py --all ${ONLY:+--only $ONLY}
+          fi
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/feed_recover.json targets/institute_sources.json
+          git commit -m "chore(sources): feed recover $(date -u +%F)" || echo nochange
+          for i in 1 2 3 4; do
+            git rebase --abort >/dev/null 2>&1 || true
+            if git pull --rebase --autostash origin main >/dev/null 2>&1 && git push >/dev/null 2>&1; then
+              echo PUSHED; break
+            fi
+            sleep 6
+          done
+      - name: Summary
+        if: always()
+        run: |
+          python3 - <<'PY'
+          import json
+          from collections import Counter
+          try:
+              d = json.load(open("data/feed_recover.json"))
+              r = d["results"]
+              print("probed", len(r))
+              print("by_kind", Counter(str(x["kind"]) for x in r).most_common())
+              print("recovered", sum(1 for x in r if x["new_feed"]))
+              for x in r:
+                  if x["new_feed"]:
+                      print("  OK", x["host"], "->", x["new_feed"])
+              jn = [x for x in r if x["jina_tries"]]
+              print("jina_tried", len(jn))
+              for x in jn[:5]:
+                  print("  JINA", x["host"], x["jina_tries"][0])
+          except Exception as e:
+              print("no summary", e)
+          PY
