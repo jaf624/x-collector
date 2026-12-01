@@ -693,7 +693,10 @@ def site_sitemap_urls(host, days=None, cap=40):
     """读站点 sitemap 拿最新原文链接。返回 [(url, 'YYYY-MM-DD')]，按日期新→旧。"""
     days = days or INST_DAYS
     cut = (datetime.datetime.utcnow().date() - datetime.timedelta(days=days)).isoformat()
+    _t0 = time.time()
     for p in _SM_PATHS:
+        if time.time() - _t0 > 18:      # 单站总预算 18s（10 条候选路径 × 12s 超时会拖垮整轮）
+            break
         st, body = plain_get("https://" + host + p, timeout=12,
                              accept="application/xml,text/xml,*/*")
         if st != 200 or not body or "<loc>" not in body[:20000]:
@@ -705,6 +708,8 @@ def site_sitemap_urls(host, days=None, cap=40):
             if not subs:
                 subs = _allsub[-2:]
             for su in subs:
+                if time.time() - _t0 > 26:      # 子 sitemap 最多再试到 26s 总预算
+                    break
                 st2, b2 = plain_get(su, timeout=12,
                                     accept="application/xml,text/xml,*/*")
                 if st2 == 200 and b2 and "<loc>" in b2[:20000]:
@@ -1300,83 +1305,6 @@ def main():
         print(f"[pinned] 指定文章 {len(pinned)} 条已列候选", flush=True)
 
     # 2)+3) 议题检索 + watch 追踪（每天 UTC0/12；手动 dispatch 强制）
-    # 议题/动向池内归类共用的停用词表（do_search/do_watch 任一为真都要用到，故置于块外）
-    _stop = set("the and for with from that this than then into over after about its has have are was "
-                "were not but all any can will would could should more most new news says said report "
-                "reports according amid china chinese be by in on to of a an is it as at or".split())
-    if do_search:
-        # 2026-12-01 通道改造：GNews 的 articles 跳转链已无法还原真实 URL（resolve 全失败，183 条采纳 0），
-        # Bing site: 部分失效、Mojeek 403、Yahoo 500、GDELT 共享 IP 429 限速，搜索类通道全部停用。
-        # 议题检索改为对已抓栏目/机构条目做池内议题归类：零网络、零失败，专题补量交给 sitemap 通道。
-        _cats = {}
-        for tp in topics:
-            _cats.setdefault(tp["cat"], []).append(tp["q"])
-        for _cat, _qs in _cats.items():
-            kws = []
-            for q in _qs:
-                for w in re.findall(r"[A-Za-z][A-Za-z\-]{3,}", q):
-                    lw = w.lower()
-                    if lw not in _stop and lw not in kws:
-                        kws.append(lw)
-            kws = kws[:36]
-            n = 0
-            for c in candidates.values():
-                if c.get("topic_cat"):
-                    continue
-                blob = ((c.get("hint_title") or "") + " " + (c.get("snippet") or ""))[:600].lower()
-                if len(blob) < 10:
-                    continue
-                if sum(1 for w in kws if w in blob) >= 2:
-                    c["topic_cat"] = _cat
-                    n += 1
-            print(f"[topic] {_cat}: 归类{n}（关键词{len(kws)}）", flush=True)
-        print("[topic] 本轮议题改为池内归类（零网络；搜索通道已停用，不再空跑 Jina/GNews）", flush=True)
-    else:
-        print(f"[topic] UTC {hour} 点本轮不跑议题归类（每天 UTC 0/12）", flush=True)
-
-    if do_watch:
-        # 2026-12-01 同 topic：反华动向追踪原依赖搜索发现 L 类线索，搜索通道停用后改为
-        # 对池内条目做动向归类（零网络），并对命中社媒壳域的条目自动打 lead 标签。
-        _lead_doms = {"eventbrite.com": "L1", "meetup.com": "L1", "reddit.com": "L1",
-                      "change.org": "L1", "gofundme.com": "L3", "disboard.org": "L3",
-                      "tgstat.com": "L3", "bluelight.org": "L2", "mitbbs.com": "L3",
-                      "6parkbbs.com": "L3", "wenxuecity.com": "L3", "rumble.com": "L4",
-                      "bitchute.com": "L4", "archive.ph": "L3", "archive.today": "L3",
-                      "patreon.com": "L3", "ko-fi.com": "L3", "buymeacoffee.com": "L3",
-                      "discords.com": "L3", "top.gg": "L3", "boards.4chan.org": "L4"}
-        for wc in watches:
-            kws = []
-            for q in wc["queries"]:
-                for w in re.findall(r"[A-Za-z][A-Za-z\-]{3,}", q):
-                    lw = w.lower()
-                    if lw not in _stop and lw not in kws:
-                        kws.append(lw)
-            kws = kws[:30]
-            wn = 0
-            for c in candidates.values():
-                if c.get("watch_cat"):
-                    continue
-                blob = ((c.get("hint_title") or "") + " " + (c.get("snippet") or ""))[:600].lower()
-                h = host_of(c.get("url", ""))
-                lead = None
-                for dom, lc in _lead_doms.items():
-                    if h == dom or h.endswith("." + dom):
-                        lead = lc
-                        break
-                if lead:
-                    c["lead"] = c.get("lead") or lead
-                    c["watch_cat"] = wc["cat"]
-                    wn += 1
-                    continue
-                if len(blob) < 10:
-                    continue
-                if sum(1 for w in kws if w in blob) >= 2:
-                    c["watch_cat"] = wc["cat"]
-                    wn += 1
-            print(f"[watch] {wc['cat']}: 归类{wn}（关键词{len(kws)}）", flush=True)
-    else:
-        print(f"[watch] UTC {hour} 点本轮不跑反华动向归类（每天 UTC 0 一次）", flush=True)
-
     # 3.5) 收藏夹公开机构 RSS（智库/政府/国际媒体/NGO/OSINT）：美国节点直连、零 Jina，每轮都跑
     inst_n = 0
     if os.path.exists(INST_SRC):
@@ -1506,7 +1434,7 @@ def main():
     if _si and not rss_only and (hour in (0, 12) or force):
         _now2 = datetime.datetime.utcnow()
         _slot = _now2.hour * 2 + (1 if _now2.minute >= 30 else 0)
-        _k = int(os.environ.get("INTEL_SITE_INDEX_N", "30"))
+        _k = int(os.environ.get("INTEL_SITE_INDEX_N", "48"))
         _pick = [_si[(_slot * _k + i) % len(_si)] for i in range(_k)]
 
         def _fetch_site(ent):
@@ -1539,6 +1467,88 @@ def main():
                         break
                 print(f"[site] {ent['host'][:26]}: {_how}={len(got)} 采纳+{k}", flush=True)
         print(f"[site] 本轮站点索引补采 {site_n}（抽到 {len(_pick)}/{len(_si)} 个域名）", flush=True)
+
+    # 议题/动向池内归类共用的停用词表（do_search/do_watch 任一为真都要用到，故置于块外）
+    _stop = set("the and for with from that this than then into over after about its has have are was "
+                "were not but all any can will would could should more most new news says said report "
+                "reports according amid china chinese be by in on to of a an is it as at or".split())
+    if do_search:
+        # 2026-12-01 通道改造：GNews 的 articles 跳转链已无法还原真实 URL（resolve 全失败，183 条采纳 0），
+        # Bing site: 部分失效、Mojeek 403、Yahoo 500、GDELT 共享 IP 429 限速，搜索类通道全部停用。
+        # 议题检索改为对已抓栏目/机构条目做池内议题归类：零网络、零失败，专题补量交给 sitemap 通道。
+        _cats = {}
+        for tp in topics:
+            _cats.setdefault(tp["cat"], []).append(tp["q"])
+        for _cat, _qs in _cats.items():
+            kws = []
+            for q in _qs:
+                for w in re.findall(r"[A-Za-z][A-Za-z\-]{3,}", q):
+                    lw = w.lower()
+                    if lw not in _stop and lw not in kws:
+                        kws.append(lw)
+            kws = kws[:36]
+            n = 0
+            for c in candidates.values():
+                if c.get("topic_cat"):
+                    continue
+                blob = ((c.get("hint_title") or "") + " " + (c.get("snippet") or ""))[:600].lower()
+                if len(blob) < 10:
+                    continue
+                if sum(1 for w in kws if w in blob) >= 2:
+                    c["topic_cat"] = _cat
+                    c["hit"] = c.get("hit") or "topic"
+                    # 议题命中不再只当标签：把泛分类改挂到议题域，命中条目进深抓优先池（见 4) 段）
+                    if c.get("cat") in ("media", "institute", "gov", "ngo", "news", "osint", "thinktank"):
+                        c["cat"] = _cat
+                    n += 1
+            print(f"[topic] {_cat}: 归类{n}（关键词{len(kws)}，池{len(candidates)}条）", flush=True)
+        print("[topic] 本轮议题改为池内归类（零网络；搜索通道已停用，不再空跑 Jina/GNews）", flush=True)
+    else:
+        print(f"[topic] UTC {hour} 点本轮不跑议题归类（每天 UTC 0/12）", flush=True)
+
+    if do_watch:
+        # 2026-12-01 同 topic：反华动向追踪原依赖搜索发现 L 类线索，搜索通道停用后改为
+        # 对池内条目做动向归类（零网络），并对命中社媒壳域的条目自动打 lead 标签。
+        _lead_doms = {"eventbrite.com": "L1", "meetup.com": "L1", "reddit.com": "L1",
+                      "change.org": "L1", "gofundme.com": "L3", "disboard.org": "L3",
+                      "tgstat.com": "L3", "bluelight.org": "L2", "mitbbs.com": "L3",
+                      "6parkbbs.com": "L3", "wenxuecity.com": "L3", "rumble.com": "L4",
+                      "bitchute.com": "L4", "archive.ph": "L3", "archive.today": "L3",
+                      "patreon.com": "L3", "ko-fi.com": "L3", "buymeacoffee.com": "L3",
+                      "discords.com": "L3", "top.gg": "L3", "boards.4chan.org": "L4"}
+        for wc in watches:
+            kws = []
+            for q in wc["queries"]:
+                for w in re.findall(r"[A-Za-z][A-Za-z\-]{3,}", q):
+                    lw = w.lower()
+                    if lw not in _stop and lw not in kws:
+                        kws.append(lw)
+            kws = kws[:30]
+            wn = 0
+            for c in candidates.values():
+                if c.get("watch_cat"):
+                    continue
+                blob = ((c.get("hint_title") or "") + " " + (c.get("snippet") or ""))[:600].lower()
+                h = host_of(c.get("url", ""))
+                lead = None
+                for dom, lc in _lead_doms.items():
+                    if h == dom or h.endswith("." + dom):
+                        lead = lc
+                        break
+                if lead:
+                    c["lead"] = c.get("lead") or lead
+                    c["watch_cat"] = wc["cat"]
+                    wn += 1
+                    continue
+                if len(blob) < 10:
+                    continue
+                if sum(1 for w in kws if w in blob) >= 2:
+                    c["watch_cat"] = wc["cat"]
+                    c["hit"] = c.get("hit") or "watch"
+                    wn += 1
+            print(f"[watch] {wc['cat']}: 归类{wn}（关键词{len(kws)}）", flush=True)
+    else:
+        print(f"[watch] UTC {hour} 点本轮不跑反华动向归类（每天 UTC 0 一次）", flush=True)
 
     # 4) 正文 / 快照 + 质量过滤（按日期新->旧，限量控成本）
     cand = list(candidates.values())
@@ -1580,7 +1590,15 @@ def main():
     _inst_hn = [c for c in _inst_full_all if is_hardnews_url(c.get("url"))][:INST_HN_DEEP]
     _inst_hn_urls = {c["url"] for c in _inst_hn}
     deep_inst = [c for c in _inst_full_all if c["url"] not in _inst_hn_urls][:INST_DEEP]
-    deep_cand = pinned_cand + lead_deep + _inst_hn + deep_other + deep_inst       # 需 Jina 深抓：指定/线索/权威硬新闻优先
+    # 2026-12-02 议题/反华动向命中的条目单列优先池：这类料正是写稿的主来源，
+    # 不能只当标签躺在池子里等配额（原来只在 [topic] 打 topic_cat，从未进深抓）。
+    hit_cap = int(os.environ.get("INTEL_HIT_DEEP", "24"))
+    hit_cand = [c for c in cand if c.get("hit") and c["body_from"] == "full"
+                and not c.get("lead") and c["route"] != "institute"][:hit_cap]
+    if hit_cand:
+        print("[deepdive] 议题/动向命中 %d 条优先深抓（cap=%d）" % (len(hit_cand), hit_cap), flush=True)
+    deep_cand = (pinned_cand + lead_deep + hit_cand + _inst_hn + deep_other + deep_inst)
+    # 需 Jina 深抓：指定/线索/议题命中/权威硬新闻优先
     if _inst_hn:
         print("[deepdive] 权威硬新闻直连源优先深抓 %d 篇（USNI/防务/矿业/油价/日经等）" % len(_inst_hn), flush=True)
     today = datetime.datetime.utcnow().date()
@@ -1619,32 +1637,33 @@ def main():
         if c["route"] == "institute" and not is_snip and not c.get("lead"):
             # 权威硬新闻源行业稿（force posture/印太部署类长文）涉华与印太词可能在正文很后位置，
             # 权威域名正文质量高，复检直接看全文（clean_article 已截到12000）；非硬新闻仍限前800/1500。
+            _hit = c.get("hit")
             _hn_check = is_hardnews_url(c["url"])
             _w_head = text if _hn_check else text[:800]
             _w_topic = text if _hn_check else text[:1500]
             _combo = (title or "") + " " + _w_topic
-            if _hn_check:
+            if _hit or c.get("via") == "site_index":
+                # 2026-12-02 议题/动向命中 = 相关性已成立，不再套涉华复检（涉华词稀少的区域稿会全被扔）；
+                # site_index 区域源同理。两者只留软新闻（八卦/生活/娱乐）与区域政军经词表硬门。
+                _bad_soft = soft_news(title)
+                _bad_topic = (not _hit) and not SITE_TOPIC_RE.search(_combo)
+                if _bad_soft or _bad_topic:
+                    f["not_rel"] += 1
+                    _why = "soft" if _bad_soft else "region"
+                    print(f"  x 命中复检未过[{_why}] 正文{len(text)}字 {(title or c['url'])[:42]}", flush=True)
+                    continue
+            elif _hn_check:
                 # 硬新闻行业稿：除明确涉华词外，放行"印太军事围堵"强关联（印太热点/盟友 × 军事部署词），
                 # 欧洲/中东/非洲纯动态仍排除；主题安全化词（topic）仍必须命中。
-                _soft = soft_news(title)
                 _china = bool(_china_ok(host_of(c["url"]), title, _w_head, _w_topic))
                 _geo = bool(INDO_HOT_RE.search(_combo)
                             or (INDO_ALLY_RE.search(_combo) and not EURO_EX_RE.search(_combo)))
                 _indo = _geo and bool(MIL_POSTURE_RE.search(_combo))
                 _ontop = bool(topic.search(_combo))
-                if _soft or not (_china or _indo) or not _ontop:
+                if not (_china or _indo) or not _ontop:
                     f["not_rel"] += 1
-                    _why = "soft" if _soft else ("topic" if not _ontop else "china")
+                    _why = "topic" if not _ontop else "china"
                     print(f"  x 机构复检未过[{_why}] 正文{len(text)}字 {(title or c['url'])[:42]}", flush=True)
-                    continue
-            elif c.get("via") == "site_index":
-                # 2026-12-01 区域/国别源（site_index 的 sitemap 补采）不过涉华复检：
-                # 中东/以色列/非洲/拉美/军事OSINT 当日稿件多数提中国很少，套涉华门等于白采
-                # （实测 60 条入选全栽在此，机构复检未过 81 条）。改按区域安全/军事/供应链主题词放行。
-                _blob = title + " " + _w_topic
-                if soft_news(title) or not SITE_TOPIC_RE.search(_blob):
-                    f["not_rel"] += 1
-                    print(f"  x 机构复检未过[site] 正文{len(text)}字 {(title or c['url'])[:42]}", flush=True)
                     continue
             elif soft_news(title) \
                     or not _china_ok(host_of(c["url"]), title, _w_head, _w_topic) \
