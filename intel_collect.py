@@ -1267,6 +1267,64 @@ def main():
             if _st != 200 or _ni == 0:
                 print("[inst-diag] 权威源0条 %s HTTP=%s 解析=%s %s" % (_nm, _st, _ni, _add), flush=True)
 
+    # 3.6) site_index：RSS/JSON 都抓不动的站，用免费 GNews RSS 按域名检索补采（2026-12-01）
+    # 动因：Jina 付费额度耗尽(402)只能降级匿名 20RPM 层，搜索通道吞吐骤降；
+    # news.google.com/rss 免费不限速，对 403 反爬/无 RSS 的站可用 site: 稳定拿最新报道。
+    site_n = 0
+    _si = cfg.get("site_index") or []
+    if _si and not rss_only and (hour in (0, 12) or force):
+        _now2 = datetime.datetime.utcnow()
+        _slot = _now2.hour * 2 + (1 if _now2.minute >= 30 else 0)
+        _k = int(os.environ.get("INTEL_SITE_INDEX_N", "6"))
+        _pick = [_si[(_slot * _k + i) % len(_si)] for i in range(_k)]
+        _after_si = (datetime.datetime.utcnow().date()
+                     - datetime.timedelta(days=INST_DAYS)).isoformat()
+
+        def _fetch_site(ent):
+            _h = ent["host"].replace("www.", "")
+            q = f"site:{_h} when:{INST_DAYS}d"
+            u = "https://news.google.com/rss/search?" + urllib.parse.urlencode(
+                {"q": q, "hl": "en-US", "gl": "US", "ceid": "US:en"})
+            st, body = feed_get(u)
+            if st != 200 or not body:
+                return ent, [], st
+            try:
+                items = parse_rss_items(body, u)
+            except Exception:
+                items = []
+            return ent, items, st
+
+        with ThreadPoolExecutor(max_workers=4) as _sx:
+            for ent, items, st in _sx.map(_fetch_site, _pick):
+                k = 0
+                for it in items[:INST_PER_FEED]:
+                    real = resolve_gnews_url(it["link"]) or it["link"]
+                    if not real or "news.google.com" in real:
+                        continue
+                    if real in seen or real in candidates:
+                        continue
+                    if str(it["date"] or "") < _after_si:
+                        continue
+                    blob = it["title"] + " " + it["text"][:1500]
+                    if soft_news(it["title"]) or link_noise(it["text"]):
+                        continue
+                    if not (topic.search(blob) and _china_ok(ent["host"], it["title"], it["text"][:800], blob)):
+                        continue
+                    candidates[real] = {"url": real, "source": ent.get("name") or ent["host"],
+                                        "lang": lang_of(blob), "cat": ent.get("cat", "institute"),
+                                        "via": "site_index", "route": "institute",
+                                        "lead": None, "hint_date": it["date"],
+                                        "hint_title": it["title"],
+                                        "body_from": ("feed" if len(it["text"]) >= MIN_BODY else "full"),
+                                        "snippet": (it["text"] if len(it["text"]) >= MIN_BODY else None),
+                                        "content": (it["text"] if len(it["text"]) >= MIN_BODY else None)}
+                    k += 1; site_n += 1
+                    if k >= INST_PER_FEED:
+                        break
+                if k:
+                    print(f"[site] {ent['host'][:26]}: +{k}", flush=True)
+        print(f"[site] 本轮站点索引补采 {site_n}（抽到 {len(_pick)}/{len(_si)} 个域名）", flush=True)
+
     # 4) 正文 / 快照 + 质量过滤（按日期新->旧，限量控成本）
     cand = list(candidates.values())
     cand.sort(key=lambda x: x["hint_date"] or datetime.date(2000, 1, 1), reverse=True)
