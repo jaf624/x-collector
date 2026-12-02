@@ -607,8 +607,11 @@ SITE_TOPIC_RE = re.compile(
     r"通胀|边境|恐袭|武装|中国|中共|中国|china|chinese|北京|华为|台海|新疆|西藏|香港", re.I)
 
 _SM_PATHS = ("/news-sitemap.xml", "/sitemap.xml", "/sitemap-news.xml",
-             "/sitemap_index.xml", "/wp-sitemap-posts-post-1.xml", "/post-sitemap.xml",
-             "/sitemap/news.xml", "/news/sitemap.xml", "/sitemap-index.xml", "/sitemap.xml.gz")
+             "/sitemap_index.xml", "/wp-sitemap.xml", "/wp-sitemap-posts-post-1.xml",
+             "/arc/outboundfeeds/sitemap-index.xml", "/sitemap/news.xml", "/news/sitemap.xml",
+             "/sitemap-index.xml", "/post-sitemap.xml", "/sitemap.xml.gz")
+# 注：robots.txt 自声明 sitemap 优先（见 _sm_from_robots），路径字典只作兜底；
+# /arc/outboundfeeds/ 覆盖 Arc XP 平台的美国主流媒体，/wp-sitemap.xml 覆盖新版 WordPress。
 _SM_SKIP_RE = re.compile(
     r"/(tag|tags|category|categories|author|authors|page|pages|search|topic|topics|label|"
     r"labels|archive|archives|about|contact|privacy|terms|feed|rss|shop|cart|login|"
@@ -663,6 +666,85 @@ def _sm_parse(body, cut, cap=60):
         out.append((u, ds))
     out.sort(key=lambda x: x[1], reverse=True)
     return out[:cap]
+
+
+def site_home_links(host, cap=24):
+    """sitemap 拿不到时的兜底：抓站点首页 HTML，用锚文本当标题抽文章链接（同域、排除栏目页）。"""
+    st, body = plain_get("https://" + host + "/", timeout=12)
+    if st != 200 or len(body) < 2000:
+        return []
+    host_re = re.compile(r"(?:https?://)?(?:www\.)?%s/" % re.escape(host), re.I)
+    out, seen_ = [], set()
+    for m in re.finditer(r'<a\s[^>]*href="([^"#]+)"[^>]*>([\s\S]{0,220}?)</a>', body):
+        u = m.group(1).strip()
+        txt = re.sub(r"<[^>]+>", " ", m.group(2))
+        txt = re.sub(r"\s+", " ", txt).strip()
+        if txt.startswith(("http", "/")) or len(txt) < 18:
+            continue
+        if u.startswith("/"):
+            u = "https://" + host + u
+        if not host_re.search(u) or _SM_SKIP_RE.search(u) or not _sm_is_article(u):
+            continue
+        if u in seen_:
+            continue
+        seen_.add(u)
+        out.append((u, txt[:120]))
+        if len(out) >= cap:
+            break
+    return out
+
+
+def _sm_from_robots(host):
+    """从 robots.txt 读站点自己声明的 sitemap 地址——比猜路径准得多，且 robots 几乎不被反爬挡。"""
+    st, rb = plain_get("https://" + host + "/robots.txt", timeout=6,
+                       accept="text/plain,*/*")
+    if st != 200 or not rb:
+        return []
+    urls = re.findall(r"(?im)^\s*sitemap\s*:\s*(\S+)", rb)
+    urls = [u if u.startswith("http") else "https://" + host + u for u in urls]
+    urls.sort(key=lambda u: 0 if re.search(r"news|post|article", u, re.I) else 1)
+    return urls[:3]
+
+
+def _sm_handle(body, cut, cap, budget=None):
+    """处理一个 sitemap 响应：sitemapindex 取子 sitemap，普通 sitemap 直接解析。"""
+    if "sitemapindex" in body[:3000]:
+        allsub = re.findall(r"<loc>\s*([^<\s]+)\s*</loc>", body)
+        subs = [x for x in allsub if re.search(r"(news|post|article|report|20\d{2})", x, re.I)][:4]
+        if not subs:
+            subs = allsub[-2:]
+        for su in subs[:4]:
+            if budget and budget(): return []
+            st2, b2 = plain_get(su, timeout=9, accept="application/xml,text/xml,*/*")
+            if st2 == 200 and b2 and "<loc>" in b2[:20000]:
+                got = _sm_parse(b2, cut, cap)
+                if got: return got
+        return []
+    return _sm_parse(body, cut, cap)
+
+
+def site_sitemap_urls(host, days=None, cap=40):
+    """读站点 sitemap 拿最新原文链接。返回 [(url, 'YYYY-MM-DD')]，按日期新→旧。
+    2026-12-02 起先读 robots.txt 取站点自声明 sitemap（命中率由 20% 提升的主要手段），再回退路径字典。"""
+    days = days or INST_DAYS
+    cut = (datetime.datetime.utcnow().date() - datetime.timedelta(days=days)).isoformat()
+    _t0 = time.time()
+    _bud = lambda: (time.time() - _t0) > 20
+    for su in _sm_from_robots(host):
+        if _bud(): return []
+        st, body = plain_get(su, timeout=7, accept="application/xml,text/xml,*/*")
+        if st == 200 and body and "<loc>" in body[:20000]:
+            got = _sm_handle(body, cut, cap, _bud)
+            if got: return got
+    for p in _SM_PATHS:
+        if _bud(): break
+        st, body = plain_get("https://" + host + p, timeout=7,
+                             accept="application/xml,text/xml,*/*")
+        if st != 200 or not body or "<loc>" not in body[:20000]:
+            continue
+        got = _sm_handle(body, cut, cap, _bud)
+        if got: return got
+    return []
 
 
 def site_home_links(host, cap=24):
