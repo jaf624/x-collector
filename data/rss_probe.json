@@ -1,5 +1,5 @@
 {
- "probed_at": "2026-12-02T09:29:20.367389Z",
+ "probed_at": "2026-12-02T09:43:52.777928Z",
  "results": [
   {
    "name": "GNEWS-路透",
@@ -333,7 +333,7 @@
     },
     {
      "title": "Restricted Nvidia Chips Found at Firms in China Linked to Al",
-     "date": "2026-12-02",
+     "date": "2026-12-01",
      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAyV0MyUVdfMzViSXh6Y",
      "real": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAyV0MyUVdfMzViSXh6YlM3ZHdVZWtfSVdMQjA5S",
      "resolved": false
@@ -676,10 +676,9 @@
   {
    "name": "BreakingDefense",
    "url": "https://breakingdefense.com/feed/",
-   "status": 200,
-   "items": 15,
-   "is_feed": true,
-   "sample": "What will missile defense look like in 2046?"
+   "status": 403,
+   "items": 0,
+   "is_feed": false
   },
   {
    "name": "MiningWeekly",
