@@ -1460,7 +1460,7 @@ def main():
             # 诊断：权威源（china_hits>=5 或10-19新增）HTTP失败/解析0条要留痕，便于修 feed
             try:
                 _h = int(s.get("china_hits") or 0)
-                if _h >= 5 or str(s.get("added", "")).startswith("2026-10-19"):
+                if _h >= 5 or str(s.get("added", "")).startswith(("2026-10-19", "2026-12-02")):
                     _diag0.append((str(s.get("name", ""))[:24], st, len(items),
                                    str(s.get("added", ""))[:10]))
             except Exception:
@@ -1522,7 +1522,11 @@ def main():
         print(f"[inst] 机构 RSS 本轮候选 {inst_n}（活跃源 {len(uniq)}）", flush=True)
         # 2026-10-19 权威源 0 条诊断（HTTP 失败/解析失败），定位新增直连 feed 为何采不到
         for _nm, _st, _ni, _add in _diag0:
-            if _st != 200 or _ni == 0:
+            _isnew = _add == "2026-12-02"
+            if _isnew:
+                # 新增源逐条留痕：区分「feed 死」「feed 活但窗口内无新文」「解析 0 条」三种情况
+                print("[inst-new] %s HTTP=%s 解析=%s %s" % (_nm, _st, _ni, _add), flush=True)
+            elif _st != 200 or _ni == 0:
                 print("[inst-diag] 权威源0条 %s HTTP=%s 解析=%s %s" % (_nm, _st, _ni, _add), flush=True)
 
     # 3.6) site_index：RSS/JSON 都抓不动的站，改读站点自带 sitemap 补采（2026-12-01 二次改造）
