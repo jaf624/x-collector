@@ -1012,6 +1012,15 @@ _HARD_TITLE = re.compile(HARD_TITLE_RE, re.I)
 _LINK = re.compile(r"\]\(https?://|https?://")
 
 
+# 2026-12-02 三类料不进研判事实池（实测本轮混入）：
+#  A 转载自媒体稿：标题以"（图）/（视频）/（组图）"结尾，多为境外中文站二次加工，只可作动向线索；
+#  B 境内社会负面：讨薪/堵门/维权等，属国内舆情不属"境外对我风险"，不采；
+#  C 成人/低俗内容。
+REPOST_TAG_RE = re.compile(r"(（图）|（组图）|\(图\)|\(组图\)|（视频）|\(视频\)|【图】|[（(]图[)）])\s*$")
+DOMESTIC_NEG_RE = re.compile(r"讨薪|堵门|维权|罢工|上访|强拆|拉横幅|跳楼讨|欠薪|集体辞职")
+ADULT_RE = re.compile(r"(?i)(sex|porn|nude|escort|性爱|色情|裸照|脱衣|嫖|卖淫|情色|一夜情)")
+
+
 def soft_news(title):
     """体育/民俗/娱乐/历史揭秘/生活商业软新闻：命中软词且标题无硬安全词，判为非情报内容。"""
     t = title or ""
@@ -1455,6 +1464,8 @@ def main():
                     _slug = re.sub(r"\s+", " ", re.sub(r"\.(html|htm|php|shtml|aspx)$", "", _slug)).strip()
                     if len(_slug) < 6 or soft_news(_slug) or link_noise(_slug):
                         continue
+                    if re.match(r"^story\s*\d{6,}", _slug, re.I) or re.match(r"^\d{6,}$", _slug):
+                        continue        # "story20261202 10062164" 型纯编号锚文本，无新闻价值
                     _d = datetime.date(*map(int, ds.split("-"))) if ds else None
                     candidates[real] = {"url": real, "source": ent.get("name") or ent["host"],
                                         "lang": "en", "cat": ent.get("cat", "institute"),
@@ -1709,7 +1720,14 @@ def main():
             score, hard, why = quality_score(text, junk_re, paywall_re, ad_re)
             if hard and not bypass:
                 f["paywall"] += 1; print(f"  x 付费墙 {c['url'][:64]}", flush=True); continue
+        if ADULT_RE.search(title or "") or DOMESTIC_NEG_RE.search(title or ""):
+            f["not_rel"] += 1
+            print(f"  x 低俗/境内舆情不采 {(title or c['url'])[:42]}", flush=True); continue
         usable = (not is_snip) and score >= Q_MIN
+        if usable and REPOST_TAG_RE.search(title or ""):
+            # 转载自媒体稿：留档作动向线索，不进事实料池（避免被当成事实来源引用）
+            c["lead"] = c.get("lead") or "L3"
+            usable = False
         if not usable and not is_snip and not bypass:
             f["low_quality"] += 1
             print(f"  x 低质({score}分,{','.join(why)}) {(title or c['url'])[:42]}", flush=True); continue
