@@ -1,5 +1,5 @@
 {
- "probed_at": "2026-12-02T00:17:12.344263Z",
+ "probed_at": "2026-12-02T00:54:24.037126Z",
  "results": [
   {
    "name": "GNEWS-路透",
@@ -322,20 +322,20 @@
    "status": 200,
    "items": 100,
    "is_feed": true,
-   "sample": "Restricted Nvidia Chips Found at Firms in China Linked to Alice Huang - The New York Times",
+   "sample": "Opinion | Jensen Huang’s Return Won’t Solve China’s A.I. Problems - The New York Times",
    "diag": [
+    {
+     "title": "Opinion | Jensen Huang’s Return Won’t Solve China’s A.I. Pro",
+     "date": "2026-12-01",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbEpldGhhb21ieXZJR",
+     "real": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbEpldGhhb21ieXZJRW1lOHM3d2NuWHJVWUxKb",
+     "resolved": false
+    },
     {
      "title": "Restricted Nvidia Chips Found at Firms in China Linked to Al",
      "date": "2026-12-01",
      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAyV0MyUVdfMzViSXh6Y",
      "real": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAyV0MyUVdfMzViSXh6YlM3ZHdVZWtfSVdMQjA5S",
-     "resolved": false
-    },
-    {
-     "title": "Opinion | Jensen Huang or No Jensen Huang, China Has an A.I.",
-     "date": "2026-12-01",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbEpldGhhb21ieXZJR",
-     "real": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbEpldGhhb21ieXZJRW1lOHM3d2NuWHJVWUxKb",
      "resolved": false
     },
     {
@@ -377,17 +377,17 @@
      "resolved": false
     },
     {
-     "title": "America’s new chip controls will hit China’s AI industry har",
-     "date": "2026-12-01",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNa1l5YVZlbUdrV285O",
-     "real": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNa1l5YVZlbUdrV285OGxQS182MzB6M3pfWk5PV",
-     "resolved": false
-    },
-    {
      "title": "China fears being caught in the crossfire of American politi",
      "date": "2026-12-01",
      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZHBValNtdGpMMUlOd",
      "real": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZHBValNtdGpMMUlOdXc0OXVzQmRlYlBFRnFoO",
+     "resolved": false
+    },
+    {
+     "title": "America’s new chip controls will hit China’s AI industry har",
+     "date": "2026-12-01",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNa1l5YVZlbUdrV285O",
+     "real": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNa1l5YVZlbUdrV285OGxQS182MzB6M3pfWk5PV",
      "resolved": false
     },
     {
@@ -443,10 +443,10 @@
      "resolved": false
     },
     {
-     "title": "China rare earth firms halt some US shipments over geopoliti",
-     "date": "2026-09-04",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWDN1dWNKT01aNWd3O",
-     "real": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWDN1dWNKT01aNWd3OWc5WGpVc2FRYk5TTEpfU",
+     "title": "Myanmar lobbies US to invest in its rare earths sector, domi",
+     "date": "2026-11-11",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQd2E3bkIwOEYwbTlEW",
+     "real": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQd2E3bkIwOEYwbTlEWXRUaWhDWUl1bEpxYUIte",
      "resolved": false
     }
    ]
@@ -596,9 +596,10 @@
   {
    "name": "USGS",
    "url": "https://www.usgs.gov/news/rss.xml",
-   "status": 404,
+   "status": -1,
    "items": 0,
-   "is_feed": false
+   "is_feed": false,
+   "err": "The read operation timed out"
   },
   {
    "name": "IEA",
