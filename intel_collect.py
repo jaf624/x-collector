@@ -1451,7 +1451,18 @@ def main():
         _now2 = datetime.datetime.utcnow()
         _slot = _now2.hour * 2 + (1 if _now2.minute >= 30 else 0)
         _k = int(os.environ.get("INTEL_SITE_INDEX_N", "48"))
-        _pick = [_si[(_slot * _k + i) % len(_si)] for i in range(_k)]
+        # 2026-12-02 只从 sitemap 实测命中过的站里抽（data/site_sitemap.json 由 probe 写入）：
+        # 248 站里预计一半拿不到 sitemap，全量盲抽等于每轮浪费一半名额。命中池过小则回退全量。
+        _pool = _si
+        try:
+            _smd = json.load(open("data/site_sitemap.json", encoding="utf-8"))
+            _ok = {r["host"].replace("www.", "") for r in _smd.get("results", []) if r.get("n", 0) > 0}
+            _hit = [x for x in _si if x["host"].replace("www.", "") in _ok]
+            if len(_hit) >= max(24, _k):
+                _pool = _hit
+        except Exception:
+            pass
+        _pick = [_pool[(_slot * min(_k, len(_pool)) + i) % len(_pool)] for i in range(min(_k, len(_pool)))]
 
         def _fetch_site(ent):
             _h = ent["host"].replace("www.", "")
