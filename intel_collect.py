@@ -129,6 +129,8 @@ SOFT_TITLE_RE = (
     r"九一三|林彪|红卫兵|知青|批斗|四人帮|毛泽东|反右|大饥荒|大字报|上山下乡|投名状|"
     r"golf|perfume|fragrance|celebrity|red carpet|weather|sanitation|ramadan|eid|diwali|"
     r"christmas tree|holiday season|recipe|restaurant review|fashion week|"
+    r"efemérides|efemerides|aniversario|calendario|hoy en la historia|"
+    r"cricket|wicket|innings|batsman|bowler|stumps|premier league|la liga|serie a|"
     r"长篇小说|小说连载|连载小说|言情|玄幻小说|武侠小说|"
     r"horoscope|zodiac|feng shui|recipe|kitchen|celebrity|hollywood|kardashian|soap opera|"
     r"\bnfl\b|\bnba\b|premier league|referee|box office|gossip"
@@ -1501,6 +1503,7 @@ def main():
                     host_name[s["host"]] = src_name
                     cand = {"url": u, "source": src_name,
                             "lang": lang_of(blob), "cat": s.get("cat", "institute"),
+                            "grade": s.get("grade"),
                             "via": "institute", "route": "institute",
                             "lead": s.get("lead"),
                             "hint_date": it["date"], "hint_title": it["title"]}
@@ -1569,6 +1572,7 @@ def main():
                     _d = datetime.date(*map(int, ds.split("-"))) if ds else None
                     candidates[real] = {"url": real, "source": ent.get("name") or ent["host"],
                                         "lang": "en", "cat": ent.get("cat", "institute"),
+                                        "grade": ent.get("grade"),
                                         "via": "site_index", "route": "institute",
                                         "lead": None, "hint_date": _d,
                                         "hint_title": (_tt or _slug[:120]).strip(),
@@ -1811,6 +1815,11 @@ def main():
             if not _rel_hit:
                 f["not_rel"] += 1
                 print(f"  x 不相关 {(title or c['url'])[:48]}", flush=True); continue
+        if not (title or "").strip():
+            # 标题抽取失败时用 slug 回填，避免"（无标题）"进池（官方公报等一手文件不能整条丢弃）
+            _sl = re.sub(r"[\-_]+", " ", urllib.parse.unquote(c["url"].rsplit("/", 1)[-1]))
+            _sl = re.sub(r"\.(html?|php|shtml|aspx|xml)$", "", _sl).strip()
+            title = (c.get("hint_title") or _sl or "")[:120]
         if is_snip:
             score, hard, why = 45, False, ["social_snippet"]
         else:
@@ -1828,6 +1837,8 @@ def main():
         if ADULT_RE.search(title or "") or DOMESTIC_NEG_RE.search(title or ""):
             f["not_rel"] += 1
             print(f"  x 低俗/境内舆情不采 {(title or c['url'])[:42]}", flush=True); continue
+        if c.get("grade") == "A" and not is_snip:
+            score = min(95, score + 4)      # 智库/官方/行业权威源加权：同等篇幅优先成稿
         usable = (not is_snip) and score >= Q_MIN
         if usable and REPOST_TAG_RE.search(title or ""):
             # 转载自媒体稿：留档作动向线索，不进事实料池（避免被当成事实来源引用）
