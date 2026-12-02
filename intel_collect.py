@@ -127,6 +127,8 @@ SOFT_TITLE_RE = (
     r"带货|团购|网购|独角兽|房产|房价|婆媳|夫妻|情感|大跃进|文革|文化大革命|亩产|三年自然灾害|"
     r"饥荒|往事|秘闻|野史|红朝|帝王|皇帝|清朝|明朝|古代|考古|古墓|养生茶|广场舞|"
     r"九一三|林彪|红卫兵|知青|批斗|四人帮|毛泽东|反右|大饥荒|大字报|上山下乡|投名状|"
+    r"golf|perfume|fragrance|celebrity|red carpet|weather|sanitation|ramadan|eid|diwali|"
+    r"christmas tree|holiday season|recipe|restaurant review|fashion week|"
     r"长篇小说|小说连载|连载小说|言情|玄幻小说|武侠小说|"
     r"horoscope|zodiac|feng shui|recipe|kitchen|celebrity|hollywood|kardashian|soap opera|"
     r"\bnfl\b|\bnba\b|premier league|referee|box office|gossip"
@@ -1016,6 +1018,11 @@ _LINK = re.compile(r"\]\(https?://|https?://")
 #  A 转载自媒体稿：标题以"（图）/（视频）/（组图）"结尾，多为境外中文站二次加工，只可作动向线索；
 #  B 境内社会负面：讨薪/堵门/维权等，属国内舆情不属"境外对我风险"，不采；
 #  C 成人/低俗内容。
+# 评论/专栏稿：观点非事实，只可作动向引述，不进事实料池（实测境外中文站大量"分析：…""某某：…"专栏混入）
+OPINION_RE = re.compile(r"^\s*(分析|评论|社论|专栏|观点|时评|来论|投书|读者来函|專欄|社論|評論"
+                        r"|Analysis|Commentary|Opinion|Column)\s*[：:]", re.I)
+# 纯日期/栏目标题（列表页残留）
+DATE_TITLE_RE = re.compile(r"^\s*([A-Z][a-z]+ \d{1,2},\s*\d{4}|\d{4}年\d{1,2}月\d{1,2}日)\s*$")
 REPOST_TAG_RE = re.compile(r"(（图）|（组图）|\(图\)|\(组图\)|（视频）|\(视频\)|【图】|[（(]图[)）])\s*$")
 DOMESTIC_NEG_RE = re.compile(r"讨薪|堵门|维权|罢工|上访|强拆|拉横幅|跳楼讨|欠薪|集体辞职")
 ADULT_RE = re.compile(r"(?i)(sex|porn|nude|escort|性爱|色情|裸照|脱衣|嫖|卖淫|情色|一夜情)")
@@ -1720,6 +1727,11 @@ def main():
             score, hard, why = quality_score(text, junk_re, paywall_re, ad_re)
             if hard and not bypass:
                 f["paywall"] += 1; print(f"  x 付费墙 {c['url'][:64]}", flush=True); continue
+        if DATE_TITLE_RE.match(title or ""):
+            f["low_quality"] += 1; print(f"  x 纯日期标题 {(c['url'])[:52]}", flush=True); continue
+        if OPINION_RE.search(title or ""):
+            c["lead"] = c.get("lead") or "L3"      # 观点稿留档作动向引述
+            f["not_rel"] += 1; print(f"  x 评论稿不入事实池 {(title or '')[:38]}", flush=True); continue
         if ADULT_RE.search(title or "") or DOMESTIC_NEG_RE.search(title or ""):
             f["not_rel"] += 1
             print(f"  x 低俗/境内舆情不采 {(title or c['url'])[:42]}", flush=True); continue
