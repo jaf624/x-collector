@@ -319,8 +319,20 @@ def main():
 
     feed.sort(key=lambda x: x.get("published", ""), reverse=True); feed = feed[:MAX_FEED]
     json.dump(feed, open(FEED, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    brief = sorted([x for x in feed if x.get("usable")],
-                   key=lambda x: (x.get("quality_score", 0), x.get("published", "")), reverse=True)
+    # 2026-12-04 修：本脚本只产出 tg 子集，不能拿全局 feed 重算 brief 覆盖（曾把 intel_brief 写成 0 条，
+    # 导致 intel_sync 拿到 0 条可用料、候选池空、成稿 0）。改为按 url 合并进既有 brief，保留别的通道产出。
+    _exist = []
+    try:
+        _exist = json.load(open(BRIEF, encoding="utf-8"))
+        if not isinstance(_exist, list): _exist = []
+    except Exception:
+        _exist = []
+    _by = {x.get("url"): x for x in _exist if isinstance(x, dict) and x.get("url")}
+    for x in feed:
+        if x.get("usable") and x.get("url"): _by[x["url"]] = x
+    _cut = (datetime.datetime.utcnow() - datetime.timedelta(days=10)).date().isoformat()
+    brief = [x for x in _by.values() if str(x.get("published") or "")[:4] == "20" and str(x.get("published"))[:10] >= _cut]
+    brief = sorted(brief, key=lambda x: (x.get("quality_score", 0), x.get("published", "")), reverse=True)[:800]
     json.dump(brief, open(BRIEF, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump(tg_items, open(TGFILE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(f"\n[tg] 统计 {stats}", flush=True)
