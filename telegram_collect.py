@@ -137,8 +137,10 @@ def parse_widgets(body, ch):
             media.append("document")
         if re.search(r"tgme_widget_message_(?:voice|audio)", seg):
             media.append("audio")
+        _fm = re.search(r"tgme_widget_message_forwarded_from[^>]*>.{0,300}?t\.me/([A-Za-z0-9_]{4,32})", seg, re.S)
         out.append({"id": pid, "pub": dm.group(1) if dm else "", "text": text,
-                    "media": media, "fwd": "tgme_widget_message_forwarded_from" in seg})
+                    "media": media, "fwd": "tgme_widget_message_forwarded_from" in seg,
+                    "fwd_from": _fm.group(1).lower() if _fm else ""})
     return out
 
 
@@ -250,6 +252,7 @@ def main():
     cutoff = (datetime.datetime.utcnow().date() - datetime.timedelta(days=days)).isoformat()
     seen = {x["url"] for x in feed}
     existing = [trigrams(x.get("content", "")) for x in feed]
+    _fwd = {}
     tg_items, stats = [], {"channels": 0, "scanned": 0, "junk": 0, "not_china": 0, "lead": 0,
                            "usable": 0, "dup": 0, "low": 0, "expired": 0, "lowinfo": 0, "fail": 0}
     for _tier, ch, alias, no_preview in channels:
@@ -302,6 +305,9 @@ def main():
                 "content": text[:lead_chars] if sensitive else text[:4000],
                 "has_media": bool(p.get("media")), "media_types": p.get("media", []),
                 "forwarded": bool(p.get("fwd")), "category_key": hit["key"]}
+            _fx = p.get("fwd_from") or ""
+            if _fx and _fx not in biz_names:
+                _fwd[_fx] = _fwd.get(_fx, 0) + 1
             if sensitive:
                 item["handling"] = "高敏类别仅留公开线索，未下载/留存正文与媒体本体，按程序报专门机关核查"
                 stats["lead"] += 1
@@ -335,6 +341,39 @@ def main():
     brief = sorted(brief, key=lambda x: (x.get("quality_score", 0), x.get("published", "")), reverse=True)[:800]
     json.dump(brief, open(BRIEF, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump(tg_items, open(TGFILE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+    # 2026-12-04 转发网络扩散：高频转发的原频道 = 同类群组，自动进候选池（人工审核后可转正）
+    try:
+        _FF = os.path.join(DATA, "tg_fwd.json")
+        try:
+            _fh = json.load(open(_FF, encoding="utf-8"))
+            if not isinstance(_fh, dict): _fh = {}
+        except Exception:
+            _fh = {}
+        for k, v in _fwd.items():
+            _fh[k] = _fh.get(k, 0) + v
+        json.dump(_fh, open(_FF, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        _DP = os.path.join(DATA, "tg_discovered.json")
+        try:
+            _dp = json.load(open(_DP, encoding="utf-8"))
+            if not isinstance(_dp, list): _dp = []
+        except Exception:
+            _dp = []
+        _dn = {x.get("name") for x in _dp if isinstance(x, dict)}
+        _nw = 0
+        for _k, _c in sorted(_fh.items(), key=lambda kv: kv[1], reverse=True):
+            if _c < 3 or _k in _dn or _k in biz_names:
+                continue
+            _dp.append({"name": _k, "url": "https://t.me/s/" + _k, "cat_hits": {},
+                        "score": _c, "status": "pending_review", "source": "cascade",
+                        "discovered_at": datetime.datetime.utcnow().isoformat(timespec="seconds") + "Z"})
+            _dn.add(_k); _nw += 1
+            if _nw >= 60: break
+        if _nw:
+            json.dump(_dp, open(_DP, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        print("[tg] 转发来源 %d 个，累计库 %d，新增同类候选 %d" % (len(_fwd), len(_fh), _nw), flush=True)
+    except Exception as _e:
+        print("[tg] 转发扩散异常 %s" % str(_e)[:60], flush=True)
     print(f"\n[tg] 统计 {stats}", flush=True)
     print(f"[tg] 本轮 Telegram 入库 {len(tg_items)}（高敏线索 {stats['lead']}、可研判 {stats['usable']}）；"
           f"feed 累计 {len(feed)}，brief {len(brief)}", flush=True)
