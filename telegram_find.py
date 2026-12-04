@@ -27,7 +27,7 @@ DEFAULT_TERMS = ["内部文件 流出", "会议纪要 泄露", "名单 曝光", 
                  "异见 组织", "维权 群", "翻墙 教程", "人事 变动", "舆情 动员"]
 
 
-def get(url, timeout=25):
+def get(url, timeout=10):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "zh-CN,zh;q=0.9"})
     return urllib.request.urlopen(req, timeout=timeout, context=CTX).read().decode("utf-8", "ignore")
 
@@ -47,7 +47,11 @@ def main():
         exist = []
 
     found = {}
+    deadline = time.time() + 900
     for i, t in enumerate(terms, 1):
+        if time.time() > deadline:
+            print("[find] 到达时间预算，提前收尾", flush=True)
+            break
         try:
             h = get("https://t.me/s/?q=" + urllib.parse.quote(t))
         except Exception as e:
@@ -60,7 +64,7 @@ def main():
                 continue
             names.add(n)
         print("[find] term%d 命中频道 %d" % (i, len(names)), flush=True)
-        for n in list(names)[:25]:
+        for n in list(names)[:12]:
             try:
                 p = get("https://t.me/s/" + n)
             except Exception:

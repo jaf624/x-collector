@@ -21,10 +21,10 @@ CFG = os.path.join(ROOT, "targets", "telegram.json")
 CTX = tc.CTX
 UA = tc.UA
 ZH_RE = re.compile(r'[\u4e00-\u9fff]')
-N = int(os.environ.get("TG_BULK_N", "400"))
+N = int(os.environ.get("TG_BULK_N", "300"))
 
 
-def get(url, timeout=20):
+def get(url, timeout=10):
     import urllib.request
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "zh-CN,zh;q=0.9"})
     return urllib.request.urlopen(req, timeout=timeout, context=CTX).read().decode("utf-8", "ignore")
@@ -67,7 +67,7 @@ def main():
     print("[bulk] 游标 %d/%d 本轮探 %d" % (pos, len(ids), len(batch)), flush=True)
 
     hits = []
-    with ThreadPoolExecutor(max_workers=6) as ex:
+    with ThreadPoolExecutor(max_workers=8) as ex:
         futs = {ex.submit(probe, n, cats): n for n in batch}
         for i, f in enumerate(as_completed(futs), 1):
             r = f.result()
