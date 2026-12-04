@@ -19,4 +19,5 @@ jobs:
           JINA_KEY: ${{ secrets.JINA_KEY }}
         run: python3 telegram_find.py
       - name: Commit discovered pool
-        run: bash commit_feed.sh 'data: tg channel find (pending review)'
+        run: |
+          bash commit_feed.sh "data tg channel find pending review"
