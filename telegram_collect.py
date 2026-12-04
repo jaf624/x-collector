@@ -255,7 +255,21 @@ def main():
     _fwd = {}
     tg_items, stats = [], {"channels": 0, "scanned": 0, "junk": 0, "not_china": 0, "lead": 0,
                            "usable": 0, "dup": 0, "low": 0, "expired": 0, "lowinfo": 0, "fail": 0}
+    _links = {}
+    _BLK = {"telegram", "s", "share", "joinchat", "addstickers", "login", "proxy", "socks", "settings",
+            "premium", "username", "durov", "auth", "stickers", "invoice", "wallet", "buy", "stars",
+            "android", "ios", "desktop", "web", "blog", "press", "tos", "privacy", "apps", "dl"}
     for _tier, ch, alias, no_preview in channels:
+        # 同圈层扩量：抓频道公开页里被引用的其它 t.me 账号（简介互链/关联频道），累计后自动进候选池
+        try:
+            _hp = get("https://t.me/s/" + ch, None, 45)
+            for _m in re.finditer(r"t\.me/([A-Za-z0-9_]{4,32})", _hp):
+                _n = _m.group(1).lower()
+                if _n in _BLK or _n == ch.lower() or _n in biz_names:
+                    continue
+                _links[_n] = _links.get(_n, 0) + 1
+        except Exception:
+            pass
         if no_preview:
             print(f"[tg] {ch}: 网页历史预览关闭，跳过自动抓取（登记人工关注）", flush=True)
             continue
@@ -336,9 +350,8 @@ def main():
     _by = {x.get("url"): x for x in _exist if isinstance(x, dict) and x.get("url")}
     for x in feed:
         if x.get("usable") and x.get("url"): _by[x["url"]] = x
-    _cut = (datetime.datetime.utcnow() - datetime.timedelta(days=10)).date().isoformat()
-    brief = [x for x in _by.values() if str(x.get("published") or "")[:4] == "20" and str(x.get("published"))[:10] >= _cut]
-    brief = sorted(brief, key=lambda x: (x.get("quality_score", 0), x.get("published", "")), reverse=True)[:800]
+    brief = [x for x in _by.values() if x.get("usable")]
+    brief = sorted(brief, key=lambda x: (x.get("quality_score", 0), str(x.get("published") or "")), reverse=True)[:800]
     json.dump(brief, open(BRIEF, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump(tg_items, open(TGFILE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
@@ -372,6 +385,31 @@ def main():
         if _nw:
             json.dump(_dp, open(_DP, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         print("[tg] 转发来源 %d 个，累计库 %d，新增同类候选 %d" % (len(_fwd), len(_fh), _nw), flush=True)
+        # 同圈层链接累计（阈值 2）
+        try:
+            _LF = os.path.join(DATA, "tg_link.json")
+            try:
+                _lh = json.load(open(_LF, encoding="utf-8"))
+                if not isinstance(_lh, dict): _lh = {}
+            except Exception:
+                _lh = {}
+            for _k, _v in _links.items():
+                _lh[_k] = _lh.get(_k, 0) + _v
+            json.dump(_lh, open(_LF, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+            _add = 0
+            for _k2, _c2 in sorted(_lh.items(), key=lambda kv: kv[1], reverse=True):
+                if _c2 < 2 or _k2 in _dn or _k2 in biz_names:
+                    continue
+                _dp.append({"name": _k2, "url": "https://t.me/s/" + _k2, "cat_hits": {}, "score": _c2,
+                            "status": "pending_review", "source": "link",
+                            "discovered_at": datetime.datetime.utcnow().isoformat(timespec="seconds") + "Z"})
+                _dn.add(_k2); _add += 1
+                if _add >= 80: break
+            if _add:
+                json.dump(_dp, open(_DP, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+            print("[tg] 同圈层链接 %d 个，累计库 %d，新增候选 %d" % (len(_links), len(_lh), _add), flush=True)
+        except Exception as _e2:
+            print("[tg] 链接扩散异常 %s" % str(_e2)[:60], flush=True)
     except Exception as _e:
         print("[tg] 转发扩散异常 %s" % str(_e)[:60], flush=True)
     print(f"\n[tg] 统计 {stats}", flush=True)
