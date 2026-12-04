@@ -10,7 +10,7 @@
     或近7天/近3天零更新且 score<30（信号弱、留档备查）；
   - 其余维持 pending_review，不做处理。
 """
-import os, json, datetime
+import os, re, json, datetime, urllib.request
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(ROOT, "data")
@@ -25,16 +25,61 @@ FRESH_DAYS = 45
 DEAD_CUTOFF = "2026-01-01"
 
 
+PROBE_TRY, PROBE_TODAY = 3, datetime.date.today()
+
+
+def _probe(name, cats):
+    """抓 t.me/s 公开页刷新候选的活跃度（失败返回 None，绝不覆盖旧值）。"""
+    url = "https://t.me/s/" + name
+    for _ in range(PROBE_TRY):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36",
+                                                       "Accept-Language": "zh-CN,zh;q=0.9"})
+            body = urllib.request.urlopen(req, timeout=12).read().decode("utf-8", "ignore")
+            break
+        except Exception:
+            body = ""
+    if len(body) < 1500:
+        return None
+    dates = re.findall(r'datetime="(20\d\d-\d\d-\d\d)T', body)
+    posts = len(re.findall(r'data-post="', body))
+    if not posts:
+        return None
+    latest = max(dates) if dates else ""
+    c7 = (PROBE_TODAY - datetime.timedelta(days=7)).isoformat()
+    c3 = (PROBE_TODAY - datetime.timedelta(days=3)).isoformat()
+    hits = {}
+    for c in cats:
+        n = sum(1 for w in c.get("keywords", []) if w and w in body)
+        if n:
+            hits[c["key"]] = n
+    title = ""
+    tm = re.search(r'<div class="tgme_page_title"[^>]*><span[^>]*>(.*?)</span>', body, re.S)
+    if tm:
+        title = re.sub(r"<[^>]+>", "", tm.group(1)).strip()[:60]
+    return {"latest": latest, "recent7": sum(1 for d in dates if d >= c7),
+            "recent3": sum(1 for d in dates if d >= c3), "posts_in_page": posts,
+            "cat_hits": hits, "title": title}
+
+
+def refresh_pool(pool, cats):
+    ok = 0
+    for x in pool:
+        r = _probe(x.get("name", ""), cats)
+        if not r:
+            continue
+        x.update({k: v for k, v in r.items() if v})
+        x["probed_at"] = PROBE_TODAY.isoformat()
+        ok += 1
+    print(f"[promote] 探活刷新 {ok}/{len(pool)}", flush=True)
+
+
 def main():
     cfg = json.load(open(CFG, encoding="utf-8"))
     pool = json.load(open(DISC, encoding="utf-8")) if os.path.exists(DISC) else []
+    refresh_pool(pool, cfg.get("categories", []))
 
-    # 模块四参数：窗口7天、3页、一级每频道50条、二级25条
-    cfg["days"] = 7
-    cfg["max_pages"] = 3
-    cfg["max_per_channel"] = 50
-    cfg["watch_max_per_channel"] = 25
-
+    # 采集窗口/页数/单频上限一律以 targets/telegram.json 为准，本脚本不回写覆盖
     locked = [dict(c) for c in cfg.get("business_channels", [])]
     locked_names = {c["name"] for c in locked}
     cfg["business_channels"] = locked
