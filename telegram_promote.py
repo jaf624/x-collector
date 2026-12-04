@@ -23,6 +23,9 @@ TIER1_RECENT3 = 5
 TIER2_SCORE = 30
 FRESH_DAYS = 45
 DEAD_CUTOFF = "2026-01-01"
+LIVE_R7 = 5   # 活跃兜底：近7天>=5帖
+LIVE_CATS = {"leak", "group", "politics", "mobilization", "espionage", "overseas"}
+WATCH_CAP = 12  # 二级观察总量上限，避免拖慢每轮采集
 
 
 BLOCK_FILE = os.path.join(DATA, "tg_block.json")
@@ -141,6 +144,8 @@ def main():
             reason, action = "高分或活跃，转正一级监测", "tier1"
         elif latest and latest >= fresh_cut and score >= TIER2_SCORE:
             reason, action = "分数达标，列入二级观察", "tier2"
+        elif latest and latest >= fresh_cut and r7 >= LIVE_R7 and (set(x.get("cat_hits") or {}) & LIVE_CATS):
+            reason, action = "近7天活跃且命中重点品类，列入二级观察", "tier2"
         else:
             continue
 
@@ -157,6 +162,13 @@ def main():
             cfg["watch_channels"].append({"name": name, "alias": alias})
             t2.append(name)
 
+    if len(cfg["watch_channels"]) > WATCH_CAP:
+        _by_n = {x.get("name"): x for x in pool}
+        cfg["watch_channels"] = sorted(
+            cfg["watch_channels"], key=lambda c: -(_by_n.get(c["name"], {}).get("recent7") or 0)
+        )[:WATCH_CAP]
+        _keep = {c["name"] for c in cfg["watch_channels"]}
+        t2 = [n for n in t2 if n in _keep]
     json.dump(cfg, open(CFG, "w", encoding="utf-8"),
               ensure_ascii=False, indent=2)
     json.dump(pool, open(DISC, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
