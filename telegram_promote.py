@@ -25,6 +25,23 @@ FRESH_DAYS = 45
 DEAD_CUTOFF = "2026-01-01"
 
 
+BLOCK_FILE = os.path.join(DATA, "tg_block.json")
+
+
+def _load_block():
+    try:
+        d = json.load(open(BLOCK_FILE, encoding="utf-8"))
+        return set(d) if isinstance(d, list) else set()
+    except Exception:
+        return set()
+
+
+def is_junk(x, junk_markers):
+    """影视/网盘/资源号一票否决：靠活跃度混进业务名册会把采集带偏。"""
+    blob = " ".join(str(x.get(k) or "") for k in ("name", "alias", "title", "desc")).lower()
+    return sum(1 for w in junk_markers if w and w.lower() in blob) >= 2
+
+
 PROBE_TRY, PROBE_TODAY = 3, datetime.date.today()
 
 
@@ -80,7 +97,15 @@ def main():
     refresh_pool(pool, cfg.get("categories", []))
 
     # 采集窗口/页数/单频上限一律以 targets/telegram.json 为准，本脚本不回写覆盖
+    _junk_all = [w.lower() for w in cfg.get("junk_markers", [])]
+    _blk0 = _load_block()
     locked = [dict(c) for c in cfg.get("business_channels", [])]
+    _clean = [c for c in locked if not is_junk(c, _junk_all) and c.get("name") not in _blk0]
+    _dropped = [c["name"] for c in locked if c not in _clean]
+    if _dropped:
+        _blk0.update(_dropped)
+        print("[promote] 剔除名册内影视/网盘类 %d" % len(_dropped), flush=True)
+    locked = _clean
     locked_names = {c["name"] for c in locked}
     cfg["business_channels"] = locked
     cfg["watch_channels"] = []
@@ -91,9 +116,17 @@ def main():
     fresh_cut = (today - datetime.timedelta(days=FRESH_DAYS)).isoformat()
     now = datetime.datetime.now(datetime.UTC).isoformat(timespec="seconds").replace("+00:00", "Z")
 
+    blocked = _load_block()
+    junk_markers = [w.lower() for w in cfg.get("junk_markers", [])]
     t1, t2, archived = [], [], []
     for x in pool:
         name, score = x.get("name", ""), x.get("score", 0)
+        if name in blocked:
+            continue
+        if is_junk(x, junk_markers):
+            blocked.add(name)
+            archived.append(name)
+            continue
         latest = x.get("latest", "")
         r7, r3 = x.get("recent7", 0), x.get("recent3", 0)
         alias = x.get("title", "") or name
@@ -126,6 +159,10 @@ def main():
 
     json.dump(cfg, open(CFG, "w", encoding="utf-8"),
               ensure_ascii=False, indent=2)
+    json.dump(pool, open(DISC, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    if blocked:
+        json.dump(sorted(blocked), open(BLOCK_FILE, "w", encoding="utf-8"),
+                  ensure_ascii=False, indent=1)
 
     log = []
     if os.path.exists(LOG):
