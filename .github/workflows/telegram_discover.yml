@@ -1,7 +1,7 @@
 name: telegram-discover
 on:
   schedule:
-    - cron: "7 2 * * *"
+    - cron: "7 */6 * * *"
   workflow_dispatch: {}
 jobs:
   discover:
