@@ -1,0 +1,23 @@
+name: tg-dir
+on:
+  schedule:
+    - cron: "13 5 * * *"
+  workflow_dispatch: {}
+jobs:
+  dir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Harvest public channel directories and probe
+        env:
+          JINA_KEY: ${{ secrets.JINA_KEY }}
+        run: python3 tg_dir_collect.py
+      - name: Commit candidate pool
+        run: |
+          bash commit_feed.sh "data tg dir candidates"
