@@ -1,0 +1,24 @@
+name: telegram-bulk
+on:
+  schedule:
+    - cron: "43 */4 * * *"
+  workflow_dispatch: {}
+jobs:
+  bulk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Probe discovered ids in batches (public preview only, no login)
+        env:
+          JINA_KEY: ${{ secrets.JINA_KEY }}
+          TG_BULK_N: "400"
+        run: python3 telegram_bulk.py
+      - name: Commit candidate pool
+        run: |
+          bash commit_feed.sh "data tg bulk probe pool"
