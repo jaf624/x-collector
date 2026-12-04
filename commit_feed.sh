@@ -17,7 +17,7 @@ git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 git fetch origin main >/dev/null 2>&1 || true
 # 合并 origin 与工作区 data（按 url 等主键去重，工作区优先）
 python3 merge_feed.py || true
-git add data
+git add data targets/telegram.json 2>/dev/null || git add data
 if git diff --staged --quiet; then
   echo "no new content"; exit 0
 fi
