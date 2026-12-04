@@ -1,16 +1,18 @@
 {
  "feed": 800,
- "todo": 0,
+ "todo": 35,
  "ok": 0,
- "fail": 0,
- "gnews_indexed": 800,
- "direct_n": 0,
- "direct_body": 0,
- "direct_rate": 0,
+ "fail": 35,
+ "gnews_indexed": 749,
+ "direct_n": 51,
+ "direct_body": 36,
+ "direct_rate": 0.706,
  "comments_hit": 0,
- "reasons": {},
+ "reasons": {
+  "no_long_paragraph": 35
+ },
  "resolved": 0,
- "remain_empty": 800,
- "secs": 0.0,
- "ts": "2026-12-03T11:53:52Z"
+ "remain_empty": 784,
+ "secs": 6.5,
+ "ts": "2026-12-04T07:30:08Z"
 }
