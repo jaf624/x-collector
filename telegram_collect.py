@@ -337,7 +337,18 @@ def main():
         print(f"[tg] {alias}: 消息{len(posts)} 入库{kept} via={via}", flush=True)
         time.sleep(0.5)
 
-    feed.sort(key=lambda x: x.get("published", ""), reverse=True); feed = feed[:MAX_FEED]
+    # 2026-12-04 修：RFC 日期("Wed, 25 Nov")按字符串排序会压过 ISO 日期("2026-12-03")，
+    # 导致新抓的 tg 条目被截到 800 之外整批丢弃（feed/brief 里 tg 恒为 0）。统一归一化后再排。
+    def _dkey(x):
+        v = str(x.get("published") or "")
+        if re.match(r"20\d\d-\d\d-\d\d", v):
+            return v[:10]
+        try:
+            from email.utils import parsedate_to_datetime
+            return parsedate_to_datetime(v).date().isoformat()
+        except Exception:
+            return "1970-01-01"
+    feed.sort(key=_dkey, reverse=True); feed = feed[:MAX_FEED]
     json.dump(feed, open(FEED, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     # 2026-12-04 修：本脚本只产出 tg 子集，不能拿全局 feed 重算 brief 覆盖（曾把 intel_brief 写成 0 条，
     # 导致 intel_sync 拿到 0 条可用料、候选池空、成稿 0）。改为按 url 合并进既有 brief，保留别的通道产出。
