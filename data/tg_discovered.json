@@ -35,7 +35,7 @@
   "recent7": 20,
   "china_hits": 33,
   "cat_hits": {
-   "leak": 1
+   "mobilization": 1
   },
   "related_msgs": 5,
   "media_count_only": 7,
@@ -123,6 +123,7 @@
   "recent7": 0,
   "china_hits": 64,
   "cat_hits": {
+   "orgfunding": 1,
    "economy": 1
   },
   "related_msgs": 5,
@@ -147,7 +148,8 @@
    "leak": 2,
    "group": 2,
    "mobilization": 4,
-   "cyber": 3
+   "cyber": 3,
+   "orgfunding": 1
   },
   "related_msgs": 5,
   "media_count_only": 6,
@@ -216,6 +218,7 @@
   "recent7": 20,
   "china_hits": 20,
   "cat_hits": {
+   "leak": 1,
    "politics": 1,
    "espionage": 1,
    "orgfunding": 1
@@ -279,10 +282,10 @@
   "preview": "https://t.me/s/XueXi_China",
   "title": "学习墙国🐸",
   "desc": "投稿机器人: @laohuhaha_bot\n\n网页在线投稿：https://gfwbao.com\n\n#大自爆运动 ：用真相对抗谎言\n\n#大冲塔运动 ：同志们冲啊🏃‍♂️！\n\n#大传单运动 ：理念传达四方（但安全第一！）\n\n习近平倒车加速车友会🐸群: @SpeedUpCN\n\n墙国蛙蛤蛤🐸推特:\nhttps://x.com",
-  "posts_in_page": 18,
+  "posts_in_page": 14,
   "latest": "2026-12-04",
-  "recent3": 18,
-  "recent7": 18,
+  "recent3": 14,
+  "recent7": 14,
   "china_hits": 14,
   "cat_hits": {
    "经济金融与产业链供应链安全": 2
@@ -300,10 +303,10 @@
   "preview": "https://t.me/s/HK_Schedule",
   "title": "香港人抗爭日程表文宣頻道",
   "desc": "未來日程的詳細內容請留意Pinned message\n\n活動報料： \n@hkerschedule_admin\n\n公海: @HK_Schedule_Discussion\n\n我們不知道這專頁還能維持多久，請同時 follow 其他平台:\nMeWe: mewe.com/p/hkerschedule\nFB: fb.com/HK",
-  "posts_in_page": 6,
-  "latest": "2026-12-03",
-  "recent3": 6,
-  "recent7": 6,
+  "posts_in_page": 7,
+  "latest": "2026-12-04",
+  "recent3": 7,
+  "recent7": 7,
   "china_hits": 38,
   "cat_hits": {
    "leak": 1
@@ -400,6 +403,7 @@
   "cat_hits": {
    "separatism": 1,
    "mobilization": 1,
+   "orgfunding": 1,
    "economy": 1
   },
   "related_msgs": 2,
@@ -425,6 +429,7 @@
    "politics": 1,
    "mobilization": 1,
    "espionage": 1,
+   "orgfunding": 1,
    "economy": 2
   },
   "related_msgs": 2,
@@ -485,8 +490,7 @@
   "url": "https://t.me/s/youarenotalonehk",
   "posts_in_page": 18,
   "cat_hits": {
-   "group": 1,
-   "cyber": 1
+   "group": 1
   },
   "zh_ratio": 0.018,
   "score": 21,
@@ -494,9 +498,9 @@
   "discovered_at": "2026-12-04T02:48:05Z",
   "source": "link",
   "from_file": "telegram_feed.json",
-  "latest": "2026-12-03",
-  "recent7": 8,
-  "recent3": 4,
+  "latest": "2026-12-04",
+  "recent7": 9,
+  "recent3": 5,
   "probed_at": "2026-12-04"
  },
  {
@@ -578,19 +582,34 @@
  {
   "name": "ntdbreakingnews",
   "url": "https://t.me/s/ntdbreakingnews",
-  "cat_hits": {},
+  "cat_hits": {
+   "leak": 1
+  },
   "score": 3,
   "status": "pending_review",
   "source": "cascade",
-  "discovered_at": "2026-12-04T03:22:02Z"
+  "discovered_at": "2026-12-04T03:22:02Z",
+  "latest": "2026-12-04",
+  "recent7": 20,
+  "recent3": 20,
+  "posts_in_page": 20,
+  "probed_at": "2026-12-04"
  },
  {
   "name": "djynews",
   "url": "https://t.me/s/djynews",
-  "cat_hits": {},
+  "cat_hits": {
+   "group": 1,
+   "mobilization": 1
+  },
   "score": 3,
   "status": "pending_review",
   "source": "cascade",
-  "discovered_at": "2026-12-04T03:22:02Z"
+  "discovered_at": "2026-12-04T03:22:02Z",
+  "latest": "2026-12-04",
+  "recent7": 20,
+  "recent3": 20,
+  "posts_in_page": 20,
+  "probed_at": "2026-12-04"
  }
 ]
