@@ -4,20 +4,31 @@ on:
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 10
     steps:
-      - name: port and http probe from GitHub US node
+      - name: deep probe ssh and http
         run: |
           set +e
-          for p in 22 80 443 8080; do
-            T0=$(date +%s%N)
-            timeout 6 bash -c "exec 3<>/dev/tcp/8.163.52.214/$p" 2>/dev/null
-            RC=$?
-            T1=$(date +%s%N)
-            echo "port $p rc=$RC ms=$(( (T1-T0)/1000000 ))"
-          done
-          echo "--- http ---"
-          curl -s -o /dev/null -m 12 -w 'root:%{http_code} t=%{time_total}\n' http://8.163.52.214/
-          curl -s -o /dev/null -m 12 -w 'intel:%{http_code} t=%{time_total}\n' http://8.163.52.214/intel
-          echo "--- banner ---"
-          timeout 8 bash -c 'exec 3<>/dev/tcp/8.163.52.214/22; head -c 60 <&3' 2>/dev/null | tr -d '\0'
+          H=8.163.52.214
+          echo "=== 22 端口：25 秒长超时 ==="
+          python3 - <<'PY'
+import socket,time
+H="8.163.52.214"
+s=socket.socket(); s.settimeout(25); t0=time.time()
+try:
+    s.connect((H,22)); print("22 CONNECTED in", round(time.time()-t0,2),"s")
+    s.settimeout(10)
+    try:
+        b=s.recv(120)
+        print("22 BANNER:", repr(b[:80]))
+    except Exception as e:
+        print("22 无 banner:", type(e).__name__)
+except Exception as e:
+    print("22 FAIL:", type(e).__name__, round(time.time()-t0,2),"s")
+finally: s.close()
+PY
+          echo "=== 80 端口 GET /api/health ==="
+          curl -s -m 15 -o /dev/null -w "api_health:%{http_code} t=%{time_total}\n" http://$H/api/health
+          curl -s -m 15 http://$H/api/health | head -c 200; echo
+          echo "=== 其他端口 ==="
+          for p in 443 8080 2222; do timeout 5 bash -c "exec 3<>/dev/tcp/$H/$p" 2>/dev/null && echo "$p OPEN" || echo "$p FAIL"; done
