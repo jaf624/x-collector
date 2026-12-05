@@ -1,0 +1,24 @@
+name: export-docx
+on:
+  workflow_dispatch:
+jobs:
+  exp:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: pull
+        env:
+          K: ${{ secrets.INTELHUB_SSH_KEY_B64 }}
+        run: |
+          echo "$K" | base64 -d > /tmp/k; chmod 600 /tmp/k
+          ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -i /tmp/k root@8.163.52.214 "cd /opt/intelhub/deliver/out && tar czf /tmp/exp.tgz 国安研判_artauto_2026120516564402_2026-12-05.docx 国安研判_artauto_2026120517000644_2026-12-04.docx 国安研判_artauto_2026120516593704_2026-12-01.docx && ls -l /tmp/exp.tgz"
+          scp -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -i /tmp/k root@8.163.52.214:/tmp/exp.tgz /tmp/exp.tgz
+          mkdir -p export && tar xzf /tmp/exp.tgz -C export && ls -l export
+      - name: commit
+        run: |
+          git config user.email bot@local; git config user.name bot
+          git add export
+          git commit -m "export 3 docx [skip ci]" || echo "nochange"
+          git push
