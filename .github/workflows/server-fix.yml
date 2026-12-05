@@ -15,5 +15,6 @@ jobs:
           echo "$SSHKEY" | base64 -d > /tmp/k
           chmod 600 /tmp/k
           ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o ConnectTimeout=25 -o ServerAliveInterval=15 -i /tmp/k root@8.163.52.214 "echo '$BODY' | base64 -d | bash" 2>&1 | tee out.txt
-          echo "SSH_EXIT_CODE=${{ pipestatus[0] }}"
+          RC=${PIPESTATUS[0]}
+          echo "SSH_EXIT_CODE=$RC"
           rm -f /tmp/k
