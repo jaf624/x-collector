@@ -1,0 +1,23 @@
+name: net-probe
+on:
+  workflow_dispatch: {}
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: port and http probe from GitHub US node
+        run: |
+          set +e
+          for p in 22 80 443 8080; do
+            T0=$(date +%s%N)
+            timeout 6 bash -c "exec 3<>/dev/tcp/8.163.52.214/$p" 2>/dev/null
+            RC=$?
+            T1=$(date +%s%N)
+            echo "port $p rc=$RC ms=$(( (T1-T0)/1000000 ))"
+          done
+          echo "--- http ---"
+          curl -s -o /dev/null -m 12 -w 'root:%{http_code} t=%{time_total}\n' http://8.163.52.214/
+          curl -s -o /dev/null -m 12 -w 'intel:%{http_code} t=%{time_total}\n' http://8.163.52.214/intel
+          echo "--- banner ---"
+          timeout 8 bash -c 'exec 3<>/dev/tcp/8.163.52.214/22; head -c 60 <&3' 2>/dev/null | tr -d '\0'
