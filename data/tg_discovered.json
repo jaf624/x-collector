@@ -543,6 +543,21 @@
   "probed_at": "2026-12-04"
  },
  {
+  "name": "ianellisjones",
+  "url": "https://t.me/s/ianellisjones",
+  "posts_in_page": 18,
+  "cat_hits": {
+   "orgfunding": 1,
+   "arms": 1
+  },
+  "zh_ratio": 0.0,
+  "score": 20,
+  "status": "pending_review",
+  "discovered_at": "2026-12-04T17:23:11Z",
+  "source": "link",
+  "from_file": "intel_brief.json"
+ },
+ {
   "name": "hkgersinleeds",
   "url": "https://t.me/s/hkgersinleeds",
   "posts_in_page": 14,
@@ -559,6 +574,20 @@
   "from_file": "telegram_feed.json",
   "latest": "2026-08-20",
   "probed_at": "2026-12-04"
+ },
+ {
+  "name": "thepointsglobal",
+  "url": "https://t.me/s/thepointsglobal",
+  "posts_in_page": 17,
+  "cat_hits": {
+   "leak": 1
+  },
+  "zh_ratio": 0.077,
+  "score": 18,
+  "status": "pending_review",
+  "discovered_at": "2026-12-04T17:23:11Z",
+  "source": "link",
+  "from_file": "telegram_feed.json"
  },
  {
   "name": "dandelionsolidarity",
@@ -578,6 +607,15 @@
   "recent7": 5,
   "recent3": 3,
   "probed_at": "2026-12-04"
+ },
+ {
+  "name": "ntdchinese",
+  "url": "https://t.me/s/ntdchinese",
+  "cat_hits": {},
+  "score": 4,
+  "status": "pending_review",
+  "source": "cascade",
+  "discovered_at": "2026-12-04T17:29:11Z"
  },
  {
   "name": "ntdbreakingnews",
@@ -611,43 +649,5 @@
   "recent3": 20,
   "posts_in_page": 20,
   "probed_at": "2026-12-04"
- },
- {
-  "name": "ianellisjones",
-  "url": "https://t.me/s/ianellisjones",
-  "posts_in_page": 18,
-  "cat_hits": {
-   "orgfunding": 1,
-   "arms": 1
-  },
-  "zh_ratio": 0.0,
-  "score": 20,
-  "status": "pending_review",
-  "discovered_at": "2026-12-04T17:23:11Z",
-  "source": "link",
-  "from_file": "intel_brief.json"
- },
- {
-  "name": "thepointsglobal",
-  "url": "https://t.me/s/thepointsglobal",
-  "posts_in_page": 17,
-  "cat_hits": {
-   "leak": 1
-  },
-  "zh_ratio": 0.077,
-  "score": 18,
-  "status": "pending_review",
-  "discovered_at": "2026-12-04T17:23:11Z",
-  "source": "link",
-  "from_file": "telegram_feed.json"
- },
- {
-  "name": "ntdchinese",
-  "url": "https://t.me/s/ntdchinese",
-  "cat_hits": {},
-  "score": 4,
-  "status": "pending_review",
-  "source": "cascade",
-  "discovered_at": "2026-12-04T17:29:11Z"
  }
 ]
