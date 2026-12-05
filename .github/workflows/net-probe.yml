@@ -4,31 +4,19 @@ on:
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 12
     steps:
       - name: deep probe ssh and http
         run: |
           set +e
           H=8.163.52.214
-          echo "=== 22 端口：25 秒长超时 ==="
-          python3 - <<'PY'
-import socket,time
-H="8.163.52.214"
-s=socket.socket(); s.settimeout(25); t0=time.time()
-try:
-    s.connect((H,22)); print("22 CONNECTED in", round(time.time()-t0,2),"s")
-    s.settimeout(10)
-    try:
-        b=s.recv(120)
-        print("22 BANNER:", repr(b[:80]))
-    except Exception as e:
-        print("22 无 banner:", type(e).__name__)
-except Exception as e:
-    print("22 FAIL:", type(e).__name__, round(time.time()-t0,2),"s")
-finally: s.close()
-PY
-          echo "=== 80 端口 GET /api/health ==="
+          echo "=== 22 port, 25s long timeout ==="
+          T0=$(date +%s)
+          timeout 25 bash -c "cat < /dev/null > /dev/tcp/$H/22" && echo "22 OPEN after $(( $(date +%s)-T0 ))s" || echo "22 FAIL after $(( $(date +%s)-T0 ))s"
+          echo "=== 22 banner ==="
+          timeout 12 bash -c "exec 3<>/dev/tcp/$H/22; timeout 8 head -c 80 <&3" 2>/dev/null | tr -d '\0' || echo "no banner"
+          echo "=== 80 api/health ==="
           curl -s -m 15 -o /dev/null -w "api_health:%{http_code} t=%{time_total}\n" http://$H/api/health
-          curl -s -m 15 http://$H/api/health | head -c 200; echo
-          echo "=== 其他端口 ==="
+          curl -s -m 15 http://$H/api/health | head -c 160; echo
+          echo "=== other ports ==="
           for p in 443 8080 2222; do timeout 5 bash -c "exec 3<>/dev/tcp/$H/$p" 2>/dev/null && echo "$p OPEN" || echo "$p FAIL"; done
