@@ -28282,17 +28282,18 @@
   "mode": "web",
   "region": "global",
   "bookmarks": [],
-  "feed_url": "",
+  "feed_url": "https://err.ee/rss",
   "kind": "feed",
-  "status": -1,
+  "status": "active",
   "latest": "",
   "recent30": 0,
   "china_hits": 0,
   "grade": "B",
   "last_probe": "2026-12-07T12:57:47.043925",
-  "last_probe_status": -1,
+  "last_probe_status": 200,
   "last_probe_items": 0,
-  "added": "2026-12-02"
+  "added": "2026-12-02",
+  "recovered_at": "2026-12-07"
  },
  {
   "host": "lsm.lv",
