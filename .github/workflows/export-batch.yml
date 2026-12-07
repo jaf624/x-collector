@@ -1,0 +1,28 @@
+name: export-batch
+on:
+  workflow_dispatch:
+    inputs:
+      latest:
+        description: "take latest N docx by filename"
+        required: false
+        default: "12"
+jobs:
+  exp:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: pull
+        env:
+          K: ${{ secrets.INTELHUB_SSH_KEY_B64 }}
+          N: ${{ inputs.latest }}
+        run: |
+          echo "$K" | base64 -d > /tmp/k; chmod 600 /tmp/k
+          ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -i /tmp/k root@8.163.52.214 "cd /opt/intelhub/deliver/out && ls -1 *.docx | sort -r | head -$N > /tmp/pl.txt && tar czf /tmp/exp.tgz -T /tmp/pl.txt && wc -l < /tmp/pl.txt && ls -lh /tmp/exp.tgz"
+          scp -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -i /tmp/k root@8.163.52.214:/tmp/exp.tgz /tmp/exp.tgz
+          mkdir -p export_batch && tar xzf /tmp/exp.tgz -C export_batch && ls -1 export_batch | wc -l
+      - uses: actions/upload-artifact@v4
+        with:
+          name: docx-batch
+          path: export_batch/*.docx
+          retention-days: 3
+          if-no-files-found: error
