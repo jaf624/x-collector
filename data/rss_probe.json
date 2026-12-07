@@ -1,5 +1,5 @@
 {
- "probed_at": "2026-12-07T01:21:22.945513Z",
+ "probed_at": "2026-12-07T01:54:49.808682Z",
  "results": [
   {
    "name": "GNEWS-路透",
@@ -7,8 +7,15 @@
    "status": 200,
    "items": 100,
    "is_feed": true,
-   "sample": "Revenue at China military firms turns the corner after corruption crackdown - Reuters",
+   "sample": "Taiwan working with US to investigate transshipment of AI servers to China - Reuters",
    "diag": [
+    {
+     "title": "Taiwan working with US to investigate transshipment of AI se",
+     "date": "2026-12-06",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQklkZ19QaF9FaWVsM",
+     "real": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQklkZ19QaF9FaWVsMmdRdlMwUkh4dUdDSFFxb",
+     "resolved": false
+    },
     {
      "title": "Revenue at China military firms turns the corner after corru",
      "date": "2026-12-06",
@@ -35,13 +42,6 @@
      "date": "2026-12-04",
      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOWNyQUxIU0VpSHM5V",
      "real": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOWNyQUxIU0VpSHM5V0d2dGV6Ry1ELVhGeXRiQ",
-     "resolved": false
-    },
-    {
-     "title": "EXCLUSIVE: Chinese AI firms halt IPO plans after Shanghai pa",
-     "date": "2026-12-04",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdFh6MVpqTWs3T19nW",
-     "real": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdFh6MVpqTWs3T19nWS1tUjV3TzQxdWN6WDJCT",
      "resolved": false
     }
    ]
@@ -83,10 +83,10 @@
      "resolved": false
     },
     {
-     "title": "Only on AP: Wife of jailed Interpol president urges police b",
-     "date": "2026-12-03",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWjc4d3pQTjBMWm9ob",
-     "real": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWjc4d3pQTjBMWm9obnFjNlc4TUZkNnJJN0dCS",
+     "title": "US and Philippines condemn China's use of a water cannon aga",
+     "date": "2026-12-07",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWTJIeURwamdSM3Nke",
+     "real": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWTJIeURwamdSM3NkeklMYkc1N2xUdk4ybnBzc",
      "resolved": false
     }
    ]
@@ -94,9 +94,47 @@
   {
    "name": "GNEWS-AFP",
    "url": "https://news.google.com/rss/search?q=site%3Afrance24.com%20%28china%20OR%20chinese%29&hl=en-US&gl=US&ceid=US:en",
-   "status": 429,
-   "items": 0,
-   "is_feed": false
+   "status": 200,
+   "items": 100,
+   "is_feed": true,
+   "sample": "North Korea's Kim Jong-un arrives in China for first state visit with Xi Jinping - France 24",
+   "diag": [
+    {
+     "title": "North Korea's Kim Jong-un arrives in China for first state v",
+     "date": "2026-12-01",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWVRJMDNQVUM2dXFzS",
+     "real": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWVRJMDNQVUM2dXFzSVVkZ180OWFCb1FKdVJQe",
+     "resolved": false
+    },
+    {
+     "title": "Nvidia CEO admits sensitive chips are smuggled overseas in f",
+     "date": "2026-12-03",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxON1R2aUJWbzFmbEMxU",
+     "real": "https://news.google.com/rss/articles/CBMixwFBVV95cUxON1R2aUJWbzFmbEMxUlFlTF94MlIxdndUaHdRN",
+     "resolved": false
+    },
+    {
+     "title": "Business - Jensen Huang jokes about ouster in surprise Nvidi",
+     "date": "2026-12-02",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQU212LXhLQXl6Wll1e",
+     "real": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQU212LXhLQXl6Wll1eG1kcFVBNTRibms0YlFHM",
+     "resolved": false
+    },
+    {
+     "title": "Xi says China and North Korea reached 'important' agreements",
+     "date": "2026-12-02",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOEt3ZkxwRTlHaXNlV",
+     "real": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOEt3ZkxwRTlHaXNlVDNUZG1SUV9Cb2N0X19NM",
+     "resolved": false
+    },
+    {
+     "title": "Nvidia's Huang acknowledged some chips were 'diverted' to Ch",
+     "date": "2026-12-02",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcFY5bjdQQmxmZ2tMb",
+     "real": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcFY5bjdQQmxmZ2tMb0RFbWlGOGY1MzBrYUF1b",
+     "resolved": false
+    }
+   ]
   },
   {
    "name": "GNEWS-彭博",
@@ -374,20 +412,20 @@
    "status": 200,
    "items": 100,
    "is_feed": true,
-   "sample": "Revenue at China military firms turns the corner after corruption crackdown - Reuters",
+   "sample": "EXCLUSIVE: China fired satellite weapon at missile in unprecedented space test, sources say - Reuters",
    "diag": [
-    {
-     "title": "Revenue at China military firms turns the corner after corru",
-     "date": "2026-12-06",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcDZmY3JTQ0d4U3FtL",
-     "real": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcDZmY3JTQ0d4U3FtLWRFMnhST0ZBNnN6Q0RoS",
-     "resolved": false
-    },
     {
      "title": "EXCLUSIVE: China fired satellite weapon at missile in unprec",
      "date": "2026-12-04",
      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOWNyQUxIU0VpSHM5V",
      "real": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOWNyQUxIU0VpSHM5V0d2dGV6Ry1ELVhGeXRiQ",
+     "resolved": false
+    },
+    {
+     "title": "Revenue at China military firms turns the corner after corru",
+     "date": "2026-12-06",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcDZmY3JTQ0d4U3FtL",
+     "real": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcDZmY3JTQ0d4U3FtLWRFMnhST0ZBNnN6Q0RoS",
      "resolved": false
     },
     {
@@ -438,7 +476,7 @@
   {
    "name": "日经中文",
    "url": "https://cn.nikkei.com/rss/rss.xml",
-   "status": 202,
+   "status": 200,
    "items": 0,
    "is_feed": false,
    "sample": ""
@@ -590,7 +628,7 @@
    "status": 200,
    "items": 24,
    "is_feed": true,
-   "sample": "Twenty-five years of repression through the lens of exile"
+   "sample": "US government seeks oversight of AI cryptography work, Altman says"
   },
   {
    "name": "JapanTimes",
