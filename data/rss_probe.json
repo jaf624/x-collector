@@ -1,5 +1,5 @@
 {
- "probed_at": "2026-12-09T05:20:38.785064Z",
+ "probed_at": "2026-12-09T06:30:12.823590Z",
  "results": [
   {
    "name": "GNEWS-路透",
@@ -94,9 +94,47 @@
   {
    "name": "GNEWS-AFP",
    "url": "https://news.google.com/rss/search?q=site%3Afrance24.com%20%28china%20OR%20chinese%29&hl=en-US&gl=US&ceid=US:en",
-   "status": 429,
-   "items": 0,
-   "is_feed": false
+   "status": 200,
+   "items": 100,
+   "is_feed": true,
+   "sample": "Nvidia agreed to undisclosed Chinese conditions to secure key technology - France 24",
+   "diag": [
+    {
+     "title": "Nvidia agreed to undisclosed Chinese conditions to secure ke",
+     "date": "2026-12-08",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT0tMSUtnZ3pPVnozT",
+     "real": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT0tMSUtnZ3pPVnozTGt3SlAzUmlGRF9yYTZpT",
+     "resolved": false
+    },
+    {
+     "title": "Anthropic boss backs global AI pause if China included - Fra",
+     "date": "2026-12-07",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPT1l5dzZDbTFSU1ROa",
+     "real": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPT1l5dzZDbTFSU1ROaXFtZEFQMi05bXhGOFZqM",
+     "resolved": false
+    },
+    {
+     "title": "Three teens indicted over killing of Chinese chef in New Yor",
+     "date": "2026-12-07",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZy1tR2k0RXJCWjNJM",
+     "real": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZy1tR2k0RXJCWjNJMEQ3R3puRDFRR2lOQ0pnM",
+     "resolved": false
+    },
+    {
+     "title": "North Korea's Kim Jong-un arrives in China for first state v",
+     "date": "2026-12-01",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWVRJMDNQVUM2dXFzS",
+     "real": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWVRJMDNQVUM2dXFzSVVkZ180OWFCb1FKdVJQe",
+     "resolved": false
+    },
+    {
+     "title": "France's presidential candidates clash on how to achieve AI ",
+     "date": "2026-12-05",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVkNmc0UzMXdCM0x5a",
+     "real": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVkNmc0UzMXdCM0x5aFBjYzVpOC1BTG5LRm51Q",
+     "resolved": false
+    }
+   ]
   },
   {
    "name": "GNEWS-彭博",
@@ -104,8 +142,15 @@
    "status": 200,
    "items": 100,
    "is_feed": true,
-   "sample": "Chinese Stocks Seek Fresh Catalyst From Key Economic Meeting - Bloomberg.com",
+   "sample": "China’s Producer Inflation Cools for First Time in Four Months - Bloomberg",
    "diag": [
+    {
+     "title": "China’s Producer Inflation Cools for First Time in Four Mont",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMkVVcUFhY2hkU1JUd",
+     "real": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMkVVcUFhY2hkU1JUdWkzSmZZam9FeGxKb0huZ",
+     "resolved": false
+    },
     {
      "title": "Chinese Stocks Seek Fresh Catalyst From Key Economic Meeting",
      "date": "2026-12-09",
@@ -118,13 +163,6 @@
      "date": "2026-12-08",
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVEtSYm01R3A4cWgwb",
      "real": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVEtSYm01R3A4cWgwbGpRQkszWTd3aDF2YzlQe",
-     "resolved": false
-    },
-    {
-     "title": "China’s Producer Inflation Cools for First Time in Four Mont",
-     "date": "2026-12-09",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMkVVcUFhY2hkU1JUd",
-     "real": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMkVVcUFhY2hkU1JUdWkzSmZZam9FeGxKb0huZ",
      "resolved": false
     },
     {
@@ -149,8 +187,15 @@
    "status": 200,
    "items": 100,
    "is_feed": true,
-   "sample": "China nears record trade surplus as exports power through headwinds - Nikkei Asia",
+   "sample": "Chinese CEO tied to Megaspeed diverted Nvidia AI chips to China: US indictment - Nikkei Asia",
    "diag": [
+    {
+     "title": "Chinese CEO tied to Megaspeed diverted Nvidia AI chips to Ch",
+     "date": "2026-12-08",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYWtYYVh5MnNRTEdpQ",
+     "real": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYWtYYVh5MnNRTEdpQ0xFaXZfelYzbTlVUnVLT",
+     "resolved": false
+    },
     {
      "title": "China nears record trade surplus as exports power through he",
      "date": "2026-12-08",
@@ -173,13 +218,6 @@
      "resolved": false
     },
     {
-     "title": "China calls for party discipline to keep economy stable in 2",
-     "date": "2026-12-07",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWUIxcVFGaC1MOHVhe",
-     "real": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWUIxcVFGaC1MOHVhemRvdkw3UmZqRnMzbndvM",
-     "resolved": false
-    },
-    {
      "title": "Fatal New York subway beating sparks protest from China - Ni",
      "date": "2026-12-07",
      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZHo1VkFWcUo4N01MZ",
@@ -194,8 +232,15 @@
    "status": 200,
    "items": 100,
    "is_feed": true,
-   "sample": "SEC charges brokers with fraud linked to alleged China ‘pump and dump’ schemes - Financial Times",
+   "sample": "China shock 2.0 is shaking global trade - Financial Times",
    "diag": [
+    {
+     "title": "China shock 2.0 is shaking global trade - Financial Times",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNalhwaV9sQURnazd6T",
+     "real": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNalhwaV9sQURnazd6TnQ2N1lYLVlEMWlHeHFqN",
+     "resolved": false
+    },
     {
      "title": "SEC charges brokers with fraud linked to alleged China ‘pump",
      "date": "2026-12-08",
@@ -215,13 +260,6 @@
      "date": "2026-12-08",
      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQejdLLTZGLUtsWllLO",
      "real": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQejdLLTZGLUtsWllLOGVQb1lwWlBrYmktMGF4R",
-     "resolved": false
-    },
-    {
-     "title": "EU clothes industry faces ‘silent crisis’ as Chinese imports",
-     "date": "2026-12-08",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeWJnamlMRnNuREw3b",
-     "real": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeWJnamlMRnNuREw3b0ZlazM2clkzY3NTRWQ5T",
      "resolved": false
     },
     {
@@ -374,20 +412,20 @@
    "status": 200,
    "items": 100,
    "is_feed": true,
-   "sample": "EXCLUSIVE: China approves first US gallium shipment since 2023, sources say - Reuters",
+   "sample": "China November rare earth exports jump 17% from prior month - Reuters",
    "diag": [
-    {
-     "title": "EXCLUSIVE: China approves first US gallium shipment since 20",
-     "date": "2026-12-08",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWUtwUnZSSnJsNlVMa",
-     "real": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWUtwUnZSSnJsNlVMalFrWmtwZGdrMC1qbnRpU",
-     "resolved": false
-    },
     {
      "title": "China November rare earth exports jump 17% from prior month ",
      "date": "2026-12-08",
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQ2sxWjg2X210WThGM",
      "real": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQ2sxWjg2X210WThGMWY0dlpXSVZFdlItdDZnZ",
+     "resolved": false
+    },
+    {
+     "title": "EXCLUSIVE: China approves first US gallium shipment since 20",
+     "date": "2026-12-08",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWUtwUnZSSnJsNlVMa",
+     "real": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWUtwUnZSSnJsNlVMalFrWmtwZGdrMC1qbnRpU",
      "resolved": false
     },
     {
@@ -398,17 +436,17 @@
      "resolved": false
     },
     {
-     "title": "EXCLUSIVE: China fired satellite weapon at missile in unprec",
-     "date": "2026-12-04",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOWNyQUxIU0VpSHM5V",
-     "real": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOWNyQUxIU0VpSHM5V0d2dGV6Ry1ELVhGeXRiQ",
-     "resolved": false
-    },
-    {
      "title": "Revenue at China military firms turns the corner after graft",
      "date": "2026-12-06",
      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcDZmY3JTQ0d4U3FtL",
      "real": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcDZmY3JTQ0d4U3FtLWRFMnhST0ZBNnN6Q0RoS",
+     "resolved": false
+    },
+    {
+     "title": "EXCLUSIVE: China fired satellite weapon at missile in unprec",
+     "date": "2026-12-04",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOWNyQUxIU0VpSHM5V",
+     "real": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOWNyQUxIU0VpSHM5V0d2dGV6Ry1ELVhGeXRiQ",
      "resolved": false
     }
    ]
@@ -546,7 +584,7 @@
    "status": 200,
    "items": 15,
    "is_feed": true,
-   "sample": "LNG Exports Could Lift Canadian Gas Prices to U.S. Levels, Not Asia&#039;s"
+   "sample": "Brent Climbs Back Above $90 as Middle East Tensions Rise"
   },
   {
    "name": "IMF",
@@ -558,9 +596,10 @@
   {
    "name": "USGS",
    "url": "https://www.usgs.gov/news/rss.xml",
-   "status": 404,
+   "status": -1,
    "items": 0,
-   "is_feed": false
+   "is_feed": false,
+   "err": "The read operation timed out"
   },
   {
    "name": "IEA",
