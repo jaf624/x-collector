@@ -1,12 +1,50 @@
 {
- "probed_at": "2026-12-09T19:06:58.151755Z",
+ "probed_at": "2026-12-09T22:04:02.703569Z",
  "results": [
   {
    "name": "GNEWS-路透",
    "url": "https://news.google.com/rss/search?q=site%3Areuters.com%20%28china%20OR%20chinese%29&hl=en-US&gl=US&ceid=US:en",
-   "status": 429,
-   "items": 0,
-   "is_feed": false
+   "status": 200,
+   "items": 100,
+   "is_feed": true,
+   "sample": "ASML warns on US bill that could curb its China sales - Reuters",
+   "diag": [
+    {
+     "title": "ASML warns on US bill that could curb its China sales - Reut",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS1B4bXY1ZU5BWldaN",
+     "real": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS1B4bXY1ZU5BWldaNzIwczUxSFdMMmxGMHpVc",
+     "resolved": false
+    },
+    {
+     "title": "Megaspeed says it never authorized Chinese businessman Shuwe",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOENWeV8yUW8zaVpZM",
+     "real": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOENWeV8yUW8zaVpZMDN6TFBZRXZIYXVNNTFhW",
+     "resolved": false
+    },
+    {
+     "title": "China executes former official after rare death sentence in ",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPejNyNFUyZHhkaTlyQ",
+     "real": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPejNyNFUyZHhkaTlyQTNjZW9adUtaUmxsTkxqM",
+     "resolved": false
+    },
+    {
+     "title": "China displays swarm and strike drones at air show as rivals",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTFZqUG1YR2FEZTlPb",
+     "real": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTFZqUG1YR2FEZTlPbWpoVnNYSXdWSTdFbmRSN",
+     "resolved": false
+    },
+    {
+     "title": "US House to consider bill with new China tech curbs amid Nvi",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdTlmVWN6MFZYQnpsb",
+     "real": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdTlmVWN6MFZYQnpsb2pfSGlnd3phbi1wWXdRa",
+     "resolved": false
+    }
+   ]
   },
   {
    "name": "GNEWS-AP",
@@ -14,8 +52,15 @@
    "status": 200,
    "items": 100,
    "is_feed": true,
-   "sample": "Why only 1 youth charged in the NYC beating death of a Chinese chef is being prosecuted as an adult - AP News",
+   "sample": "China executes former official in rare capital punishment case involving bribery - AP News",
    "diag": [
+    {
+     "title": "China executes former official in rare capital punishment ca",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ2tJNV84M3FOTDJlM",
+     "real": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ2tJNV84M3FOTDJlMzI3NTVCZzVUZ01JM0ttb",
+     "resolved": false
+    },
     {
      "title": "Why only 1 youth charged in the NYC beating death of a Chine",
      "date": "2026-12-09",
@@ -31,13 +76,6 @@
      "resolved": false
     },
     {
-     "title": "The brutal killing of a Chinese chef in NYC brings back COVI",
-     "date": "2026-12-09",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOWc3dFpnMHpZckszT",
-     "real": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOWc3dFpnMHpZckszTWNHOTlIaC1PRlRxRWhNO",
-     "resolved": false
-    },
-    {
      "title": "NYPD and National Guard increase subway presence following f",
      "date": "2026-12-09",
      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMHg1N3ZNcE5XSzNBV",
@@ -45,10 +83,10 @@
      "resolved": false
     },
     {
-     "title": "A 17-year-old is indicted on murder charges in the Chinese c",
-     "date": "2026-12-08",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRWhZaDB6NTd6SGY3c",
-     "real": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRWhZaDB6NTd6SGY3cy00Z2UtUVhJWjVBSEZIe",
+     "title": "Dutch minister heads to Washington in last-ditch bid to halt",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa0FmTnEzXzllS2VXa",
+     "real": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa0FmTnEzXzllS2VXanJadjJoektBQXVrZDh0e",
      "resolved": false
     }
    ]
@@ -90,10 +128,10 @@
      "resolved": false
     },
     {
-     "title": "North Korea's Kim Jong-un arrives in China for first state v",
-     "date": "2026-12-01",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWVRJMDNQVUM2dXFzS",
-     "real": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWVRJMDNQVUM2dXFzSVVkZ180OWFCb1FKdVJQe",
+     "title": "France's presidential candidates clash on how to achieve AI ",
+     "date": "2026-12-05",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVkNmc0UzMXdCM0x5a",
+     "real": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVkNmc0UzMXdCM0x5aFBjYzVpOC1BTG5LRm51Q",
      "resolved": false
     }
    ]
@@ -104,7 +142,7 @@
    "status": 200,
    "items": 100,
    "is_feed": true,
-   "sample": "ASML Warns Chip Industry to Face Knock-On Effect From US Curbs - Bloomberg.com",
+   "sample": "ASML Warns Chip Industry to Face Knock-On Effect From US Curbs - Bloomberg",
    "diag": [
     {
      "title": "ASML Warns Chip Industry to Face Knock-On Effect From US Cur",
@@ -135,10 +173,10 @@
      "resolved": false
     },
     {
-     "title": "Chinese Executive Diverted AI Chips for Megaspeed, US Says -",
+     "title": "EU Chiefs Plan to Meet China’s Xi at G20 as Trade Tensions G",
      "date": "2026-12-09",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTWZucUxWSmtyMDJja",
-     "real": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTWZucUxWSmtyMDJjazRUdXdDcTlESEhfWWtqR",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUDdhTTF5OFJPMnZJb",
+     "real": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUDdhTTF5OFJPMnZJbmlfUFh5YWZiT09XWkNyS",
      "resolved": false
     }
    ]
@@ -211,17 +249,17 @@
      "resolved": false
     },
     {
-     "title": "Brussels to unveil ‘kill switch’ and other tools to curb Chi",
-     "date": "2026-12-09",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTTNqMTM4Ni1PcGdHb",
-     "real": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTTNqMTM4Ni1PcGdHbzVuVkV5aWxLYkdVX1FUb",
-     "resolved": false
-    },
-    {
      "title": "Chinese smugglers reroute AI chips through Europe - Financia",
      "date": "2026-12-08",
      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORzB1RjZjcU5Ka2JIV",
      "real": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORzB1RjZjcU5Ka2JIVTNJdFdMd1pCZm9XbkhnX",
+     "resolved": false
+    },
+    {
+     "title": "Brussels to unveil ‘kill switch’ and other tools to curb Chi",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTTNqMTM4Ni1PcGdHb",
+     "real": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTTNqMTM4Ni1PcGdHbzVuVkV5aWxLYkdVX1FUb",
      "resolved": false
     },
     {
@@ -271,7 +309,7 @@
     },
     {
      "title": "A Third of Everything Is Now Made in China. It’s a Huge Prob",
-     "date": "2026-12-08",
+     "date": "2026-12-07",
      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZjBqeE1uLXJVeDBJZ",
      "real": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZjBqeE1uLXJVeDBJZmJmWDQ3M2NGZGtWeTNaL",
      "resolved": false
@@ -284,8 +322,15 @@
    "status": 200,
    "items": 100,
    "is_feed": true,
-   "sample": "China, Spies and A.I. - The New York Times",
+   "sample": "House Votes to Ban Sales of Chinese Cars in the U.S. - The New York Times",
    "diag": [
+    {
+     "title": "House Votes to Ban Sales of Chinese Cars in the U.S. - The N",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5NT1ROdnRhNlVUT0pxc",
+     "real": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5NT1ROdnRhNlVUT0pxcS05ZTRaem1DN3UtOXZ5T",
+     "resolved": false
+    },
     {
      "title": "China, Spies and A.I. - The New York Times",
      "date": "2026-12-09",
@@ -295,7 +340,7 @@
     },
     {
      "title": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia ",
-     "date": "2026-12-09",
+     "date": "2026-12-08",
      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc0FyMzRaWnpiOXI5T",
      "real": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc0FyMzRaWnpiOXI5TkN4RXFoN2xYLXVkMkU5a",
      "resolved": false
@@ -312,13 +357,6 @@
      "date": "2026-12-08",
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORml6UEo0S1BTUlRpQ",
      "real": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORml6UEo0S1BTUlRpQ19KYkFzN2JiLThVX2tfW",
-     "resolved": false
-    },
-    {
-     "title": "Russia Poses a Threat to All of Europe, Polish Leader Tells ",
-     "date": "2026-12-08",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQThIUVU0c01RdlY5N",
-     "real": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQThIUVU0c01RdlY5NW1yanQ4QXNHQWJkOHNIV",
      "resolved": false
     }
    ]
@@ -361,7 +399,7 @@
     },
     {
      "title": "China is defying the laws of economics to manufacture ever m",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQ0Fqb2NORmFzXy1KR",
      "real": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQ0Fqb2NORmFzXy1KRGtSaDJqSDcxdTN2REJIO",
      "resolved": false
@@ -374,20 +412,20 @@
    "status": 200,
    "items": 100,
    "is_feed": true,
-   "sample": "China displays swarm and strike drones at air show as rivals assess capabilities - Reuters",
+   "sample": "China November rare earth exports jump 17% from prior month - Reuters",
    "diag": [
-    {
-     "title": "China displays swarm and strike drones at air show as rivals",
-     "date": "2026-12-09",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTFZqUG1YR2FEZTlPb",
-     "real": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTFZqUG1YR2FEZTlPbWpoVnNYSXdWSTdFbmRSN",
-     "resolved": false
-    },
     {
      "title": "China November rare earth exports jump 17% from prior month ",
      "date": "2026-12-08",
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQ2sxWjg2X210WThGM",
      "real": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQ2sxWjg2X210WThGMWY0dlpXSVZFdlItdDZnZ",
+     "resolved": false
+    },
+    {
+     "title": "China displays swarm and strike drones at air show as rivals",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTFZqUG1YR2FEZTlPb",
+     "real": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTFZqUG1YR2FEZTlPbWpoVnNYSXdWSTdFbmRSN",
      "resolved": false
     },
     {
@@ -465,7 +503,7 @@
    "status": 200,
    "items": 20,
    "is_feed": true,
-   "sample": "Autonomous Kitchen Enhances Food Options in Germany"
+   "sample": "NSWCPD Recognizes Excellence During 2026 Command Awards Ceremony"
   },
   {
    "name": "商务部新闻",
@@ -522,7 +560,7 @@
    "status": 200,
    "items": 30,
    "is_feed": true,
-   "sample": "Taiwan’s Air Force Commissions First Batch of MQ-9 Drones"
+   "sample": "House, Senate Back $60B Navy Shipbuilding Budget in 2027 NDAA, CR Funds New Sub Work"
   },
   {
    "name": "DefenseNews",
@@ -538,7 +576,7 @@
    "status": 200,
    "items": 36,
    "is_feed": true,
-   "sample": "Ivanhoe Mines eyes partners for second Congo copper mine"
+   "sample": "Copper price gives up gains after Fed hikes rates"
   },
   {
    "name": "OilPrice",
@@ -546,7 +584,7 @@
    "status": 200,
    "items": 15,
    "is_feed": true,
-   "sample": "China Expands Its AI and Energy Footprint Across Central Asia"
+   "sample": "China Fires Up Molten Salt Storage at a Hebei Coal Plant"
   },
   {
    "name": "IMF",
@@ -590,7 +628,7 @@
    "status": 200,
    "items": 24,
    "is_feed": true,
-   "sample": "AfD takes power in Saxony-Anhalt"
+   "sample": "Houthi strikes on Saudi Arabia: Fake videos of real attacks go viral"
   },
   {
    "name": "JapanTimes",
@@ -638,9 +676,10 @@
   {
    "name": "BreakingDefense",
    "url": "https://breakingdefense.com/feed/",
-   "status": 403,
-   "items": 0,
-   "is_feed": false
+   "status": 200,
+   "items": 15,
+   "is_feed": true,
+   "sample": "House, Senate lawmakers propose restricting T-7 training over pressing concerns"
   },
   {
    "name": "MiningWeekly",
