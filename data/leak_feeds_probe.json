@@ -1,0 +1,109 @@
+{
+ "probed_at": "2026-12-10T00:58:56.702927Z",
+ "feeds": {
+  "OCCRP": {
+   "url": "https://www.occrp.org/en/feed",
+   "status": 200,
+   "items": 60,
+   "title": "OCCRP",
+   "latest": "Wed, 09 Dec 2026 19:03:00 +010"
+  },
+  "OCCRP-rs": {
+   "url": "https://www.occrp.org/en/rss",
+   "err": "<HTTPError 404: 'Not Found'>"
+  },
+  "ICIJ": {
+   "url": "https://www.icij.org/feed/",
+   "status": 200,
+   "items": 11,
+   "title": "ICIJ",
+   "latest": "Tue, 08 Dec 2026 00:03:29 +000"
+  },
+  "Bellingcat": {
+   "url": "https://www.bellingcat.com/feed/",
+   "status": 200,
+   "items": 10,
+   "title": "bellingcat",
+   "latest": "Sat, 05 Dec 2026 15:58:33 +000"
+  },
+  "GIJN": {
+   "url": "https://gijn.org/feed/",
+   "err": "<HTTPError 403: 'Forbidden'>"
+  },
+  "FinanceUncovered": {
+   "url": "https://www.financeuncovered.org/rss/",
+   "err": "<HTTPError 404: 'Not Found'>"
+  },
+  "FinanceUncovered-feed": {
+   "url": "https://www.financeuncovered.org/feed",
+   "err": "<HTTPError 404: 'Not Found'>"
+  },
+  "FollowTheMoney": {
+   "url": "https://www.ftm.eu/rss",
+   "err": "<HTTPError 404: 'Not Found'>"
+  },
+  "PaperTrail": {
+   "url": "https://www.papertrailmedia.org/rss",
+   "err": "URLError(gaierror(-2, 'Name or service not known'))"
+  },
+  "PaperTrail-feed": {
+   "url": "https://www.papertrailmedia.org/feed",
+   "err": "URLError(gaierror(-2, 'Name or service not known'))"
+  },
+  "EIC": {
+   "url": "https://eic.network/feed",
+   "err": "<HTTPError 404: 'Not Found'>"
+  },
+  "GeckoProject": {
+   "url": "https://thegeckoproject.org/feed",
+   "err": "<HTTPError 404: 'Not Found'>"
+  },
+  "GeckoProject-rss": {
+   "url": "https://thegeckoproject.org/rss/",
+   "err": "<HTTPError 404: 'Not Found'>"
+  },
+  "DDoSecrets": {
+   "url": "https://www.ddosecrets.com/rss",
+   "err": "URLError(TimeoutError('timed out'))"
+  },
+  "TransparencyIntl": {
+   "url": "https://www.transparency.org/en/rss",
+   "err": "<HTTPError 403: 'Forbidden'>"
+  },
+  "TaxJusticeNetwork": {
+   "url": "https://taxjustice.net/feed/",
+   "status": 200,
+   "items": 10,
+   "title": "Tax Justice Network",
+   "latest": "Thu, 03 Dec 2026 10:33:02 +000"
+  },
+  "Mongabay": {
+   "url": "https://news.mongabay.com/feed/",
+   "status": 200,
+   "items": 32,
+   "title": "Conservation news",
+   "latest": "09 Dec 2026 23:07:19 +0000"
+  },
+  "OrganizedCrimeIndex": {
+   "url": "https://globalinitiative.net/feed/",
+   "status": 200,
+   "items": 12,
+   "title": "Global Initiative",
+   "latest": "Mon, 07 Dec 2026 18:56:11 +000"
+  },
+  "OCCRP-aleph": {
+   "url": "https://aleph.occrp.org/",
+   "status": 200,
+   "items": 0,
+   "title": "",
+   "latest": ""
+  },
+  "Sentry": {
+   "url": "https://thesentry.org/feed/",
+   "status": 200,
+   "items": 12,
+   "title": "The Sentry",
+   "latest": "Wed, 09 Dec 2026 16:35:52 +000"
+  }
+ }
+}
