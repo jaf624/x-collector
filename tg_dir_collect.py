@@ -63,8 +63,12 @@ def probe(name, cats):
         return None
     if len(p) < 2000:
         return None
+    # 2026-12-10：整页中文占比阈值 0.05 误杀真中文频道（已知有效频道中位数 3.2%），改正文层判据
     zh = len(ZH_RE.findall(p)) / max(1, len(p))
-    if zh < 0.05:
+    _t = re.sub(r"<script[\s\S]*?</script>|<style[\s\S]*?</style>", " ", p)
+    _t = re.sub(r"<[^>]+>", " ", _t); _t = re.sub(r"\s+", " ", _t)
+    zh_text = len(ZH_RE.findall(_t)) / max(1, len(_t))
+    if not (zh_text >= 0.20 or (zh_text >= 0.08 and len(_t) > 2000) or zh >= 0.03):
         return None
     hits = {}
     for c in cats:
@@ -72,7 +76,7 @@ def probe(name, cats):
         if cnt:
             hits[c["key"]] = cnt
     lv = len(re.findall('class="tgme_widget_message_date"', p))
-    if lv < 3 or not hits:
+    if lv < 2 or not hits:
         return None
     return {"name": name, "url": "https://t.me/s/" + name, "posts_in_page": lv, "cat_hits": hits,
             "zh_ratio": round(zh, 3), "score": sum(hits.values()) + lv}
