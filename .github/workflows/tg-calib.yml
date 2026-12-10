@@ -1,0 +1,25 @@
+name: tg-calib
+on:
+  workflow_dispatch: {}
+jobs:
+  calib:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Calibrate zh-ratio thresholds on known-good channels
+        run: python3 calib_tg.py
+      - name: Commit calib result
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/tg_calib.json
+          if ! git diff --staged --quiet; then
+            git commit -m "data: tg zh-ratio calibration"
+            for i in 1 2 3; do
+              git pull --rebase origin main && git push && break || { echo "retry $i"; sleep 6; }
+            done
+          fi
