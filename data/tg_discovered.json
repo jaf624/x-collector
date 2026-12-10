@@ -38,6 +38,7 @@
   "china_hits": 33,
   "cat_hits": {
    "activity": 1,
+   "orgfunding": 1,
    "misc": 3
   },
   "related_msgs": 5,
@@ -87,7 +88,6 @@
    "politics": 1,
    "mobilization": 2,
    "espionage": 1,
-   "orgfunding": 1,
    "economy": 1,
    "misc": 1
   },
@@ -113,7 +113,8 @@
    "activity": 5,
    "politics": 2,
    "mobilization": 1,
-   "cyber": 1
+   "cyber": 1,
+   "orgfunding": 1
   },
   "related_msgs": 5,
   "media_count_only": 0,
@@ -162,7 +163,6 @@
    "activity": 3,
    "mobilization": 4,
    "cyber": 3,
-   "orgfunding": 1,
    "misc": 10
   },
   "related_msgs": 5,
@@ -260,7 +260,8 @@
   "china_hits": 9,
   "cat_hits": {
    "activity": 1,
-   "cyber": 1
+   "cyber": 1,
+   "orgfunding": 1
   },
   "related_msgs": 3,
   "media_count_only": 8,
@@ -302,14 +303,16 @@
   "preview": "https://t.me/s/XueXi_China",
   "title": "学习墙国🐸",
   "desc": "投稿机器人: @laohuhaha_bot\n\n网页在线投稿：https://gfwbao.com\n\n#大自爆运动 ：用真相对抗谎言\n\n#大冲塔运动 ：同志们冲啊🏃‍♂️！\n\n#大传单运动 ：理念传达四方（但安全第一！）\n\n习近平倒车加速车友会🐸群: @SpeedUpCN\n\n墙国蛙蛤蛤🐸推特:\nhttps://x.com",
-  "posts_in_page": 13,
+  "posts_in_page": 11,
   "latest": "2026-12-10",
-  "recent3": 13,
-  "recent7": 13,
+  "recent3": 11,
+  "recent7": 11,
   "china_hits": 14,
   "cat_hits": {
+   "group": 1,
    "activity": 1,
-   "cyber": 1,
+   "politics": 1,
+   "mobilization": 1,
    "misc": 2
   },
   "related_msgs": 2,
@@ -461,7 +464,6 @@
    "politics": 1,
    "mobilization": 1,
    "espionage": 1,
-   "orgfunding": 1,
    "economy": 2,
    "misc": 4
   },
@@ -488,6 +490,7 @@
    "politics": 3,
    "separatism": 1,
    "mobilization": 3,
+   "orgfunding": 1,
    "misc": 4
   },
   "related_msgs": 2,
@@ -550,8 +553,7 @@
   "posts_in_page": 20,
   "cat_hits": {
    "activity": 1,
-   "terror": 1,
-   "espionage": 1
+   "mobilization": 1
   },
   "zh_ratio": 0.0,
   "score": 22,
@@ -570,6 +572,7 @@
   "posts_in_page": 18,
   "cat_hits": {
    "activity": 2,
+   "orgfunding": 1,
    "misc": 2
   },
   "zh_ratio": 0.018,
@@ -700,7 +703,6 @@
    "activity": 3,
    "politics": 2,
    "mobilization": 1,
-   "orgfunding": 1,
    "misc": 4
   },
   "zh_ratio": 0.0238,
@@ -847,6 +849,7 @@
   "posts_in_page": 7,
   "cat_hits": {
    "activity": 2,
+   "orgfunding": 1,
    "economy": 1
   },
   "zh_ratio": 0.0,
@@ -881,7 +884,7 @@
   "url": "https://t.me/s/ntdbreakingnews",
   "cat_hits": {
    "activity": 1,
-   "misc": 4
+   "misc": 3
   },
   "score": 3,
   "status": "pending_review",
@@ -897,8 +900,7 @@
   "name": "djynews",
   "url": "https://t.me/s/djynews",
   "cat_hits": {
-   "activity": 2,
-   "economy": 1,
+   "activity": 1,
    "misc": 4
   },
   "score": 3,
@@ -915,8 +917,7 @@
   "name": "renminbao1",
   "url": "https://t.me/s/renminbao1",
   "cat_hits": {
-   "orgfunding": 1,
-   "misc": 4
+   "misc": 3
   },
   "score": 3,
   "status": "pending_review",
@@ -941,10 +942,10 @@
   "status": "pending_review",
   "source": "cascade",
   "discovered_at": "2026-12-10T01:10:26Z",
-  "latest": "2026-12-09",
-  "recent7": 13,
-  "recent3": 10,
-  "posts_in_page": 13,
+  "latest": "2026-12-10",
+  "recent7": 14,
+  "recent3": 11,
+  "posts_in_page": 14,
   "probed_at": "2026-12-10"
  },
  {
@@ -957,7 +958,7 @@
    "politics": 1,
    "separatism": 1,
    "mobilization": 2,
-   "orgfunding": 2,
+   "orgfunding": 1,
    "economy": 1,
    "misc": 12
   },
@@ -983,7 +984,9 @@
   "status": "pending_review",
   "discovered_at": "2026-12-10T06:26:23Z",
   "source": "link",
-  "from_file": "telegram_feed.json"
+  "from_file": "telegram_feed.json",
+  "latest": "2026-07-06",
+  "probed_at": "2026-12-10"
  },
  {
   "name": "times001",
@@ -993,6 +996,7 @@
    "group": 1,
    "activity": 4,
    "mobilization": 1,
+   "orgfunding": 1,
    "economy": 1,
    "misc": 12
   },
@@ -1001,7 +1005,11 @@
   "score": 37,
   "source": "pool_lyzem",
   "status": "pending_review",
-  "discovered_at": "2026-12-10T08:25:19Z"
+  "discovered_at": "2026-12-10T08:25:19Z",
+  "latest": "2026-12-10",
+  "recent7": 18,
+  "recent3": 18,
+  "probed_at": "2026-12-10"
  },
  {
   "name": "iyouport",
@@ -1021,7 +1029,11 @@
   "score": 33,
   "source": "pool_lyzem",
   "status": "pending_review",
-  "discovered_at": "2026-12-10T08:25:19Z"
+  "discovered_at": "2026-12-10T08:25:19Z",
+  "latest": "2026-12-09",
+  "recent7": 6,
+  "recent3": 3,
+  "probed_at": "2026-12-10"
  },
  {
   "name": "tcctv9",
@@ -1037,7 +1049,11 @@
   "score": 32,
   "source": "pool_lyzem",
   "status": "pending_review",
-  "discovered_at": "2026-12-10T08:25:19Z"
+  "discovered_at": "2026-12-10T08:25:19Z",
+  "latest": "2026-12-10",
+  "recent7": 20,
+  "recent3": 20,
+  "probed_at": "2026-12-10"
  },
  {
   "name": "some_mixed_news",
@@ -1055,7 +1071,9 @@
   "score": 31,
   "source": "pool_lyzem",
   "status": "pending_review",
-  "discovered_at": "2026-12-10T08:25:19Z"
+  "discovered_at": "2026-12-10T08:25:19Z",
+  "latest": "2026-11-25",
+  "probed_at": "2026-12-10"
  },
  {
   "name": "hkerschedule",
@@ -1070,7 +1088,9 @@
   "score": 29,
   "source": "pool_lyzem",
   "status": "pending_review",
-  "discovered_at": "2026-12-10T08:25:19Z"
+  "discovered_at": "2026-12-10T08:25:19Z",
+  "latest": "2021-08-25",
+  "probed_at": "2026-12-10"
  },
  {
   "name": "zhuyis",
@@ -1087,7 +1107,11 @@
   "score": 28,
   "source": "pool_lyzem",
   "status": "pending_review",
-  "discovered_at": "2026-12-10T08:25:19Z"
+  "discovered_at": "2026-12-10T08:25:19Z",
+  "latest": "2026-12-10",
+  "recent7": 20,
+  "recent3": 20,
+  "probed_at": "2026-12-10"
  },
  {
   "name": "ob321",
@@ -1104,7 +1128,9 @@
   "score": 27,
   "source": "pool_lyzem",
   "status": "pending_review",
-  "discovered_at": "2026-12-10T08:25:19Z"
+  "discovered_at": "2026-12-10T08:25:19Z",
+  "latest": "2025-04-08",
+  "probed_at": "2026-12-10"
  },
  {
   "name": "tingtalk",
@@ -1120,7 +1146,9 @@
   "score": 26,
   "source": "pool_lyzem",
   "status": "pending_review",
-  "discovered_at": "2026-12-10T08:25:19Z"
+  "discovered_at": "2026-12-10T08:25:19Z",
+  "latest": "2026-01-18",
+  "probed_at": "2026-12-10"
  },
  {
   "name": "gongxu00",
@@ -1137,7 +1165,11 @@
   "score": 26,
   "source": "pool_lyzem",
   "status": "pending_review",
-  "discovered_at": "2026-12-10T08:25:19Z"
+  "discovered_at": "2026-12-10T08:25:19Z",
+  "latest": "2026-12-09",
+  "recent7": 9,
+  "recent3": 4,
+  "probed_at": "2026-12-10"
  },
  {
   "name": "reddithk_channel",
@@ -1152,7 +1184,9 @@
   "score": 24,
   "source": "pool_lyzem",
   "status": "pending_review",
-  "discovered_at": "2026-12-10T08:25:19Z"
+  "discovered_at": "2026-12-10T08:25:19Z",
+  "latest": "2024-02-19",
+  "probed_at": "2026-12-10"
  },
  {
   "name": "policr_blacklist_voting",
@@ -1160,6 +1194,7 @@
   "posts_in_page": 20,
   "cat_hits": {
    "group": 3,
+   "orgfunding": 1,
    "misc": 1
   },
   "zh_ratio": 0.0164,
@@ -1167,7 +1202,9 @@
   "score": 24,
   "source": "pool_lyzem",
   "status": "pending_review",
-  "discovered_at": "2026-12-10T08:25:19Z"
+  "discovered_at": "2026-12-10T08:25:19Z",
+  "latest": "2020-06-04",
+  "probed_at": "2026-12-10"
  },
  {
   "name": "dqnew",
@@ -1183,7 +1220,9 @@
   "score": 24,
   "source": "pool_lyzem",
   "status": "pending_review",
-  "discovered_at": "2026-12-10T08:25:19Z"
+  "discovered_at": "2026-12-10T08:25:19Z",
+  "latest": "2026-12-02",
+  "probed_at": "2026-12-10"
  },
  {
   "name": "hkppljpschedule",
@@ -1199,7 +1238,9 @@
   "score": 24,
   "source": "pool_lyzem",
   "status": "pending_review",
-  "discovered_at": "2026-12-10T08:25:19Z"
+  "discovered_at": "2026-12-10T08:25:19Z",
+  "latest": "2022-08-12",
+  "probed_at": "2026-12-10"
  },
  {
   "name": "hatoyamayukio",
@@ -1214,7 +1255,11 @@
   "score": 23,
   "source": "pool_own_feed",
   "status": "pending_review",
-  "discovered_at": "2026-12-10T08:25:19Z"
+  "discovered_at": "2026-12-10T08:25:19Z",
+  "latest": "2026-12-09",
+  "recent7": 2,
+  "recent3": 2,
+  "probed_at": "2026-12-10"
  },
  {
   "name": "jubaodadui",
@@ -1229,7 +1274,11 @@
   "score": 23,
   "source": "pool_lyzem",
   "status": "pending_review",
-  "discovered_at": "2026-12-10T08:25:19Z"
+  "discovered_at": "2026-12-10T08:25:19Z",
+  "latest": "2026-12-10",
+  "recent7": 4,
+  "recent3": 2,
+  "probed_at": "2026-12-10"
  },
  {
   "name": "qing59119",
@@ -1244,7 +1293,11 @@
   "score": 22,
   "source": "pool_lyzem",
   "status": "pending_review",
-  "discovered_at": "2026-12-10T08:25:19Z"
+  "discovered_at": "2026-12-10T08:25:19Z",
+  "latest": "2026-12-10",
+  "recent7": 1,
+  "recent3": 1,
+  "probed_at": "2026-12-10"
  },
  {
   "name": "jtzsj007",
@@ -1259,7 +1312,10 @@
   "score": 22,
   "source": "pool_lyzem",
   "status": "pending_review",
-  "discovered_at": "2026-12-10T08:25:19Z"
+  "discovered_at": "2026-12-10T08:25:19Z",
+  "latest": "2026-12-05",
+  "recent7": 2,
+  "probed_at": "2026-12-10"
  },
  {
   "name": "zhujiwiki_info",
@@ -1273,7 +1329,11 @@
   "score": 21,
   "source": "pool_lyzem",
   "status": "pending_review",
-  "discovered_at": "2026-12-10T08:25:19Z"
+  "discovered_at": "2026-12-10T08:25:19Z",
+  "latest": "2026-12-10",
+  "recent7": 16,
+  "recent3": 6,
+  "probed_at": "2026-12-10"
  },
  {
   "name": "ego_daili",
@@ -1282,14 +1342,17 @@
   "cat_hits": {
    "group": 1,
    "activity": 1,
-   "politics": 1
+   "politics": 1,
+   "orgfunding": 1
   },
   "zh_ratio": 0.0134,
   "zh_text": 0.4121,
   "score": 16,
   "source": "pool_lyzem",
   "status": "pending_review",
-  "discovered_at": "2026-12-10T08:25:19Z"
+  "discovered_at": "2026-12-10T08:25:19Z",
+  "latest": "2023-04-16",
+  "probed_at": "2026-12-10"
  },
  {
   "name": "daiyunegg",
@@ -1304,7 +1367,11 @@
   "score": 15,
   "source": "pool_lyzem",
   "status": "pending_review",
-  "discovered_at": "2026-12-10T08:25:19Z"
+  "discovered_at": "2026-12-10T08:25:19Z",
+  "latest": "2026-12-10",
+  "recent7": 10,
+  "recent3": 10,
+  "probed_at": "2026-12-10"
  },
  {
   "name": "huangguanqk",
@@ -1320,7 +1387,11 @@
   "score": 15,
   "source": "pool_lyzem",
   "status": "pending_review",
-  "discovered_at": "2026-12-10T08:25:19Z"
+  "discovered_at": "2026-12-10T08:25:19Z",
+  "latest": "2026-12-10",
+  "recent7": 1,
+  "recent3": 1,
+  "probed_at": "2026-12-10"
  },
  {
   "name": "mandark_5678",
@@ -1328,7 +1399,6 @@
   "posts_in_page": 9,
   "cat_hits": {
    "group": 1,
-   "orgfunding": 1,
    "misc": 3
   },
   "zh_ratio": 0.0268,
@@ -1336,7 +1406,9 @@
   "score": 14,
   "source": "pool_lyzem",
   "status": "pending_review",
-  "discovered_at": "2026-12-10T08:25:19Z"
+  "discovered_at": "2026-12-10T08:25:19Z",
+  "latest": "2026-01-17",
+  "probed_at": "2026-12-10"
  },
  {
   "name": "xpanelshop",
@@ -1351,7 +1423,9 @@
   "score": 13,
   "source": "pool_lyzem",
   "status": "pending_review",
-  "discovered_at": "2026-12-10T08:25:19Z"
+  "discovered_at": "2026-12-10T08:25:19Z",
+  "latest": "2026-03-20",
+  "probed_at": "2026-12-10"
  },
  {
   "name": "bdgfzsyb",
@@ -1367,7 +1441,9 @@
   "score": 12,
   "source": "pool_lyzem",
   "status": "pending_review",
-  "discovered_at": "2026-12-10T08:25:19Z"
+  "discovered_at": "2026-12-10T08:25:19Z",
+  "latest": "2023-08-06",
+  "probed_at": "2026-12-10"
  },
  {
   "name": "obsiwang96",
@@ -1382,7 +1458,11 @@
   "score": 12,
   "source": "pool_lyzem",
   "status": "pending_review",
-  "discovered_at": "2026-12-10T08:25:19Z"
+  "discovered_at": "2026-12-10T08:25:19Z",
+  "latest": "2026-12-10",
+  "recent7": 1,
+  "recent3": 1,
+  "probed_at": "2026-12-10"
  },
  {
   "name": "obsiwang98",
@@ -1397,7 +1477,11 @@
   "score": 12,
   "source": "pool_lyzem",
   "status": "pending_review",
-  "discovered_at": "2026-12-10T08:25:19Z"
+  "discovered_at": "2026-12-10T08:25:19Z",
+  "latest": "2026-12-10",
+  "recent7": 1,
+  "recent3": 1,
+  "probed_at": "2026-12-10"
  },
  {
   "name": "hk_schedule_discussion",
@@ -1412,7 +1496,9 @@
   "score": 8,
   "source": "pool_lyzem",
   "status": "pending_review",
-  "discovered_at": "2026-12-10T08:25:19Z"
+  "discovered_at": "2026-12-10T08:25:19Z",
+  "latest": "2026-11-20",
+  "probed_at": "2026-12-10"
  },
  {
   "name": "talkjfh",
@@ -1426,7 +1512,9 @@
   "score": 8,
   "source": "pool_lyzem",
   "status": "pending_review",
-  "discovered_at": "2026-12-10T08:25:19Z"
+  "discovered_at": "2026-12-10T08:25:19Z",
+  "latest": "2026-11-24",
+  "probed_at": "2026-12-10"
  },
  {
   "name": "usdt88808",
@@ -1441,6 +1529,8 @@
   "score": 6,
   "source": "pool_lyzem",
   "status": "pending_review",
-  "discovered_at": "2026-12-10T08:25:19Z"
+  "discovered_at": "2026-12-10T08:25:19Z",
+  "latest": "2022-07-17",
+  "probed_at": "2026-12-10"
  }
 ]
