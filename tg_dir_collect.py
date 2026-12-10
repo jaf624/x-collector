@@ -26,7 +26,10 @@ USER_RE = re.compile(r't\.me/(?:s/)?([A-Za-z][A-Za-z0-9_]{3,31})')
 BLK = {"telegram", "s", "share", "joinchat", "addstickers", "login", "proxy", "socks", "settings",
        "premium", "username", "durov", "auth", "stickers", "invoice", "wallet", "buy", "stars",
        "android", "ios", "desktop", "web", "blog", "press", "tos", "privacy", "apps", "dl"}
-LYZEM_TERMS = ["内部文件", "会议纪要", "爆料", "名单", "海外华人", "异见", "维权", "接龙"]
+LYZEM_TERMS = ["内部文件", "会议纪要", "爆料", "名单", "海外华人", "异见", "维权", "接龙",
+               "日程表", "报名", "招募", "募捐", "筹款", "声援", "联署", "旁听", "开庭",
+               "群公告", "拉群", "二维码", "内部邮件", "压缩包", "举报", "吹哨", "投稿",
+               "集会", "游行", "请愿", "签名", "讲座", "分享会", "交通", "包车"]
 
 
 def get(u, timeout=15):
@@ -34,7 +37,7 @@ def get(u, timeout=15):
     return urllib.request.urlopen(req, timeout=timeout, context=CTX).read().decode("utf-8", "ignore")
 
 
-def harvest(max_pages=8):
+def harvest(max_pages=14):
     names = set()
     for p in range(1, max_pages + 1):
         try:
