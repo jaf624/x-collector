@@ -962,5 +962,20 @@
   "source": "dir",
   "latest": "2022-01-22",
   "probed_at": "2026-12-10"
+ },
+ {
+  "name": "pulsehknews",
+  "url": "https://t.me/s/pulsehknews",
+  "posts_in_page": 9,
+  "cat_hits": {
+   "leak": 2,
+   "cyber": 2
+  },
+  "zh_ratio": 0.0,
+  "score": 13,
+  "status": "pending_review",
+  "discovered_at": "2026-12-10T06:26:23Z",
+  "source": "link",
+  "from_file": "telegram_feed.json"
  }
 ]
