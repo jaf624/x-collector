@@ -1,0 +1,94 @@
+{
+ "probed_at": "2026-12-10T01:20:01.807849Z",
+ "feeds": {
+  "TheExamination": {
+   "url": "https://www.theexamination.org/feed",
+   "err": "<HTTPError 403: 'Forbidden'>"
+  },
+  "SourceMaterial": {
+   "url": "https://source-material.org/feed",
+   "status": 200,
+   "items": 10,
+   "title": "SourceMaterial",
+   "latest": "Fri, 04 Dec 2026 07:50:56 +000"
+  },
+  "GlobalWitness": {
+   "url": "https://www.globalwitness.org/en/rss/",
+   "err": "<HTTPError 404: 'Not Found'>"
+  },
+  "WNNews": {
+   "url": "https://whistleblowernetworknews.com/feed/",
+   "err": "URLError(gaierror(-2, 'Name or service not known'))"
+  },
+  "POGO": {
+   "url": "https://www.pogo.org/feed",
+   "err": "<HTTPError 403: 'Forbidden'>"
+  },
+  "MuckRock": {
+   "url": "https://www.muckrock.com/news/feeds/latest/",
+   "err": "<HTTPError 403: 'Forbidden'>"
+  },
+  "TwReporter": {
+   "url": "https://www.twreporter.org/a/rss",
+   "err": "<HTTPError 404: 'Not Found'>"
+  },
+  "NewsMarket": {
+   "url": "https://www.newsmarket.com.tw/feed/",
+   "err": "<HTTPError 403: 'Forbidden'>"
+  },
+  "TheNewsLens": {
+   "url": "https://www.thenewslens.com/rss",
+   "err": "<HTTPError 404: 'Not Found'>"
+  },
+  "OCCRP-daily": {
+   "url": "https://www.occrp.org/en/daily/rss",
+   "err": "<HTTPError 404: 'Not Found'>"
+  },
+  "FTM-rssxml": {
+   "url": "https://www.ftm.eu/rss.xml",
+   "err": "<HTTPError 404: 'Not Found'>"
+  },
+  "PaperTrail-rssxml": {
+   "url": "https://www.papertrailmedia.org/rss.xml",
+   "err": "URLError(gaierror(-2, 'Name or service not known'))"
+  },
+  "Gecko-rssxml": {
+   "url": "https://thegeckoproject.org/rss.xml",
+   "err": "<HTTPError 404: 'Not Found'>"
+  },
+  "EIC-rss": {
+   "url": "https://eic.network/rss",
+   "err": "<HTTPError 404: 'Not Found'>"
+  },
+  "FU-rssxml": {
+   "url": "https://www.financeuncovered.org/rss.xml",
+   "err": "<HTTPError 404: 'Not Found'>"
+  },
+  "TI-news": {
+   "url": "https://www.transparency.org/en/rss/news",
+   "err": "<HTTPError 403: 'Forbidden'>"
+  },
+  "OpenSecrets": {
+   "url": "https://www.opensecrets.org/rss",
+   "err": "<HTTPError 403: 'Forbidden'>"
+  },
+  "AlJazeeraInvest": {
+   "url": "https://www.aljazeera.com/xml/rss/all.xml",
+   "status": 200,
+   "items": 25,
+   "title": "Al Jazeera &#8211; Breaking News, World News and Video from ",
+   "latest": "Thu, 10 Dec 2026 00:44:31 +000"
+  },
+  "ICIJ-invest": {
+   "url": "https://www.icij.org/investigations/feed/",
+   "status": 200,
+   "items": 0,
+   "title": "Investigations Archives - ICIJ",
+   "latest": ""
+  },
+  "OCCRP-partners": {
+   "url": "https://www.occrp.org/en/partners/feed",
+   "err": "<HTTPError 404: 'Not Found'>"
+  }
+ }
+}
