@@ -1,5 +1,8 @@
 name: tg-pool
-on: {workflow_dispatch: {}}
+on:
+  workflow_dispatch: {}
+  schedule:
+    - cron: '0 4 * * *'
 jobs:
   p:
     runs-on: ubuntu-latest
