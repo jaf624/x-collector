@@ -6,7 +6,7 @@ on:
 jobs:
   bulk:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 55
     steps:
       - uses: actions/checkout@v4
         with:
@@ -17,7 +17,7 @@ jobs:
       - name: Probe discovered ids in batches (public preview only, no login)
         env:
           JINA_KEY: ${{ secrets.JINA_KEY }}
-          TG_BULK_N: "400"
+          TG_BULK_N: "1400"
         run: python3 telegram_bulk.py
       - name: Commit candidate pool
         run: |
