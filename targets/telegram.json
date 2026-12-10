@@ -1,8 +1,8 @@
 {
  "_comment": "Telegram 公开频道监测配置。合规红线：只抓 t.me/s/<name> 公开网页预览，不登录、不加入、不使用账号/API、不进任何非公开群组；图片/视频/文件一律不下载，仅标记；sensitive=true 类别命中后只保留短线索(标题+摘要+永久链接)，不留存正文与媒体本体，按程序上报。业务公开频道由使用者按单位掌握对象填入 business_channels（仅填频道用户名，不带 @ 和 t.me/）。",
  "days": 14,
- "max_pages": 6,
- "max_per_channel": 100,
+ "max_pages": 8,
+ "max_per_channel": 150,
  "quality_min": 50,
  "lead_chars": 180,
  "business_channels": [
@@ -109,6 +109,22 @@
   {
    "name": "Aliyun_4K_Movies",
    "alias": "阿里、夸克、百度网盘4K影视资源"
+  },
+  {
+   "name": "clashreport",
+   "alias": "clashreport"
+  },
+  {
+   "name": "taiwanmonitor",
+   "alias": "taiwanmonitor"
+  },
+  {
+   "name": "hongkongersuk",
+   "alias": "hongkongersuk"
+  },
+  {
+   "name": "tgstatapi",
+   "alias": "tgstatapi"
   }
  ],
  "selftest_channels": [
@@ -815,7 +831,7 @@
   "score_min": 22,
   "keep_max": 300
  },
- "watch_max_per_channel": 40,
+ "watch_max_per_channel": 60,
  "watch_channels": [
   {
    "name": "hkaiduk",
