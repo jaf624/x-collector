@@ -18,14 +18,14 @@ CFG = os.path.join(ROOT, "targets", "telegram.json")
 DISC = os.path.join(DATA, "tg_discovered.json")
 LOG = os.path.join(DATA, "tg_promotions.json")
 
-TIER1_SCORE = 45
-TIER1_RECENT3 = 5
-TIER2_SCORE = 30
+TIER1_SCORE = 35
+TIER1_RECENT3 = 3
+TIER2_SCORE = 26
 FRESH_DAYS = 45
 DEAD_CUTOFF = "2026-01-01"
-LIVE_R7 = 5   # 活跃兜底：近7天>=5帖
-LIVE_CATS = {"leak", "group", "politics", "mobilization", "espionage", "overseas"}
-WATCH_CAP = 12  # 二级观察总量上限，避免拖慢每轮采集
+LIVE_R7 = 3   # 活跃兜底：近7天>=5帖
+LIVE_CATS = {"leak", "group", "politics", "mobilization", "espionage", "overseas", "activity"}
+WATCH_CAP = 20  # 二级观察总量上限，避免拖慢每轮采集
 
 
 BLOCK_FILE = os.path.join(DATA, "tg_block.json")
