@@ -197,6 +197,10 @@
     {
       "name": "wartranslated",
       "alias": "wartranslated"
+    },
+    {
+      "name": "wjzmchannel",
+      "alias": "wjzmchannel"
     }
   ],
   "selftest_channels": [
@@ -916,10 +920,6 @@
     {
       "name": "some_mixed_news",
       "alias": "some_mixed_news"
-    },
-    {
-      "name": "wjzmchannel",
-      "alias": "wjzmchannel"
     }
   ],
   "archived_channels": [
@@ -1198,6 +1198,12 @@
       "alias": "trafficaccidents",
       "reason": "近期无更新、信号弱，留档备查",
       "archived_at": "2026-12-14"
+    },
+    {
+      "name": "giftcardhubs",
+      "alias": "giftcardhubs",
+      "reason": "频道长期停更，留档备查",
+      "archived_at": "2026-12-15"
     }
   ],
   "search_terms": [
