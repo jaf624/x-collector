@@ -715,26 +715,6 @@
   "probed_at": "2026-12-14"
  },
  {
-  "name": "zhuyis",
-  "url": "https://t.me/s/zhuyis",
-  "posts_in_page": 20,
-  "cat_hits": {
-   "group": 2,
-   "activity": 3,
-   "misc": 4
-  },
-  "zh_ratio": 0.0158,
-  "zh_text": 0.4573,
-  "score": 28,
-  "source": "pool_lyzem",
-  "status": "pending_review",
-  "discovered_at": "2026-12-10T08:25:19Z",
-  "latest": "2026-12-14",
-  "recent7": 20,
-  "recent3": 20,
-  "probed_at": "2026-12-14"
- },
- {
   "name": "wjzmchannel",
   "url": "https://t.me/s/wjzmchannel",
   "cat_hits": {
@@ -754,6 +734,26 @@
   "probed_at": "2026-12-14",
   "zh_ratio": 0.0369,
   "zh_text": 0.4794
+ },
+ {
+  "name": "zhuyis",
+  "url": "https://t.me/s/zhuyis",
+  "posts_in_page": 20,
+  "cat_hits": {
+   "group": 2,
+   "activity": 3,
+   "misc": 4
+  },
+  "zh_ratio": 0.0158,
+  "zh_text": 0.4573,
+  "score": 28,
+  "source": "pool_lyzem",
+  "status": "pending_review",
+  "discovered_at": "2026-12-10T08:25:19Z",
+  "latest": "2026-12-14",
+  "recent7": 20,
+  "recent3": 20,
+  "probed_at": "2026-12-14"
  },
  {
   "name": "ob321",
@@ -1126,22 +1126,6 @@
   "probed_at": "2026-12-14"
  },
  {
-  "name": "gongsineibu",
-  "url": "https://t.me/s/gongsineibu",
-  "posts_in_page": 20,
-  "cat_hits": {
-   "misc": 1
-  },
-  "zh_ratio": 0.0114,
-  "zh_text": 0.4928,
-  "score": 21,
-  "source": "lyzem",
-  "status": "pending_review",
-  "discovered_at": "2026-12-12T19:35:30Z",
-  "latest": "2023-06-13",
-  "probed_at": "2026-12-14"
- },
- {
   "name": "lin_garden",
   "url": "https://t.me/s/lin_garden",
   "posts_in_page": 20,
@@ -1155,6 +1139,40 @@
   "status": "pending_review",
   "discovered_at": "2026-12-12T19:35:30Z",
   "latest": "2026-09-01",
+  "probed_at": "2026-12-14"
+ },
+ {
+  "name": "cntd_plus",
+  "url": "https://t.me/s/cntd_plus",
+  "posts_in_page": 20,
+  "cat_hits": {
+   "group": 1,
+   "orgfunding": 1
+  },
+  "zh_ratio": 0.0543,
+  "score": 22,
+  "status": "pending_review",
+  "discovered_at": "2026-12-11T01:58:17Z",
+  "source": "own_feed",
+  "from_file": "telegram_feed.json",
+  "latest": "2026-11-11",
+  "probed_at": "2026-12-14",
+  "zh_text": 0.6088
+ },
+ {
+  "name": "gongsineibu",
+  "url": "https://t.me/s/gongsineibu",
+  "posts_in_page": 20,
+  "cat_hits": {
+   "misc": 1
+  },
+  "zh_ratio": 0.0114,
+  "zh_text": 0.4928,
+  "score": 21,
+  "source": "lyzem",
+  "status": "pending_review",
+  "discovered_at": "2026-12-12T19:35:30Z",
+  "latest": "2023-06-13",
   "probed_at": "2026-12-14"
  },
  {
@@ -1286,24 +1304,6 @@
   "probed_at": "2026-12-14"
  },
  {
-  "name": "cntd_plus",
-  "url": "https://t.me/s/cntd_plus",
-  "posts_in_page": 20,
-  "cat_hits": {
-   "group": 1,
-   "orgfunding": 1
-  },
-  "zh_ratio": 0.0543,
-  "score": 22,
-  "status": "pending_review",
-  "discovered_at": "2026-12-11T01:58:17Z",
-  "source": "own_feed",
-  "from_file": "telegram_feed.json",
-  "latest": "2026-11-11",
-  "probed_at": "2026-12-14",
-  "zh_text": 0.6088
- },
- {
   "name": "andrewilliamsus",
   "url": "https://t.me/s/andrewilliamsus",
   "posts_in_page": 20,
@@ -1425,6 +1425,20 @@
   "latest": "2026-11-30",
   "recent7": 1,
   "probed_at": "2026-12-14"
+ },
+ {
+  "name": "wttglobal",
+  "url": "https://t.me/s/wttglobal",
+  "posts_in_page": 19,
+  "cat_hits": {
+   "orgfunding": 1
+  },
+  "zh_ratio": 0.0,
+  "score": 20,
+  "status": "pending_review",
+  "discovered_at": "2026-12-15T05:37:26Z",
+  "source": "link",
+  "from_file": "intel_brief.json"
  },
  {
   "name": "qiuxinwang_01",
@@ -1634,25 +1648,6 @@
   "probed_at": "2026-12-14"
  },
  {
-  "name": "daiyunegg",
-  "url": "https://t.me/s/daiyunegg",
-  "posts_in_page": 11,
-  "cat_hits": {
-   "group": 2,
-   "misc": 2
-  },
-  "zh_ratio": 0.012,
-  "zh_text": 0.5016,
-  "score": 15,
-  "source": "pool_lyzem",
-  "status": "pending_review",
-  "discovered_at": "2026-12-10T08:25:19Z",
-  "latest": "2026-12-14",
-  "recent7": 11,
-  "recent3": 8,
-  "probed_at": "2026-12-14"
- },
- {
   "name": "huangguanqk",
   "url": "https://t.me/s/huangguanqk",
   "posts_in_page": 10,
@@ -1670,6 +1665,25 @@
   "latest": "2026-12-14",
   "recent7": 1,
   "recent3": 1,
+  "probed_at": "2026-12-14"
+ },
+ {
+  "name": "daiyunegg",
+  "url": "https://t.me/s/daiyunegg",
+  "posts_in_page": 11,
+  "cat_hits": {
+   "group": 2,
+   "misc": 2
+  },
+  "zh_ratio": 0.012,
+  "zh_text": 0.5016,
+  "score": 15,
+  "source": "pool_lyzem",
+  "status": "pending_review",
+  "discovered_at": "2026-12-10T08:25:19Z",
+  "latest": "2026-12-14",
+  "recent7": 11,
+  "recent3": 8,
   "probed_at": "2026-12-14"
  },
  {
@@ -1723,22 +1737,6 @@
   "probed_at": "2026-12-14"
  },
  {
-  "name": "xpanelshop",
-  "url": "https://t.me/s/xpanelshop",
-  "posts_in_page": 11,
-  "cat_hits": {
-   "group": 1
-  },
-  "zh_ratio": 0.0042,
-  "zh_text": 0.2541,
-  "score": 12,
-  "source": "lyzem",
-  "status": "pending_review",
-  "discovered_at": "2026-12-10T08:25:19Z",
-  "latest": "2026-03-20",
-  "probed_at": "2026-12-14"
- },
- {
   "name": "bdgfzsyb",
   "url": "https://t.me/s/bdgfzsyb",
   "posts_in_page": 9,
@@ -1758,22 +1756,19 @@
   "probed_at": "2026-12-14"
  },
  {
-  "name": "obsiwang96",
-  "url": "https://t.me/s/obsiwang96",
-  "posts_in_page": 9,
+  "name": "xpanelshop",
+  "url": "https://t.me/s/xpanelshop",
+  "posts_in_page": 11,
   "cat_hits": {
-   "leak": 1,
    "group": 1
   },
-  "zh_ratio": 0.0193,
-  "zh_text": 0.324,
-  "score": 11,
+  "zh_ratio": 0.0042,
+  "zh_text": 0.2541,
+  "score": 12,
   "source": "lyzem",
   "status": "pending_review",
   "discovered_at": "2026-12-10T08:25:19Z",
-  "latest": "2026-12-14",
-  "recent7": 1,
-  "recent3": 1,
+  "latest": "2026-03-20",
   "probed_at": "2026-12-14"
  },
  {
@@ -1810,6 +1805,25 @@
   "source": "link",
   "from_file": "intel_brief.json",
   "latest": "2025-09-17",
+  "probed_at": "2026-12-14"
+ },
+ {
+  "name": "obsiwang96",
+  "url": "https://t.me/s/obsiwang96",
+  "posts_in_page": 9,
+  "cat_hits": {
+   "leak": 1,
+   "group": 1
+  },
+  "zh_ratio": 0.0193,
+  "zh_text": 0.324,
+  "score": 11,
+  "source": "lyzem",
+  "status": "pending_review",
+  "discovered_at": "2026-12-10T08:25:19Z",
+  "latest": "2026-12-14",
+  "recent7": 1,
+  "recent3": 1,
   "probed_at": "2026-12-14"
  },
  {
@@ -1945,6 +1959,20 @@
   "probed_at": "2026-12-14"
  },
  {
+  "name": "giftcardhubs",
+  "url": "https://t.me/s/giftcardhubs",
+  "posts_in_page": 5,
+  "cat_hits": {
+   "orgfunding": 1
+  },
+  "zh_ratio": 0.004,
+  "zh_text": 0.205,
+  "score": 6,
+  "status": "pending_review",
+  "discovered_at": "2026-12-14T21:36:49Z",
+  "source": "bulk_probe"
+ },
+ {
   "name": "ntdchinese",
   "url": "https://t.me/s/ntdchinese",
   "cat_hits": {
@@ -2051,33 +2079,5 @@
   "recent3": 2,
   "posts_in_page": 20,
   "probed_at": "2026-12-14"
- },
- {
-  "name": "giftcardhubs",
-  "url": "https://t.me/s/giftcardhubs",
-  "posts_in_page": 5,
-  "cat_hits": {
-   "orgfunding": 1
-  },
-  "zh_ratio": 0.004,
-  "zh_text": 0.205,
-  "score": 6,
-  "status": "pending_review",
-  "discovered_at": "2026-12-14T21:36:49Z",
-  "source": "bulk_probe"
- },
- {
-  "name": "wttglobal",
-  "url": "https://t.me/s/wttglobal",
-  "posts_in_page": 19,
-  "cat_hits": {
-   "orgfunding": 1
-  },
-  "zh_ratio": 0.0,
-  "score": 20,
-  "status": "pending_review",
-  "discovered_at": "2026-12-15T05:37:26Z",
-  "source": "link",
-  "from_file": "intel_brief.json"
  }
 ]
