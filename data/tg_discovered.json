@@ -260,7 +260,7 @@
    "misc": 12
   },
   "zh_ratio": 0.0553,
-  "score": 50,
+  "score": 51,
   "status": "pending_review",
   "discovered_at": "2026-12-10T01:20:01Z",
   "source": "lyzem",
@@ -794,15 +794,15 @@
    "mobilization": 1,
    "misc": 4
   },
-  "zh_ratio": 0.0238,
-  "score": 27,
+  "zh_ratio": 0.0241,
+  "score": 26,
   "status": "pending_review",
   "discovered_at": "2026-12-04T02:48:05Z",
   "source": "own_feed",
   "from_file": "telegram_feed.json",
   "latest": "2026-08-20",
   "probed_at": "2026-12-16",
-  "zh_text": 0.1742
+  "zh_text": 0.1769
  },
  {
   "name": "tingtalk",
@@ -814,7 +814,7 @@
    "misc": 4
   },
   "zh_ratio": 0.0251,
-  "zh_text": 0.4577,
+  "zh_text": 0.4578,
   "score": 26,
   "source": "lyzem",
   "status": "pending_review",
@@ -855,7 +855,7 @@
    "misc": 6
   },
   "zh_ratio": 0.0314,
-  "score": 26,
+  "score": 25,
   "status": "pending_review",
   "discovered_at": "2026-12-08T20:50:58Z",
   "source": "own_feed",
@@ -870,11 +870,12 @@
   "posts_in_page": 20,
   "cat_hits": {
    "group": 3,
+   "orgfunding": 1,
    "misc": 1
   },
   "zh_ratio": 0.0164,
   "zh_text": 0.4315,
-  "score": 24,
+  "score": 25,
   "source": "lyzem",
   "status": "pending_review",
   "discovered_at": "2026-12-10T08:25:19Z",
@@ -889,8 +890,8 @@
    "economy": 1,
    "misc": 3
   },
-  "zh_ratio": 0.0154,
-  "zh_text": 0.2803,
+  "zh_ratio": 0.0156,
+  "zh_text": 0.2824,
   "score": 24,
   "source": "lyzem",
   "status": "pending_review",
@@ -908,7 +909,7 @@
    "misc": 5
   },
   "zh_ratio": 0.027,
-  "zh_text": 0.624,
+  "zh_text": 0.6236,
   "score": 24,
   "source": "lyzem",
   "status": "pending_review",
@@ -977,9 +978,9 @@
    "group": 2,
    "misc": 4
   },
-  "zh_ratio": 0.0149,
-  "zh_text": 0.2518,
-  "score": 23,
+  "zh_ratio": 0.0147,
+  "zh_text": 0.2504,
+  "score": 22,
   "source": "lyzem",
   "status": "pending_review",
   "discovered_at": "2026-12-10T08:25:19Z",
@@ -1026,12 +1027,11 @@
   "posts_in_page": 20,
   "cat_hits": {
    "group": 1,
-   "orgfunding": 1,
    "misc": 2
   },
-  "zh_ratio": 0.0105,
-  "zh_text": 0.4404,
-  "score": 22,
+  "zh_ratio": 0.0108,
+  "zh_text": 0.449,
+  "score": 23,
   "source": "lyzem",
   "status": "pending_review",
   "discovered_at": "2026-12-10T08:25:19Z",
@@ -1140,7 +1140,7 @@
    "group": 1
   },
   "zh_ratio": 0.0543,
-  "score": 22,
+  "score": 21,
   "status": "pending_review",
   "discovered_at": "2026-12-11T01:58:17Z",
   "source": "own_feed",
@@ -1170,11 +1170,12 @@
   "url": "https://t.me/s/gongsineibu",
   "posts_in_page": 20,
   "cat_hits": {
+   "orgfunding": 1,
    "misc": 1
   },
   "zh_ratio": 0.0114,
   "zh_text": 0.4928,
-  "score": 21,
+  "score": 22,
   "source": "lyzem",
   "status": "pending_review",
   "discovered_at": "2026-12-12T19:35:30Z",
@@ -1191,7 +1192,7 @@
    "misc": 1
   },
   "zh_ratio": 0.0183,
-  "zh_text": 0.5141,
+  "zh_text": 0.5138,
   "score": 21,
   "source": "lyzem",
   "status": "pending_review",
@@ -1609,8 +1610,7 @@
   "cat_hits": {
    "group": 1,
    "activity": 1,
-   "politics": 1,
-   "orgfunding": 1
+   "politics": 1
   },
   "zh_ratio": 0.0134,
   "zh_text": 0.4121,
@@ -1628,10 +1628,11 @@
   "cat_hits": {
    "leak": 1,
    "cyber": 1,
+   "orgfunding": 1,
    "misc": 4
   },
   "zh_ratio": 0.0475,
-  "score": 16,
+  "score": 18,
   "status": "pending_review",
   "discovered_at": "2026-12-11T21:57:40Z",
   "source": "lyzem",
@@ -1687,9 +1688,9 @@
    "group": 2,
    "misc": 3
   },
-  "zh_ratio": 0.0194,
-  "zh_text": 0.3251,
-  "score": 14,
+  "zh_ratio": 0.0195,
+  "zh_text": 0.3265,
+  "score": 15,
   "source": "lyzem",
   "status": "pending_review",
   "discovered_at": "2026-12-10T08:25:19Z",
@@ -1756,9 +1757,9 @@
    "leak": 1,
    "group": 1
   },
-  "zh_ratio": 0.0198,
-  "zh_text": 0.3303,
-  "score": 13,
+  "zh_ratio": 0.0189,
+  "zh_text": 0.3211,
+  "score": 11,
   "source": "lyzem",
   "status": "pending_review",
   "discovered_at": "2026-12-10T08:25:19Z",
@@ -1789,7 +1790,6 @@
   "cat_hits": {
    "group": 1,
    "activity": 1,
-   "orgfunding": 1,
    "misc": 1
   },
   "zh_ratio": 0.0213,
@@ -1806,11 +1806,12 @@
   "url": "https://t.me/s/xpanelshop",
   "posts_in_page": 11,
   "cat_hits": {
-   "group": 1
+   "group": 1,
+   "orgfunding": 1
   },
   "zh_ratio": 0.0042,
   "zh_text": 0.2543,
-  "score": 12,
+  "score": 13,
   "source": "lyzem",
   "status": "pending_review",
   "discovered_at": "2026-12-10T08:25:19Z",
@@ -1826,9 +1827,9 @@
    "group": 2,
    "misc": 1
   },
-  "zh_ratio": 0.0193,
-  "zh_text": 0.3303,
-  "score": 12,
+  "zh_ratio": 0.0188,
+  "zh_text": 0.3253,
+  "score": 13,
   "source": "lyzem",
   "status": "pending_review",
   "discovered_at": "2026-12-10T08:25:19Z",
