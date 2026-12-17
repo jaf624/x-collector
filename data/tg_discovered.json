@@ -256,12 +256,12 @@
    "politics": 1,
    "separatism": 1,
    "mobilization": 2,
-   "orgfunding": 1,
+   "orgfunding": 2,
    "economy": 1,
    "misc": 12
   },
   "zh_ratio": 0.0553,
-  "score": 51,
+  "score": 50,
   "status": "pending_review",
   "discovered_at": "2026-12-10T01:20:01Z",
   "source": "lyzem",
@@ -700,11 +700,12 @@
   "posts_in_page": 20,
   "cat_hits": {
    "activity": 7,
-   "mobilization": 2
+   "mobilization": 2,
+   "orgfunding": 1
   },
   "zh_ratio": 0.0409,
   "zh_text": 0.3778,
-  "score": 29,
+  "score": 30,
   "source": "lyzem",
   "status": "pending_review",
   "discovered_at": "2026-12-10T08:25:19Z",
@@ -764,7 +765,7 @@
   },
   "zh_ratio": 0.0171,
   "zh_text": 0.4722,
-  "score": 27,
+  "score": 28,
   "source": "lyzem",
   "status": "pending_review",
   "discovered_at": "2026-12-10T08:25:19Z",
@@ -858,10 +859,11 @@
    "activity": 7,
    "politics": 1,
    "mobilization": 1,
+   "orgfunding": 1,
    "misc": 6
   },
   "zh_ratio": 0.0314,
-  "score": 25,
+  "score": 26,
   "status": "pending_review",
   "discovered_at": "2026-12-08T20:50:58Z",
   "source": "own_feed",
@@ -876,6 +878,7 @@
   "posts_in_page": 20,
   "cat_hits": {
    "group": 3,
+   "orgfunding": 1,
    "misc": 1
   },
   "zh_ratio": 0.0164,
@@ -892,12 +895,13 @@
   "url": "https://t.me/s/reddithk_channel",
   "posts_in_page": 20,
   "cat_hits": {
+   "orgfunding": 1,
    "economy": 1,
    "misc": 3
   },
   "zh_ratio": 0.0156,
   "zh_text": 0.2824,
-  "score": 24,
+  "score": 25,
   "source": "lyzem",
   "status": "pending_review",
   "discovered_at": "2026-12-10T08:25:19Z",
@@ -1016,9 +1020,9 @@
   "cat_hits": {
    "misc": 2
   },
-  "zh_ratio": 0.0108,
-  "zh_text": 0.449,
-  "score": 23,
+  "zh_ratio": 0.0105,
+  "zh_text": 0.4444,
+  "score": 22,
   "source": "lyzem",
   "status": "pending_review",
   "discovered_at": "2026-12-10T08:25:19Z",
@@ -1036,9 +1040,9 @@
    "orgfunding": 2,
    "misc": 4
   },
-  "zh_ratio": 0.0147,
-  "zh_text": 0.2504,
-  "score": 22,
+  "zh_ratio": 0.0151,
+  "zh_text": 0.2534,
+  "score": 24,
   "source": "lyzem",
   "status": "pending_review",
   "discovered_at": "2026-12-10T08:25:19Z",
@@ -1140,6 +1144,7 @@
   "url": "https://t.me/s/gongsineibu",
   "posts_in_page": 20,
   "cat_hits": {
+   "orgfunding": 1,
    "misc": 1
   },
   "zh_ratio": 0.0114,
@@ -1556,11 +1561,10 @@
   "posts_in_page": 11,
   "cat_hits": {
    "leak": 1,
-   "orgfunding": 1,
    "misc": 4
   },
   "zh_ratio": 0.0475,
-  "score": 18,
+  "score": 16,
   "status": "pending_review",
   "discovered_at": "2026-12-11T21:57:40Z",
   "source": "lyzem",
@@ -1690,9 +1694,9 @@
    "group": 2,
    "misc": 2
   },
-  "zh_ratio": 0.0195,
-  "zh_text": 0.3265,
-  "score": 15,
+  "zh_ratio": 0.0191,
+  "zh_text": 0.3218,
+  "score": 14,
   "source": "lyzem",
   "status": "pending_review",
   "discovered_at": "2026-12-10T08:25:19Z",
@@ -1776,7 +1780,7 @@
   },
   "zh_ratio": 0.0042,
   "zh_text": 0.2543,
-  "score": 13,
+  "score": 12,
   "source": "lyzem",
   "status": "pending_review",
   "discovered_at": "2026-12-10T08:25:19Z",
@@ -1792,8 +1796,8 @@
    "group": 2,
    "misc": 1
   },
-  "zh_ratio": 0.0188,
-  "zh_text": 0.3253,
+  "zh_ratio": 0.0196,
+  "zh_text": 0.3321,
   "score": 13,
   "source": "lyzem",
   "status": "pending_review",
@@ -1845,8 +1849,8 @@
    "leak": 1,
    "group": 1
   },
-  "zh_ratio": 0.0189,
-  "zh_text": 0.3211,
+  "zh_ratio": 0.0196,
+  "zh_text": 0.3315,
   "score": 11,
   "source": "lyzem",
   "status": "pending_review",
@@ -1898,9 +1902,9 @@
   "cat_hits": {
    "misc": 1
   },
-  "zh_ratio": 0.0096,
-  "zh_text": 0.348,
-  "score": 8,
+  "zh_ratio": 0.0116,
+  "zh_text": 0.3622,
+  "score": 9,
   "source": "lyzem",
   "status": "pending_review",
   "discovered_at": "2026-12-10T08:25:19Z",
@@ -1969,7 +1973,7 @@
   "zh_ratio": 0.0042,
   "zh_text": 0.127,
   "score": 6,
-  "source": "pool_lyzem",
+  "source": "lyzem",
   "status": "pending_review",
   "discovered_at": "2026-12-11T20:46:33Z",
   "latest": "2026-08-11",
