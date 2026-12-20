@@ -1,5 +1,5 @@
 {
- "probed_at": "2026-12-20T00:18:56.109754Z",
+ "probed_at": "2026-12-20T02:25:09.232341Z",
  "results": [
   {
    "name": "GNEWS-路透",
@@ -142,13 +142,20 @@
    "status": 200,
    "items": 100,
    "is_feed": true,
-   "sample": "China’s Wang Warns Against Unchecked AI Development, Competition - Bloomberg.com",
+   "sample": "China’s Wang Warns Against Unchecked AI Development, Competition - Bloomberg",
    "diag": [
     {
      "title": "China’s Wang Warns Against Unchecked AI Development, Competi",
      "date": "2026-12-19",
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVlRLWUs5SGZiRlJwZ",
      "real": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVlRLWUs5SGZiRlJwZVlZb0FDOFA5X0h6eS1aO",
+     "resolved": false
+    },
+    {
+     "title": "Toyota Turns to China for Lessons in Building Cars Faster an",
+     "date": "2026-12-17",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeF9PeTdobVBPZFd5T",
+     "real": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeF9PeTdobVBPZFd5TU5jT1Y5U2t4c1NKeXRhV",
      "resolved": false
     },
     {
@@ -163,13 +170,6 @@
      "date": "2026-12-19",
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOGkyUzExa1VITmYxU",
      "real": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOGkyUzExa1VITmYxUThhemZ5aVFSeExjekFIe",
-     "resolved": false
-    },
-    {
-     "title": "Toyota Turns to China for Lessons in Building Cars Faster an",
-     "date": "2026-12-17",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeF9PeTdobVBPZFd5T",
-     "real": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeF9PeTdobVBPZFd5TU5jT1Y5U2t4c1NKeXRhV",
      "resolved": false
     },
     {
@@ -476,9 +476,10 @@
   {
    "name": "日经中文",
    "url": "https://cn.nikkei.com/rss/rss.xml",
-   "status": 504,
+   "status": 202,
    "items": 0,
-   "is_feed": false
+   "is_feed": false,
+   "sample": ""
   },
   {
    "name": "BBC中文",
@@ -486,7 +487,7 @@
    "status": 200,
    "items": 38,
    "is_feed": true,
-   "sample": "<![CDATA[《沙丘3》中國首映禮取消，發行方就達賴喇嘛言論風波道歉]]>"
+   "sample": "<![CDATA[亞馬遜對決沃爾瑪：一場送貨速度的競賽]]>"
   },
   {
    "name": "美国国务院",
@@ -549,10 +550,9 @@
   {
    "name": "日本经产省",
    "url": "https://www.meti.go.jp/rss/whatsnew_e.xml",
-   "status": 202,
+   "status": 403,
    "items": 0,
-   "is_feed": false,
-   "sample": ""
+   "is_feed": false
   },
   {
    "name": "USNI",
@@ -596,10 +596,9 @@
   {
    "name": "USGS",
    "url": "https://www.usgs.gov/news/rss.xml",
-   "status": -1,
+   "status": 404,
    "items": 0,
-   "is_feed": false,
-   "err": "The read operation timed out"
+   "is_feed": false
   },
   {
    "name": "IEA",
@@ -629,7 +628,7 @@
    "status": 200,
    "items": 24,
    "is_feed": true,
-   "sample": "Nigeria faces widespread electricity outage"
+   "sample": "Why do footballers \"fall down to stay ahead\"? A new study tries to find out..."
   },
   {
    "name": "JapanTimes",
@@ -642,7 +641,7 @@
   {
    "name": "ReutersAgency",
    "url": "https://www.reutersagency.com/feed/?best-topics=top-news&post_type=best",
-   "status": 403,
+   "status": 404,
    "items": 0,
    "is_feed": false
   },
