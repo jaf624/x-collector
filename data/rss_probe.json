@@ -1,5 +1,5 @@
 {
- "probed_at": "2026-12-19T23:40:14.330929Z",
+ "probed_at": "2026-12-20T00:18:56.109754Z",
  "results": [
   {
    "name": "GNEWS-路透",
@@ -353,10 +353,10 @@
      "resolved": false
     },
     {
-     "title": "Senate Panel Demands Intelligence Reports on Chip Diversion ",
+     "title": "With Wary Eye on China, Japan Increases Military Spending to",
      "date": "2026-12-18",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdVZSbmEycldqcUxyc",
-     "real": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdVZSbmEycldqcUxyck9IMEw0VWhHWnRmVVhiY",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORW1QcUxlSU5qX1ZhV",
+     "real": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORW1QcUxlSU5qX1ZhV3ZLMlQ2WGRnLXgwOUMtT",
      "resolved": false
     }
    ]
@@ -549,9 +549,10 @@
   {
    "name": "日本经产省",
    "url": "https://www.meti.go.jp/rss/whatsnew_e.xml",
-   "status": 403,
+   "status": 202,
    "items": 0,
-   "is_feed": false
+   "is_feed": false,
+   "sample": ""
   },
   {
    "name": "USNI",
@@ -583,7 +584,7 @@
    "status": 200,
    "items": 15,
    "is_feed": true,
-   "sample": "The AI Boom Is Fueling a New Copper Rush in Latin America"
+   "sample": "Germany May Need 50 New Power Plants to Keep the Lights On"
   },
   {
    "name": "IMF",
@@ -595,9 +596,10 @@
   {
    "name": "USGS",
    "url": "https://www.usgs.gov/news/rss.xml",
-   "status": 404,
+   "status": -1,
    "items": 0,
-   "is_feed": false
+   "is_feed": false,
+   "err": "The read operation timed out"
   },
   {
    "name": "IEA",
