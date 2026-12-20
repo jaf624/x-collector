@@ -1,5 +1,5 @@
 {
- "probed_at": "2026-12-20T18:54:13.654001Z",
+ "probed_at": "2026-12-20T20:06:19.099842Z",
  "results": [
   {
    "name": "GNEWS-路透",
@@ -18,7 +18,7 @@
     },
     {
      "title": "China cancels premiere, early screenings of \"Dune: Part Thre",
-     "date": "2026-12-20",
+     "date": "2026-12-19",
      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZTlsNmFVYXVQT0tGV",
      "real": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZTlsNmFVYXVQT0tGVUpuQkFQanNRZzVFS0gtS",
      "resolved": false
@@ -139,47 +139,9 @@
   {
    "name": "GNEWS-彭博",
    "url": "https://news.google.com/rss/search?q=site%3Abloomberg.com%20%28china%20OR%20chinese%29&hl=en-US&gl=US&ceid=US:en",
-   "status": 200,
-   "items": 100,
-   "is_feed": true,
-   "sample": "Chips Export Controls Pass Senate, Head to House for Votes - Bloomberg",
-   "diag": [
-    {
-     "title": "Chips Export Controls Pass Senate, Head to House for Votes -",
-     "date": "2026-12-20",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORHV4bTJ3dm9mZ0oyY",
-     "real": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORHV4bTJ3dm9mZ0oyYnV1a19jRUVRaTJMcTE0V",
-     "resolved": false
-    },
-    {
-     "title": "Wall Street’s China Stock Bets Go Awry After 20% Market Rout",
-     "date": "2026-12-20",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaERFY0hHeTdpVWUxc",
-     "real": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaERFY0hHeTdpVWUxczRBYW9CUklnTVJGOF9jY",
-     "resolved": false
-    },
-    {
-     "title": "China Approves Arrests in Sick-Pig Meat Probe, Report Says -",
-     "date": "2026-12-20",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYnlfV0VsRTFhRXFGY",
-     "real": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYnlfV0VsRTFhRXFGYnVwVEtRMUdnNjgxSDVFM",
-     "resolved": false
-    },
-    {
-     "title": "China’s Wang Warns Against Unchecked AI Development, Competi",
-     "date": "2026-12-19",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVlRLWUs5SGZiRlJwZ",
-     "real": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVlRLWUs5SGZiRlJwZVlZb0FDOFA5X0h6eS1aO",
-     "resolved": false
-    },
-    {
-     "title": "China Plans More Proactive Fiscal Policy for 2027, CCTV Says",
-     "date": "2026-12-20",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeTJWdWU5dm1wMVQ2c",
-     "real": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeTJWdWU5dm1wMVQ2c2JoYTZGWjBldks3aUFUW",
-     "resolved": false
-    }
-   ]
+   "status": 429,
+   "items": 0,
+   "is_feed": false
   },
   {
    "name": "GNEWS-日经",
@@ -232,8 +194,15 @@
    "status": 200,
    "items": 100,
    "is_feed": true,
-   "sample": "Made in China: homegrown luxury brands challenge Europe’s old guard - Financial Times",
+   "sample": "China’s AI industry is in a dark mood - Financial Times",
    "diag": [
+    {
+     "title": "China’s AI industry is in a dark mood - Financial Times",
+     "date": "2026-12-20",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOFBPZkE0b3VSdVRoX",
+     "real": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOFBPZkE0b3VSdVRoX1lUaDVDRG9HbWd5QWVXa",
+     "resolved": false
+    },
     {
      "title": "Made in China: homegrown luxury brands challenge Europe’s ol",
      "date": "2026-12-20",
@@ -260,13 +229,6 @@
      "date": "2026-12-18",
      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOX1lOc3NzMGFic1lLZ",
      "real": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOX1lOc3NzMGFic1lLZXNtQjhPdU10UjE4a1A2d",
-     "resolved": false
-    },
-    {
-     "title": "Engineering nature China-style - Financial Times",
-     "date": "2026-12-17",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPb25SVUhJSVM1WlpzS",
-     "real": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPb25SVUhJSVM1WlpzSkNJX3pDdk13b0xOWmNwN",
      "resolved": false
     }
    ]
@@ -353,10 +315,10 @@
      "resolved": false
     },
     {
-     "title": "Lutnick Blames Everyone but Himself (and Trump) for Chip Sal",
-     "date": "2026-12-17",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWF9pV3VJZTBvVDZmU",
-     "real": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWF9pV3VJZTBvVDZmUDFxMkVraFRSdG4wWkFEd",
+     "title": "‘It Just Exploded’: Big Turnout in Liang Jiecai Protests Stu",
+     "date": "2026-12-19",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRUhHYnk3NUowUG93T",
+     "real": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRUhHYnk3NUowUG93TE5kTGdYaERreGxVaDYxU",
      "resolved": false
     }
    ]
