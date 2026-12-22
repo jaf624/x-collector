@@ -1,14 +1,29 @@
 {
-  "probed_at": "2026-12-21T10:19:15.588889",
+  "probed_at": "2026-12-22T09:59:18.928343",
   "total": 1050,
-  "ok": 513,
-  "http200": 543,
-  "fail_403": 124,
-  "fail_404": 78,
-  "fail_timeout": 278,
-  "changed": 10,
+  "ok": 518,
+  "http200": 548,
+  "fail_403": 128,
+  "fail_404": 77,
+  "fail_timeout": 273,
+  "changed": 11,
   "results": {
-    "dhs.gov": {
+    "foreign.senate.gov": {
+      "status": -1,
+      "items": 0,
+      "error": "no feed_url"
+    },
+    "gchq.gov.uk": {
+      "status": -1,
+      "items": 0,
+      "error": "no feed_url"
+    },
+    "international.gc.ca": {
+      "status": -1,
+      "items": 0,
+      "error": "no feed_url"
+    },
+    "homeaffairs.gov.au": {
       "status": -1,
       "items": 0,
       "error": "no feed_url"
@@ -28,6 +43,26 @@
       "items": 0,
       "error": "no feed_url"
     },
+    "rand.org": {
+      "status": -1,
+      "items": 0,
+      "error": "no feed_url"
+    },
+    "dhs.gov": {
+      "status": -1,
+      "items": 0,
+      "error": "no feed_url"
+    },
+    "uscc.gov": {
+      "status": -1,
+      "items": 0,
+      "error": "no feed_url"
+    },
+    "disa.mil": {
+      "status": -1,
+      "items": 0,
+      "error": "no feed_url"
+    },
     "mac.gov.tw": {
       "status": -1,
       "items": 0,
@@ -43,42 +78,7 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "foreign.senate.gov": {
-      "status": -1,
-      "items": 0,
-      "error": "no feed_url"
-    },
-    "international.gc.ca": {
-      "status": -1,
-      "items": 0,
-      "error": "no feed_url"
-    },
-    "disa.mil": {
-      "status": -1,
-      "items": 0,
-      "error": "no feed_url"
-    },
-    "uscc.gov": {
-      "status": -1,
-      "items": 0,
-      "error": "no feed_url"
-    },
-    "gchq.gov.uk": {
-      "status": -1,
-      "items": 0,
-      "error": "no feed_url"
-    },
     "cse-cst.gc.ca": {
-      "status": -1,
-      "items": 0,
-      "error": "no feed_url"
-    },
-    "homeaffairs.gov.au": {
-      "status": -1,
-      "items": 0,
-      "error": "no feed_url"
-    },
-    "rand.org": {
       "status": -1,
       "items": 0,
       "error": "no feed_url"
@@ -88,7 +88,7 @@
       "items": 10,
       "error": ""
     },
-    "state.gov": {
+    "ustr.gov": {
       "status": 200,
       "items": 10,
       "error": ""
@@ -103,14 +103,14 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "ustr.gov": {
+    "state.gov": {
       "status": 200,
       "items": 10,
       "error": ""
     },
-    "oversight.house.gov": {
+    "chinadigitaltimes.net": {
       "status": 200,
-      "items": 10,
+      "items": 15,
       "error": ""
     },
     "dw.com": {
@@ -118,9 +118,9 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "voachinese.com": {
+    "botanwang.com": {
       "status": 200,
-      "items": 20,
+      "items": 30,
       "error": ""
     },
     "aboluowang.com": {
@@ -133,14 +133,14 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "defense.gov": {
+    "cfr.org": {
       "status": 200,
-      "items": 20,
+      "items": 24,
       "error": ""
     },
-    "cisa.gov": {
+    "theinitium.com": {
       "status": 200,
-      "items": 10,
+      "items": 15,
       "error": ""
     },
     "backchina.com": {
@@ -163,14 +163,14 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "cfr.org": {
+    "castro.house.gov": {
       "status": 200,
-      "items": 24,
+      "items": 25,
       "error": ""
     },
-    "thediplomat.com": {
+    "voachinese.com": {
       "status": 200,
-      "items": 96,
+      "items": 20,
       "error": ""
     },
     "ftchinese.com": {
@@ -208,20 +208,20 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "uscirf.gov": {
-      "status": 200,
-      "items": 10,
-      "error": ""
+    "bannedbook.org": {
+      "status": 403,
+      "items": 0,
+      "error": "HTTP 403"
     },
     "dawanews.com": {
       "status": -1,
       "items": 0,
       "error": "no feed_url"
     },
-    "isc.independent.gov.uk": {
-      "status": 403,
-      "items": 0,
-      "error": "HTTP 403"
+    "thediplomat.com": {
+      "status": 200,
+      "items": 96,
+      "error": ""
     },
     "abc.net.au": {
       "status": -1,
@@ -233,19 +233,24 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "castro.house.gov": {
+    "uscirf.gov": {
       "status": 200,
-      "items": 25,
+      "items": 10,
       "error": ""
     },
-    "theinitium.com": {
+    "defense.gov": {
       "status": 200,
-      "items": 15,
+      "items": 20,
       "error": ""
     },
-    "botanwang.com": {
+    "cisa.gov": {
       "status": 200,
-      "items": 30,
+      "items": 10,
+      "error": ""
+    },
+    "lingbaxianzhang.blogspot.com": {
+      "status": 200,
+      "items": -1,
       "error": ""
     },
     "molihua.org": {
@@ -253,14 +258,9 @@
       "items": 10,
       "error": ""
     },
-    "usagm.gov": {
+    "asiatimes.com": {
       "status": 200,
-      "items": -1,
-      "error": ""
-    },
-    "hsgac.senate.gov": {
-      "status": 200,
-      "items": 0,
+      "items": 20,
       "error": ""
     },
     "lianows.com": {
@@ -278,9 +278,9 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "asiatimes.com": {
+    "epochtimes.com": {
       "status": 200,
-      "items": 20,
+      "items": 60,
       "error": ""
     },
     "voanews.com": {
@@ -293,10 +293,10 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "whitehouse.gov": {
-      "status": 200,
-      "items": -1,
-      "error": ""
+    "isc.independent.gov.uk": {
+      "status": 403,
+      "items": 0,
+      "error": "HTTP 403"
     },
     "thecfhk.org": {
       "status": -1,
@@ -313,29 +313,29 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "amnesty.org": {
-      "status": 403,
-      "items": 0,
-      "error": "HTTP 403"
+    "foreignpolicy.com": {
+      "status": 200,
+      "items": 25,
+      "error": ""
     },
     "shahit.biz": {
       "status": -1,
       "items": 0,
       "error": "no feed_url"
     },
-    "foreignpolicy.com": {
+    "oversight.house.gov": {
       "status": 200,
-      "items": 25,
+      "items": 10,
       "error": ""
     },
-    "eurasiagroup.net": {
-      "status": -1,
-      "items": 0,
-      "error": "no feed_url"
-    },
-    "nukib.gov.cz": {
+    "amnesty.org": {
       "status": 200,
-      "items": 15,
+      "items": 12,
+      "error": ""
+    },
+    "hsgac.senate.gov": {
+      "status": 200,
+      "items": 0,
       "error": ""
     },
     "recordedfuture.com": {
@@ -348,14 +348,19 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "fm961.com": {
+    "whitehouse.gov": {
       "status": 200,
       "items": -1,
       "error": ""
     },
-    "thewirechina.com": {
+    "usagm.gov": {
       "status": 200,
-      "items": 50,
+      "items": -1,
+      "error": ""
+    },
+    "fm961.com": {
+      "status": 200,
+      "items": -1,
       "error": ""
     },
     "aljazeera.com": {
@@ -363,19 +368,14 @@
       "items": 25,
       "error": ""
     },
-    "lingbaxianzhang.blogspot.com": {
-      "status": 200,
-      "items": -1,
-      "error": ""
-    },
-    "bleepingcomputer.com": {
-      "status": 200,
-      "items": 15,
-      "error": ""
-    },
     "bbc.com": {
       "status": 200,
       "items": 38,
+      "error": ""
+    },
+    "eurasiagroup.net": {
+      "status": 200,
+      "items": -1,
       "error": ""
     },
     "sentinelone.com": {
@@ -383,9 +383,9 @@
       "items": 10,
       "error": ""
     },
-    "chinadigitaltimes.net": {
+    "cecc.gov": {
       "status": 200,
-      "items": 15,
+      "items": 10,
       "error": ""
     },
     "sankei.com": {
@@ -393,19 +393,19 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "2newcenturynet.blogspot.com": {
+    "bleepingcomputer.com": {
       "status": 200,
-      "items": -1,
+      "items": 15,
       "error": ""
     },
-    "scmp.com": {
+    "thewirechina.com": {
       "status": 200,
       "items": 50,
       "error": ""
     },
-    "epochtimes.com": {
+    "2newcenturynet.blogspot.com": {
       "status": 200,
-      "items": 60,
+      "items": -1,
       "error": ""
     },
     "selectcommitteeontheccp.house.gov": {
@@ -413,12 +413,12 @@
       "items": 10,
       "error": ""
     },
-    "thehackernews.com": {
+    "nukib.gov.cz": {
       "status": 200,
-      "items": 50,
+      "items": 15,
       "error": ""
     },
-    "cecc.gov": {
+    "smallwarsjournal.com": {
       "status": 200,
       "items": 10,
       "error": ""
@@ -428,9 +428,9 @@
       "items": 20,
       "error": ""
     },
-    "smallwarsjournal.com": {
+    "twz.com": {
       "status": 200,
-      "items": 10,
+      "items": -1,
       "error": ""
     },
     "uschinadialogue.georgetown.edu": {
@@ -443,14 +443,14 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "blog.tibcert.org": {
-      "status": 200,
-      "items": 3,
-      "error": ""
-    },
     "osintonchina.com": {
       "status": 200,
       "items": 4,
+      "error": ""
+    },
+    "thehackernews.com": {
+      "status": 200,
+      "items": 50,
       "error": ""
     },
     "endtransplantabuse.org": {
@@ -458,9 +458,9 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "dset.tw": {
+    "scmp.com": {
       "status": 200,
-      "items": 10,
+      "items": 50,
       "error": ""
     },
     "tenchu.org": {
@@ -468,7 +468,7 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "twz.com": {
+    "fnvaworld.org": {
       "status": 200,
       "items": -1,
       "error": ""
@@ -483,9 +483,9 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "chinapower.csis.org": {
+    "blog.tibcert.org": {
       "status": 200,
-      "items": 10,
+      "items": 3,
       "error": ""
     },
     "asiasociety.org": {
@@ -493,7 +493,7 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "opentech.fund": {
+    "dset.tw": {
       "status": 200,
       "items": 10,
       "error": ""
@@ -513,27 +513,27 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "fnvaworld.org": {
+    "gfw.report": {
       "status": 200,
       "items": -1,
       "error": ""
     },
-    "welivesecurity.com": {
-      "status": 200,
-      "items": 100,
-      "error": ""
-    },
-    "bellingcat.com": {
+    "csis.org": {
       "status": 200,
       "items": 10,
       "error": ""
     },
-    "secretchina.com": {
+    "osintteam.com": {
       "status": 200,
-      "items": 40,
+      "items": 15,
       "error": ""
     },
-    "csis.org": {
+    "opentech.fund": {
+      "status": 200,
+      "items": 10,
+      "error": ""
+    },
+    "intelligence.house.gov": {
       "status": 200,
       "items": 10,
       "error": ""
@@ -543,14 +543,14 @@
       "items": 0,
       "error": "HTTP 403"
     },
-    "feed.laborinfocn7.com": {
+    "welivesecurity.com": {
       "status": 200,
       "items": -1,
       "error": ""
     },
-    "citizenlab.ca": {
+    "breakingdefense.com": {
       "status": 200,
-      "items": 10,
+      "items": 15,
       "error": ""
     },
     "cnas.org": {
@@ -558,19 +558,19 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "cdpweb.org": {
-      "status": 200,
-      "items": -1,
-      "error": ""
-    },
-    "intelligence.house.gov": {
+    "chinapower.csis.org": {
       "status": 200,
       "items": 10,
       "error": ""
     },
-    "breakingdefense.com": {
+    "chinaglobalsouth.com": {
       "status": 200,
-      "items": 15,
+      "items": -1,
+      "error": ""
+    },
+    "bellingcat.com": {
+      "status": 200,
+      "items": 10,
       "error": ""
     },
     "sipri.org": {
@@ -588,14 +588,14 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "gallup.com": {
+    "secretchina.com": {
       "status": 200,
-      "items": 0,
+      "items": 40,
       "error": ""
     },
-    "osintteam.com": {
+    "darkreading.com": {
       "status": 200,
-      "items": 15,
+      "items": 50,
       "error": ""
     },
     "crsreports.congress.gov": {
@@ -613,9 +613,9 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "darkreading.com": {
+    "dfrlab.org": {
       "status": 200,
-      "items": 50,
+      "items": 10,
       "error": ""
     },
     "etnc.info": {
@@ -633,27 +633,27 @@
       "items": 0,
       "error": "no feed_url"
     },
+    "cdpweb.org": {
+      "status": 200,
+      "items": -1,
+      "error": ""
+    },
+    "cepa.org": {
+      "status": 200,
+      "items": -1,
+      "error": ""
+    },
     "globalaffairs.org": {
       "status": 200,
       "items": 10,
       "error": ""
     },
-    "dfrlab.org": {
-      "status": 200,
-      "items": 10,
-      "error": ""
+    "ember-climate.org": {
+      "status": 403,
+      "items": 0,
+      "error": "HTTP 403"
     },
-    "gfw.report": {
-      "status": 200,
-      "items": -1,
-      "error": ""
-    },
-    "foreignaffairs.com": {
-      "status": 200,
-      "items": 20,
-      "error": ""
-    },
-    "globaltaiwan.org": {
+    "citizenlab.ca": {
       "status": 200,
       "items": 10,
       "error": ""
@@ -668,29 +668,9 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "ecfr.eu": {
+    "foreignaffairs.com": {
       "status": 200,
-      "items": 25,
-      "error": ""
-    },
-    "cepa.org": {
-      "status": 200,
-      "items": -1,
-      "error": ""
-    },
-    "ember-climate.org": {
-      "status": 403,
-      "items": 0,
-      "error": "HTTP 403"
-    },
-    "piie.com": {
-      "status": -1,
-      "items": 0,
-      "error": "no feed_url"
-    },
-    "chinademocrats.org": {
-      "status": 200,
-      "items": 10,
+      "items": 20,
       "error": ""
     },
     "thinktankwatch.com": {
@@ -698,9 +678,29 @@
       "items": 0,
       "error": ""
     },
-    "ui4freedom.org": {
+    "feed.laborinfocn7.com": {
       "status": 200,
-      "items": 10,
+      "items": -1,
+      "error": ""
+    },
+    "piie.com": {
+      "status": -1,
+      "items": 0,
+      "error": "no feed_url"
+    },
+    "ecfr.eu": {
+      "status": 200,
+      "items": 25,
+      "error": ""
+    },
+    "gallup.com": {
+      "status": 200,
+      "items": 0,
+      "error": ""
+    },
+    "cato.org": {
+      "status": 200,
+      "items": 25,
       "error": ""
     },
     "theoutlawocean.com": {
@@ -713,10 +713,10 @@
       "items": 0,
       "error": "HTTP 403"
     },
-    "fdd.org": {
-      "status": 403,
-      "items": 0,
-      "error": "HTTP 403"
+    "ui4freedom.org": {
+      "status": 200,
+      "items": 10,
+      "error": ""
     },
     "jiia.or.jp": {
       "status": -1,
@@ -728,9 +728,9 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "cato.org": {
+    "globaltaiwan.org": {
       "status": 200,
-      "items": 25,
+      "items": 10,
       "error": ""
     },
     "ifw-kiel.de": {
@@ -738,9 +738,9 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "bannedbook.org": {
+    "itif.org": {
       "status": 200,
-      "items": 20,
+      "items": 50,
       "error": ""
     },
     "ipsos.com": {
@@ -753,12 +753,12 @@
       "items": 10,
       "error": ""
     },
-    "itif.org": {
-      "status": 200,
-      "items": 50,
-      "error": ""
+    "fdd.org": {
+      "status": 403,
+      "items": 0,
+      "error": "HTTP 403"
     },
-    "geostrategy.org.uk": {
+    "theatlantic.com": {
       "status": 200,
       "items": 0,
       "error": ""
@@ -788,9 +788,9 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "bigdatachina.csis.org": {
+    "brookings.edu": {
       "status": 200,
-      "items": 10,
+      "items": -1,
       "error": ""
     },
     "usali.org": {
@@ -798,14 +798,14 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "theatlantic.com": {
-      "status": 200,
-      "items": 0,
-      "error": ""
-    },
     "hkdc.us": {
       "status": 200,
       "items": 1,
+      "error": ""
+    },
+    "bigdatachina.csis.org": {
+      "status": 200,
+      "items": 10,
       "error": ""
     },
     "opensocietyfoundations.org": {
@@ -813,9 +813,9 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "utjd.org": {
+    "news.usni.org": {
       "status": 200,
-      "items": -1,
+      "items": 30,
       "error": ""
     },
     "youthforhumanrights.org": {
@@ -828,12 +828,12 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "news.usni.org": {
+    "geostrategy.org.uk": {
       "status": 200,
-      "items": 30,
+      "items": 0,
       "error": ""
     },
-    "merics.org": {
+    "fpri.org": {
       "status": 200,
       "items": -1,
       "error": ""
@@ -848,9 +848,9 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "fpri.org": {
+    "worldjusticeproject.org": {
       "status": 200,
-      "items": -1,
+      "items": 10,
       "error": ""
     },
     "hausderdemokratie.de": {
@@ -863,25 +863,25 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "brookings.edu": {
-      "status": 200,
-      "items": -1,
-      "error": ""
+    "indexoncensorship.org": {
+      "status": 403,
+      "items": 0,
+      "error": "HTTP 403"
     },
     "doublethinklab.org": {
       "status": -1,
       "items": 0,
       "error": "no feed_url"
     },
-    "worldjusticeproject.org": {
+    "imi.org.ua": {
       "status": 200,
-      "items": 10,
+      "items": 0,
       "error": ""
     },
-    "indexoncensorship.org": {
-      "status": 403,
-      "items": 0,
-      "error": "HTTP 403"
+    "gcsb.govt.nz": {
+      "status": 200,
+      "items": 116,
+      "error": ""
     },
     "tadc.ca": {
       "status": 403,
@@ -903,9 +903,19 @@
       "items": -1,
       "error": ""
     },
+    "merics.org": {
+      "status": 200,
+      "items": -1,
+      "error": ""
+    },
     "americanprogress.org": {
       "status": 200,
       "items": -1,
+      "error": ""
+    },
+    "chinaworker.info": {
+      "status": 200,
+      "items": 10,
       "error": ""
     },
     "conflictarm.com": {
@@ -913,17 +923,32 @@
       "items": -1,
       "error": ""
     },
-    "chinaaction.org": {
+    "westca.com": {
+      "status": -1,
+      "items": 0,
+      "error": "no feed_url"
+    },
+    "news.china.com.au": {
+      "status": 500,
+      "items": 0,
+      "error": "HTTP 500"
+    },
+    "icij.org": {
+      "status": 200,
+      "items": 11,
+      "error": ""
+    },
+    "twreporter.org": {
       "status": 200,
       "items": 10,
       "error": ""
     },
-    "imi.org.ua": {
+    "iri.org": {
       "status": 200,
-      "items": 0,
+      "items": 10,
       "error": ""
     },
-    "westca.com": {
+    "globalhand.org": {
       "status": -1,
       "items": 0,
       "error": "no feed_url"
@@ -933,37 +958,12 @@
       "items": -1,
       "error": ""
     },
-    "gcsb.govt.nz": {
-      "status": 200,
-      "items": 116,
-      "error": ""
-    },
-    "iri.org": {
-      "status": 200,
-      "items": 10,
-      "error": ""
-    },
-    "news.china.com.au": {
-      "status": 500,
-      "items": 0,
-      "error": "HTTP 500"
-    },
-    "globalhand.org": {
-      "status": -1,
-      "items": 0,
-      "error": "no feed_url"
-    },
-    "ndi.org": {
-      "status": 200,
-      "items": 10,
-      "error": ""
-    },
     "chinadem.org": {
       "status": -1,
       "items": 0,
       "error": "no feed_url"
     },
-    "twreporter.org": {
+    "chinademocrats.org": {
       "status": 200,
       "items": 10,
       "error": ""
@@ -978,19 +978,19 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "icij.org": {
-      "status": 200,
-      "items": 11,
-      "error": ""
-    },
     "hongkongfp.com": {
       "status": 200,
       "items": 30,
       "error": ""
     },
-    "zhuichaguoji.org": {
+    "aiddata.org": {
       "status": 200,
-      "items": 10,
+      "items": 100,
+      "error": ""
+    },
+    "utjd.org": {
+      "status": 200,
+      "items": -1,
       "error": ""
     },
     "nmsl.website": {
@@ -998,7 +998,7 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "cipe.org": {
+    "americanswhotellthetruth.org": {
       "status": 200,
       "items": 10,
       "error": ""
@@ -1013,14 +1013,14 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "aiddata.org": {
-      "status": 200,
-      "items": 100,
-      "error": ""
-    },
-    "americanswhotellthetruth.org": {
+    "ndi.org": {
       "status": 200,
       "items": 10,
+      "error": ""
+    },
+    "dpcla.org": {
+      "status": 200,
+      "items": -1,
       "error": ""
     },
     "shanghainationalparty.com": {
@@ -1033,9 +1033,9 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "bonhamtreeaid.org": {
+    "eastasiaforum.org": {
       "status": 200,
-      "items": 20,
+      "items": -1,
       "error": ""
     },
     "freechinablog.com": {
@@ -1048,24 +1048,24 @@
       "items": 0,
       "error": "no feed_url"
     },
+    "cipe.org": {
+      "status": 200,
+      "items": 10,
+      "error": ""
+    },
+    "bonhamtreeaid.org": {
+      "status": 200,
+      "items": 20,
+      "error": ""
+    },
     "gids-hamburg.de": {
       "status": 200,
       "items": 10,
       "error": ""
     },
-    "dpcla.org": {
+    "fdcusa.org": {
       "status": 200,
       "items": -1,
-      "error": ""
-    },
-    "anticcp.nl": {
-      "status": 200,
-      "items": -1,
-      "error": ""
-    },
-    "factchecklab.org": {
-      "status": 200,
-      "items": 15,
       "error": ""
     },
     "ijm.org": {
@@ -1073,9 +1073,9 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "jinian64.org": {
+    "anticcp.nl": {
       "status": 200,
-      "items": 10,
+      "items": -1,
       "error": ""
     },
     "iom.int": {
@@ -1093,14 +1093,19 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "chinaworker.info": {
+    "freetheslaves.net": {
       "status": 200,
       "items": 10,
       "error": ""
     },
-    "deutschland.de": {
+    "polarisproject.org": {
       "status": 200,
       "items": 10,
+      "error": ""
+    },
+    "factchecklab.org": {
+      "status": 200,
+      "items": 15,
       "error": ""
     },
     "solidaritycenter.org": {
@@ -1108,17 +1113,12 @@
       "items": 30,
       "error": ""
     },
-    "freetheslaves.net": {
+    "zhuichaguoji.org": {
       "status": 200,
       "items": 10,
       "error": ""
     },
-    "fdcusa.org": {
-      "status": 200,
-      "items": -1,
-      "error": ""
-    },
-    "polarisproject.org": {
+    "aspi.org.au": {
       "status": 200,
       "items": 10,
       "error": ""
@@ -1128,7 +1128,7 @@
       "items": 10,
       "error": ""
     },
-    "poynter.org": {
+    "global-unions.org": {
       "status": 200,
       "items": 10,
       "error": ""
@@ -1138,14 +1138,14 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "global-unions.org": {
+    "amro-asia.org": {
       "status": 200,
       "items": 10,
       "error": ""
     },
-    "snopes.com": {
+    "workersrights.org": {
       "status": 200,
-      "items": 20,
+      "items": 10,
       "error": ""
     },
     "opensecrets.org": {
@@ -1168,9 +1168,9 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "eastasiaforum.org": {
+    "poynter.org": {
       "status": 200,
-      "items": -1,
+      "items": 10,
       "error": ""
     },
     "hkja.org.hk": {
@@ -1183,57 +1183,12 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "newtalk.tw": {
-      "status": -1,
-      "items": 0,
-      "error": "no feed_url"
-    },
-    "lacd01.com": {
+    "snopes.com": {
       "status": 200,
-      "items": 10,
-      "error": ""
-    },
-    "privacyinternational.org": {
-      "status": 200,
-      "items": 10,
-      "error": ""
-    },
-    "aspi.org.au": {
-      "status": 200,
-      "items": 10,
-      "error": ""
-    },
-    "workersrights.org": {
-      "status": 200,
-      "items": 10,
-      "error": ""
-    },
-    "chinadissent.net": {
-      "status": -1,
-      "items": 0,
-      "error": "no feed_url"
-    },
-    "fullfact.org": {
-      "status": 200,
-      "items": 10,
+      "items": 20,
       "error": ""
     },
     "transparency.org": {
-      "status": 403,
-      "items": 0,
-      "error": "HTTP 403"
-    },
-    "worldview.stratfor.com": {
-      "status": -1,
-      "items": 0,
-      "error": "no feed_url"
-    },
-    "openleaks.org": {
-      "status": 404,
-      "items": 0,
-      "error": "HTTP 404"
-    },
-    "hrichina.substack.com": {
       "status": 403,
       "items": 0,
       "error": "HTTP 403"
@@ -1243,27 +1198,47 @@
       "items": 10,
       "error": ""
     },
-    "hackread.com": {
+    "privacyinternational.org": {
       "status": 200,
       "items": 10,
       "error": ""
     },
-    "factcheck.org": {
+    "samadamsaward.ch": {
       "status": 200,
       "items": 10,
       "error": ""
     },
-    "h-china.org": {
+    "chinadissent.net": {
       "status": -1,
       "items": 0,
       "error": "no feed_url"
     },
-    "chinatimes.com.hk": {
+    "ait.org.tw": {
       "status": 200,
       "items": 10,
       "error": ""
     },
-    "rhg.com": {
+    "openleaks.org": {
+      "status": 404,
+      "items": 0,
+      "error": "HTTP 404"
+    },
+    "worldview.stratfor.com": {
+      "status": -1,
+      "items": 0,
+      "error": "no feed_url"
+    },
+    "hrichina.substack.com": {
+      "status": 403,
+      "items": 0,
+      "error": "HTTP 403"
+    },
+    "fullfact.org": {
+      "status": 200,
+      "items": 10,
+      "error": ""
+    },
+    "mediamatters.org": {
       "status": 200,
       "items": 10,
       "error": ""
@@ -1273,12 +1248,37 @@
       "items": 30,
       "error": ""
     },
-    "mediamatters.org": {
+    "chinatimes.com.hk": {
       "status": 200,
       "items": 10,
       "error": ""
     },
-    "freedomhouse.org": {
+    "h-china.org": {
+      "status": -1,
+      "items": 0,
+      "error": "no feed_url"
+    },
+    "hackread.com": {
+      "status": 200,
+      "items": 10,
+      "error": ""
+    },
+    "rhg.com": {
+      "status": 200,
+      "items": 10,
+      "error": ""
+    },
+    "yingjiexinshiji.com": {
+      "status": 200,
+      "items": 10,
+      "error": ""
+    },
+    "factcheck.org": {
+      "status": 200,
+      "items": 10,
+      "error": ""
+    },
+    "deutschland.de": {
       "status": 200,
       "items": 10,
       "error": ""
@@ -1293,17 +1293,17 @@
       "items": 0,
       "error": "no feed_url"
     },
+    "freedomhouse.org": {
+      "status": 200,
+      "items": 10,
+      "error": ""
+    },
     "thegrayzone.com": {
       "status": 200,
       "items": 12,
       "error": ""
     },
-    "seajunction.org": {
-      "status": 200,
-      "items": 10,
-      "error": ""
-    },
-    "feedx.net": {
+    "cira.exovera.com": {
       "status": 200,
       "items": 10,
       "error": ""
@@ -1333,7 +1333,7 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "yingjiexinshiji.com": {
+    "feedx.net": {
       "status": 200,
       "items": 10,
       "error": ""
@@ -1363,9 +1363,9 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "cira.exovera.com": {
-      "status": 200,
-      "items": 10,
+    "cn.nikkei.com": {
+      "status": 202,
+      "items": -1,
       "error": ""
     },
     "news.mingpao.com": {
@@ -1383,7 +1383,7 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "samadamsaward.ch": {
+    "jpolrisk.com": {
       "status": 200,
       "items": 10,
       "error": ""
@@ -1418,9 +1418,9 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "cn.nikkei.com": {
-      "status": 202,
-      "items": -1,
+    "jinian64.org": {
+      "status": 200,
+      "items": 10,
       "error": ""
     },
     "www.state.gov": {
@@ -1433,14 +1433,14 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "feed.laborinfocn3.com": {
-      "status": 200,
-      "items": -1,
-      "error": ""
-    },
-    "jpolrisk.com": {
+    "duihua.org": {
       "status": 200,
       "items": 10,
+      "error": ""
+    },
+    "www.stheadline.com": {
+      "status": 200,
+      "items": 100,
       "error": ""
     },
     "www.nato.int": {
@@ -1458,11 +1458,6 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "www.stheadline.com": {
-      "status": 200,
-      "items": 100,
-      "error": ""
-    },
     "www.whitehouse.gov": {
       "status": 200,
       "items": -1,
@@ -1471,16 +1466,6 @@
     "www.defense.gov": {
       "status": 200,
       "items": 20,
-      "error": ""
-    },
-    "dialoguechina.com": {
-      "status": 200,
-      "items": 10,
-      "error": ""
-    },
-    "duihua.org": {
-      "status": 200,
-      "items": 10,
       "error": ""
     },
     "asia.nikkei.com": {
@@ -1493,32 +1478,12 @@
       "items": 36,
       "error": ""
     },
-    "oilprice.com": {
-      "status": 200,
-      "items": 15,
-      "error": ""
-    },
-    "www.scmp.com": {
-      "status": 200,
-      "items": 50,
-      "error": ""
-    },
-    "amro-asia.org": {
+    "dialoguechina.com": {
       "status": 200,
       "items": 10,
       "error": ""
     },
-    "udn.com": {
-      "status": 200,
-      "items": 99,
-      "error": ""
-    },
-    "ait.org.tw": {
-      "status": 200,
-      "items": 10,
-      "error": ""
-    },
-    "ec.europa.eu": {
+    "seajunction.org": {
       "status": 200,
       "items": 10,
       "error": ""
@@ -1528,9 +1493,39 @@
       "items": 10,
       "error": ""
     },
-    "energyandcleanair.org": {
+    "studentsforafreetibet.org": {
       "status": 200,
-      "items": 14,
+      "items": 10,
+      "error": ""
+    },
+    "www.scmp.com": {
+      "status": 200,
+      "items": 50,
+      "error": ""
+    },
+    "udn.com": {
+      "status": 200,
+      "items": 99,
+      "error": ""
+    },
+    "walkfree.org": {
+      "status": 200,
+      "items": 10,
+      "error": ""
+    },
+    "feed.laborinfocn3.com": {
+      "status": 200,
+      "items": -1,
+      "error": ""
+    },
+    "ec.europa.eu": {
+      "status": 200,
+      "items": 10,
+      "error": ""
+    },
+    "oilprice.com": {
+      "status": 200,
+      "items": 15,
       "error": ""
     },
     "www.upi.com": {
@@ -1538,24 +1533,19 @@
       "items": 0,
       "error": "HTTP 403"
     },
-    "studentsforafreetibet.org": {
-      "status": 200,
-      "items": 10,
-      "error": ""
-    },
     "www.france24.com": {
       "status": 200,
       "items": 24,
       "error": ""
     },
-    "news.google.com/france24": {
+    "news.google.com/reuters": {
       "status": 200,
       "items": 100,
       "error": ""
     },
-    "news.google.com/reuters": {
+    "energyandcleanair.org": {
       "status": 200,
-      "items": 100,
+      "items": 14,
       "error": ""
     },
     "defensenews.com": {
@@ -1564,6 +1554,16 @@
       "error": ""
     },
     "news.google.com/apnews": {
+      "status": 200,
+      "items": 100,
+      "error": ""
+    },
+    "news.google.com/france24": {
+      "status": 200,
+      "items": 100,
+      "error": ""
+    },
+    "news.google.com/nikkei": {
       "status": 200,
       "items": 100,
       "error": ""
@@ -1578,27 +1578,12 @@
       "items": 36,
       "error": ""
     },
-    "www.japantimes.co.jp": {
-      "status": 200,
-      "items": 5,
-      "error": ""
+    "english.kyodonews.net": {
+      "status": 404,
+      "items": 0,
+      "error": "HTTP 404"
     },
     "news.google.com/nytimes": {
-      "status": 200,
-      "items": 100,
-      "error": ""
-    },
-    "news.google.com/wsj": {
-      "status": 200,
-      "items": 100,
-      "error": ""
-    },
-    "news.google.com/ft": {
-      "status": 200,
-      "items": 100,
-      "error": ""
-    },
-    "news.google.com/nikkei": {
       "status": 200,
       "items": 100,
       "error": ""
@@ -1608,22 +1593,22 @@
       "items": 100,
       "error": ""
     },
-    "uyghurstudy.org": {
+    "news.google.com/ft": {
       "status": 200,
-      "items": 12,
+      "items": 100,
       "error": ""
     },
-    "walkfree.org": {
+    "news.google.com/wsj": {
       "status": 200,
-      "items": 10,
+      "items": 100,
       "error": ""
     },
-    "english.kyodonews.net": {
-      "status": 404,
-      "items": 0,
-      "error": "HTTP 404"
+    "www.japantimes.co.jp": {
+      "status": 200,
+      "items": 5,
+      "error": ""
     },
-    "news.google.com/miningweekly": {
+    "news.google.com/thedrive": {
       "status": 200,
       "items": 100,
       "error": ""
@@ -1633,24 +1618,9 @@
       "items": 100,
       "error": ""
     },
-    "news.google.com/stripes": {
+    "news.google.com/miningweekly": {
       "status": 200,
       "items": 100,
-      "error": ""
-    },
-    "iiss.org": {
-      "status": -1,
-      "items": 0,
-      "error": "no feed_url"
-    },
-    "news.google.com/usni": {
-      "status": 200,
-      "items": 100,
-      "error": ""
-    },
-    "navalnews.com": {
-      "status": 200,
-      "items": 10,
       "error": ""
     },
     "www.reutersagency.com": {
@@ -1663,12 +1633,17 @@
       "items": 100,
       "error": ""
     },
-    "news.google.com/register": {
+    "news.google.com/usni": {
       "status": 200,
       "items": 100,
       "error": ""
     },
-    "news.google.com/thedrive": {
+    "iiss.org": {
+      "status": -1,
+      "items": 0,
+      "error": "no feed_url"
+    },
+    "news.google.com/navaltech": {
       "status": 200,
       "items": 100,
       "error": ""
@@ -1678,7 +1653,17 @@
       "items": 100,
       "error": ""
     },
-    "news.google.com/navaltech": {
+    "news.google.com/stripes": {
+      "status": 200,
+      "items": 100,
+      "error": ""
+    },
+    "nationaldefensemagazine.org": {
+      "status": 404,
+      "items": 0,
+      "error": "HTTP 404"
+    },
+    "news.google.com/register": {
       "status": 200,
       "items": 100,
       "error": ""
@@ -1687,6 +1672,21 @@
       "status": 200,
       "items": 100,
       "error": ""
+    },
+    "rusi.org": {
+      "status": 200,
+      "items": -1,
+      "error": ""
+    },
+    "aerotime.aero": {
+      "status": 200,
+      "items": -1,
+      "error": ""
+    },
+    "eia.gov": {
+      "status": 403,
+      "items": 0,
+      "error": "HTTP 403"
     },
     "rigzone.com": {
       "status": -1,
@@ -1698,9 +1698,9 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "news.google.com/ustr": {
+    "minzhuzhongguo.org": {
       "status": 200,
-      "items": 100,
+      "items": -1,
       "error": ""
     },
     "spglobal.com": {
@@ -1713,7 +1713,7 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "news.google.com/csis": {
+    "news.google.com/ustr": {
       "status": 200,
       "items": 100,
       "error": ""
@@ -1723,24 +1723,24 @@
       "items": 100,
       "error": ""
     },
-    "minzhuzhongguo.org": {
-      "status": 200,
-      "items": -1,
-      "error": ""
-    },
-    "eia.gov": {
-      "status": 403,
+    "janes.com": {
+      "status": 404,
       "items": 0,
-      "error": "HTTP 403"
+      "error": "HTTP 404"
+    },
+    "newtalk.tw": {
+      "status": 200,
+      "items": 100,
+      "error": ""
     },
     "benchmarkminerals.com": {
       "status": -1,
       "items": 0,
       "error": "no feed_url"
     },
-    "aerotime.aero": {
+    "news.google.com/csis": {
       "status": 200,
-      "items": -1,
+      "items": 100,
       "error": ""
     },
     "fatf-gafi.org": {
@@ -1748,54 +1748,24 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "rusi.org": {
-      "status": 200,
-      "items": -1,
-      "error": ""
+    "mining-technology.com": {
+      "status": 403,
+      "items": 0,
+      "error": "HTTP 403"
     },
     "imf.org": {
       "status": -1,
       "items": 0,
       "error": "no feed_url"
     },
-    "worldoil.com": {
-      "status": 404,
-      "items": 0,
-      "error": "HTTP 404"
-    },
-    "janes.com": {
-      "status": 404,
-      "items": 0,
-      "error": "HTTP 404"
-    },
-    "hellenicshippingnews.com": {
-      "status": 200,
-      "items": 20,
-      "error": ""
-    },
-    "mining-technology.com": {
-      "status": 403,
-      "items": 0,
-      "error": "HTTP 403"
-    },
-    "military.com": {
+    "navalnews.com": {
       "status": 200,
       "items": 10,
       "error": ""
     },
-    "cbp.gov": {
+    "miningmx.com": {
       "status": 200,
-      "items": 10,
-      "error": ""
-    },
-    "semi.org": {
-      "status": -1,
       "items": 0,
-      "error": "no feed_url"
-    },
-    "northernminer.com": {
-      "status": 200,
-      "items": 20,
       "error": ""
     },
     "worldbank.org": {
@@ -1803,34 +1773,49 @@
       "items": -1,
       "error": ""
     },
+    "hellenicshippingnews.com": {
+      "status": 200,
+      "items": 20,
+      "error": ""
+    },
+    "military.com": {
+      "status": 200,
+      "items": 10,
+      "error": ""
+    },
     "semianalysis.com": {
       "status": 200,
       "items": -1,
       "error": ""
     },
-    "eetimes.com": {
+    "semi.org": {
+      "status": -1,
+      "items": 0,
+      "error": "no feed_url"
+    },
+    "theaviationist.com": {
+      "status": 200,
+      "items": 15,
+      "error": ""
+    },
+    "uyghurstudy.org": {
+      "status": 200,
+      "items": 12,
+      "error": ""
+    },
+    "cbp.gov": {
       "status": 200,
       "items": 10,
       "error": ""
     },
-    "fastmarkets.com": {
-      "status": 200,
-      "items": -1,
-      "error": ""
+    "worldoil.com": {
+      "status": 404,
+      "items": 0,
+      "error": "HTTP 404"
     },
-    "lowyinstitute.org": {
+    "eetimes.com": {
       "status": 200,
-      "items": 50,
-      "error": ""
-    },
-    "nextplatform.com": {
-      "status": 200,
-      "items": 85,
-      "error": ""
-    },
-    "ecb.europa.eu": {
-      "status": 200,
-      "items": 15,
+      "items": 10,
       "error": ""
     },
     "thehindu.com": {
@@ -1838,14 +1823,34 @@
       "items": 60,
       "error": ""
     },
-    "chinaglobalsouth.com": {
+    "philstar.com": {
+      "status": 200,
+      "items": 10,
+      "error": ""
+    },
+    "ecb.europa.eu": {
+      "status": 200,
+      "items": 15,
+      "error": ""
+    },
+    "lowyinstitute.org": {
+      "status": 200,
+      "items": 50,
+      "error": ""
+    },
+    "middleeasteye.net": {
       "status": 200,
       "items": -1,
       "error": ""
     },
-    "philstar.com": {
+    "malwarebytes.com": {
       "status": 200,
-      "items": 10,
+      "items": 20,
+      "error": ""
+    },
+    "northernminer.com": {
+      "status": 200,
+      "items": 20,
       "error": ""
     },
     "armyrecognition.com": {
@@ -1858,7 +1863,12 @@
       "items": 15,
       "error": ""
     },
-    "middleeasteye.net": {
+    "news.google.com/arstechnica": {
+      "status": 200,
+      "items": 20,
+      "error": ""
+    },
+    "bis.org": {
       "status": 200,
       "items": -1,
       "error": ""
@@ -1868,24 +1878,9 @@
       "items": 5,
       "error": ""
     },
-    "news.google.com/arstechnica": {
+    "www.rcinet.ca": {
       "status": 200,
-      "items": 20,
-      "error": ""
-    },
-    "malwarebytes.com": {
-      "status": 200,
-      "items": 20,
-      "error": ""
-    },
-    "theaviationist.com": {
-      "status": 200,
-      "items": 15,
-      "error": ""
-    },
-    "federalregister.gov/export": {
-      "status": 200,
-      "items": 85,
+      "items": 2,
       "error": ""
     },
     "cyberscoop.com": {
@@ -1893,24 +1888,14 @@
       "items": 10,
       "error": ""
     },
+    "militarywatchmagazine.com": {
+      "status": 200,
+      "items": 50,
+      "error": ""
+    },
     "defence-blog.com": {
       "status": 200,
       "items": 10,
-      "error": ""
-    },
-    "techcrunch.com": {
-      "status": 200,
-      "items": 20,
-      "error": ""
-    },
-    "news.google.com/fedregister": {
-      "status": 200,
-      "items": 108,
-      "error": ""
-    },
-    "wired.com/security": {
-      "status": 200,
-      "items": 20,
       "error": ""
     },
     "krebsonsecurity.com": {
@@ -1918,29 +1903,9 @@
       "items": 10,
       "error": ""
     },
-    "www.rcinet.ca": {
+    "wired.com/security": {
       "status": 200,
-      "items": 2,
-      "error": ""
-    },
-    "news.google.com/scmp": {
-      "status": 200,
-      "items": 50,
-      "error": ""
-    },
-    "federalregister.gov/china": {
-      "status": 200,
-      "items": 108,
-      "error": ""
-    },
-    "miningmx.com": {
-      "status": 200,
-      "items": 0,
-      "error": ""
-    },
-    "news.google.com/theregister": {
-      "status": 200,
-      "items": 50,
+      "items": 20,
       "error": ""
     },
     "arstechnica.com": {
@@ -1948,7 +1913,32 @@
       "items": 20,
       "error": ""
     },
-    "militarywatchmagazine.com": {
+    "fastmarkets.com": {
+      "status": 200,
+      "items": -1,
+      "error": ""
+    },
+    "nextplatform.com": {
+      "status": 200,
+      "items": 85,
+      "error": ""
+    },
+    "techcrunch.com": {
+      "status": 200,
+      "items": 20,
+      "error": ""
+    },
+    "federalregister.gov/export": {
+      "status": 200,
+      "items": 85,
+      "error": ""
+    },
+    "federalregister.gov/china": {
+      "status": 200,
+      "items": 108,
+      "error": ""
+    },
+    "news.google.com/scmp": {
       "status": 200,
       "items": 50,
       "error": ""
@@ -1958,34 +1948,9 @@
       "items": 12,
       "error": ""
     },
-    "news.google.com/nato": {
+    "koreaherald.com": {
       "status": 200,
-      "items": 100,
-      "error": ""
-    },
-    "news.google.com/upi": {
-      "status": 200,
-      "items": 100,
-      "error": ""
-    },
-    "news.google.com/defensenews": {
-      "status": 200,
-      "items": 100,
-      "error": ""
-    },
-    "publicintelligence.net": {
-      "status": -1,
-      "items": 0,
-      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
-    },
-    "news.google.com/thediplomat": {
-      "status": 200,
-      "items": 100,
-      "error": ""
-    },
-    "news.google.com/bbc": {
-      "status": 200,
-      "items": 100,
+      "items": 50,
       "error": ""
     },
     "news.google.com/kyodonews": {
@@ -1993,19 +1958,54 @@
       "items": 100,
       "error": ""
     },
+    "news.google.com/nato": {
+      "status": 200,
+      "items": 100,
+      "error": ""
+    },
+    "news.google.com/fedregister": {
+      "status": 200,
+      "items": 108,
+      "error": ""
+    },
+    "news.google.com/upi": {
+      "status": 200,
+      "items": 100,
+      "error": ""
+    },
+    "chinaaction.org": {
+      "status": 200,
+      "items": 10,
+      "error": ""
+    },
     "usni.org": {
       "status": 403,
       "items": 0,
       "error": "HTTP 403"
+    },
+    "news.google.com/theregister": {
+      "status": 200,
+      "items": 50,
+      "error": ""
+    },
+    "news.google.com/bbc": {
+      "status": 200,
+      "items": 100,
+      "error": ""
+    },
+    "news.google.com/thediplomat": {
+      "status": 200,
+      "items": 100,
+      "error": ""
     },
     "gcaptain.com": {
       "status": 200,
       "items": 12,
       "error": ""
     },
-    "news.google.com/breakingdefense": {
+    "nippon.com": {
       "status": 200,
-      "items": 100,
+      "items": 20,
       "error": ""
     },
     "news.google.com/aljazeera": {
@@ -2013,7 +2013,12 @@
       "items": 100,
       "error": ""
     },
-    "news.google.com/oilprice": {
+    "spectrum.ieee.org": {
+      "status": 200,
+      "items": 30,
+      "error": ""
+    },
+    "news.google.com/defensenews": {
       "status": 200,
       "items": 100,
       "error": ""
@@ -2023,24 +2028,19 @@
       "items": 10,
       "error": ""
     },
-    "spectrum.ieee.org": {
+    "tomshardware.com": {
       "status": 200,
-      "items": 30,
+      "items": -1,
       "error": ""
     },
-    "nationaldefensemagazine.org": {
-      "status": 404,
-      "items": 0,
-      "error": "HTTP 404"
-    },
-    "semimedia.com": {
-      "status": 403,
-      "items": 0,
-      "error": "HTTP 403"
-    },
-    "koreaherald.com": {
+    "france24.com": {
       "status": 200,
-      "items": 50,
+      "items": 24,
+      "error": ""
+    },
+    "news.google.com/breakingdefense": {
+      "status": 200,
+      "items": 100,
       "error": ""
     },
     "reuters.com": {
@@ -2048,22 +2048,52 @@
       "items": 0,
       "error": "HTTP 401"
     },
+    "koreatimes.co.kr": {
+      "status": 202,
+      "items": -1,
+      "error": ""
+    },
+    "vnexpress.net": {
+      "status": 200,
+      "items": 60,
+      "error": ""
+    },
     "politico.com": {
       "status": 403,
       "items": 0,
       "error": "HTTP 403"
     },
-    "france24.com": {
+    "semimedia.com": {
+      "status": 403,
+      "items": 0,
+      "error": "HTTP 403"
+    },
+    "ft.com": {
       "status": 200,
-      "items": 24,
+      "items": 25,
       "error": ""
     },
-    "tomshardware.com": {
+    "japantimes.co.jp": {
       "status": 200,
-      "items": -1,
+      "items": 30,
+      "error": ""
+    },
+    "news.google.com/navalnews": {
+      "status": 200,
+      "items": 100,
       "error": ""
     },
     "news.google.com/mining": {
+      "status": 200,
+      "items": 100,
+      "error": ""
+    },
+    "spacenews.com": {
+      "status": 403,
+      "items": 0,
+      "error": "HTTP 403"
+    },
+    "atlanticcouncil.org": {
       "status": 200,
       "items": 100,
       "error": ""
@@ -2073,32 +2103,12 @@
       "items": 50,
       "error": ""
     },
-    "japantimes.co.jp": {
+    "nature.com": {
       "status": 200,
-      "items": 30,
-      "error": ""
-    },
-    "spacenews.com": {
-      "status": 403,
       "items": 0,
-      "error": "HTTP 403"
-    },
-    "koreatimes.co.kr": {
-      "status": 202,
-      "items": -1,
       "error": ""
     },
-    "news.google.com/navalnews": {
-      "status": 200,
-      "items": 100,
-      "error": ""
-    },
-    "vnexpress.net": {
-      "status": 200,
-      "items": 60,
-      "error": ""
-    },
-    "atlanticcouncil.org": {
+    "news.google.com/oilprice": {
       "status": 200,
       "items": 100,
       "error": ""
@@ -2113,54 +2123,14 @@
       "items": 5,
       "error": ""
     },
-    "warontherocks.com": {
-      "status": 200,
-      "items": 100,
-      "error": ""
-    },
-    "aviationweek.com": {
-      "status": 200,
-      "items": 10,
-      "error": ""
-    },
-    "fifthdomain.com": {
-      "status": 200,
-      "items": 10,
-      "error": ""
-    },
     "statnews.com": {
       "status": 200,
       "items": 20,
       "error": ""
     },
-    "chinainperspective.com": {
+    "rappler.com": {
       "status": 200,
       "items": 10,
-      "error": ""
-    },
-    "defenseone.com": {
-      "status": 200,
-      "items": 22,
-      "error": ""
-    },
-    "ft.com": {
-      "status": 200,
-      "items": 25,
-      "error": ""
-    },
-    "timesofisrael.com": {
-      "status": 403,
-      "items": 0,
-      "error": "HTTP 403"
-    },
-    "nippon.com": {
-      "status": 200,
-      "items": 20,
-      "error": ""
-    },
-    "electrek.co": {
-      "status": 200,
-      "items": 150,
       "error": ""
     },
     "science.org": {
@@ -2168,29 +2138,44 @@
       "items": 0,
       "error": ""
     },
-    "jpost.com": {
+    "defenseone.com": {
       "status": 200,
-      "items": -1,
+      "items": 23,
       "error": ""
     },
-    "un.org": {
+    "electrek.co": {
       "status": 200,
-      "items": 10,
+      "items": 150,
       "error": ""
-    },
-    "allafrica.com": {
-      "status": 404,
-      "items": 0,
-      "error": "HTTP 404"
     },
     "nikkei.com": {
       "status": 404,
       "items": 0,
       "error": "HTTP 404"
     },
-    "gatewaypundit.com": {
+    "warontherocks.com": {
       "status": 200,
-      "items": 16,
+      "items": 100,
+      "error": ""
+    },
+    "fifthdomain.com": {
+      "status": 200,
+      "items": 10,
+      "error": ""
+    },
+    "timesofisrael.com": {
+      "status": 403,
+      "items": 0,
+      "error": "HTTP 403"
+    },
+    "un.org": {
+      "status": 200,
+      "items": 10,
+      "error": ""
+    },
+    "aviationweek.com": {
+      "status": 200,
+      "items": 10,
       "error": ""
     },
     "insideevs.com": {
@@ -2198,22 +2183,22 @@
       "items": 20,
       "error": ""
     },
-    "bnamericas.com": {
-      "status": 404,
+    "publicintelligence.net": {
+      "status": -1,
       "items": 0,
-      "error": "HTTP 404"
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
     },
-    "thenationalnews.com": {
-      "status": 404,
-      "items": 0,
-      "error": "HTTP 404"
-    },
-    "wto.org": {
+    "jpost.com": {
       "status": 200,
       "items": -1,
       "error": ""
     },
-    "mercoPress.com": {
+    "allafrica.com": {
+      "status": 404,
+      "items": 0,
+      "error": "HTTP 404"
+    },
+    "nasaspaceflight.com": {
       "status": 200,
       "items": 10,
       "error": ""
@@ -2223,12 +2208,27 @@
       "items": 10,
       "error": ""
     },
-    "law360.com": {
+    "gatewaypundit.com": {
+      "status": 200,
+      "items": 16,
+      "error": ""
+    },
+    "chronicle.com": {
+      "status": 200,
+      "items": 0,
+      "error": ""
+    },
+    "bnamericas.com": {
       "status": 404,
       "items": 0,
       "error": "HTTP 404"
     },
-    "foodnavigator.com": {
+    "jdsupra.com": {
+      "status": 202,
+      "items": -1,
+      "error": ""
+    },
+    "osintcurio.us": {
       "status": 404,
       "items": 0,
       "error": "HTTP 404"
@@ -2238,9 +2238,9 @@
       "items": 50,
       "error": ""
     },
-    "nasaspaceflight.com": {
+    "wto.org": {
       "status": 200,
-      "items": 10,
+      "items": -1,
       "error": ""
     },
     "climatehomereport.com": {
@@ -2248,37 +2248,67 @@
       "items": 0,
       "error": ""
     },
-    "osintcurio.us": {
-      "status": 404,
-      "items": 0,
-      "error": "HTTP 404"
-    },
     "carbonbrief.org": {
       "status": 200,
       "items": -1,
       "error": ""
     },
-    "jdsupra.com": {
-      "status": 202,
-      "items": -1,
-      "error": ""
+    "law360.com": {
+      "status": 404,
+      "items": 0,
+      "error": "HTTP 404"
     },
-    "tass.com": {
+    "breitbart.com": {
       "status": 200,
-      "items": 88,
+      "items": 47,
       "error": ""
     },
-    "chronicle.com": {
+    "agropages.com": {
+      "status": 404,
+      "items": 0,
+      "error": "HTTP 404"
+    },
+    "insightcrime.org": {
+      "status": 200,
+      "items": 11,
+      "error": ""
+    },
+    "fiercetelecom.com": {
+      "status": 200,
+      "items": 10,
+      "error": ""
+    },
+    "insidethegames.biz": {
+      "status": 403,
+      "items": 0,
+      "error": "HTTP 403"
+    },
+    "wired.com": {
+      "status": 200,
+      "items": 50,
+      "error": ""
+    },
+    "devex.com": {
+      "status": 403,
+      "items": 0,
+      "error": "HTTP 403"
+    },
+    "theverge.com": {
       "status": 200,
       "items": 0,
       "error": ""
     },
-    "breitbart.com": {
+    "globest.com": {
+      "status": 403,
+      "items": 0,
+      "error": "HTTP 403"
+    },
+    "tass.com": {
       "status": 200,
-      "items": 48,
+      "items": 100,
       "error": ""
     },
-    "devex.com": {
+    "supplychaindive.com": {
       "status": 403,
       "items": 0,
       "error": "HTTP 403"
@@ -2288,67 +2318,17 @@
       "items": 0,
       "error": "HTTP 404"
     },
-    "fiercetelecom.com": {
-      "status": 200,
-      "items": 10,
-      "error": ""
-    },
-    "wired.com": {
-      "status": 200,
-      "items": 50,
-      "error": ""
-    },
-    "insidethegames.biz": {
-      "status": 403,
+    "foodnavigator.com": {
+      "status": 404,
       "items": 0,
-      "error": "HTTP 403"
-    },
-    "insightcrime.org": {
-      "status": 200,
-      "items": 11,
-      "error": ""
-    },
-    "theverge.com": {
-      "status": 200,
-      "items": 0,
-      "error": ""
-    },
-    "rappler.com": {
-      "status": 200,
-      "items": 10,
-      "error": ""
-    },
-    "migrationpolicy.org": {
-      "status": 200,
-      "items": 20,
-      "error": ""
-    },
-    "globest.com": {
-      "status": 403,
-      "items": 0,
-      "error": "HTTP 403"
-    },
-    "supplychaindive.com": {
-      "status": 403,
-      "items": 0,
-      "error": "HTTP 403"
+      "error": "HTTP 404"
     },
     "bloomberg.com": {
       "status": 403,
       "items": 0,
       "error": "HTTP 403"
     },
-    "freightwaves.com": {
-      "status": 200,
-      "items": -1,
-      "error": ""
-    },
-    "treasury.gov": {
-      "status": 404,
-      "items": 0,
-      "error": "HTTP 404"
-    },
-    "dod.gov": {
+    "migrationpolicy.org": {
       "status": 200,
       "items": 20,
       "error": ""
@@ -2358,9 +2338,19 @@
       "items": 50,
       "error": ""
     },
-    "electoral-vote.com": {
+    "freightwaves.com": {
       "status": 200,
-      "items": 7,
+      "items": 50,
+      "error": ""
+    },
+    "dod.gov": {
+      "status": 200,
+      "items": 20,
+      "error": ""
+    },
+    "politico.eu": {
+      "status": 200,
+      "items": 10,
       "error": ""
     },
     "world.wng.org": {
@@ -2373,35 +2363,40 @@
       "items": 0,
       "error": "HTTP 403"
     },
-    "marketwatch.com": {
-      "status": 401,
+    "thenationalnews.com": {
+      "status": 404,
       "items": 0,
-      "error": "HTTP 401"
-    },
-    "education.gov": {
-      "status": 403,
-      "items": 0,
-      "error": "HTTP 403"
+      "error": "HTTP 404"
     },
     "energy.gov": {
       "status": 200,
       "items": 10,
       "error": ""
     },
-    "agropages.com": {
-      "status": 404,
-      "items": 0,
-      "error": "HTTP 404"
-    },
-    "usda.gov": {
+    "education.gov": {
       "status": 403,
       "items": 0,
       "error": "HTTP 403"
     },
-    "miningweekly.com": {
+    "treasury.gov": {
       "status": 404,
       "items": 0,
       "error": "HTTP 404"
+    },
+    "justice.gov": {
+      "status": 200,
+      "items": 10,
+      "error": ""
+    },
+    "marketwatch.com": {
+      "status": 401,
+      "items": 0,
+      "error": "HTTP 401"
+    },
+    "hhs.gov": {
+      "status": 403,
+      "items": 0,
+      "error": "HTTP 403"
     },
     "dol.gov": {
       "status": 403,
@@ -2413,55 +2408,25 @@
       "items": 0,
       "error": "HTTP 403"
     },
-    "justice.gov": {
+    "electoral-vote.com": {
       "status": 200,
-      "items": 10,
+      "items": 7,
       "error": ""
+    },
+    "usda.gov": {
+      "status": 403,
+      "items": 0,
+      "error": "HTTP 403"
     },
     "epa.gov": {
       "status": 404,
       "items": 0,
       "error": "HTTP 404"
     },
-    "nature.com": {
-      "status": 200,
-      "items": 0,
-      "error": ""
-    },
-    "usaid.gov": {
-      "status": 403,
-      "items": 0,
-      "error": "HTTP 403"
-    },
     "euractiv.com": {
       "status": 200,
       "items": 100,
       "error": ""
-    },
-    "hhs.gov": {
-      "status": 403,
-      "items": 0,
-      "error": "HTTP 403"
-    },
-    "politico.eu": {
-      "status": 200,
-      "items": 10,
-      "error": ""
-    },
-    "dea.gov": {
-      "status": 403,
-      "items": 0,
-      "error": "HTTP 403"
-    },
-    "atf.gov": {
-      "status": 403,
-      "items": 0,
-      "error": "HTTP 403"
-    },
-    "ftc.gov": {
-      "status": 404,
-      "items": 0,
-      "error": "HTTP 404"
     },
     "fbi.gov": {
       "status": 200,
@@ -2473,27 +2438,52 @@
       "items": 25,
       "error": ""
     },
-    "fcc.gov": {
+    "arctictoday.com": {
+      "status": 200,
+      "items": -1,
+      "error": ""
+    },
+    "atf.gov": {
       "status": 403,
       "items": 0,
       "error": "HTTP 403"
     },
-    "cfpb.gov": {
+    "dea.gov": {
       "status": 403,
       "items": 0,
       "error": "HTTP 403"
+    },
+    "ftc.gov": {
+      "status": 404,
+      "items": 0,
+      "error": "HTTP 404"
+    },
+    "usaid.gov": {
+      "status": 403,
+      "items": 0,
+      "error": "HTTP 403"
+    },
+    "insurancejournal.com": {
+      "status": 200,
+      "items": 30,
+      "error": ""
     },
     "nasa.gov": {
       "status": 200,
       "items": 10,
       "error": ""
     },
-    "cdc.gov": {
+    "fcc.gov": {
       "status": 403,
       "items": 0,
       "error": "HTTP 403"
     },
-    "ssa.gov": {
+    "irs.gov": {
+      "status": 404,
+      "items": 0,
+      "error": "HTTP 404"
+    },
+    "cfpb.gov": {
       "status": 403,
       "items": 0,
       "error": "HTTP 403"
@@ -2508,12 +2498,7 @@
       "items": 0,
       "error": "HTTP 404"
     },
-    "fema.gov": {
-      "status": 403,
-      "items": 0,
-      "error": "HTTP 403"
-    },
-    "usps.com": {
+    "cdc.gov": {
       "status": 403,
       "items": 0,
       "error": "HTTP 403"
@@ -2523,72 +2508,37 @@
       "items": 0,
       "error": "HTTP 404"
     },
-    "pacom.mil": {
+    "fema.gov": {
       "status": 403,
       "items": 0,
       "error": "HTTP 403"
     },
-    "arctictoday.com": {
-      "status": 200,
-      "items": -1,
-      "error": ""
+    "ssa.gov": {
+      "status": 403,
+      "items": 0,
+      "error": "HTTP 403"
+    },
+    "pacom.mil": {
+      "status": 403,
+      "items": 0,
+      "error": "HTTP 403"
     },
     "southcom.mil": {
       "status": 403,
       "items": 0,
       "error": "HTTP 403"
     },
-    "va.gov": {
-      "status": 404,
-      "items": 0,
-      "error": "HTTP 404"
-    },
-    "hud.gov": {
-      "status": 200,
-      "items": 10,
-      "error": ""
-    },
-    "nsf.gov": {
-      "status": 404,
-      "items": 0,
-      "error": "HTTP 404"
-    },
-    "bis.org": {
-      "status": 200,
-      "items": -1,
-      "error": ""
-    },
-    "nih.gov": {
-      "status": 404,
-      "items": 0,
-      "error": "HTTP 404"
-    },
     "centcom.mil": {
       "status": 403,
       "items": 0,
       "error": "HTTP 403"
     },
-    "eucom.mil": {
-      "status": 200,
-      "items": -1,
-      "error": ""
-    },
-    "mod.gov.uk": {
-      "status": 200,
-      "items": 0,
-      "error": ""
-    },
-    "stratcom.mil": {
+    "usps.com": {
       "status": 403,
       "items": 0,
       "error": "HTTP 403"
     },
-    "gov.uk": {
-      "status": 200,
-      "items": 0,
-      "error": ""
-    },
-    "army.mil": {
+    "cybercom.mil": {
       "status": 403,
       "items": 0,
       "error": "HTTP 403"
@@ -2598,27 +2548,72 @@
       "items": 2,
       "error": ""
     },
-    "cybercom.mil": {
+    "gov.uk": {
+      "status": 200,
+      "items": 0,
+      "error": ""
+    },
+    "mod.gov.uk": {
+      "status": 200,
+      "items": 0,
+      "error": ""
+    },
+    "nsf.gov": {
+      "status": 404,
+      "items": 0,
+      "error": "HTTP 404"
+    },
+    "hud.gov": {
+      "status": 200,
+      "items": 10,
+      "error": ""
+    },
+    "va.gov": {
+      "status": 404,
+      "items": 0,
+      "error": "HTTP 404"
+    },
+    "eucom.mil": {
+      "status": 200,
+      "items": -1,
+      "error": ""
+    },
+    "mofa.go.jp": {
       "status": 403,
       "items": 0,
       "error": "HTTP 403"
     },
-    "irs.gov": {
+    "miningweekly.com": {
       "status": 404,
       "items": 0,
       "error": "HTTP 404"
+    },
+    "nih.gov": {
+      "status": 404,
+      "items": 0,
+      "error": "HTTP 404"
+    },
+    "africom.mil": {
+      "status": 200,
+      "items": -1,
+      "error": ""
+    },
+    "sputniknews.com": {
+      "status": 200,
+      "items": 100,
+      "error": ""
     },
     "navy.mil": {
       "status": 403,
       "items": 0,
       "error": "HTTP 403"
     },
-    "insurancejournal.com": {
-      "status": 200,
-      "items": 30,
-      "error": ""
-    },
     "mod.in.ua": {
+      "status": 404,
+      "items": 0,
+      "error": "HTTP 404"
+    },
+    "mod.go.jp": {
       "status": 404,
       "items": 0,
       "error": "HTTP 404"
@@ -2628,25 +2623,30 @@
       "items": 0,
       "error": "HTTP 403"
     },
-    "northcom.mil": {
+    "diplomatie.gouv.fr": {
       "status": 403,
       "items": 0,
       "error": "HTTP 403"
     },
-    "mofa.go.jp": {
+    "bundeswehr.de": {
+      "status": 200,
+      "items": -1,
+      "error": ""
+    },
+    "stratcom.mil": {
       "status": 403,
       "items": 0,
       "error": "HTTP 403"
     },
-    "mod.go.jp": {
+    "defense.gouv.fr": {
+      "status": 200,
+      "items": 0,
+      "error": ""
+    },
+    "mnd.go.kr": {
       "status": 404,
       "items": 0,
       "error": "HTTP 404"
-    },
-    "bundeswehr.de": {
-      "status": 444,
-      "items": 0,
-      "error": "HTTP 444"
     },
     "gov.il": {
       "status": 404,
@@ -2658,45 +2658,30 @@
       "items": 0,
       "error": "HTTP 404"
     },
-    "auswaertiges-amt.de": {
-      "status": 400,
-      "items": 0,
-      "error": "HTTP 400"
-    },
-    "defense.gouv.fr": {
-      "status": 200,
-      "items": 0,
-      "error": ""
-    },
-    "sputniknews.com": {
-      "status": 200,
-      "items": 100,
-      "error": ""
-    },
     "spaceforce.mil": {
       "status": 403,
       "items": 0,
       "error": "HTTP 403"
     },
-    "mod.it": {
-      "status": 404,
+    "auswaertiges-amt.de": {
+      "status": 400,
       "items": 0,
-      "error": "HTTP 404"
+      "error": "HTTP 400"
+    },
+    "af.mil": {
+      "status": 403,
+      "items": 0,
+      "error": "HTTP 403"
     },
     "marine.mil": {
       "status": 403,
       "items": 0,
       "error": "HTTP 403"
     },
-    "mnd.go.kr": {
+    "exteriores.gob.es": {
       "status": 404,
       "items": 0,
       "error": "HTTP 404"
-    },
-    "af.mil": {
-      "status": 403,
-      "items": 0,
-      "error": "HTTP 403"
     },
     "nro.mil": {
       "status": 403,
@@ -2708,22 +2693,12 @@
       "items": 0,
       "error": "HTTP 404"
     },
-    "exteriores.gob.es": {
-      "status": 404,
+    "unctad.org": {
+      "status": 403,
       "items": 0,
-      "error": "HTTP 404"
+      "error": "HTTP 403"
     },
     "dcsa.mil": {
-      "status": 403,
-      "items": 0,
-      "error": "HTTP 403"
-    },
-    "dia.mil": {
-      "status": 403,
-      "items": 0,
-      "error": "HTTP 403"
-    },
-    "undp.org": {
       "status": 403,
       "items": 0,
       "error": "HTTP 403"
@@ -2733,12 +2708,27 @@
       "items": 0,
       "error": "HTTP 403"
     },
-    "unctad.org": {
+    "mod.it": {
+      "status": 404,
+      "items": 0,
+      "error": "HTTP 404"
+    },
+    "gov.pl": {
+      "status": 200,
+      "items": -1,
+      "error": ""
+    },
+    "undp.org": {
       "status": 403,
       "items": 0,
       "error": "HTTP 403"
     },
-    "adb.org": {
+    "mod.pl": {
+      "status": 200,
+      "items": -1,
+      "error": ""
+    },
+    "dia.mil": {
       "status": 403,
       "items": 0,
       "error": "HTTP 403"
@@ -2753,20 +2743,15 @@
       "items": 0,
       "error": "HTTP 403"
     },
-    "iea.org": {
+    "mercoPress.com": {
+      "status": 200,
+      "items": 10,
+      "error": ""
+    },
+    "adb.org": {
       "status": 403,
       "items": 0,
       "error": "HTTP 403"
-    },
-    "argusmedia.com": {
-      "status": 202,
-      "items": -1,
-      "error": ""
-    },
-    "africom.mil": {
-      "status": 200,
-      "items": -1,
-      "error": ""
     },
     "unhcr.org": {
       "status": 403,
@@ -2778,27 +2763,32 @@
       "items": 0,
       "error": "HTTP 404"
     },
-    "kitco.com": {
-      "status": 404,
-      "items": 0,
-      "error": "HTTP 404"
+    "argusmedia.com": {
+      "status": 202,
+      "items": -1,
+      "error": ""
     },
-    "iadb.org": {
-      "status": 404,
+    "iea.org": {
+      "status": 403,
       "items": 0,
-      "error": "HTTP 404"
+      "error": "HTTP 403"
+    },
+    "esteri.it": {
+      "status": 200,
+      "items": 10,
+      "error": ""
+    },
+    "osce.org": {
+      "status": 403,
+      "items": 0,
+      "error": "HTTP 403"
     },
     "oilandgasjournal.com": {
       "status": 200,
       "items": -1,
       "error": ""
     },
-    "devdiscourse.com": {
-      "status": 200,
-      "items": 20,
-      "error": ""
-    },
-    "woodmac.com": {
+    "kitco.com": {
       "status": 404,
       "items": 0,
       "error": "HTTP 404"
@@ -2808,15 +2798,20 @@
       "items": 0,
       "error": "HTTP 405"
     },
-    "esteri.it": {
-      "status": 200,
-      "items": 10,
-      "error": ""
+    "woodmac.com": {
+      "status": 404,
+      "items": 0,
+      "error": "HTTP 404"
     },
-    "pv-magazine.com": {
-      "status": 200,
-      "items": 10,
-      "error": ""
+    "iadb.org": {
+      "status": 404,
+      "items": 0,
+      "error": "HTTP 404"
+    },
+    "army.mil": {
+      "status": 403,
+      "items": 0,
+      "error": "HTTP 403"
     },
     "utilities-dive.com": {
       "status": -1,
@@ -2826,6 +2821,16 @@
     "offshore-mag.com": {
       "status": 200,
       "items": 25,
+      "error": ""
+    },
+    "pv-magazine.com": {
+      "status": 200,
+      "items": 10,
+      "error": ""
+    },
+    "splash247.com": {
+      "status": 200,
+      "items": 10,
       "error": ""
     },
     "platts.com": {
@@ -2838,7 +2843,7 @@
       "items": 0,
       "error": "HTTP 404"
     },
-    "energyintel.com": {
+    "metal.com": {
       "status": 404,
       "items": 0,
       "error": "HTTP 404"
@@ -2848,24 +2853,9 @@
       "items": 20,
       "error": ""
     },
-    "metal.com": {
-      "status": 404,
-      "items": 0,
-      "error": "HTTP 404"
-    },
-    "rechargenews.com": {
-      "status": 404,
-      "items": 0,
-      "error": "HTTP 404"
-    },
     "gizmodo.com": {
       "status": 200,
       "items": 20,
-      "error": ""
-    },
-    "zdnet.com": {
-      "status": 200,
-      "items": 0,
       "error": ""
     },
     "mashable.com": {
@@ -2873,7 +2863,7 @@
       "items": -1,
       "error": ""
     },
-    "osce.org": {
+    "energyintel.com": {
       "status": 404,
       "items": 0,
       "error": "HTTP 404"
@@ -2883,22 +2873,27 @@
       "items": 0,
       "error": ""
     },
-    "splash247.com": {
+    "zdnet.com": {
       "status": 200,
-      "items": 10,
-      "error": ""
-    },
-    "hydrogeninsight.com": {
-      "status": 404,
       "items": 0,
-      "error": "HTTP 404"
+      "error": ""
     },
     "venturebeat.com": {
       "status": 429,
       "items": 0,
       "error": "HTTP 429"
     },
-    "eeas.europa.eu": {
+    "windpowermonthly.com": {
+      "status": 200,
+      "items": 20,
+      "error": ""
+    },
+    "fastcompany.com": {
+      "status": 200,
+      "items": 20,
+      "error": ""
+    },
+    "hydrogeninsight.com": {
       "status": 404,
       "items": 0,
       "error": "HTTP 404"
@@ -2908,9 +2903,19 @@
       "items": 10,
       "error": ""
     },
-    "fastcompany.com": {
+    "syncedreview.com": {
       "status": 200,
-      "items": 20,
+      "items": -1,
+      "error": ""
+    },
+    "eeas.europa.eu": {
+      "status": 404,
+      "items": 0,
+      "error": "HTTP 404"
+    },
+    "stratechery.com": {
+      "status": 200,
+      "items": 10,
       "error": ""
     },
     "artificialintelligence-news.com": {
@@ -2918,7 +2923,7 @@
       "items": 0,
       "error": "Remote end closed connection without response"
     },
-    "stratechery.com": {
+    "bnef.com": {
       "status": 200,
       "items": 10,
       "error": ""
@@ -2928,29 +2933,24 @@
       "items": 0,
       "error": "<urlopen error [Errno -2] Name or service not known>"
     },
-    "windpowermonthly.com": {
-      "status": 200,
-      "items": 20,
-      "error": ""
-    },
-    "syncedreview.com": {
-      "status": 200,
-      "items": -1,
-      "error": ""
-    },
     "platformer.news": {
       "status": 200,
       "items": 15,
       "error": ""
     },
-    "diplomatie.gouv.fr": {
-      "status": 403,
+    "mofa.go.kr": {
+      "status": 307,
       "items": 0,
-      "error": "HTTP 403"
+      "error": "HTTP 307"
     },
     "securityweek.com": {
       "status": 200,
       "items": 10,
+      "error": ""
+    },
+    "404media.co": {
+      "status": 200,
+      "items": 15,
       "error": ""
     },
     "schneier.com": {
@@ -2968,27 +2968,37 @@
       "items": 15,
       "error": ""
     },
-    "404media.co": {
-      "status": 200,
-      "items": 15,
-      "error": ""
-    },
-    "bnef.com": {
-      "status": 200,
-      "items": 10,
-      "error": ""
-    },
-    "icis.com": {
-      "status": 200,
-      "items": 0,
-      "error": ""
-    },
     "cdt.org": {
       "status": 403,
       "items": 0,
       "error": "HTTP 403"
     },
+    "eff.org": {
+      "status": 200,
+      "items": 10,
+      "error": ""
+    },
+    "rechargenews.com": {
+      "status": 404,
+      "items": 0,
+      "error": "HTTP 404"
+    },
+    "timesofindia.indiatimes.com": {
+      "status": 200,
+      "items": 43,
+      "error": ""
+    },
     "thecyberwire.com": {
+      "status": 200,
+      "items": 10,
+      "error": ""
+    },
+    "indianexpress.com": {
+      "status": 403,
+      "items": 0,
+      "error": "HTTP 403"
+    },
+    "the-decoder.com": {
       "status": 200,
       "items": 10,
       "error": ""
@@ -2998,60 +3008,30 @@
       "items": 10,
       "error": ""
     },
-    "gov.pl": {
-      "status": 200,
-      "items": -1,
-      "error": ""
-    },
-    "indianexpress.com": {
-      "status": 403,
+    "jakartapost.com": {
+      "status": 404,
       "items": 0,
-      "error": "HTTP 403"
-    },
-    "timesofindia.indiatimes.com": {
-      "status": 200,
-      "items": 45,
-      "error": ""
-    },
-    "mod.pl": {
-      "status": 200,
-      "items": -1,
-      "error": ""
-    },
-    "theregister.com": {
-      "status": 200,
-      "items": 50,
-      "error": ""
-    },
-    "the-decoder.com": {
-      "status": 200,
-      "items": 10,
-      "error": ""
+      "error": "HTTP 404"
     },
     "theguardian.com": {
       "status": 200,
       "items": 45,
       "error": ""
     },
-    "smh.com.au": {
-      "status": 200,
-      "items": 20,
-      "error": ""
+    "afr.com": {
+      "status": 404,
+      "items": 0,
+      "error": "HTTP 404"
     },
     "telegraph.co.uk": {
       "status": 200,
       "items": 120,
       "error": ""
     },
-    "eff.org": {
+    "smh.com.au": {
       "status": 200,
-      "items": 10,
+      "items": 20,
       "error": ""
-    },
-    "afr.com": {
-      "status": 404,
-      "items": 0,
-      "error": "HTTP 404"
     },
     "independent.co.uk": {
       "status": 200,
@@ -3063,14 +3043,44 @@
       "items": 300,
       "error": ""
     },
+    "theregister.com": {
+      "status": 200,
+      "items": 50,
+      "error": ""
+    },
+    "elpais.com": {
+      "status": 403,
+      "items": 0,
+      "error": "HTTP 403"
+    },
+    "lemonde.fr": {
+      "status": 200,
+      "items": 16,
+      "error": ""
+    },
+    "icis.com": {
+      "status": 200,
+      "items": 0,
+      "error": ""
+    },
+    "northcom.mil": {
+      "status": 403,
+      "items": 0,
+      "error": "HTTP 403"
+    },
     "ctc.usma.edu": {
       "status": 404,
       "items": 0,
       "error": "HTTP 404"
     },
-    "lemonde.fr": {
+    "haaretz.com": {
       "status": 200,
-      "items": 16,
+      "items": -1,
+      "error": ""
+    },
+    "securityaffairs.co": {
+      "status": 200,
+      "items": 10,
       "error": ""
     },
     "nationalinterest.org": {
@@ -3078,59 +3088,9 @@
       "items": 0,
       "error": "HTTP 403"
     },
-    "jakartapost.com": {
-      "status": 404,
-      "items": 0,
-      "error": "HTTP 404"
-    },
-    "elpais.com": {
+    "semiconductor-digest.com": {
       "status": 200,
       "items": -1,
-      "error": ""
-    },
-    "worldpoliticsreview.com": {
-      "status": 200,
-      "items": 10,
-      "error": ""
-    },
-    "haaretz.com": {
-      "status": 200,
-      "items": -1,
-      "error": ""
-    },
-    "justsecurity.org": {
-      "status": 200,
-      "items": -1,
-      "error": ""
-    },
-    "corriere.it": {
-      "status": 200,
-      "items": 69,
-      "error": ""
-    },
-    "spiegel.de": {
-      "status": 200,
-      "items": 30,
-      "error": ""
-    },
-    "navytimes.com": {
-      "status": 200,
-      "items": 10,
-      "error": ""
-    },
-    "resourceworld.com": {
-      "status": 200,
-      "items": 12,
-      "error": ""
-    },
-    "nytimes.com": {
-      "status": 200,
-      "items": 17,
-      "error": ""
-    },
-    "longwarjournal.org": {
-      "status": 200,
-      "items": 30,
       "error": ""
     },
     "lawfareblog.com": {
@@ -3138,19 +3098,44 @@
       "items": 0,
       "error": "HTTP 403"
     },
+    "resourceworld.com": {
+      "status": 200,
+      "items": 12,
+      "error": ""
+    },
+    "justsecurity.org": {
+      "status": 200,
+      "items": -1,
+      "error": ""
+    },
+    "theprint.in": {
+      "status": 200,
+      "items": -1,
+      "error": ""
+    },
+    "nytimes.com": {
+      "status": 200,
+      "items": 16,
+      "error": ""
+    },
+    "navytimes.com": {
+      "status": 200,
+      "items": 10,
+      "error": ""
+    },
     "latimes.com": {
       "status": 200,
-      "items": 99,
+      "items": 91,
       "error": ""
     },
-    "newyorker.com": {
+    "worldpoliticsreview.com": {
+      "status": 200,
+      "items": 10,
+      "error": ""
+    },
+    "spiegel.de": {
       "status": 200,
       "items": 30,
-      "error": ""
-    },
-    "nationalreview.com": {
-      "status": 200,
-      "items": 20,
       "error": ""
     },
     "armytimes.com": {
@@ -3158,9 +3143,29 @@
       "items": 10,
       "error": ""
     },
-    "securityaffairs.co": {
+    "newyorker.com": {
+      "status": 200,
+      "items": 30,
+      "error": ""
+    },
+    "motherjones.com": {
       "status": 200,
       "items": 10,
+      "error": ""
+    },
+    "nationalreview.com": {
+      "status": 200,
+      "items": 20,
+      "error": ""
+    },
+    "prospect.org": {
+      "status": 200,
+      "items": 10,
+      "error": ""
+    },
+    "nzherald.co.nz": {
+      "status": 200,
+      "items": -1,
       "error": ""
     },
     "usatoday.com": {
@@ -3173,34 +3178,24 @@
       "items": 10,
       "error": ""
     },
-    "tabletmag.com": {
-      "status": 403,
-      "items": 0,
-      "error": "HTTP 403"
+    "corriere.it": {
+      "status": 200,
+      "items": 69,
+      "error": ""
     },
     "wsj.com": {
       "status": 401,
       "items": 0,
       "error": "HTTP 401"
     },
+    "tabletmag.com": {
+      "status": 403,
+      "items": 0,
+      "error": "HTTP 403"
+    },
     "thefederalist.com": {
       "status": 200,
       "items": 20,
-      "error": ""
-    },
-    "theamericanconservative.com": {
-      "status": 200,
-      "items": 10,
-      "error": ""
-    },
-    "motherjones.com": {
-      "status": 200,
-      "items": 10,
-      "error": ""
-    },
-    "prospect.org": {
-      "status": 200,
-      "items": 10,
       "error": ""
     },
     "axios.com": {
@@ -3208,14 +3203,19 @@
       "items": 0,
       "error": "HTTP 403"
     },
+    "reason.com": {
+      "status": 200,
+      "items": 48,
+      "error": ""
+    },
+    "theamericanconservative.com": {
+      "status": 200,
+      "items": 10,
+      "error": ""
+    },
     "cnbc.com": {
       "status": 200,
       "items": 30,
-      "error": ""
-    },
-    "forbes.com": {
-      "status": 200,
-      "items": 25,
       "error": ""
     },
     "seekingalpha.com": {
@@ -3223,19 +3223,9 @@
       "items": 30,
       "error": ""
     },
-    "nzherald.co.nz": {
+    "longwarjournal.org": {
       "status": 200,
-      "items": -1,
-      "error": ""
-    },
-    "chicagotribune.com": {
-      "status": 200,
-      "items": -1,
-      "error": ""
-    },
-    "reason.com": {
-      "status": 200,
-      "items": 48,
+      "items": 30,
       "error": ""
     },
     "finance.yahoo.com": {
@@ -3243,9 +3233,19 @@
       "items": 0,
       "error": "HTTP 404"
     },
-    "semiconductor-digest.com": {
+    "wolfstreet.com": {
       "status": 200,
-      "items": -1,
+      "items": 10,
+      "error": ""
+    },
+    "forbes.com": {
+      "status": 200,
+      "items": 25,
+      "error": ""
+    },
+    "businessinsider.com": {
+      "status": 200,
+      "items": 0,
       "error": ""
     },
     "investing.com": {
@@ -3253,19 +3253,14 @@
       "items": 10,
       "error": ""
     },
-    "wolfstreet.com": {
+    "tradingview.com": {
       "status": 200,
-      "items": 10,
+      "items": 30,
       "error": ""
     },
-    "mofa.go.kr": {
-      "status": 307,
-      "items": 0,
-      "error": "HTTP 307"
-    },
-    "businessinsider.com": {
+    "chinainperspective.com": {
       "status": 200,
-      "items": 0,
+      "items": 10,
       "error": ""
     },
     "zerohedge.com": {
@@ -3273,25 +3268,15 @@
       "items": 0,
       "error": "HTTP 404"
     },
-    "sais.jhu.edu": {
-      "status": 403,
-      "items": 0,
-      "error": "HTTP 403"
-    },
     "barrons.com": {
       "status": 403,
       "items": 0,
       "error": "HTTP 403"
     },
-    "tradingview.com": {
-      "status": 200,
-      "items": 30,
-      "error": ""
-    },
-    "zacks.com": {
-      "status": 404,
+    "sais.jhu.edu": {
+      "status": 403,
       "items": 0,
-      "error": "HTTP 404"
+      "error": "HTTP 403"
     },
     "utilitiesdive.com": {
       "status": -1,
@@ -3303,77 +3288,57 @@
       "items": 100,
       "error": ""
     },
-    "constructiondive.com": {
-      "status": 403,
+    "belfercenter.org": {
+      "status": 404,
       "items": 0,
-      "error": "HTTP 403"
+      "error": "HTTP 404"
+    },
+    "zacks.com": {
+      "status": 404,
+      "items": 0,
+      "error": "HTTP 404"
     },
     "logisticsdive.com": {
       "status": -1,
       "items": 0,
       "error": "<urlopen error [Errno -2] Name or service not known>"
     },
-    "fiercepharma.com": {
-      "status": 403,
-      "items": 0,
-      "error": "HTTP 403"
-    },
     "retaildive.com": {
       "status": 403,
       "items": 0,
       "error": "HTTP 403"
-    },
-    "city-journal.org": {
-      "status": 200,
-      "items": 10,
-      "error": ""
     },
     "fooddive.com": {
       "status": 200,
       "items": 10,
       "error": ""
     },
-    "fiercebiotech.com": {
+    "constructiondive.com": {
       "status": 403,
       "items": 0,
       "error": "HTTP 403"
-    },
-    "transportdive.com": {
-      "status": 403,
-      "items": 0,
-      "error": "HTTP 403"
-    },
-    "bakerinstitute.org": {
-      "status": 200,
-      "items": 10,
-      "error": ""
     },
     "dailywire.com": {
       "status": 404,
       "items": 0,
       "error": "HTTP 404"
     },
-    "fiercehealthcare.com": {
+    "bakerinstitute.org": {
       "status": 200,
-      "items": 25,
+      "items": 10,
       "error": ""
     },
-    "belfercenter.org": {
-      "status": 404,
-      "items": 0,
-      "error": "HTTP 404"
-    },
-    "bangkokpost.com": {
-      "status": 404,
-      "items": 0,
-      "error": "HTTP 404"
-    },
-    "ornl.gov": {
+    "transportdive.com": {
       "status": 403,
       "items": 0,
       "error": "HTTP 403"
     },
-    "anl.gov": {
+    "fiercepharma.com": {
+      "status": 403,
+      "items": 0,
+      "error": "HTTP 403"
+    },
+    "fiercebiotech.com": {
       "status": 403,
       "items": 0,
       "error": "HTTP 403"
@@ -3383,19 +3348,14 @@
       "items": 0,
       "error": "HTTP 403"
     },
-    "beckershospitalreview.com": {
-      "status": 200,
-      "items": 10,
-      "error": ""
-    },
-    "nrel.gov": {
-      "status": -1,
+    "bangkokpost.com": {
+      "status": 404,
       "items": 0,
-      "error": "<urlopen error [Errno -5] No address associated with hostname>"
+      "error": "HTTP 404"
     },
-    "harvard.edu": {
+    "fiercehealthcare.com": {
       "status": 200,
-      "items": -1,
+      "items": 25,
       "error": ""
     },
     "fierceenergy.com": {
@@ -3403,39 +3363,64 @@
       "items": 0,
       "error": "<urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ss"
     },
+    "city-journal.org": {
+      "status": 200,
+      "items": -1,
+      "error": ""
+    },
+    "endpts.com": {
+      "status": 200,
+      "items": 24,
+      "error": ""
+    },
+    "ornl.gov": {
+      "status": 403,
+      "items": 0,
+      "error": "HTTP 403"
+    },
+    "nrel.gov": {
+      "status": -1,
+      "items": 0,
+      "error": "<urlopen error [Errno -5] No address associated with hostname>"
+    },
+    "beckershospitalreview.com": {
+      "status": 200,
+      "items": 10,
+      "error": ""
+    },
+    "llnl.gov": {
+      "status": 200,
+      "items": -1,
+      "error": ""
+    },
     "lanl.gov": {
       "status": 404,
       "items": 0,
       "error": "HTTP 404"
     },
-    "stanford.edu": {
-      "status": 404,
+    "anl.gov": {
+      "status": 403,
       "items": 0,
-      "error": "HTTP 404"
-    },
-    "federalreserve.gov": {
-      "status": 200,
-      "items": 20,
-      "error": ""
+      "error": "HTTP 403"
     },
     "frbchi.org": {
       "status": -1,
       "items": 0,
       "error": "<urlopen error [Errno -2] Name or service not known>"
     },
+    "federalreserve.gov": {
+      "status": 200,
+      "items": 20,
+      "error": ""
+    },
     "inl.gov": {
       "status": 403,
       "items": 0,
       "error": "HTTP 403"
     },
-    "bnl.gov": {
-      "status": 404,
-      "items": 0,
-      "error": "HTTP 404"
-    },
-    "endpts.com": {
+    "harvard.edu": {
       "status": 200,
-      "items": 24,
+      "items": -1,
       "error": ""
     },
     "resourceinvestor.com": {
@@ -3443,29 +3428,39 @@
       "items": 0,
       "error": "HTTP 421"
     },
-    "stockhouse.com": {
-      "status": 403,
-      "items": 0,
-      "error": "HTTP 403"
-    },
     "frbsf.org": {
       "status": 200,
       "items": 10,
       "error": ""
     },
-    "ceo.ca": {
-      "status": 200,
+    "lacd01.com": {
+      "status": -1,
       "items": 0,
-      "error": ""
+      "error": "The read operation timed out"
+    },
+    "bnl.gov": {
+      "status": 404,
+      "items": 0,
+      "error": "HTTP 404"
+    },
+    "slac.stanford.edu": {
+      "status": 404,
+      "items": 0,
+      "error": "HTTP 404"
     },
     "miningreview.com": {
       "status": 403,
       "items": 0,
       "error": "HTTP 403"
     },
-    "miningpeople.com": {
-      "status": 200,
+    "stockhouse.com": {
+      "status": 403,
       "items": 0,
+      "error": "HTTP 403"
+    },
+    "chicagotribune.com": {
+      "status": 200,
+      "items": -1,
       "error": ""
     },
     "frbdallas.org": {
@@ -3478,69 +3473,49 @@
       "items": -1,
       "error": ""
     },
+    "miningpeople.com": {
+      "status": 200,
+      "items": 0,
+      "error": ""
+    },
+    "ceo.ca": {
+      "status": 200,
+      "items": 0,
+      "error": ""
+    },
     "miningrecord.com": {
       "status": 200,
       "items": 10,
       "error": ""
-    },
-    "slac.stanford.edu": {
-      "status": 404,
-      "items": 0,
-      "error": "HTTP 404"
-    },
-    "mexicobusiness.news": {
-      "status": 404,
-      "items": 0,
-      "error": "HTTP 404"
     },
     "gasworld.com": {
       "status": 403,
       "items": 0,
       "error": "HTTP 403"
     },
-    "llnl.gov": {
-      "status": 200,
-      "items": -1,
-      "error": ""
-    },
-    "mining-journal.com": {
-      "status": 200,
-      "items": -1,
-      "error": ""
-    },
-    "sandia.gov": {
-      "status": 200,
-      "items": 0,
-      "error": ""
-    },
-    "eleconomista.com.mx": {
+    "mexicobusiness.news": {
       "status": 404,
       "items": 0,
       "error": "HTTP 404"
     },
-    "jornada.com.mx": {
-      "status": 403,
-      "items": 0,
-      "error": "HTTP 403"
+    "gazette.com": {
+      "status": 200,
+      "items": 10,
+      "error": ""
     },
     "globeandmail.com": {
       "status": 404,
       "items": 0,
       "error": "HTTP 404"
     },
-    "investmentnews.com": {
+    "mining-journal.com": {
       "status": 200,
-      "items": 0,
+      "items": -1,
       "error": ""
     },
     "excelsior.com.mx": {
       "status": 200,
-      "items": 51,
-      "error": ""
-    },
-    "clarin.com": {
-      "status": 200,
-      "items": 10,
+      "items": 52,
       "error": ""
     },
     "miningnews.com": {
@@ -3548,17 +3523,47 @@
       "items": 0,
       "error": "Remote end closed connection without response"
     },
+    "investmentnews.com": {
+      "status": 200,
+      "items": 0,
+      "error": ""
+    },
+    "sandia.gov": {
+      "status": 200,
+      "items": 0,
+      "error": ""
+    },
+    "elpaís.com": {
+      "status": 403,
+      "items": 0,
+      "error": "HTTP 403"
+    },
+    "jornada.com.mx": {
+      "status": 403,
+      "items": 0,
+      "error": "HTTP 403"
+    },
+    "eleconomista.com.mx": {
+      "status": 404,
+      "items": 0,
+      "error": "HTTP 404"
+    },
     "larepublica.co": {
       "status": 200,
       "items": 60,
       "error": ""
     },
-    "gazette.com": {
+    "stanford.edu": {
+      "status": 404,
+      "items": 0,
+      "error": "HTTP 404"
+    },
+    "clarin.com": {
       "status": 200,
       "items": 10,
       "error": ""
     },
-    "elpaís.com": {
+    "elfinanciero.com.mx": {
       "status": 200,
       "items": -1,
       "error": ""
@@ -3573,24 +3578,14 @@
       "items": -1,
       "error": ""
     },
-    "mg.co.za": {
-      "status": 200,
-      "items": 0,
-      "error": ""
-    },
     "daily Maverick.com": {
       "status": 403,
       "items": 0,
       "error": "HTTP 403"
     },
-    "elcomercio.pe": {
+    "mg.co.za": {
       "status": 200,
-      "items": -1,
-      "error": ""
-    },
-    "elfinanciero.com.mx": {
-      "status": 200,
-      "items": -1,
+      "items": 0,
       "error": ""
     },
     "pagina12.com.ar": {
@@ -3598,10 +3593,20 @@
       "items": -1,
       "error": ""
     },
+    "lloydslist.com": {
+      "status": 500,
+      "items": 0,
+      "error": "HTTP 500"
+    },
     "nation.africa": {
       "status": 403,
       "items": 0,
       "error": "HTTP 403"
+    },
+    "vanguardngr.com": {
+      "status": 200,
+      "items": 20,
+      "error": ""
     },
     "estadao.com.br": {
       "status": 200,
@@ -3613,19 +3618,14 @@
       "items": -1,
       "error": ""
     },
-    "lloydslist.com": {
-      "status": 500,
-      "items": 0,
-      "error": "HTTP 500"
-    },
-    "miningglobal.com": {
-      "status": 404,
-      "items": 0,
-      "error": "HTTP 404"
-    },
-    "vanguardngr.com": {
+    "elcomercio.pe": {
       "status": 200,
-      "items": 20,
+      "items": -1,
+      "error": ""
+    },
+    "dailytrust.com": {
+      "status": 200,
+      "items": 14,
       "error": ""
     },
     "ahram.org.eg": {
@@ -3633,12 +3633,12 @@
       "items": 0,
       "error": "HTTP 403"
     },
-    "pnnl.gov": {
+    "thenational.com": {
       "status": 404,
       "items": 0,
       "error": "HTTP 404"
     },
-    "timeslive.co.za": {
+    "miningglobal.com": {
       "status": 404,
       "items": 0,
       "error": "HTTP 404"
@@ -3648,17 +3648,12 @@
       "items": 0,
       "error": "HTTP 403"
     },
-    "gulfnews.com": {
-      "status": 200,
-      "items": 41,
-      "error": ""
+    "timeslive.co.za": {
+      "status": 404,
+      "items": 0,
+      "error": "HTTP 404"
     },
-    "dailytrust.com": {
-      "status": 200,
-      "items": 14,
-      "error": ""
-    },
-    "thenational.com": {
+    "pnnl.gov": {
       "status": 404,
       "items": 0,
       "error": "HTTP 404"
@@ -3668,29 +3663,39 @@
       "items": 0,
       "error": "HTTP 403"
     },
-    "egypttoday.com": {
-      "status": 404,
-      "items": 0,
-      "error": "HTTP 404"
-    },
-    "standardmedia.co.ke": {
-      "status": 403,
-      "items": 0,
-      "error": "HTTP 403"
-    },
-    "theeastafrican.co.ke": {
-      "status": 404,
-      "items": 0,
-      "error": "HTTP 404"
+    "gulfnews.com": {
+      "status": 200,
+      "items": 44,
+      "error": ""
     },
     "punchng.com": {
       "status": 200,
       "items": 30,
       "error": ""
     },
-    "saudigazette.com.sa": {
+    "egypttoday.com": {
+      "status": 404,
+      "items": 0,
+      "error": "HTTP 404"
+    },
+    "guardian.ng": {
       "status": 200,
       "items": -1,
+      "error": ""
+    },
+    "theeastafrican.co.ke": {
+      "status": 404,
+      "items": 0,
+      "error": "HTTP 404"
+    },
+    "folha.uol.com.br": {
+      "status": 200,
+      "items": 100,
+      "error": ""
+    },
+    "dfat.gov.au": {
+      "status": 200,
+      "items": 10,
       "error": ""
     },
     "armedservices.house.gov": {
@@ -3698,89 +3703,39 @@
       "items": 20,
       "error": ""
     },
-    "armed-services.senate.gov": {
-      "status": 404,
-      "items": 0,
-      "error": "HTTP 404"
-    },
-    "haaretz.co.il": {
-      "status": 200,
-      "items": -1,
-      "error": ""
-    },
-    "folha.uol.com.br": {
-      "status": 200,
-      "items": 100,
-      "error": ""
-    },
     "news24.com": {
       "status": 200,
       "items": -1,
       "error": ""
     },
-    "judiciary.house.gov": {
-      "status": 200,
-      "items": 10,
-      "error": ""
-    },
-    "lefigaro.fr": {
-      "status": 200,
-      "items": 19,
-      "error": ""
-    },
-    "waysandmeans.house.gov": {
-      "status": 200,
-      "items": 10,
-      "error": ""
-    },
-    "guardian.ng": {
+    "saudigazette.com.sa": {
       "status": 200,
       "items": -1,
       "error": ""
-    },
-    "intelligence.senate.gov": {
-      "status": 200,
-      "items": 10,
-      "error": ""
-    },
-    "judiciary.senate.gov": {
-      "status": 404,
-      "items": 0,
-      "error": "HTTP 404"
-    },
-    "transportation.house.gov": {
-      "status": 404,
-      "items": 0,
-      "error": "HTTP 404"
-    },
-    "faz.net": {
-      "status": 302,
-      "items": 0,
-      "error": "HTTP 302"
     },
     "foreignaffairs.house.gov": {
       "status": 200,
       "items": 10,
       "error": ""
     },
-    "banking.senate.gov": {
-      "status": 410,
+    "standardmedia.co.ke": {
+      "status": 403,
       "items": 0,
-      "error": "HTTP 410"
+      "error": "HTTP 403"
+    },
+    "judiciary.house.gov": {
+      "status": 200,
+      "items": 10,
+      "error": ""
     },
     "appropriations.house.gov": {
       "status": 200,
       "items": 10,
       "error": ""
     },
-    "welt.de": {
-      "status": 404,
-      "items": 0,
-      "error": "HTTP 404"
-    },
-    "sueddeutsche.de": {
+    "haaretz.co.il": {
       "status": 200,
-      "items": 15,
+      "items": -1,
       "error": ""
     },
     "energycommerce.house.gov": {
@@ -3788,22 +3743,62 @@
       "items": 0,
       "error": "HTTP 404"
     },
-    "semiconductors.org": {
+    "intelligence.senate.gov": {
       "status": 200,
-      "items": -1,
+      "items": 10,
       "error": ""
     },
-    "repubblica.it": {
+    "transportation.house.gov": {
       "status": 404,
       "items": 0,
       "error": "HTTP 404"
+    },
+    "armed-services.senate.gov": {
+      "status": 404,
+      "items": 0,
+      "error": "HTTP 404"
+    },
+    "lefigaro.fr": {
+      "status": 200,
+      "items": 18,
+      "error": ""
+    },
+    "waysandmeans.house.gov": {
+      "status": 200,
+      "items": 10,
+      "error": ""
     },
     "abc.es": {
       "status": 200,
       "items": 20,
       "error": ""
     },
-    "api.org": {
+    "welt.de": {
+      "status": 404,
+      "items": 0,
+      "error": "HTTP 404"
+    },
+    "banking.senate.gov": {
+      "status": 410,
+      "items": 0,
+      "error": "HTTP 410"
+    },
+    "aga.org": {
+      "status": 200,
+      "items": 12,
+      "error": ""
+    },
+    "judiciary.senate.gov": {
+      "status": 404,
+      "items": 0,
+      "error": "HTTP 404"
+    },
+    "repubblica.it": {
+      "status": 404,
+      "items": 0,
+      "error": "HTTP 404"
+    },
+    "sierraclub.org": {
       "status": 200,
       "items": -1,
       "error": ""
@@ -3813,30 +3808,15 @@
       "items": 0,
       "error": "HTTP 403"
     },
-    "sierraclub.org": {
+    "semiconductors.org": {
       "status": 200,
       "items": -1,
       "error": ""
-    },
-    "lesechos.fr": {
-      "status": 403,
-      "items": 0,
-      "error": "HTTP 403"
-    },
-    "rtve.es": {
-      "status": 404,
-      "items": 0,
-      "error": "HTTP 404"
     },
     "epi.org": {
       "status": 403,
       "items": 0,
       "error": "HTTP 403"
-    },
-    "aga.org": {
-      "status": 200,
-      "items": 12,
-      "error": ""
     },
     "chathamhouse.org": {
       "status": 403,
@@ -3848,14 +3828,19 @@
       "items": 10,
       "error": ""
     },
-    "finance.senate.gov": {
-      "status": 410,
-      "items": 0,
-      "error": "HTTP 410"
-    },
     "cepr.net": {
       "status": 200,
       "items": 4,
+      "error": ""
+    },
+    "myajc.com": {
+      "status": 202,
+      "items": -1,
+      "error": ""
+    },
+    "sueddeutsche.de": {
+      "status": 200,
+      "items": 15,
       "error": ""
     },
     "dallasnews.com": {
@@ -3863,34 +3848,44 @@
       "items": -1,
       "error": ""
     },
-    "bulgarianmilitary.com": {
-      "status": -1,
+    "orlandosentinel.com": {
+      "status": 403,
       "items": 0,
-      "error": "<urlopen error [Errno -2] Name or service not known>"
+      "error": "HTTP 403"
     },
-    "dfat.gov.au": {
-      "status": 200,
-      "items": 10,
-      "error": ""
+    "rtve.es": {
+      "status": 404,
+      "items": 0,
+      "error": "HTTP 404"
+    },
+    "finance.senate.gov": {
+      "status": 503,
+      "items": 0,
+      "error": "HTTP 503"
     },
     "wirechina.substack.com": {
       "status": 403,
       "items": 0,
       "error": "HTTP 403"
     },
-    "chinafile.substack.com": {
+    "lesechos.fr": {
       "status": 403,
       "items": 0,
       "error": "HTTP 403"
     },
-    "sinopsis.substack.com": {
-      "status": 403,
+    "defpost.com": {
+      "status": -1,
       "items": 0,
-      "error": "HTTP 403"
+      "error": "Remote end closed connection without response"
     },
-    "myajc.com": {
-      "status": 202,
-      "items": -1,
+    "bulgarianmilitary.com": {
+      "status": -1,
+      "items": 0,
+      "error": "<urlopen error [Errno -2] Name or service not known>"
+    },
+    "awea.org": {
+      "status": 200,
+      "items": 9,
       "error": ""
     },
     "sfgate.com": {
@@ -3898,12 +3893,7 @@
       "items": 0,
       "error": "HTTP 404"
     },
-    "chinaspeak.substack.com": {
-      "status": 403,
-      "items": 0,
-      "error": "HTTP 403"
-    },
-    "diplomat.substack.com": {
+    "sinopsis.substack.com": {
       "status": 403,
       "items": 0,
       "error": "HTTP 403"
@@ -3913,17 +3903,7 @@
       "items": 0,
       "error": "HTTP 403"
     },
-    "orlandosentinel.com": {
-      "status": 403,
-      "items": 0,
-      "error": "HTTP 403"
-    },
-    "nationalinterest.substack.com": {
-      "status": 403,
-      "items": 0,
-      "error": "HTTP 403"
-    },
-    "waronrocks.substack.com": {
+    "chinaspeak.substack.com": {
       "status": 403,
       "items": 0,
       "error": "HTTP 403"
@@ -3933,17 +3913,32 @@
       "items": 0,
       "error": "HTTP 403"
     },
+    "diplomat.substack.com": {
+      "status": 403,
+      "items": 0,
+      "error": "HTTP 403"
+    },
+    "chinafile.substack.com": {
+      "status": 403,
+      "items": 0,
+      "error": "HTTP 403"
+    },
+    "nationalinterest.substack.com": {
+      "status": 403,
+      "items": 0,
+      "error": "HTTP 403"
+    },
+    "seia.org": {
+      "status": 200,
+      "items": 1,
+      "error": ""
+    },
+    "waronrocks.substack.com": {
+      "status": 403,
+      "items": 0,
+      "error": "HTTP 403"
+    },
     "defenseone.substack.com": {
-      "status": 403,
-      "items": 0,
-      "error": "HTTP 403"
-    },
-    "securityaffairs.substack.com": {
-      "status": 403,
-      "items": 0,
-      "error": "HTTP 403"
-    },
-    "cyberscoop.substack.com": {
       "status": 403,
       "items": 0,
       "error": "HTTP 403"
@@ -3953,7 +3948,7 @@
       "items": 0,
       "error": "HTTP 403"
     },
-    "thecyberwire.substack.com": {
+    "securityaffairs.substack.com": {
       "status": 403,
       "items": 0,
       "error": "HTTP 403"
@@ -3968,27 +3963,12 @@
       "items": -1,
       "error": ""
     },
-    "defpost.com": {
-      "status": -1,
+    "cyberscoop.substack.com": {
+      "status": 403,
       "items": 0,
-      "error": "Remote end closed connection without response"
+      "error": "HTTP 403"
     },
     "mining.com.substack.com": {
-      "status": 403,
-      "items": 0,
-      "error": "HTTP 403"
-    },
-    "aviationweek.substack.com": {
-      "status": 403,
-      "items": 0,
-      "error": "HTTP 403"
-    },
-    "pv-magazine.substack.com": {
-      "status": 403,
-      "items": 0,
-      "error": "HTTP 403"
-    },
-    "recharge.substack.com": {
       "status": 403,
       "items": 0,
       "error": "HTTP 403"
@@ -3998,10 +3978,30 @@
       "items": 0,
       "error": "HTTP 403"
     },
-    "awea.org": {
-      "status": 200,
-      "items": 9,
-      "error": ""
+    "aviationweek.substack.com": {
+      "status": 403,
+      "items": 0,
+      "error": "HTTP 403"
+    },
+    "thecyberwire.substack.com": {
+      "status": 403,
+      "items": 0,
+      "error": "HTTP 403"
+    },
+    "faz.net": {
+      "status": 302,
+      "items": 0,
+      "error": "HTTP 302"
+    },
+    "recharge.substack.com": {
+      "status": 403,
+      "items": 0,
+      "error": "HTTP 403"
+    },
+    "pv-magazine.substack.com": {
+      "status": 403,
+      "items": 0,
+      "error": "HTTP 403"
     },
     "healthcareitnews.com": {
       "status": 403,
@@ -4012,11 +4012,6 @@
       "status": 402,
       "items": 0,
       "error": "HTTP 402"
-    },
-    "seia.org": {
-      "status": 200,
-      "items": 1,
-      "error": ""
     },
     "medcitynews.com": {
       "status": 200,
@@ -4038,30 +4033,45 @@
       "items": 10,
       "error": ""
     },
-    "chinafile.com": {
+    "cleveland.com": {
       "status": 403,
       "items": 0,
       "error": "HTTP 403"
-    },
-    "urban.org": {
-      "status": 404,
-      "items": 0,
-      "error": "HTTP 404"
     },
     "pewresearch.org": {
       "status": 200,
       "items": 100,
       "error": ""
     },
-    "cleveland.com": {
-      "status": 403,
-      "items": 0,
-      "error": "HTTP 403"
-    },
     "space.com": {
       "status": 200,
       "items": -1,
       "error": ""
+    },
+    "pittsburghpost-gazette.com": {
+      "status": 200,
+      "items": -1,
+      "error": ""
+    },
+    "urban.org": {
+      "status": 404,
+      "items": 0,
+      "error": "HTTP 404"
+    },
+    "api.org": {
+      "status": 200,
+      "items": -1,
+      "error": ""
+    },
+    "governing.com": {
+      "status": 200,
+      "items": 10,
+      "error": ""
+    },
+    "chinafile.com": {
+      "status": 403,
+      "items": 0,
+      "error": "HTTP 403"
     },
     "citylab.com": {
       "status": 403,
@@ -4073,14 +4083,14 @@
       "items": 0,
       "error": "HTTP 404"
     },
-    "governing.com": {
+    "news.google.com/hard-fedreg": {
       "status": 200,
-      "items": 10,
+      "items": 100,
       "error": ""
     },
-    "pittsburghpost-gazette.com": {
+    "news.google.com/hard-ofac": {
       "status": 200,
-      "items": -1,
+      "items": 100,
       "error": ""
     },
     "stateline.org": {
@@ -4093,24 +4103,9 @@
       "items": 100,
       "error": ""
     },
-    "news.google.com/hard-ofac": {
-      "status": 200,
-      "items": 100,
-      "error": ""
-    },
-    "news.google.com/hard-fedreg": {
-      "status": 200,
-      "items": 100,
-      "error": ""
-    },
     "news.google.com/hard-bis": {
       "status": 200,
-      "items": 73,
-      "error": ""
-    },
-    "overtdefense.com": {
-      "status": 200,
-      "items": 10,
+      "items": 75,
       "error": ""
     },
     "texastribune.org": {
@@ -4118,12 +4113,17 @@
       "items": 20,
       "error": ""
     },
-    "www.centcom.mil": {
+    "news.google.com/hard-states": {
+      "status": 200,
+      "items": 100,
+      "error": ""
+    },
+    "www.southcom.mil": {
       "status": 200,
       "items": 20,
       "error": ""
     },
-    "news.google.com/hard-semicap": {
+    "news.google.com/hard-rareearth": {
       "status": 200,
       "items": 100,
       "error": ""
@@ -4133,9 +4133,24 @@
       "items": 100,
       "error": ""
     },
-    "news.google.com/hard-rareearth": {
+    "news.google.com/hard-mining": {
       "status": 200,
       "items": 100,
+      "error": ""
+    },
+    "news.google.com/hard-semicap": {
+      "status": 200,
+      "items": 100,
+      "error": ""
+    },
+    "www.spaceforce.mil": {
+      "status": 200,
+      "items": 20,
+      "error": ""
+    },
+    "www.marines.mil": {
+      "status": 200,
+      "items": 20,
       "error": ""
     },
     "securityaffairs.com": {
@@ -4143,12 +4158,17 @@
       "items": 10,
       "error": ""
     },
-    "news.google.com/hard-mining": {
+    "devdiscourse.com": {
       "status": 200,
-      "items": 100,
+      "items": 20,
       "error": ""
     },
-    "news.google.com/hard-states": {
+    "overtdefense.com": {
+      "status": 200,
+      "items": 10,
+      "error": ""
+    },
+    "news.google.com/hard-ofac2": {
       "status": 200,
       "items": 100,
       "error": ""
@@ -4158,14 +4178,9 @@
       "items": 0,
       "error": ""
     },
-    "news.google.com/hard-ofac2": {
+    "news.google.com/cnn": {
       "status": 200,
       "items": 100,
-      "error": ""
-    },
-    "www.northcom.mil": {
-      "status": 200,
-      "items": 20,
       "error": ""
     },
     "news.google.com/hindustantimes": {
@@ -4178,32 +4193,17 @@
       "items": 100,
       "error": ""
     },
-    "news.google.com/cnn": {
+    "news.google.com/time": {
       "status": 200,
       "items": 100,
       "error": ""
-    },
-    "www.southcom.mil": {
-      "status": 200,
-      "items": 20,
-      "error": ""
-    },
-    "news.google.com/time": {
-      "status": 429,
-      "items": 0,
-      "error": "HTTP 429"
     },
     "news.google.com/newsweek": {
       "status": 200,
       "items": 100,
       "error": ""
     },
-    "www.spaceforce.mil": {
-      "status": 200,
-      "items": 20,
-      "error": ""
-    },
-    "www.navy.mil": {
+    "www.centcom.mil": {
       "status": 200,
       "items": 20,
       "error": ""
@@ -4213,14 +4213,19 @@
       "items": 100,
       "error": ""
     },
-    "news.google.com/politico": {
-      "status": 429,
-      "items": 0,
-      "error": "HTTP 429"
-    },
-    "www.marines.mil": {
+    "news.google.com/wapo": {
       "status": 200,
-      "items": 20,
+      "items": 100,
+      "error": ""
+    },
+    "benarnews.org": {
+      "status": -1,
+      "items": 0,
+      "error": "The read operation timed out"
+    },
+    "news.google.com/cnas": {
+      "status": 200,
+      "items": 100,
       "error": ""
     },
     "news.google.com/rand": {
@@ -4228,12 +4233,7 @@
       "items": 100,
       "error": ""
     },
-    "news.google.com/wapo": {
-      "status": 200,
-      "items": 100,
-      "error": ""
-    },
-    "news.google.com/carnegie": {
+    "news.google.com/politico": {
       "status": 200,
       "items": 100,
       "error": ""
@@ -4248,7 +4248,7 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "news.google.com/brookings": {
+    "news.google.com/carnegie": {
       "status": 200,
       "items": 100,
       "error": ""
@@ -4273,7 +4273,7 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "news.google.com/cnas": {
+    "news.google.com/brookings": {
       "status": 200,
       "items": 100,
       "error": ""
@@ -4283,7 +4283,7 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "news.google.com/stimson": {
+    "news.google.com/heritage": {
       "status": 200,
       "items": 100,
       "error": ""
@@ -4293,7 +4293,7 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "news.google.com/heritage": {
+    "news.google.com/axios": {
       "status": 200,
       "items": 100,
       "error": ""
@@ -4303,9 +4303,9 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "news.google.com/axios": {
+    "macropolo.org": {
       "status": 200,
-      "items": 100,
+      "items": 10,
       "error": ""
     },
     "ifri.org": {
@@ -4318,14 +4318,14 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "ispionline.it": {
-      "status": -1,
-      "items": 0,
-      "error": "no feed_url"
-    },
-    "mei.edu": {
+    "americasquarterly.org": {
       "status": 200,
-      "items": 1,
+      "items": -1,
+      "error": ""
+    },
+    "news.google.com/stimson": {
+      "status": 200,
+      "items": 100,
       "error": ""
     },
     "prio.no": {
@@ -4333,19 +4333,19 @@
       "items": 0,
       "error": "no feed_url"
     },
+    "www.navy.mil": {
+      "status": 200,
+      "items": 20,
+      "error": ""
+    },
+    "mei.edu": {
+      "status": 200,
+      "items": 1,
+      "error": ""
+    },
     "news.google.com/rfi": {
       "status": 200,
       "items": 100,
-      "error": ""
-    },
-    "americasquarterly.org": {
-      "status": 200,
-      "items": -1,
-      "error": ""
-    },
-    "macropolo.org": {
-      "status": 200,
-      "items": 10,
       "error": ""
     },
     "trendmicro.com": {
@@ -4383,14 +4383,14 @@
       "items": 100,
       "error": ""
     },
-    "proofpoint.com": {
+    "edrmagazine.eu": {
       "status": 200,
       "items": 10,
       "error": ""
     },
-    "edrmagazine.eu": {
+    "research.checkpoint.com": {
       "status": 200,
-      "items": 10,
+      "items": 15,
       "error": ""
     },
     "trendforce.com": {
@@ -4398,14 +4398,14 @@
       "items": 0,
       "error": "no feed_url"
     },
+    "www.spacecom.mil": {
+      "status": 200,
+      "items": 20,
+      "error": ""
+    },
     "intel471.com": {
       "status": 200,
       "items": 50,
-      "error": ""
-    },
-    "research.checkpoint.com": {
-      "status": 200,
-      "items": 15,
       "error": ""
     },
     "globalwitness.org": {
@@ -4438,9 +4438,9 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "militaryland.net": {
+    "ispionline.it": {
       "status": 200,
-      "items": 10,
+      "items": 2,
       "error": ""
     },
     "bis.doc.gov": {
@@ -4463,24 +4463,24 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "c4ads.org": {
+    "proofpoint.com": {
       "status": 200,
-      "items": -1,
+      "items": 10,
       "error": ""
     },
-    "realinstitutoelcano.org": {
-      "status": 403,
-      "items": 0,
-      "error": "HTTP 403"
+    "www.northcom.mil": {
+      "status": 200,
+      "items": 20,
+      "error": ""
     },
     "cigionline.org": {
       "status": -1,
       "items": 0,
       "error": "no feed_url"
     },
-    "www.spacecom.mil": {
+    "c4ads.org": {
       "status": 200,
-      "items": 20,
+      "items": -1,
       "error": ""
     },
     "takshashila.org.in": {
@@ -4493,49 +4493,49 @@
       "items": 10,
       "error": ""
     },
-    "trade.gov": {
+    "militaryland.net": {
       "status": 200,
       "items": 10,
       "error": ""
     },
-    "adamasintel.com": {
-      "status": 200,
-      "items": 10,
-      "error": ""
-    },
-    "dialogue.earth": {
-      "status": 200,
-      "items": 10,
-      "error": ""
-    },
-    "chinadialogue.net": {
-      "status": 200,
-      "items": 10,
-      "error": ""
-    },
-    "benarnews.org": {
-      "status": -1,
+    "realinstitutoelcano.org": {
+      "status": 403,
       "items": 0,
-      "error": "The read operation timed out"
-    },
-    "lawfaremedia.org": {
-      "status": -1,
-      "items": 0,
-      "error": "no feed_url"
-    },
-    "sinocism.com": {
-      "status": 200,
-      "items": 20,
-      "error": ""
+      "error": "HTTP 403"
     },
     "stimson.org": {
       "status": 200,
       "items": 12,
       "error": ""
     },
-    "19fortyfive.com": {
+    "trade.gov": {
       "status": 200,
-      "items": -1,
+      "items": 10,
+      "error": ""
+    },
+    "sinocism.com": {
+      "status": 200,
+      "items": 20,
+      "error": ""
+    },
+    "lawfaremedia.org": {
+      "status": -1,
+      "items": 0,
+      "error": "no feed_url"
+    },
+    "adamasintel.com": {
+      "status": 200,
+      "items": 10,
+      "error": ""
+    },
+    "www.af.mil": {
+      "status": 200,
+      "items": 20,
+      "error": ""
+    },
+    "airandspaceforces.com": {
+      "status": 200,
+      "items": 9,
       "error": ""
     },
     "oryxspioenkop.com": {
@@ -4568,9 +4568,9 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "pib.gov.in": {
+    "securelist.com": {
       "status": 200,
-      "items": 20,
+      "items": 10,
       "error": ""
     },
     "sophos.com": {
@@ -4583,9 +4583,9 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "securelist.com": {
+    "19fortyfive.com": {
       "status": 200,
-      "items": 10,
+      "items": -1,
       "error": ""
     },
     "ncsc.gov.uk": {
@@ -4608,14 +4608,14 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "swp-berlin.org": {
+    "chinadialogue.net": {
       "status": 200,
-      "items": 100,
+      "items": 10,
       "error": ""
     },
-    "idsa.in": {
+    "dialogue.earth": {
       "status": 200,
-      "items": 5,
+      "items": 10,
       "error": ""
     },
     "zawya.com": {
@@ -4623,14 +4623,14 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "airandspaceforces.com": {
+    "idsa.in": {
       "status": 200,
-      "items": 9,
+      "items": 5,
       "error": ""
     },
-    "talosintelligence.com": {
+    "swp-berlin.org": {
       "status": 200,
-      "items": -1,
+      "items": 100,
       "error": ""
     },
     "al-monitor.com": {
@@ -4643,9 +4643,9 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "acleddata.com": {
+    "eurasiareview.com": {
       "status": 200,
-      "items": 20,
+      "items": -1,
       "error": ""
     },
     "cna.com.tw": {
@@ -4668,14 +4668,14 @@
       "items": 0,
       "error": "no feed_url"
     },
+    "talosintelligence.com": {
+      "status": 200,
+      "items": -1,
+      "error": ""
+    },
     "militarytimes.com": {
       "status": 200,
       "items": 10,
-      "error": ""
-    },
-    "www.af.mil": {
-      "status": 200,
-      "items": 20,
       "error": ""
     },
     "frontiermyanmar.net": {
@@ -4713,19 +4713,19 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "ltn.com.tw": {
-      "status": 200,
-      "items": 40,
-      "error": ""
-    },
-    "amwaj.media": {
-      "status": 200,
-      "items": -1,
-      "error": ""
-    },
     "infobae.com": {
       "status": 200,
       "items": -1,
+      "error": ""
+    },
+    "acleddata.com": {
+      "status": 200,
+      "items": 20,
+      "error": ""
+    },
+    "quincyinst.org": {
+      "status": 200,
+      "items": 10,
       "error": ""
     },
     "counterpointresearch.com": {
@@ -4753,9 +4753,9 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "quincyinst.org": {
+    "responsiblestatecraft.org": {
       "status": 200,
-      "items": 10,
+      "items": 30,
       "error": ""
     },
     "bls.gov": {
@@ -4763,9 +4763,9 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "responsiblestatecraft.org": {
+    "ltn.com.tw": {
       "status": 200,
-      "items": 30,
+      "items": 40,
       "error": ""
     },
     "treasury.gov.uk": {
@@ -4843,19 +4843,19 @@
       "items": 0,
       "error": "no feed_url"
     },
+    "amwaj.media": {
+      "status": 200,
+      "items": -1,
+      "error": ""
+    },
     "scworld.com": {
       "status": 200,
       "items": 0,
       "error": ""
     },
-    "hiiraan.com": {
+    "cprindia.org": {
       "status": 200,
-      "items": 20,
-      "error": ""
-    },
-    "ice.gov": {
-      "status": 200,
-      "items": 10,
+      "items": -1,
       "error": ""
     },
     "mmegi.bw": {
@@ -4873,9 +4873,9 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "prachatai.com": {
+    "hiiraan.com": {
       "status": 200,
-      "items": 10,
+      "items": 20,
       "error": ""
     },
     "herald.co.zw": {
@@ -4888,9 +4888,9 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "cprindia.org": {
+    "ice.gov": {
       "status": 200,
-      "items": -1,
+      "items": 10,
       "error": ""
     },
     "shafaqna.com": {
@@ -4898,9 +4898,9 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "bea.gov": {
+    "khaosodenglish.com": {
       "status": 200,
-      "items": 51,
+      "items": 5,
       "error": ""
     },
     "kuwaittimes.com": {
@@ -4918,29 +4918,29 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "digitimes.com": {
-      "status": 200,
-      "items": 62,
-      "error": ""
-    },
-    "enabbaladi.net": {
-      "status": -1,
-      "items": 0,
-      "error": "no feed_url"
-    },
-    "gatewayhouse.in": {
+    "prachatai.com": {
       "status": 200,
       "items": 10,
       "error": ""
     },
-    "dohanews.co": {
-      "status": 200,
-      "items": 9,
-      "error": ""
+    "forces.gc.ca": {
+      "status": -1,
+      "items": 0,
+      "error": "The read operation timed out"
+    },
+    "mod.gov.au": {
+      "status": -1,
+      "items": 0,
+      "error": "The read operation timed out"
     },
     "lusakatimes.com": {
       "status": 200,
       "items": 10,
+      "error": ""
+    },
+    "digitimes.com": {
+      "status": 200,
+      "items": 65,
       "error": ""
     },
     "news.az": {
@@ -4948,9 +4948,9 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "timesca.com": {
+    "bea.gov": {
       "status": 200,
-      "items": 10,
+      "items": 51,
       "error": ""
     },
     "newsmaker.md": {
@@ -4958,12 +4958,12 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "militarnyi.com": {
-      "status": 404,
-      "items": 0,
-      "error": "HTTP 404"
+    "dohanews.co": {
+      "status": 200,
+      "items": 9,
+      "error": ""
     },
-    "namibian.com.na": {
+    "timesca.com": {
       "status": 200,
       "items": 10,
       "error": ""
@@ -4983,14 +4983,14 @@
       "items": 0,
       "error": "no feed_url"
     },
+    "dialogo-americas.com": {
+      "status": 200,
+      "items": -1,
+      "error": ""
+    },
     "syriadirect.org": {
       "status": 200,
       "items": 10,
-      "error": ""
-    },
-    "khaosodenglish.com": {
-      "status": 200,
-      "items": 5,
       "error": ""
     },
     "novinite.com": {
@@ -5008,19 +5008,19 @@
       "items": 0,
       "error": "no feed_url"
     },
+    "danas.rs": {
+      "status": 200,
+      "items": 50,
+      "error": ""
+    },
+    "enabbaladi.net": {
+      "status": 200,
+      "items": 19,
+      "error": ""
+    },
     "radiodabanga.com": {
       "status": 200,
       "items": 12,
-      "error": ""
-    },
-    "forces.gc.ca": {
-      "status": -1,
-      "items": 0,
-      "error": "The read operation timed out"
-    },
-    "dialogo-americas.com": {
-      "status": 200,
-      "items": -1,
       "error": ""
     },
     "politiken.dk": {
@@ -5033,7 +5033,7 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "civil.ge": {
+    "total-croatia-news.com": {
       "status": 200,
       "items": 10,
       "error": ""
@@ -5043,9 +5043,9 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "spectator.sme.sk": {
+    "gatewayhouse.in": {
       "status": 200,
-      "items": 20,
+      "items": 10,
       "error": ""
     },
     "talcualdigital.com": {
@@ -5053,14 +5053,14 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "danas.rs": {
+    "spectator.sme.sk": {
       "status": 200,
-      "items": 50,
+      "items": 20,
       "error": ""
     },
-    "total-croatia-news.com": {
+    "biobiochile.cl": {
       "status": 200,
-      "items": 10,
+      "items": 20,
       "error": ""
     },
     "elfaro.net": {
@@ -5068,19 +5068,19 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "mod.gov.au": {
-      "status": -1,
-      "items": 0,
-      "error": "The read operation timed out"
+    "apanews.net": {
+      "status": 200,
+      "items": -1,
+      "error": ""
     },
     "laestrella.com.pa": {
       "status": -1,
       "items": 0,
       "error": "no feed_url"
     },
-    "diariolibre.com": {
+    "civil.ge": {
       "status": 200,
-      "items": 34,
+      "items": 10,
       "error": ""
     },
     "dailymirror.lk": {
@@ -5113,9 +5113,9 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "biobiochile.cl": {
+    "diariolibre.com": {
       "status": 200,
-      "items": 20,
+      "items": 35,
       "error": ""
     },
     "pacificnotes.org": {
@@ -5128,10 +5128,10 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "apanews.net": {
-      "status": 200,
-      "items": -1,
-      "error": ""
+    "dhakatribune.com": {
+      "status": 403,
+      "items": 0,
+      "error": "HTTP 403"
     },
     "soufancenter.org": {
       "status": -1,
@@ -5143,39 +5143,44 @@
       "items": 0,
       "error": "no feed_url"
     },
-    "dhakatribune.com": {
+    "namibian.com.na": {
       "status": 403,
       "items": 0,
       "error": "HTTP 403"
-    },
-    "mees.com": {
-      "status": 200,
-      "items": 15,
-      "error": ""
     },
     "lrt.lt": {
       "status": 200,
       "items": 100,
       "error": ""
     },
+    "defense-aerospace.com": {
+      "status": 200,
+      "items": -1,
+      "error": ""
+    },
+    "mees.com": {
+      "status": 200,
+      "items": 15,
+      "error": ""
+    },
+    "militarnyi.com": {
+      "status": 404,
+      "items": 0,
+      "error": "HTTP 404"
+    },
     "greydynamics.com": {
       "status": 200,
       "items": 1,
       "error": ""
     },
+    "derstandard.at": {
+      "status": 200,
+      "items": 132,
+      "error": ""
+    },
     "manilatoday.net": {
       "status": 200,
       "items": 1,
-      "error": ""
-    },
-    "lsm.lv": {
-      "status": 200,
-      "items": 50,
-      "error": ""
-    },
-    "14ymedio.com": {
-      "status": 200,
-      "items": 142,
       "error": ""
     },
     "err.ee": {
@@ -5188,17 +5193,22 @@
       "items": -1,
       "error": ""
     },
-    "derstandard.at": {
+    "14ymedio.com": {
       "status": 200,
-      "items": 161,
+      "items": 144,
       "error": ""
     },
-    "defense-aerospace.com": {
+    "lsm.lv": {
       "status": 200,
-      "items": -1,
+      "items": 50,
       "error": ""
     },
     "b92.net": {
+      "status": 200,
+      "items": 20,
+      "error": ""
+    },
+    "dailynewshungary.com": {
       "status": 200,
       "items": 20,
       "error": ""
@@ -5207,16 +5217,6 @@
       "status": 200,
       "items": 10,
       "error": ""
-    },
-    "dailynewshungary.com": {
-      "status": 200,
-      "items": 20,
-      "error": ""
-    },
-    "theprint.in": {
-      "status": -1,
-      "items": 0,
-      "error": "The read operation timed out"
     },
     "washingtonpost.com": {
       "status": -1,
@@ -5233,12 +5233,12 @@
       "items": 0,
       "error": "The read operation timed out"
     },
-    "miamiherald.com": {
-      "status": -1,
-      "items": 0,
-      "error": "The read operation timed out"
+    "pib.gov.in": {
+      "status": 200,
+      "items": 20,
+      "error": ""
     },
-    "eurasiareview.com": {
+    "miamiherald.com": {
       "status": -1,
       "items": 0,
       "error": "The read operation timed out"
