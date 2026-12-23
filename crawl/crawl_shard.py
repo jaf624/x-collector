@@ -17,9 +17,20 @@ import xml.etree.ElementTree as ET
 
 import requests
 
-UA = {"User-Agent": "Mozilla/5.0 (compatible; intelhub-swarm/1.0)"}
-BODY_MIN = 260
-BODY_MAX = 130
+# REAL_UA 2026-12-17 爬虫标识被绝大多数站点拦，换完整浏览器请求头
+UA = {
+    "User-Agent": ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+                   "(KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"),
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8",
+    "Referer": "https://www.google.com/",
+    "Sec-Fetch-Dest": "document",
+    "Sec-Fetch-Mode": "navigate",
+    "Sec-Fetch-Site": "cross-site",
+    "Upgrade-Insecure-Requests": "1",
+}
+BODY_MIN = 400
+BODY_MAX = 36
 HOURS = 24
 
 
@@ -122,8 +133,114 @@ def scrub_body(body):
     return t.strip()
 
 
+_NAV_WORDS = ("newsletter", "signup", "subscribe", "/special/", "/tag", "/topics",
+              "/author", "/about", "/contact", "/privacy", "/terms", "/rss", "/feed", "login",
+              "/video", "/podcast", "/epaper", "/advert", "/help", "/faq", "/careers")
+_ART_HINT = ("/story", "/news/", "/article", "/archives/", "/detail", "/content/", "/a/20")
+
+
+def _fix_date(it):
+    """发布时间兜底：列表页常只有“4分钟前”或干脆没有，URL 里的 yyyymmdd 也能还原"""
+    pub = (it.get("published") or "").strip()
+    if pub and re.search(r"\d{4}", pub):
+        return pub
+    u = it.get("url") or ""
+    m = re.search(r"(20\d{2})[-_/]?(\d{2})[-_/]?(\d{2})", u)
+    if m:
+        y, mo, d = m.group(1), m.group(2), m.group(3)
+        if 1 <= int(mo) <= 12 and 1 <= int(d) <= 31:
+            return "%s-%s-%s" % (y, mo, d)
+    if pub:
+        mm = re.search(r"(\d+)\s*(分钟|分|小时|天)前", pub)
+        if mm:
+            import datetime as _dt
+            n = int(mm.group(1))
+            delta = {"分钟": 60, "分": 60, "小时": 3600, "天": 86400}[mm.group(2)] * n
+            return (_dt.datetime.now() - _dt.timedelta(seconds=delta)).strftime("%Y-%m-%d %H:%M:%S")
+    return pub
+
+
+def _url_score(u):
+    """文章页打分：栏目/导航页判负，带日期或长数字ID的详情页判正"""
+    if not u or not u.startswith("http"):
+        return -9
+    x = u.lower()
+    sc = 0
+    if any(w in x for w in _NAV_WORDS):
+        sc -= 6
+    if any(w in x for w in _ART_HINT):
+        sc += 3
+    tail = x.split("?")[0].rstrip("/").split("/")[-1]
+    if re.search(r"\d{6,}", tail):
+        sc += 3
+    elif re.search(r"\d{4}", tail):
+        sc += 2
+    if tail.endswith((".html", ".htm", ".shtml")):
+        sc += 1
+    if len([p for p in x.split("/")[3:] if p]) <= 1:
+        sc -= 4
+    if tail.count("-") >= 2 and len(tail) >= 16:
+        sc += 2          # slug 型英文详情页（mining.com/web/xxx-yyy-zzz/）
+    return sc
+
+
+def _json_body(t):
+    """从 __NEXT_DATA__ / JSON-LD 里取 articleBody（新式站点正文不在 <p> 里）"""
+    cands = []
+    for m in re.finditer(r'<script[^>]*id="__NEXT_DATA__"[^>]*>(.*?)</script>', t, re.S):
+        cands.append(m.group(1))
+    for m in re.finditer(r'<script[^>]*application/ld\+json[^>]*>(.*?)</script>', t, re.S):
+        cands.append(m.group(1))
+    best = ""
+    for raw in cands:
+        try:
+            obj = json.loads(raw.strip())
+        except Exception:
+            continue
+        stack = [obj]
+        while stack:
+            o = stack.pop()
+            if isinstance(o, dict):
+                for k, v in o.items():
+                    if isinstance(v, str):
+                        if k.lower() in ("articlebody", "body", "content", "description") and len(v) > len(best):
+                            best = v
+                    elif isinstance(v, (dict, list)):
+                        stack.append(v)
+            elif isinstance(o, list):
+                stack.extend(o)
+    best = re.sub(r"<[^>]+>", " ", best or "")
+    return re.sub(r"\s+", " ", best).strip()
+
+
+def _ov(title, body, n=2):
+    """标题 n-gram 在正文中的覆盖率（容忍标点/格式差异）"""
+    tt = re.sub(r"[^\u4e00-\u9fa5A-Za-z0-9]", "", title or "")
+    bb = re.sub(r"[^\u4e00-\u9fa5A-Za-z0-9]", "", body or "")
+    if len(tt) < n * 2 or not bb:
+        return 1.0
+    grams = [tt[i:i + n] for i in range(len(tt) - n + 1)]
+    return sum(1 for g in grams if g in bb) / float(len(grams))
+
+
+def _body_ok(it, body):
+    """正文合格：中文按汉字数+标题重合；英文按字母数+标题重合"""
+    han = len(re.findall(r"[\u4e00-\u9fa5]", body))
+    lat = len(re.findall(r"[A-Za-z]", body))
+    title = it.get("title") or ""
+    ov = _ov(title, body)
+    if han >= BODY_MIN and han >= lat:
+        return ov >= 0.55 or len(re.sub(r"[^\u4e00-\u9fa5]", "", title)) < 8
+    if lat >= 900 and lat > han:
+        return ov >= 0.35
+    return False
+
+
 def extract_body(html_text):
     """纯代码抽正文：去脚本，取连续 <p>，兜底整页文本，最后统一 scrub_body 清渣"""
+    _jb = _json_body(html_text)
+    if len(re.findall(r"[\u4e00-\u9fa5]", _jb)) >= BODY_MIN:
+        return scrub_body(_jb)[:12000]
     t = _DROP.sub(" ", html_text)
     ps = re.findall(r"<p[^>]*>(.*?)</p>", t, re.S | re.I)
     cand = []
@@ -157,6 +274,18 @@ def _clean_org(s):
     return s
 
 
+_EN_ORG_RE = re.compile(
+    r"((?:[A-Z][A-Za-z&.'\-]*\s+){1,6}"
+    r"(?:Inc|Ltd|LLC|Corp|Corporation|Company|Group|Holdings|Bank|Ministry|Agency|"
+    r"Committee|University|Institute|Foundation|Forces?|Army|Navy|Police|Court|Union|"
+    r"Bureau|Department|Authority|Council|Commission|Association|Party|Technologies|"
+    r"Systems|Energy|Resources|Petrochemicals|Industries|Capital|Partners))\b")
+_EN_AMT_RE = re.compile(
+    r"(\d[\d,.]*\s*(?:million|billion|trillion|thousand|USD|EUR|GBP|JPY|CNY|RMB|"
+    r"records|files|documents|emails|accounts|users|people|servers|GB|TB|MB|"
+    r"tonnes|tons|dollars|passwords|cards)\b)", re.I)
+
+
 def extract_facts(text):
     """纯代码抽硬事实：机构主体 / 金额数量 / 代号型号。宁可少，不许编。"""
     t = text or ""
@@ -172,11 +301,37 @@ def extract_facts(text):
             amts.append(v)
     for m in _CODE_RE.finditer(t):
         codes.append(m.group(0))
+    # 英文实体：泄露文件、外媒原文多为英文，原判据只有中文后缀会导致整类判 0 事实
+    for m in _EN_ORG_RE.finditer(t):
+        v = m.group(1).strip(" ,.;:()")
+        if 6 <= len(v) <= 56:
+            orgs.append(v)
+    for m in _EN_AMT_RE.finditer(t):
+        v = m.group(1).strip()
+        if re.search(r"\d", v):
+            amts.append(v)
+    _o = [x for x in dict.fromkeys(orgs) if re.search(r"[\u4e00-\u9fa5]", str(x))]
+    _oe = [x for x in dict.fromkeys(orgs) if not re.search(r"[\u4e00-\u9fa5]", str(x))]
     return {
-        "orgs": list(dict.fromkeys(orgs))[:3],
+        "orgs": (_o[:3] + _oe[:3])[:6],
         "amts": list(dict.fromkeys(amts))[:3],
         "codes": list(dict.fromkeys(codes))[:3],
     }
+
+
+_SLUG = re.compile(r'^(?:story|article|news|[a-z]{3,})\d{5,}', re.I)
+
+
+def repair_title(t, body):
+    """TITLE_REPAIR 列表页锚文本是 slug（如 story20261217 10166299）时，用正文首行做标题。"""
+    t = (t or '').strip()
+    if t and not _SLUG.match(t) and len(t) >= 10 and zh_ratio(t) >= 0.35:
+        return t
+    for ln in (body or '').split('\n')[:12]:
+        ln = ln.strip()
+        if 10 <= len(ln) <= 42 and zh_ratio(ln) >= 0.6:
+            return ln
+    return t
 
 
 def title_in_body(title, body):
@@ -197,46 +352,194 @@ def zh_ratio(t):
     return len(re.findall(u"[\u4e00-\u9fa5]", t2)) / float(max(1, len(t2)))
 
 
-def translate_zh(text, cap=4200):
-    """英文原文机翻成中文（纯接口，不用模型）。分批 600 字，失败保留原文。"""
+_TR_CACHE = {}
+_TR_CACHE_PATH = "/tmp/intelhub_tr_cache.json"
+
+
+def _tr_load():
+    global _TR_CACHE
+    try:
+        import json as _j
+        if os.path.exists(_TR_CACHE_PATH):
+            _TR_CACHE = _j.load(open(_TR_CACHE_PATH, encoding="utf-8"))
+    except Exception:
+        _TR_CACHE = {}
+
+
+def _tr_save():
+    try:
+        import json as _j
+        _j.dump(_TR_CACHE, open(_TR_CACHE_PATH, "w", encoding="utf-8"), ensure_ascii=False)
+    except Exception:
+        pass
+
+
+def _tr_google(chunk):
+    r = requests.get(
+        "https://translate.googleapis.com/translate_a/single",
+        params={"client": "gtx", "sl": "auto", "tl": "zh-CN", "dt": "t", "q": chunk},
+        headers=UA, timeout=4)
+    data = r.json()
+    return "".join(x[0] for x in data[0] if x and x[0])
+
+
+def _tr_mymemory(chunk):
+    # MyMemory 免费额度按字符计，单请求上限 500 字符，超出静默截断
+    r = requests.get("https://api.mymemory.translated.net/get",
+                     params={"q": chunk[:480], "langpair": "en|zh-CN"},
+                     headers=UA, timeout=12)
+    d = r.json()
+    if d.get("responseStatus") == 200:
+        t = (d.get("responseData") or {}).get("translatedText") or ""
+        if t and "MYMEMORY WARNING" not in t.upper():
+            return t
+    return ""
+
+
+def translate_zh(text, cap=1600):
+    """英文原文机翻成中文。Google 不通时走 MyMemory，两路都失败就返回空（上层保留原文）。"""
     text = (text or "")[:cap]
     if not text.strip():
         return ""
+    if not _TR_CACHE:
+        _tr_load()
+    key = text[:200]
+    if key in _TR_CACHE:
+        return _TR_CACHE[key]
     out = []
-    for i in range(0, len(text), 600):
-        chunk = text[i:i + 600]
+    budget = cap
+    for i in range(0, len(text), 450):
+        chunk = text[i:i + 450]
+        got = ""
         try:
-            r = requests.get(
-                "https://translate.googleapis.com/translate_a/single",
-                params={"client": "gtx", "sl": "auto", "tl": "zh-CN", "dt": "t", "q": chunk},
-                headers=UA, timeout=15)
-            data = r.json()
-            out.append("".join(x[0] for x in data[0] if x and x[0]))
-        except Exception as e:
-            print("TR-SKIP %s" % str(e)[:40])
-            return ""
-    return "".join(out)
+            got = _tr_google(chunk)
+        except Exception:
+            got = ""
+        if not got:
+            try:
+                got = _tr_mymemory(chunk)
+            except Exception:
+                got = ""
+        if not got:
+            return ""  # 翻不出来就不产出伪中文
+        out.append(got)
+        budget -= len(chunk)
+        if budget <= 0:
+            break
+    res = "".join(out)
+    if res:
+        _TR_CACHE[key] = res
+        if len(_TR_CACHE) > 3000:
+            _TR_CACHE.clear()
+        _tr_save()
+    return res
+
+
+
+_IMG_BAD = re.compile(r"(logo|icon|avatar|sprite|placeholder|blank|spacer|1x1|pixel|emoji|qrcode|qr[-_]|erweima|badge|button|loading|default|watermark|share[-_]?(img|pic)|/static/.*download|mc\.yandex|google-analytics|googletagmanager|doubleclick|/watch/|counter|beacon|analytics|stat\.)", re.I)
+_IMG_TAG = re.compile(r"<img\b[^>]*>", re.I)
+_IMG_ATTR = re.compile(r"(src|data-src|data-original|data-lazy-src|data-actualsrc|srcset|data-srcset)\s*=\s*[\"']([^\"']+)[\"']", re.I)
+
+
+def _img_ok_url(u):
+    """图片 URL 质量校验：排除站标、二维码、占位图、跟踪像素、矢量图。"""
+    if not u or not str(u).startswith("http"):
+        return ""
+    if _IMG_BAD.search(u):
+        return ""
+    if re.search(r"\.(svg|gif)$", u, re.I):
+        return ""
+    return u
+
+
+def _best_from_srcset(v):
+    best, bw = "", 0
+    for part in (v or "").split(","):
+        seg = part.strip().split()
+        if not seg:
+            continue
+        u = seg[0]
+        w = 1
+        if len(seg) > 1:
+            m = re.match(r"(\d+)([wx])", seg[1])
+            if m:
+                w = int(m.group(1))
+        if w >= bw:
+            bw, best = w, u
+    return best
+
+
+def _pick_img(html, base_url):
+    """og:image 缺失或不合格时，从正文 img 标签挑一张最像新闻配图的。"""
+    if not html:
+        return ""
+    cands = []
+    for tag in _IMG_TAG.findall(html)[:100]:
+        d = {}
+        for k, v in _IMG_ATTR.findall(tag):
+            d[k.lower()] = v
+        u = d.get("src") or d.get("data-src") or d.get("data-original") or d.get("data-lazy-src") or d.get("data-actualsrc") or ""
+        ss = d.get("srcset") or d.get("data-srcset") or ""
+        if ss:
+            u2 = _best_from_srcset(ss)
+            if u2 and (not u or u.startswith("data:")):
+                u = u2
+        if not u or u.startswith("data:"):
+            continue
+        # 小尺寸图（图标、按钮）排除
+        try:
+            w = int(re.search(r"width\s*=\s*[\"']?(\d+)", tag).group(1))
+            h = int(re.search(r"height\s*=\s*[\"']?(\d+)", tag).group(1))
+            if w and h and (w < 180 or h < 100):
+                continue
+        except Exception:
+            pass
+        u = urllib.parse.urljoin(base_url, u)
+        if _img_ok_url(u):
+            cands.append(u)
+    if cands:
+        return cands[0]
+    m = re.search(r'"image"\s*:\s*(?:\{\s*"url"\s*:\s*)?"(https?://[^"]+\.(?:jpg|jpeg|png|webp))"', html or "", re.I)
+    return _img_ok_url(m.group(1)) if m else ""
 
 
 def get(url, timeout=20, jina=False):
     try:
         r = requests.get(url, headers=UA, timeout=timeout)
+        # 编码纠正：响应头无 charset 时 requests 默认 ISO-8859-1，中文页面会整页乱码
+        if (r.encoding or "").lower() in ("iso-8859-1", "ascii"):
+            m = re.search(rb'charset=["\']?([\w-]+)', r.content[:3000], re.I)
+            r.encoding = (m.group(1).decode("ascii", "ignore") if m else (r.apparent_encoding or "utf-8"))
         if r.status_code < 400:
+            # RENDER_ON_THIN 200 但只有 JS 壳（正文抽不出）时，改真实浏览器渲染
+            if len(r.text) < 4500 and not os.environ.get('INTELHUB_NO_RENDER'):
+                try:
+                    import fetch_layer
+                    _ok, _txt, _how = fetch_layer.render(url)
+                    if _ok and len(_txt) > len(r.text):
+                        return _txt
+                except Exception:
+                    pass
             return r.text
         code = r.status_code
     except Exception:
         code = 0
-    if jina:
-        ju = "https://r.jina.ai/" + url
-        r2 = requests.get(ju, headers=UA, timeout=timeout + 10)
-        if r2.status_code < 400:
-            return r2.text
+    # jina 出口 2026-12 起不通，改真实浏览器渲染兜底
+    try:
+        if os.environ.get('INTELHUB_NO_RENDER'): raise RuntimeError('render off')
+        import fetch_layer
+        ok, txt, _how = fetch_layer.render(url)
+        if ok and txt:
+            return txt
+    except Exception:
+        pass
     raise RuntimeError("HTTP %s" % code)
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--shard", type=int, required=True)
+    ap.add_argument("--sample", type=int, default=0, help="每轮源抽样数，0=全量")
     ap.add_argument("--total", type=int, default=8)
     ap.add_argument("--n", type=int, default=40)
     ap.add_argument("--body-max", type=int, default=BODY_MAX)
@@ -247,6 +550,15 @@ def main():
     a = ap.parse_args()
 
     srcs = json.loads(get(a.sources_url)) if a.sources_url else json.load(open(a.sources, encoding="utf-8"))
+    # ROTATE_SEED: 每 30 分钟窗口打散一次源顺序，避免固定切分导致后段源长期饿死
+    try:
+        import random as _rnd
+        _seed = int(time.time() // 1800)
+        _rnd.Random(_seed).shuffle(srcs)
+    except Exception:
+        pass
+    if a.sample and a.sample < len(srcs):
+        srcs = srcs[:a.sample]
     mine = [s for i, s in enumerate(srcs) if i % a.total == a.shard][:a.n]
 
     rows = []
@@ -273,6 +585,7 @@ def main():
             _ph(s.get("host"), "src_ok")
             for it in items[:60]:
                 it["source"] = (s.get("name") or s.get("host") or "")[:60]
+                it["published"] = _fix_date(it)
                 it["host"] = (s.get("host") or "")[:80]
                 rows.append(it)
         except Exception as e:
@@ -284,27 +597,38 @@ def main():
         rows = [r for r in rows if _ts(r.get("published")) == 0 or _ts(r.get("published")) >= cutoff]
     stats["fresh"] = len(rows)
     # 新的排前面，先给最新的抓正文
-    rows.sort(key=lambda r: -_ts(r.get("published")))
+    # 栏目页/导航页剔除：否则抽到的“正文”全是订阅引导与栏目列表
+    rows = [r for r in rows if _url_score(r.get("url") or "") >= 0]
+    stats["after_urlq"] = len(rows)
+    rows.sort(key=lambda r: (-_ts(r.get("published")), -_url_score(r.get("url") or "")))
     picked = rows[:a.body_max]
     for it in picked:
         stats["body_tried"] += 1
         try:
-            body = ""
-            for _uj in (False, True):
-                try:
-                    body = extract_body(get(it["url"], timeout=15, jina=_uj))
-                except Exception:
-                    body = ""
-                if len(re.findall(r"[\u4e00-\u9fa5]", body)) >= 180:
-                    break
+            html_text = get(it["url"], timeout=15, jina=True)
+            body = extract_body(html_text)
             han = len(re.findall(r"[\u4e00-\u9fa5]", body))
-            en = len(re.findall(r"[A-Za-z]", body))
-            _zh = zh_ratio(body)
-            _en_ok = (en >= 900 and _zh < 0.3)
-            hit = title_in_body(it.get("title") or "", body) or _en_ok
-            if (han >= BODY_MIN or _en_ok) and hit:
+            lat = len(re.findall(r"[A-Za-z]", body))
+            _img = ""
+            for _pat in (r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)',
+                         r'<meta[^>]+name=["\']twitter:image["\'][^>]+content=["\']([^"\']+)',
+                         r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image["\']'):
+                _m = re.search(_pat, html_text, re.I)
+                if _m and _m.group(1).startswith("http"):
+                    _img = _m.group(1)
+                    break
+            _img = _img_ok_url(_img)
+            if not _img:
+                try:
+                    _img = _pick_img(html_text, it["url"])
+                except Exception:
+                    _img = ""
+            if _body_ok(it, body):
+                it["image"] = _img
+                if _img:
+                    stats["img_ok"] = stats.get("img_ok", 0) + 1
                 it["body"] = body[:8000]
-                it["body_len"] = han if han >= BODY_MIN else len(body)
+                it["body_len"] = max(han, lat)
                 stats["body_ok"] += 1
                 _ph(it.get("host"), "body_ok")
             else:
@@ -318,7 +642,7 @@ def main():
             _ph(it.get("host"), "fail")
             print("BODY-SKIP %s %s" % (it["url"][:60], str(e)[:40]))
         # 英文/外文原文：就地机翻成中文，翻不出来就不回传（中文研判写不出英文料的深度）
-        if (it.get("body_len") or 0) >= BODY_MIN and zh_ratio(it.get("body") or "") < 0.5:
+        if (it.get("body_len") or 0) >= BODY_MIN and len(re.findall(r"[\u4e00-\u9fa5]", it.get("body") or "")) >= BODY_MIN and zh_ratio(it.get("body") or "") < 0.5:
             tr = translate_zh(it.get("body") or "")
             if tr and zh_ratio(tr) >= 0.5:
                 it["body_orig"] = it["body"][:1200]
@@ -339,6 +663,9 @@ def main():
             stats["drop_short"] = stats.get("drop_short", 0) + 1
             _ph(x.get("host"), "drop_short")
             continue
+        # TITLE_REPAIR 先修 slug 标题，再做串台校验
+        if _SLUG.match((x.get("title") or '').strip()):
+            x["title"] = repair_title(x.get("title"), x.get("body"))
         # ① 串台/样板门：标题必须真的在正文里出现
         if not title_in_body(x.get("title", ""), x.get("body", "")):
             stats["drop_offtopic"] = stats.get("drop_offtopic", 0) + 1
@@ -353,6 +680,16 @@ def main():
             _ph(x.get("host"), "drop_nofact")
             continue
         keep.append(x)
+    # 跨索引页去重：同一篇文章常被 recent/external/edited 同时列出
+    _seen, _uniq = set(), []
+    for x in keep:
+        u = (x.get("url") or "").split("?")[0].rstrip("/").lower()
+        if not u or u in _seen:
+            continue
+        _seen.add(u)
+        _uniq.append(x)
+    stats["dedup_removed"] = len(keep) - len(_uniq)
+    keep = _uniq
     # 事实多的排前面：服务器按顺序吃，先消化证据最足的
     keep.sort(key=lambda x: (-x.get("fact_n", 0), -int(x.get("body_len") or 0)))
     stats["items"] = len(keep)
