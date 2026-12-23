@@ -52,32 +52,6 @@
   "china_hits": 0
  },
  {
-  "host": "rand.org",
-  "base": "https://rand.org/",
-  "ref": "https://www.rand.org/",
-  "name": "国防战略委员会 |兰特",
-  "cat": "gov",
-  "cats": [
-   "gov",
-   "osint",
-   "thinktank"
-  ],
-  "folders": [
-   "美国十大智库",
-   "美国政府机构",
-   "美国网络安全组织"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 3,
-  "feed_url": null,
-  "kind": null,
-  "status": "need_jina",
-  "latest": null,
-  "recent30": 0,
-  "china_hits": 0
- },
- {
   "host": "epochtimes.com",
   "base": "https://epochtimes.com/",
   "ref": "https://www.epochtimes.com/gb/instant-news.htm",
@@ -128,72 +102,6 @@
   "china_hits": 0
  },
  {
-  "host": "state.gov",
-  "base": "https://state.gov/",
-  "ref": "https://www.state.gov/",
-  "name": "美国国务院 – 主页",
-  "cat": "gov",
-  "cats": [
-   "gov"
-  ],
-  "folders": [
-   "美国政府机构"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 2,
-  "feed_url": "https://www.state.gov/feed/",
-  "kind": "html_link",
-  "status": "watch",
-  "latest": null,
-  "recent30": 0,
-  "china_hits": 0
- },
- {
-  "host": "home.treasury.gov",
-  "base": "https://home.treasury.gov/",
-  "ref": "https://home.treasury.gov/",
-  "name": "美国财政部",
-  "cat": "gov",
-  "cats": [
-   "gov"
-  ],
-  "folders": [
-   "美国政府机构"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 2,
-  "feed_url": "https://home.treasury.gov/rss.xml",
-  "kind": "path",
-  "status": "stale",
-  "latest": "2026-07-22",
-  "recent30": 0,
-  "china_hits": 0
- },
- {
-  "host": "castro.house.gov",
-  "base": "https://castro.house.gov/",
-  "ref": "https://castro.house.gov/media-center/press-releases/castro-gallagher-baldwin-introduce-open-translation-center-act-to-strengthen-translations-of-open-source-materials-from-russia-china-and-other-nations-of-strategic-interest",
-  "name": "卡斯特罗和加拉格尔提出两党法案，以改善联邦政府之间的情报共享 |美国国会议员华金·卡斯特罗",
-  "cat": "gov",
-  "cats": [
-   "gov"
-  ],
-  "folders": [
-   "美翻译中心"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 2,
-  "feed_url": "https://castro.house.gov/rss/feeds/",
-  "kind": "html_link",
-  "status": "active",
-  "latest": "2026-09-16",
-  "recent30": 6,
-  "china_hits": 1
- },
- {
   "host": "odni.gov",
   "base": "https://odni.gov/",
   "ref": "https://www.odni.gov/index.php#:~:text=COUNTERINFLUENCE.%20FMIC%20leads%20the%20Intelligence%20Community%20and%20interagency",
@@ -238,50 +146,6 @@
   "china_hits": 1
  },
  {
-  "host": "oversight.house.gov",
-  "base": "https://oversight.house.gov/",
-  "ref": "https://oversight.house.gov/",
-  "name": "美国众议院监督和问责委员会",
-  "cat": "gov",
-  "cats": [
-   "gov"
-  ],
-  "folders": [
-   "美国政府机构"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": "https://oversight.house.gov/feed",
-  "kind": "path",
-  "status": "stale",
-  "latest": "2020-12-04",
-  "recent30": 0,
-  "china_hits": 3
- },
- {
-  "host": "uscc.gov",
-  "base": "https://uscc.gov/",
-  "ref": "https://www.uscc.gov/",
-  "name": "美国-中国 |经济与安全审查委员会",
-  "cat": "gov",
-  "cats": [
-   "gov"
-  ],
-  "folders": [
-   "美国政府机构"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": null,
-  "kind": null,
-  "status": "need_jina",
-  "latest": null,
-  "recent30": 0,
-  "china_hits": 0
- },
- {
   "host": "dhs.gov",
   "base": "https://dhs.gov/",
   "ref": "https://www.dhs.gov/",
@@ -324,50 +188,6 @@
   "latest": null,
   "recent30": 0,
   "china_hits": 0
- },
- {
-  "host": "whitehouse.gov",
-  "base": "https://whitehouse.gov/",
-  "ref": "https://www.whitehouse.gov/nsc/",
-  "name": "国家安全委员会（NSC）",
-  "cat": "gov",
-  "cats": [
-   "gov"
-  ],
-  "folders": [
-   "美国政府机构"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": "https://whitehouse.gov/news/rss",
-  "kind": "path",
-  "status": "watch",
-  "latest": "2026-09-17",
-  "recent30": 30,
-  "china_hits": 0
- },
- {
-  "host": "nukib.gov.cz",
-  "base": "https://nukib.gov.cz/",
-  "ref": "https://nukib.gov.cz/en/",
-  "name": "捷克国家网络和信息安全局 - 主页",
-  "cat": "gov",
-  "cats": [
-   "gov"
-  ],
-  "folders": [
-   "美国政府机构"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": "https://nukib.gov.cz/rss.xml",
-  "kind": "path",
-  "status": "active",
-  "latest": "2026-09-15",
-  "recent30": 5,
-  "china_hits": 2
  },
  {
   "host": "isc.independent.gov.uk",
@@ -459,28 +279,6 @@
   "note": "10-15海外节点探活直连可用,补RSS"
  },
  {
-  "host": "international.gc.ca",
-  "base": "https://international.gc.ca/",
-  "ref": "https://www.international.gc.ca/global-affairs-affaires-mondiales/home-accueil.aspx?lang=eng",
-  "name": "加拿大全球事务部 – 主页",
-  "cat": "gov",
-  "cats": [
-   "gov"
-  ],
-  "folders": [
-   "美国政府机构"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": null,
-  "kind": null,
-  "status": "need_jina",
-  "latest": null,
-  "recent30": 0,
-  "china_hits": 0
- },
- {
   "host": "hsgac.senate.gov",
   "base": "https://hsgac.senate.gov/",
   "ref": "https://www.hsgac.senate.gov/subcommittees/investigations/",
@@ -500,28 +298,6 @@
   "status": "watch",
   "latest": null,
   "recent30": 0,
-  "china_hits": 0
- },
- {
-  "host": "ustr.gov",
-  "base": "https://ustr.gov/",
-  "ref": "https://ustr.gov/",
-  "name": "美国贸易代表",
-  "cat": "gov",
-  "cats": [
-   "gov"
-  ],
-  "folders": [
-   "美国政府机构"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": "https://ustr.gov/rss.xml",
-  "kind": "path",
-  "status": "watch",
-  "latest": "2026-09-16",
-  "recent30": 7,
   "china_hits": 0
  },
  {
@@ -569,98 +345,10 @@
   "china_hits": 0
  },
  {
-  "host": "cse-cst.gc.ca",
-  "base": "https://cse-cst.gc.ca/",
-  "ref": "https://www.cse-cst.gc.ca/en",
-  "name": "加拿大通信安全机构",
-  "cat": "gov",
-  "cats": [
-   "gov"
-  ],
-  "folders": [
-   "五眼联盟网站"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": null,
-  "kind": null,
-  "status": "need_jina",
-  "latest": null,
-  "recent30": 0,
-  "china_hits": 0
- },
- {
-  "host": "gcsb.govt.nz",
-  "base": "https://gcsb.govt.nz/",
-  "ref": "https://www.gcsb.govt.nz/",
-  "name": "新西兰政府通讯保安局",
-  "cat": "gov",
-  "cats": [
-   "gov"
-  ],
-  "folders": [
-   "五眼联盟网站"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": "https://gcsb.govt.nz/news/rss",
-  "kind": "path",
-  "status": "stale",
-  "latest": "2026-03-10",
-  "recent30": 0,
-  "china_hits": 5
- },
- {
-  "host": "gchq.gov.uk",
-  "base": "https://gchq.gov.uk/",
-  "ref": "https://www.gchq.gov.uk/",
-  "name": "英国政府通讯总部",
-  "cat": "gov",
-  "cats": [
-   "gov"
-  ],
-  "folders": [
-   "五眼联盟网站"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": null,
-  "kind": null,
-  "status": "need_jina",
-  "latest": null,
-  "recent30": 0,
-  "china_hits": 0
- },
- {
   "host": "nsa.gov",
   "base": "https://nsa.gov/",
   "ref": "https://www.nsa.gov/",
   "name": "美国国家安全局 |中央安全局",
-  "cat": "gov",
-  "cats": [
-   "gov"
-  ],
-  "folders": [
-   "五眼联盟网站"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": null,
-  "kind": null,
-  "status": "need_jina",
-  "latest": null,
-  "recent30": 0,
-  "china_hits": 0
- },
- {
-  "host": "homeaffairs.gov.au",
-  "base": "https://homeaffairs.gov.au/",
-  "ref": "https://www.homeaffairs.gov.au/",
-  "name": "澳大利亚内政事务总署",
   "cat": "gov",
   "cats": [
    "gov"
@@ -840,31 +528,6 @@
   "mode": "full",
   "region": "over",
   "bookmarks": 4,
-  "feed_url": null,
-  "kind": null,
-  "status": "need_jina",
-  "latest": null,
-  "recent30": 0,
-  "china_hits": 0
- },
- {
-  "host": "zaobao.com.sg",
-  "base": "https://zaobao.com.sg/",
-  "ref": "https://www.zaobao.com.sg/global",
-  "name": "即时新闻 | 联合早报",
-  "cat": "media",
-  "cats": [
-   "media",
-   "osint"
-  ],
-  "folders": [
-   "即时",
-   "台湾民意调查",
-   "外媒中文网"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 3,
   "feed_url": null,
   "kind": null,
   "status": "need_jina",
@@ -1252,54 +915,10 @@
   "china_hits": 0
  },
  {
-  "host": "lutounet.com",
-  "base": "https://lutounet.com/",
-  "ref": "http://www.lutounet.com/",
-  "name": "路透中文网",
-  "cat": "media",
-  "cats": [
-   "media"
-  ],
-  "folders": [
-   "外媒中文网"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": null,
-  "kind": null,
-  "status": "need_jina",
-  "latest": null,
-  "recent30": 0,
-  "china_hits": 0
- },
- {
   "host": "ihuawen.com",
   "base": "https://ihuawen.com/",
   "ref": "https://www.ihuawen.com/",
   "name": "今日华闻",
-  "cat": "media",
-  "cats": [
-   "media"
-  ],
-  "folders": [
-   "外媒中文网"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": null,
-  "kind": null,
-  "status": "need_jina",
-  "latest": null,
-  "recent30": 0,
-  "china_hits": 0
- },
- {
-  "host": "huaxia.net.au",
-  "base": "https://huaxia.net.au/",
-  "ref": "http://www.huaxia.net.au/",
-  "name": "华厦传媒-澳洲新闻|国际新闻|澳洲分类信息|华人社团|AM 1629",
   "cat": "media",
   "cats": [
    "media"
@@ -1337,28 +956,6 @@
   "status": "need_jina",
   "latest": null,
   "recent30": 0,
-  "china_hits": 0
- },
- {
-  "host": "fm961.com",
-  "base": "https://fm961.com/",
-  "ref": "https://www.fm961.com/home_c.php?1704695830",
-  "name": "加拿大中文电台AM1470 FM96.1",
-  "cat": "media",
-  "cats": [
-   "media"
-  ],
-  "folders": [
-   "外媒中文网"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": "https://fm961.com/rss.xml",
-  "kind": "path",
-  "status": "watch",
-  "latest": "2026-09-17",
-  "recent30": 8,
   "china_hits": 0
  },
  {
@@ -1968,50 +1565,6 @@
   "china_hits": 0
  },
  {
-  "host": "osintteam.com",
-  "base": "https://osintteam.com/",
-  "ref": "https://osintteam.com/",
-  "name": "OSINT TEAM - 开源情报博客",
-  "cat": "osint",
-  "cats": [
-   "osint"
-  ],
-  "folders": [
-   "美国网络安全组织"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": "https://www.osintteam.com/rss/",
-  "kind": "html_link",
-  "status": "stale",
-  "latest": "2025-10-01",
-  "recent30": 0,
-  "china_hits": 3
- },
- {
-  "host": "welivesecurity.com",
-  "base": "https://welivesecurity.com/",
-  "ref": "https://www.welivesecurity.com/en/",
-  "name": "Award-winning news, views, and insight from th",
-  "cat": "osint",
-  "cats": [
-   "osint"
-  ],
-  "folders": [
-   "美国网络安全组织"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": "https://welivesecurity.com/feed",
-  "kind": "path",
-  "status": "active",
-  "latest": "2026-09-16",
-  "recent30": 6,
-  "china_hits": 9
- },
- {
   "host": "bleepingcomputer.com",
   "base": "https://bleepingcomputer.com/",
   "ref": "https://www.bleepingcomputer.com/",
@@ -2054,28 +1607,6 @@
   "latest": "2026-09-17",
   "recent30": 50,
   "china_hits": 15
- },
- {
-  "host": "osintonchina.com",
-  "base": "https://osintonchina.com/",
-  "ref": "https://osintonchina.com/",
-  "name": "中国开源情报公司",
-  "cat": "osint",
-  "cats": [
-   "osint"
-  ],
-  "folders": [
-   "开源情报知识"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": "https://osintonchina.com/rss.xml",
-  "kind": "path",
-  "status": "stale",
-  "latest": "2022-10-28",
-  "recent30": 0,
-  "china_hits": 4
  },
  {
   "host": "blog.tibcert.org",
@@ -2232,50 +1763,6 @@
   "china_hits": 10
  },
  {
-  "host": "intelligence.house.gov",
-  "base": "https://intelligence.house.gov/",
-  "ref": "https://intelligence.house.gov/",
-  "name": "众议院情报委员会",
-  "cat": "osint",
-  "cats": [
-   "osint"
-  ],
-  "folders": [
-   "开源情报知识"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": "https://intelligence.house.gov/feed",
-  "kind": "path",
-  "status": "active",
-  "latest": "2026-09-15",
-  "recent30": 7,
-  "china_hits": 3
- },
- {
-  "host": "twz.com",
-  "base": "https://twz.com/",
-  "ref": "https://www.twz.com/",
-  "name": "战区",
-  "cat": "osint",
-  "cats": [
-   "osint"
-  ],
-  "folders": [
-   "开源情报知识"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": "https://www.twz.com/feed",
-  "kind": "html_link",
-  "status": "active",
-  "latest": "2026-09-17",
-  "recent30": 49,
-  "china_hits": 22
- },
- {
   "host": "feed.laborinfocn7.com",
   "base": "https://feed.laborinfocn7.com/",
   "ref": "https://feed.laborinfocn7.com/",
@@ -2324,28 +1811,6 @@
   "base": "https://cdpweb.org/",
   "ref": "https://www.cdpweb.org/",
   "name": "中国民主党",
-  "cat": "osint",
-  "cats": [
-   "osint"
-  ],
-  "folders": [
-   "开源情报知识"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": null,
-  "kind": null,
-  "status": "need_jina",
-  "latest": null,
-  "recent30": 0,
-  "china_hits": 0
- },
- {
-  "host": "uschinadialogue.georgetown.edu",
-  "base": "https://uschinadialogue.georgetown.edu/",
-  "ref": "https://uschinadialogue.georgetown.edu/cn/",
-  "name": "美中全球议题对话项目",
   "cat": "osint",
   "cats": [
    "osint"
@@ -2765,28 +2230,6 @@
   "china_hits": 0
  },
  {
-  "host": "gallup.com",
-  "base": "https://gallup.com/",
-  "ref": "https://www.gallup.com/home.aspx",
-  "name": "盖洛普 - 工作场所咨询与全球研究",
-  "cat": "thinktank",
-  "cats": [
-   "thinktank"
-  ],
-  "folders": [
-   "常用智库"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": "https://www.gallup.com/sitemaps/content.xml",
-  "kind": "html_link",
-  "status": "watch",
-  "latest": null,
-  "recent30": 0,
-  "china_hits": 0
- },
- {
   "host": "merics.org",
   "base": "https://merics.org/",
   "ref": "https://merics.org/en",
@@ -2963,28 +2406,6 @@
   "china_hits": 4
  },
  {
-  "host": "sipri.org",
-  "base": "https://sipri.org/",
-  "ref": "https://www.sipri.org/",
-  "name": "斯德哥尔摩国际和平研究所",
-  "cat": "thinktank",
-  "cats": [
-   "thinktank"
-  ],
-  "folders": [
-   "常用智库"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": null,
-  "kind": null,
-  "status": "need_jina",
-  "latest": null,
-  "recent30": 0,
-  "china_hits": 0
- },
- {
   "host": "globalaffairs.org",
   "base": "https://globalaffairs.org/",
   "ref": "https://globalaffairs.org/",
@@ -3005,50 +2426,6 @@
   "latest": "2026-09-17",
   "recent30": 3,
   "china_hits": 2
- },
- {
-  "host": "hinrichfoundation.com",
-  "base": "https://hinrichfoundation.com/",
-  "ref": "https://www.hinrichfoundation.com/",
-  "name": "Hinrich基金会 |促进可持续的全球贸易",
-  "cat": "thinktank",
-  "cats": [
-   "thinktank"
-  ],
-  "folders": [
-   "其他智库"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": null,
-  "kind": null,
-  "status": "need_jina",
-  "latest": null,
-  "recent30": 0,
-  "china_hits": 0
- },
- {
-  "host": "thinktankwatch.com",
-  "base": "https://thinktankwatch.com/",
-  "ref": "http://www.thinktankwatch.com/",
-  "name": "智库观察",
-  "cat": "thinktank",
-  "cats": [
-   "thinktank"
-  ],
-  "folders": [
-   "其他智库"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": "http://www.thinktankwatch.com/feeds/posts/default",
-  "kind": "html_link",
-  "status": "active",
-  "latest": "2026-09-14",
-  "recent30": 4,
-  "china_hits": 11
  },
  {
   "host": "ember-climate.org",
@@ -3137,28 +2514,6 @@
   "latest": null,
   "recent30": 0,
   "china_hits": 0
- },
- {
-  "host": "dfrlab.org",
-  "base": "https://dfrlab.org/",
-  "ref": "https://dfrlab.org/",
-  "name": "DFRLab - DFRLab（大西洋理事会对华研究）",
-  "cat": "thinktank",
-  "cats": [
-   "thinktank"
-  ],
-  "folders": [
-   "其他智库"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": "https://dfrlab.org/feed/",
-  "kind": "html_link",
-  "status": "active",
-  "latest": "2026-09-17",
-  "recent30": 3,
-  "china_hits": 1
  },
  {
   "host": "etnc.info",
@@ -3271,28 +2626,6 @@
   "china_hits": 9
  },
  {
-  "host": "ui4freedom.org",
-  "base": "https://ui4freedom.org/",
-  "ref": "https://ui4freedom.org/UIF_help/",
-  "name": "UIforFreedom - 官方文档 | UIF",
-  "cat": "thinktank",
-  "cats": [
-   "thinktank"
-  ],
-  "folders": [
-   "其他智库"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": "https://ui4freedom.org/UIF_help/blog/rss.xml",
-  "kind": "html_link",
-  "status": "stale",
-  "latest": "2024-11-30",
-  "recent30": 0,
-  "china_hits": 4
- },
- {
   "host": "fdd.org",
   "base": "https://fdd.org/",
   "ref": "https://www.fdd.org/",
@@ -3319,28 +2652,6 @@
   "base": "https://brookings.edu/",
   "ref": "https://www.brookings.edu/",
   "name": "布鲁金斯 - 质量。独立。冲击。",
-  "cat": "thinktank",
-  "cats": [
-   "thinktank"
-  ],
-  "folders": [
-   "美国十大智库"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": null,
-  "kind": null,
-  "status": "need_jina",
-  "latest": null,
-  "recent30": 0,
-  "china_hits": 0
- },
- {
-  "host": "carnegieendowment.org",
-  "base": "https://carnegieendowment.org/",
-  "ref": "https://carnegieendowment.org/",
-  "name": "卡内基国际和平研究院",
   "cat": "thinktank",
   "cats": [
    "thinktank"
@@ -3513,50 +2824,6 @@
   "china_hits": 10
  },
  {
-  "host": "itif.org",
-  "base": "https://itif.org/",
-  "ref": "https://itif.org/",
-  "name": "科技政策智库信息技术与创新基金会（ITIF）",
-  "cat": "thinktank",
-  "cats": [
-   "thinktank"
-  ],
-  "folders": [
-   "美国十大智库"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": "https://itif.org/feed/rss.xml",
-  "kind": "html_link",
-  "status": "active",
-  "latest": "2026-11-17",
-  "recent30": 45,
-  "china_hits": 12
- },
- {
-  "host": "theoutlawocean.com",
-  "base": "https://theoutlawocean.com/",
-  "ref": "https://www.theoutlawocean.com/investigations/china-the-superpower-of-seafood/",
-  "name": "中国：海鲜的超级大国 |Outlaw 海洋项目",
-  "cat": "thinktank",
-  "cats": [
-   "thinktank"
-  ],
-  "folders": [
-   "美国十大智库"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": null,
-  "kind": null,
-  "status": "need_jina",
-  "latest": null,
-  "recent30": 0,
-  "china_hits": 0
- },
- {
   "host": "jp.sentinelone.com",
   "base": "https://jp.sentinelone.com/",
   "ref": "https://jp.sentinelone.com/labs/",
@@ -3577,28 +2844,6 @@
   "latest": "2026-09-16",
   "recent30": 1,
   "china_hits": 6
- },
- {
-  "host": "amro-asia.org",
-  "base": "https://amro-asia.org/",
-  "ref": "https://amro-asia.org/",
-  "name": "东盟+3宏观经济研究办公室",
-  "cat": "thinktank",
-  "cats": [
-   "thinktank"
-  ],
-  "folders": [
-   "中国十大智库"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": "https://amro-asia.org/feed",
-  "kind": "path",
-  "status": "active",
-  "latest": "2026-09-17",
-  "recent30": 10,
-  "china_hits": 1
  },
  {
   "host": "jiia.or.jp",
@@ -3645,50 +2890,6 @@
   "china_hits": 0
  },
  {
-  "host": "imi.org.ua",
-  "base": "https://imi.org.ua/",
-  "ref": "https://imi.org.ua/en/",
-  "name": "大众信息研究所（乌克兰）",
-  "cat": "thinktank",
-  "cats": [
-   "thinktank"
-  ],
-  "folders": [
-   "世界智库"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": "https://imi.org.ua/en/feed",
-  "kind": "html_link",
-  "status": "watch",
-  "latest": null,
-  "recent30": 0,
-  "china_hits": 0
- },
- {
-  "host": "ifw-kiel.de",
-  "base": "https://ifw-kiel.de/",
-  "ref": "https://www.ifw-kiel.de/",
-  "name": "基尔研究所 - 理解和塑造全球化 |基尔研究所",
-  "cat": "thinktank",
-  "cats": [
-   "thinktank"
-  ],
-  "folders": [
-   "世界智库"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": null,
-  "kind": null,
-  "status": "need_jina",
-  "latest": null,
-  "recent30": 0,
-  "china_hits": 0
- },
- {
   "host": "theatlantic.com",
   "base": "https://theatlantic.com/",
   "ref": "https://www.theatlantic.com/",
@@ -3709,28 +2910,6 @@
   "latest": "2026-09-17",
   "recent30": 25,
   "china_hits": 9
- },
- {
-  "host": "ipsos.com",
-  "base": "https://ipsos.com/",
-  "ref": "https://www.ipsos.com/zh-cn",
-  "name": "Ipsos | 全球领先的用户洞察与策略咨询公司",
-  "cat": "thinktank",
-  "cats": [
-   "thinktank"
-  ],
-  "folders": [
-   "研究中心"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": null,
-  "kind": null,
-  "status": "need_jina",
-  "latest": null,
-  "recent30": 0,
-  "china_hits": 0
  },
  {
   "host": "eastasiaforum.org",
@@ -3774,72 +2953,6 @@
   "status": "active",
   "latest": "2026-09-17",
   "recent30": 10,
-  "china_hits": 1
- },
- {
-  "host": "conflictarm.com",
-  "base": "https://conflictarm.com/",
-  "ref": "https://www.conflictarm.com/",
-  "name": "冲突军备研究",
-  "cat": "thinktank",
-  "cats": [
-   "thinktank"
-  ],
-  "folders": [
-   "分析评论库"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": null,
-  "kind": null,
-  "status": "need_jina",
-  "latest": null,
-  "recent30": 0,
-  "china_hits": 0
- },
- {
-  "host": "ejfoundation.org",
-  "base": "https://ejfoundation.org/",
-  "ref": "https://ejfoundation.org/",
-  "name": "环境正义基金会 |主页",
-  "cat": "thinktank",
-  "cats": [
-   "thinktank"
-  ],
-  "folders": [
-   "分析评论库"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": null,
-  "kind": null,
-  "status": "need_jina",
-  "latest": null,
-  "recent30": 0,
-  "china_hits": 0
- },
- {
-  "host": "gids-hamburg.de",
-  "base": "https://gids-hamburg.de/",
-  "ref": "https://gids-hamburg.de/",
-  "name": "GIDS – 德国国防与战略研究所 （GIDS） - 汉堡",
-  "cat": "thinktank",
-  "cats": [
-   "thinktank"
-  ],
-  "folders": [
-   "分析评论库"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": "https://gids-hamburg.de/feed/",
-  "kind": "html_link",
-  "status": "active",
-  "latest": "2026-09-01",
-  "recent30": 1,
   "china_hits": 1
  },
  {
@@ -3930,50 +3043,6 @@
   "latest": "2022-09-25",
   "recent30": 0,
   "china_hits": 0
- },
- {
-  "host": "usali.org",
-  "base": "https://usali.org/",
-  "ref": "https://usali.org/",
-  "name": "美亚法律研究所",
-  "cat": "ngo",
-  "cats": [
-   "ngo"
-  ],
-  "folders": [
-   "各类组织官网"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 2,
-  "feed_url": null,
-  "kind": null,
-  "status": "need_jina",
-  "latest": null,
-  "recent30": 0,
-  "china_hits": 0
- },
- {
-  "host": "seajunction.org",
-  "base": "https://seajunction.org/",
-  "ref": "https://seajunction.org/",
-  "name": "电子图书馆 - SEA Junction",
-  "cat": "ngo",
-  "cats": [
-   "ngo"
-  ],
-  "folders": [
-   "其他组织"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 2,
-  "feed_url": "https://seajunction.org/feed/",
-  "kind": "html_link",
-  "status": "active",
-  "latest": "2026-09-02",
-  "recent30": 1,
-  "china_hits": 1
  },
  {
   "host": "news.usni.org",
@@ -4088,28 +3157,6 @@
   "china_hits": 0
  },
  {
-  "host": "worldjusticeproject.org",
-  "base": "https://worldjusticeproject.org/",
-  "ref": "https://worldjusticeproject.org/",
-  "name": "世界正义工程（法治指数）",
-  "cat": "ngo",
-  "cats": [
-   "ngo"
-  ],
-  "folders": [
-   "各类组织官网"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": "https://worldjusticeproject.org/rss.xml",
-  "kind": "path",
-  "status": "stale",
-  "latest": "2015-12-22",
-  "recent30": 0,
-  "china_hits": 2
- },
- {
   "host": "news.china.com.au",
   "base": "https://news.china.com.au/",
   "ref": "https://news.china.com.au/",
@@ -4196,28 +3243,6 @@
   "latest": "2026-09-17",
   "recent30": 10,
   "china_hits": 7
- },
- {
-  "host": "hausderdemokratie.de",
-  "base": "https://hausderdemokratie.de/",
-  "ref": "https://www.hausderdemokratie.de/Veranstaltung?event_id=527&event_link=Veranstaltungen&show_event=",
-  "name": "HdDM 德国民主之家",
-  "cat": "ngo",
-  "cats": [
-   "ngo"
-  ],
-  "folders": [
-   "各类组织官网"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": null,
-  "kind": null,
-  "status": "need_jina",
-  "latest": null,
-  "recent30": 0,
-  "china_hits": 0
  },
  {
   "host": "chinadeviants.org",
@@ -4396,50 +3421,6 @@
   "china_hits": 0
  },
  {
-  "host": "samadamsaward.ch",
-  "base": "https://samadamsaward.ch/",
-  "ref": "https://samadamsaward.ch/",
-  "name": "山姆·亚当斯情报诚信协会",
-  "cat": "ngo",
-  "cats": [
-   "ngo"
-  ],
-  "folders": [
-   "其他组织"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": "https://samadamsaward.ch/feed",
-  "kind": "path",
-  "status": "stale",
-  "latest": "2026-01-14",
-  "recent30": 0,
-  "china_hits": 3
- },
- {
-  "host": "americanswhotellthetruth.org",
-  "base": "https://americanswhotellthetruth.org/",
-  "ref": "https://americanswhotellthetruth.org/portraits/sibel-edmonds/",
-  "name": "Sibel Edmonds - 说实话的美国人",
-  "cat": "ngo",
-  "cats": [
-   "ngo"
-  ],
-  "folders": [
-   "其他组织"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": "https://americanswhotellthetruth.org/feed",
-  "kind": "path",
-  "status": "active",
-  "latest": "2026-09-11",
-  "recent30": 2,
-  "china_hits": 2
- },
- {
   "host": "aiddata.org",
   "base": "https://aiddata.org/",
   "ref": "https://www.aiddata.org/",
@@ -4572,54 +3553,10 @@
   "china_hits": 1
  },
  {
-  "host": "cipe.org",
-  "base": "https://cipe.org/",
-  "ref": "https://www.cipe.org/",
-  "name": "我们是 CIPE - 国际私营企业中心",
-  "cat": "ngo",
-  "cats": [
-   "ngo"
-  ],
-  "folders": [
-   "美国国家民主基金会"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": "https://www.cipe.org/feed/",
-  "kind": "html_link",
-  "status": "stale",
-  "latest": "2026-08-11",
-  "recent30": 0,
-  "china_hits": 0
- },
- {
   "host": "solidaritycenter.org",
   "base": "https://solidaritycenter.org/",
   "ref": "https://www.solidaritycenter.org/",
   "name": "团结中心 - 在全球范围内促进工人权利",
-  "cat": "ngo",
-  "cats": [
-   "ngo"
-  ],
-  "folders": [
-   "美国国家民主基金会"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": null,
-  "kind": null,
-  "status": "need_jina",
-  "latest": null,
-  "recent30": 0,
-  "china_hits": 0
- },
- {
-  "host": "globalhand.org",
-  "base": "https://globalhand.org/",
-  "ref": "https://www.globalhand.org/en/organisations/24349",
-  "name": "美国国际劳工团结中心 （Solidarity Center） |企业非政府组织合作伙伴关系",
   "cat": "ngo",
   "cats": [
    "ngo"
@@ -4746,28 +3683,6 @@
   "latest": null,
   "recent30": 0,
   "china_hits": 0
- },
- {
-  "host": "cira.exovera.com",
-  "base": "https://cira.exovera.com/",
-  "ref": "https://cira.exovera.com/",
-  "name": "CIRA：情报研究与分析中心",
-  "cat": "ngo",
-  "cats": [
-   "ngo"
-  ],
-  "folders": [
-   "美国国家民主基金会"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": "https://cira.exovera.com/feed/",
-  "kind": "html_link",
-  "status": "stale",
-  "latest": "2023-10-19",
-  "recent30": 0,
-  "china_hits": 7
  },
  {
   "host": "dpcla.org",
@@ -5056,94 +3971,6 @@
   "china_hits": 0
  },
  {
-  "host": "global-unions.org",
-  "base": "https://global-unions.org/",
-  "ref": "https://www.global-unions.org/",
-  "name": "全球工会 - 携手争取工人权利",
-  "cat": "ngo",
-  "cats": [
-   "ngo"
-  ],
-  "folders": [
-   "劳工组织"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": "https://www.global-unions.org/spip.php?page=backend",
-  "kind": "html_link",
-  "status": "watch",
-  "latest": "2026-08-27",
-  "recent30": 1,
-  "china_hits": 0
- },
- {
-  "host": "workersrights.org",
-  "base": "https://workersrights.org/",
-  "ref": "https://www.workersrights.org/",
-  "name": "工人权利联盟",
-  "cat": "ngo",
-  "cats": [
-   "ngo"
-  ],
-  "folders": [
-   "劳工组织"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": null,
-  "kind": null,
-  "status": "need_jina",
-  "latest": null,
-  "recent30": 0,
-  "china_hits": 0
- },
- {
-  "host": "walkfree.org",
-  "base": "https://walkfree.org/",
-  "ref": "https://www.walkfree.org/global-slavery-index/",
-  "name": "全球奴隶制指数 |自由行走",
-  "cat": "ngo",
-  "cats": [
-   "ngo"
-  ],
-  "folders": [
-   "人口买卖监测"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": "https://walkfree.org/feed",
-  "kind": "path",
-  "status": "active",
-  "latest": "2026-09-17",
-  "recent30": 3,
-  "china_hits": 7
- },
- {
-  "host": "polarisproject.org",
-  "base": "https://polarisproject.org/",
-  "ref": "https://polarisproject.org/",
-  "name": "Polaris",
-  "cat": "ngo",
-  "cats": [
-   "ngo"
-  ],
-  "folders": [
-   "人口买卖监测"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": "https://polarisproject.org/feed",
-  "kind": "path",
-  "status": "stale",
-  "latest": "2026-03-26",
-  "recent30": 0,
-  "china_hits": 1
- },
- {
   "host": "ijm.org",
   "base": "https://ijm.org/",
   "ref": "https://www.ijm.org/",
@@ -5210,94 +4037,6 @@
   "china_hits": 0
  },
  {
-  "host": "unodc.org",
-  "base": "https://unodc.org/",
-  "ref": "https://www.unodc.org/",
-  "name": "联合国毒品和犯罪问题办公室",
-  "cat": "ngo",
-  "cats": [
-   "ngo"
-  ],
-  "folders": [
-   "人口买卖监测"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": null,
-  "kind": null,
-  "status": "need_jina",
-  "latest": null,
-  "recent30": 0,
-  "china_hits": 0
- },
- {
-  "host": "ilo.org",
-  "base": "https://ilo.org/",
-  "ref": "https://www.ilo.org/",
-  "name": "国际劳工组织主页 |国际劳工组织",
-  "cat": "ngo",
-  "cats": [
-   "ngo"
-  ],
-  "folders": [
-   "人口买卖监测"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": null,
-  "kind": null,
-  "status": "need_jina",
-  "latest": null,
-  "recent30": 0,
-  "china_hits": 0
- },
- {
-  "host": "snopes.com",
-  "base": "https://snopes.com/",
-  "ref": "https://www.snopes.com/",
-  "name": "Snopes（事实核查）",
-  "cat": "ngo",
-  "cats": [
-   "ngo"
-  ],
-  "folders": [
-   "事实核查"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": "https://snopes.com/feed",
-  "kind": "path",
-  "status": "active",
-  "latest": "2026-09-17",
-  "recent30": 20,
-  "china_hits": 4
- },
- {
-  "host": "factcheck.org",
-  "base": "https://factcheck.org/",
-  "ref": "https://www.factcheck.org/",
-  "name": "FactCheck（美国事实核查）",
-  "cat": "ngo",
-  "cats": [
-   "ngo"
-  ],
-  "folders": [
-   "事实核查"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": "https://www.factcheck.org/feed/",
-  "kind": "html_link",
-  "status": "active",
-  "latest": "2026-09-17",
-  "recent30": 10,
-  "china_hits": 2
- },
- {
   "host": "poynter.org",
   "base": "https://poynter.org/",
   "ref": "https://www.poynter.org/",
@@ -5318,28 +4057,6 @@
   "latest": null,
   "recent30": 0,
   "china_hits": 0
- },
- {
-  "host": "fullfact.org",
-  "base": "https://fullfact.org/",
-  "ref": "https://fullfact.org/latest/",
-  "name": "最新事实核查 – 完整事实（英国）",
-  "cat": "ngo",
-  "cats": [
-   "ngo"
-  ],
-  "folders": [
-   "事实核查"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": "https://fullfact.org/feed/",
-  "kind": "html_link",
-  "status": "active",
-  "latest": "2026-09-17",
-  "recent30": 10,
-  "china_hits": 3
  },
  {
   "host": "mediabiasfactcheck.com",
@@ -5386,28 +4103,6 @@
   "china_hits": 3
  },
  {
-  "host": "openleaks.org",
-  "base": "https://openleaks.org/",
-  "ref": "https://openleaks.org/",
-  "name": "Open Leaks",
-  "cat": "ngo",
-  "cats": [
-   "ngo"
-  ],
-  "folders": [
-   "维基解密"
-  ],
-  "mode": "titles_only",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": "https://openleaks.org/feed/",
-  "kind": "html_link",
-  "status": "stale",
-  "latest": "2026-07-20",
-  "recent30": 0,
-  "china_hits": 5
- },
- {
   "host": "transparency.org",
   "base": "https://transparency.org/",
   "ref": "https://www.transparency.org/en/",
@@ -5428,28 +4123,6 @@
   "latest": "2026-09-15",
   "recent30": 2,
   "china_hits": 5
- },
- {
-  "host": "cryptome.org",
-  "base": "https://cryptome.org/",
-  "ref": "https://cryptome.org/",
-  "name": "Cryptome",
-  "cat": "ngo",
-  "cats": [
-   "ngo"
-  ],
-  "folders": [
-   "维基解密"
-  ],
-  "mode": "titles_only",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": null,
-  "kind": null,
-  "status": "need_jina",
-  "latest": null,
-  "recent30": 0,
-  "china_hits": 0
  },
  {
   "host": "publicintelligence.net",
@@ -5672,28 +4345,6 @@
   "china_hits": 0
  },
  {
-  "host": "chinatimes.com.hk",
-  "base": "https://chinatimes.com.hk/",
-  "ref": "https://chinatimes.com.hk/20200809/23606",
-  "name": "索罗斯和开放社会基金会 - 中华時報China Times",
-  "cat": "ngo",
-  "cats": [
-   "ngo"
-  ],
-  "folders": [
-   "美国国家民主基金会"
-  ],
-  "mode": "full",
-  "region": "tw/hk",
-  "bookmarks": 1,
-  "feed_url": "https://chinatimes.com.hk/comments/feed",
-  "kind": "html_link",
-  "status": "stale",
-  "latest": "2026-07-08",
-  "recent30": 0,
-  "china_hits": 1
- },
- {
   "host": "clb.org.hk",
   "base": "https://clb.org.hk/",
   "ref": "https://clb.org.hk/zh-hans",
@@ -5782,28 +4433,6 @@
   "china_hits": 0
  },
  {
-  "host": "hackread.com",
-  "base": "https://hackread.com/",
-  "ref": "https://hackread.com/",
-  "name": "Hackread - 最新的网络安全新闻、新闻稿和技术",
-  "cat": "rss",
-  "cats": [
-   "rss"
-  ],
-  "folders": [
-   "定期提供"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": null,
-  "kind": null,
-  "status": "need_jina",
-  "latest": null,
-  "recent30": 0,
-  "china_hits": 0
- },
- {
   "host": "hrichina.substack.com",
   "base": "https://hrichina.substack.com/",
   "ref": "https://hrichina.substack.com/",
@@ -5846,28 +4475,6 @@
   "latest": null,
   "recent30": 0,
   "china_hits": 0
- },
- {
-  "host": "rhg.com",
-  "base": "https://rhg.com/",
-  "ref": "https://rhg.com/china/",
-  "name": "中国 – 荣鼎咨询集团（每月2-3篇）",
-  "cat": "rss",
-  "cats": [
-   "rss"
-  ],
-  "folders": [
-   "定期提供"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": "https://rhg.com/feed",
-  "kind": "path",
-  "status": "stale",
-  "latest": "2026-05-06",
-  "recent30": 0,
-  "china_hits": 3
  },
  {
   "host": "studentsforafreetibet.org",
@@ -5934,28 +4541,6 @@
   "latest": "2026-09-08",
   "recent30": 1,
   "china_hits": 12
- },
- {
-  "host": "jpolrisk.com",
-  "base": "https://jpolrisk.com/",
-  "ref": "https://www.jpolrisk.com/",
-  "name": "政治风险杂志",
-  "cat": "rss",
-  "cats": [
-   "rss"
-  ],
-  "folders": [
-   "定期提供"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": "https://www.jpolrisk.com/feed/",
-  "kind": "html_link",
-  "status": "stale",
-  "latest": "2026-08-14",
-  "recent30": 0,
-  "china_hits": 4
  },
  {
   "host": "h-china.org",
@@ -6090,72 +4675,6 @@
   "china_hits": 4
  },
  {
-  "host": "thebureauinvestigates.com",
-  "base": "https://thebureauinvestigates.com/",
-  "ref": "https://www.thebureauinvestigates.com/",
-  "name": "新闻调查局",
-  "cat": "rss",
-  "cats": [
-   "rss"
-  ],
-  "folders": [
-   "重要"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": null,
-  "kind": null,
-  "status": "need_jina",
-  "latest": null,
-  "recent30": 0,
-  "china_hits": 0
- },
- {
-  "host": "hkaccountability.org",
-  "base": "https://hkaccountability.org/",
-  "ref": "https://hkaccountability.org/",
-  "name": "HK Archive",
-  "cat": "rss",
-  "cats": [
-   "rss"
-  ],
-  "folders": [
-   "重要"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": null,
-  "kind": null,
-  "status": "need_jina",
-  "latest": null,
-  "recent30": 0,
-  "china_hits": 0
- },
- {
-  "host": "energyandcleanair.org",
-  "base": "https://energyandcleanair.org/",
-  "ref": "https://energyandcleanair.org/zh/",
-  "name": "能源与清洁空气研究中心 (CREA)",
-  "cat": "rss",
-  "cats": [
-   "rss"
-  ],
-  "folders": [
-   "重要"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": "https://energyandcleanair.org/zh/feed/",
-  "kind": "html_link",
-  "status": "active",
-  "latest": "2026-09-17",
-  "recent30": 3,
-  "china_hits": 14
- },
- {
   "host": "feed.laborinfocn3.com",
   "base": "https://feed.laborinfocn3.com/",
   "ref": "https://feed.laborinfocn3.com/",
@@ -6182,29 +4701,6 @@
   "base": "https://cn.nikkei.com/",
   "ref": "https://cn.nikkei.com/",
   "name": "日经中文网",
-  "cat": "media",
-  "cats": [
-   "media",
-   "rss"
-  ],
-  "folders": [
-   "扩源·2026-10-14"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 0,
-  "feed_url": null,
-  "kind": null,
-  "status": "need_jina",
-  "latest": null,
-  "recent30": 0,
-  "china_hits": 0
- },
- {
-  "host": "cn.yna.co.kr",
-  "base": "https://cn.yna.co.kr/",
-  "ref": "https://cn.yna.co.kr/",
-  "name": "韩联社中文",
   "cat": "media",
   "cats": [
    "media",
@@ -6707,52 +5203,6 @@
   "china_hits": 0
  },
  {
-  "host": "www.whitehouse.gov",
-  "base": "https://www.whitehouse.gov/",
-  "ref": "https://www.whitehouse.gov/",
-  "name": "美国白宫",
-  "cat": "gov",
-  "cats": [
-   "gov",
-   "rss"
-  ],
-  "folders": [
-   "扩源·2026-10-14"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 0,
-  "feed_url": "https://www.whitehouse.gov/news/rss",
-  "kind": "path",
-  "status": "active",
-  "latest": "2026-10-10",
-  "recent30": 30,
-  "china_hits": 1
- },
- {
-  "host": "www.state.gov",
-  "base": "https://www.state.gov/",
-  "ref": "https://www.state.gov/",
-  "name": "美国国务院",
-  "cat": "gov",
-  "cats": [
-   "gov",
-   "rss"
-  ],
-  "folders": [
-   "扩源·2026-10-14"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 0,
-  "feed_url": "https://www.state.gov/feed/",
-  "kind": "html_link",
-  "status": "watch",
-  "latest": null,
-  "recent30": 0,
-  "china_hits": 0
- },
- {
   "host": "www.commerce.gov",
   "base": "https://www.commerce.gov/",
   "ref": "https://www.commerce.gov/",
@@ -6798,53 +5248,6 @@
   "recent30": 0,
   "china_hits": 80,
   "note": "10-15海外节点探活直连可用,补RSS"
- },
- {
-  "host": "ec.europa.eu",
-  "base": "https://ec.europa.eu/",
-  "ref": "https://ec.europa.eu/",
-  "name": "欧盟委员会",
-  "cat": "gov",
-  "cats": [
-   "gov",
-   "rss"
-  ],
-  "folders": [
-   "扩源·2026-10-14",
-   "扩源·2026-10-19-权威硬料"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 0,
-  "feed_url": "https://ec.europa.eu/commission/presscorner/api/rss?language=en",
-  "kind": "html_link",
-  "status": "active",
-  "latest": null,
-  "recent30": 0,
-  "china_hits": 0
- },
- {
-  "host": "www.nato.int",
-  "base": "https://www.nato.int/",
-  "ref": "https://www.nato.int/",
-  "name": "北约",
-  "cat": "gov",
-  "cats": [
-   "gov",
-   "rss"
-  ],
-  "folders": [
-   "扩源·2026-10-14"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 0,
-  "feed_url": null,
-  "kind": null,
-  "status": "need_jina",
-  "latest": null,
-  "recent30": 0,
-  "china_hits": 0
  },
  {
   "host": "www.meti.go.jp",
@@ -6893,52 +5296,6 @@
   "china_hits": 0
  },
  {
-  "host": "www.mining.com",
-  "base": "https://www.mining.com/",
-  "ref": "https://www.mining.com/",
-  "name": "Mining.com 全球矿业资讯",
-  "cat": "media",
-  "cats": [
-   "media",
-   "rss"
-  ],
-  "folders": [
-   "定期提供"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 0,
-  "feed_url": "https://www.mining.com/feed/",
-  "kind": "rss",
-  "status": "active",
-  "latest": "2026-10-14",
-  "recent30": 0,
-  "china_hits": 4
- },
- {
-  "host": "oilprice.com",
-  "base": "https://oilprice.com/",
-  "ref": "https://oilprice.com/",
-  "name": "OilPrice 国际能源资讯",
-  "cat": "media",
-  "cats": [
-   "media",
-   "rss"
-  ],
-  "folders": [
-   "定期提供"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 0,
-  "feed_url": "https://oilprice.com/rss/main",
-  "kind": "rss",
-  "status": "active",
-  "latest": "2026-10-14",
-  "recent30": 0,
-  "china_hits": 2
- },
- {
   "host": "asia.nikkei.com",
   "base": "https://asia.nikkei.com/",
   "ref": "https://asia.nikkei.com/",
@@ -6960,29 +5317,6 @@
   "latest": "2026-10-14",
   "recent30": 0,
   "china_hits": 4
- },
- {
-  "host": "www.defensenews.com",
-  "base": "https://www.defensenews.com/",
-  "ref": "https://www.defensenews.com/",
-  "name": "Defense News 防务新闻",
-  "cat": "media",
-  "cats": [
-   "media",
-   "rss"
-  ],
-  "folders": [
-   "定期提供"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 0,
-  "feed_url": "https://www.defensenews.com/arc/outboundfeeds/rss/",
-  "kind": "rss",
-  "status": "active",
-  "latest": "2026-10-14",
-  "recent30": 0,
-  "china_hits": 1
  },
  {
   "host": "news.google.com/reuters",
@@ -7210,29 +5544,6 @@
   "note": "探活100条可用"
  },
  {
-  "host": "english.kyodonews.net",
-  "base": "https://english.kyodonews.net/",
-  "ref": "https://english.kyodonews.net/",
-  "name": "共同社英文版Kyodo（台海军事密集）",
-  "cat": "media",
-  "cats": [
-   "media",
-   "rss"
-  ],
-  "folders": [
-   "权威硬新闻·10-19扩源"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 0,
-  "feed_url": "https://english.kyodonews.net/rss/news.xml",
-  "kind": "rss",
-  "status": "need_jina",
-  "china_hits": 8,
-  "added": "2026-10-19",
-  "note": "海外实测失效：Kyodo英文RSS全部404（news/all/asia-pacific）（2026-10-19）"
- },
- {
   "host": "www.upi.com",
   "base": "https://www.upi.com/",
   "ref": "https://www.upi.com/",
@@ -7298,98 +5609,6 @@
   "status": "active",
   "china_hits": 7,
   "added": "2026-10-19"
- },
- {
-  "host": "www.reutersagency.com",
-  "base": "https://www.reutersagency.com/",
-  "ref": "https://www.reutersagency.com/",
-  "name": "路透社ReutersAgency（通讯社头条）",
-  "cat": "media",
-  "cats": [
-   "media",
-   "rss"
-  ],
-  "folders": [
-   "权威硬新闻·10-19扩源"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 0,
-  "feed_url": "https://www.reutersagency.com/feed/?best-topics=top-news&post_type=best",
-  "kind": "rss",
-  "status": "need_jina",
-  "china_hits": 8,
-  "added": "2026-10-19",
-  "note": "海外实测失效：ReutersAgency feed 404停用（2026-10-19）"
- },
- {
-  "host": "defensenews.com",
-  "base": "https://www.defensenews.com/",
-  "ref": "https://www.defensenews.com/",
-  "name": "Defense News 防务新闻（国防工业与军事）",
-  "cat": "media",
-  "cats": [
-   "media",
-   "rss"
-  ],
-  "folders": [
-   "扩源·2026-10-19-权威硬料"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 0,
-  "feed_url": "https://www.defensenews.com/arc/outboundfeeds/rss/",
-  "kind": "html_link",
-  "status": "active",
-  "latest": null,
-  "recent30": 0,
-  "china_hits": 0
- },
- {
-  "host": "mining.com",
-  "base": "https://www.mining.com/",
-  "ref": "https://www.mining.com/",
-  "name": "MINING.COM 全球矿业（稀土/关键矿产）",
-  "cat": "media",
-  "cats": [
-   "media",
-   "rss"
-  ],
-  "folders": [
-   "扩源·2026-10-19-权威硬料"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 0,
-  "feed_url": "https://www.mining.com/feed/",
-  "kind": "html_link",
-  "status": "active",
-  "latest": null,
-  "recent30": 0,
-  "china_hits": 0
- },
- {
-  "host": "navalnews.com",
-  "base": "https://www.navalnews.com/",
-  "ref": "https://www.navalnews.com/",
-  "name": "法国海军新闻网 Naval News（舰艇与海上安全）",
-  "cat": "media",
-  "cats": [
-   "media",
-   "rss"
-  ],
-  "folders": [
-   "扩源·2026-10-19-权威硬料"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 0,
-  "feed_url": "https://www.navalnews.com/feed/",
-  "kind": "html_link",
-  "status": "active",
-  "latest": null,
-  "recent30": 0,
-  "china_hits": 0
  },
  {
   "host": "news.google.com/miningweekly",
@@ -14547,20 +12766,6 @@
   "mode": "full"
  },
  {
-  "host": "www.janes.com",
-  "base": "https://www.janes.com/fees/news/rss",
-  "name": "Janes国防",
-  "cat": "军事安全",
-  "cats": [
-   "军事",
-   "一手"
-  ],
-  "folders": [
-   "核心池"
-  ],
-  "mode": "full"
- },
- {
   "host": "www.csis.org",
   "base": "https://www.csis.org/feed",
   "name": "CSIS智库",
@@ -14589,98 +12794,12 @@
   "mode": "full"
  },
  {
-  "host": "www.mining.com",
-  "base": "https://www.mining.com/feed/",
-  "name": "Mining.com",
-  "cat": "资源能源",
-  "cats": [
-   "矿业",
-   "一手"
-  ],
-  "folders": [
-   "核心池"
-  ],
-  "mode": "full"
- },
- {
-  "host": "oilprice.com",
-  "base": "https://oilprice.com/rss/main.xml",
-  "name": "OilPrice",
-  "cat": "资源能源",
-  "cats": [
-   "能源",
-   "一手"
-  ],
-  "folders": [
-   "核心池"
-  ],
-  "mode": "full"
- },
- {
   "host": "www.semianalysis.com",
   "base": "https://www.semianalysis.com/feed",
   "name": "Semianalysis",
   "cat": "科技安全",
   "cats": [
    "半导体",
-   "一手"
-  ],
-  "folders": [
-   "核心池"
-  ],
-  "mode": "full"
- },
- {
-  "host": "www.3g.co.uk",
-  "base": "https://www.3g.co.uk/rss.xml",
-  "name": "3G科技",
-  "cat": "科技安全",
-  "cats": [
-   "科技",
-   "一手"
-  ],
-  "folders": [
-   "核心池"
-  ],
-  "mode": "full"
- },
- {
-  "host": "www.armyrecognition.com",
-  "base": "https://www.armyrecognition.com/feed",
-  "name": "Army Recognition",
-  "cat": "军事安全",
-  "cats": [
-   "军事",
-   "一手"
-  ],
-  "folders": [
-   "核心池"
-  ],
-  "mode": "full"
- },
- {
-  "host": "www.navalnews.com",
-  "base": "https://www.navalnews.com/feed/",
-  "name": "Naval News",
-  "cat": "军事安全",
-  "cats": [
-   "军事",
-   "海军",
-   "一手"
-  ],
-  "folders": [
-   "核心池"
-  ],
-  "mode": "full"
- },
- {
-  "host": "www.airrecognition.com",
-  "base": "https://www.airrecognition.com/feed",
-  "name": "Air Recognition",
-  "cat": "军事安全",
-  "cats": [
-   "军事",
-   "空军",
    "一手"
   ],
   "folders": [
@@ -14723,35 +12842,6 @@
   "cat": "hardnews",
   "cats": [
    "硬新闻",
-   "一手"
-  ],
-  "folders": [
-   "核心池"
-  ],
-  "mode": "full"
- },
- {
-  "host": "www.theverge.com",
-  "base": "https://www.theverge.com/rss/index.xml",
-  "name": "The Verge",
-  "cat": "科技安全",
-  "cats": [
-   "科技",
-   "一手"
-  ],
-  "folders": [
-   "核心池"
-  ],
-  "mode": "full"
- },
- {
-  "host": "techcrunch.com",
-  "base": "https://techcrunch.com/feed/",
-  "name": "TechCrunch",
-  "cat": "科技安全",
-  "cats": [
-   "科技",
-   "创业",
    "一手"
   ],
   "folders": [
@@ -14805,17 +12895,6 @@
   "ref": "https://churchinrowlandheights.org",
   "name": "Church in Rowland Heights",
   "cat": "海外华人宗教",
-  "lang": "en",
-  "status": "active",
-  "feed_url": null,
-  "kind": null
- },
- {
-  "host": "armstrongeconomics.com",
-  "base": "https://armstrongeconomics.com",
-  "ref": "https://armstrongeconomics.com",
-  "name": "Armstrong Economics",
-  "cat": "国际评论",
   "lang": "en",
   "status": "active",
   "feed_url": null,
@@ -14899,17 +12978,6 @@
   "kind": null
  },
  {
-  "host": "en.yna.co.kr",
-  "base": "https://en.yna.co.kr/",
-  "ref": "https://en.yna.co.kr/",
-  "name": "韩联社英文",
-  "cat": "日韩",
-  "lang": "en",
-  "status": "active",
-  "feed_url": null,
-  "kind": null
- },
- {
   "host": "www.straitstimes.com",
   "base": "https://www.straitstimes.com/asia",
   "ref": "https://www.straitstimes.com/asia",
@@ -14937,17 +13005,6 @@
   "ref": "https://focustaiwan.tw/",
   "name": "台湾聚焦",
   "cat": "台海",
-  "lang": "en",
-  "status": "active",
-  "feed_url": null,
-  "kind": null
- },
- {
-  "host": "www.manilatimes.net",
-  "base": "https://www.manilatimes.net/",
-  "ref": "https://www.manilatimes.net/",
-  "name": "菲律宾马尼拉时报",
-  "cat": "东南亚",
   "lang": "en",
   "status": "active",
   "feed_url": null,
@@ -15020,43 +13077,10 @@
   "kind": null
  },
  {
-  "host": "www.bis.gov",
-  "base": "https://www.bis.gov/newsroom",
-  "ref": "https://www.bis.gov/newsroom",
-  "name": "美工业与安全局BIS-新闻",
-  "cat": "官方公报",
-  "lang": "en",
-  "status": "active",
-  "feed_url": null,
-  "kind": null
- },
- {
   "host": "www.energy.gov",
   "base": "https://www.energy.gov/newsroom",
   "ref": "https://www.energy.gov/newsroom",
   "name": "美国能源部-新闻",
-  "cat": "官方公报",
-  "lang": "en",
-  "status": "active",
-  "feed_url": null,
-  "kind": null
- },
- {
-  "host": "www.wto.org",
-  "base": "https://www.wto.org/english/news_e/news_e.htm",
-  "ref": "https://www.wto.org/english/news_e/news_e.htm",
-  "name": "WTO-新闻",
-  "cat": "多边机制",
-  "lang": "en",
-  "status": "active",
-  "feed_url": null,
-  "kind": null
- },
- {
-  "host": "policy.trade.ec.europa.eu",
-  "base": "https://policy.trade.ec.europa.eu/news_en",
-  "ref": "https://policy.trade.ec.europa.eu/news_en",
-  "name": "欧盟贸易总署-新闻",
   "cat": "官方公报",
   "lang": "en",
   "status": "active",
@@ -15108,28 +13132,6 @@
   "kind": null
  },
  {
-  "host": "krebsonsecurity.com",
-  "base": "https://krebsonsecurity.com/feed/",
-  "ref": "https://krebsonsecurity.com/feed/",
-  "name": "Krebs网络安全",
-  "cat": "网络安全",
-  "lang": "en",
-  "status": "active",
-  "feed_url": null,
-  "kind": null
- },
- {
-  "host": "www.federalregister.gov",
-  "base": "https://www.federalregister.gov/documents.rss",
-  "ref": "https://www.federalregister.gov/documents.rss",
-  "name": "美国联邦公报",
-  "cat": "官方公报",
-  "lang": "en",
-  "status": "active",
-  "feed_url": null,
-  "kind": null
- },
- {
   "host": "therecord.media",
   "base": "https://therecord.media/feed",
   "ref": "https://therecord.media/feed",
@@ -15163,28 +13165,6 @@
   "kind": null
  },
  {
-  "host": "www.argusmedia.com",
-  "base": "https://www.argusmedia.com/en/rss",
-  "ref": "https://www.argusmedia.com/en/rss",
-  "name": "Argus Media能源",
-  "cat": "能源",
-  "lang": "en",
-  "status": "active",
-  "feed_url": null,
-  "kind": null
- },
- {
-  "host": "www.cybersecurity-insiders.com",
-  "base": "https://www.cybersecurity-insiders.com/feed/",
-  "ref": "https://www.cybersecurity-insiders.com/feed/",
-  "name": "Cybersecurity Insiders",
-  "cat": "网络安全",
-  "lang": "en",
-  "status": "active",
-  "feed_url": null,
-  "kind": null
- },
- {
   "host": "www.bis.doc.gov",
   "base": "https://www.bis.doc.gov/index.php/8-newsroom/updates?format=feed",
   "ref": "https://www.bis.doc.gov/index.php/8-newsroom/updates?format=feed",
@@ -15207,39 +13187,6 @@
   "kind": null
  },
  {
-  "host": "www.woodmac.com",
-  "base": "https://www.woodmac.com/newsroom/rss/",
-  "ref": "https://www.woodmac.com/newsroom/rss/",
-  "name": "Wood Mackenzie能源",
-  "cat": "能源",
-  "lang": "en",
-  "status": "active",
-  "feed_url": null,
-  "kind": null
- },
- {
-  "host": "www.theregister.com",
-  "base": "https://www.theregister.com/security/headlines.atom",
-  "ref": "https://www.theregister.com/security/headlines.atom",
-  "name": "The Register Security",
-  "cat": "网络安全",
-  "lang": "en",
-  "status": "active",
-  "feed_url": null,
-  "kind": null
- },
- {
-  "host": "cyberscoop.com",
-  "base": "https://cyberscoop.com/feed/",
-  "ref": "https://cyberscoop.com/feed/",
-  "name": "CyberScoop",
-  "cat": "网络安全",
-  "lang": "en",
-  "status": "active",
-  "feed_url": null,
-  "kind": null
- },
- {
   "host": "www.securityweek.com",
   "base": "https://www.securityweek.com/feed/",
   "ref": "https://www.securityweek.com/feed/",
@@ -15256,17 +13203,6 @@
   "ref": "https://www.mining-technology.com/feed/",
   "name": "Mining Technology",
   "cat": "资源矿产",
-  "lang": "en",
-  "status": "active",
-  "feed_url": null,
-  "kind": null
- },
- {
-  "host": "www.defenseone.com",
-  "base": "https://www.defenseone.com/rss/",
-  "ref": "https://www.defenseone.com/rss/",
-  "name": "Defense One",
-  "cat": "外交防务",
   "lang": "en",
   "status": "active",
   "feed_url": null,
@@ -15306,44 +13242,11 @@
   "kind": null
  },
  {
-  "host": "www.wired.com",
-  "base": "https://www.wired.com/feed/rss",
-  "ref": "https://www.wired.com/feed/rss",
-  "name": "Wired",
-  "cat": "科技产业",
-  "lang": "en",
-  "status": "active",
-  "feed_url": null,
-  "kind": null
- },
- {
   "host": "www.theinformation.com",
   "base": "https://www.theinformation.com/feed",
   "ref": "https://www.theinformation.com/feed",
   "name": "The Information",
   "cat": "科技产业",
-  "lang": "en",
-  "status": "active",
-  "feed_url": null,
-  "kind": null
- },
- {
-  "host": "gcaptain.com",
-  "base": "https://gcaptain.com/feed/",
-  "ref": "https://gcaptain.com/feed/",
-  "name": "gCaptain",
-  "cat": "航运能源",
-  "lang": "en",
-  "status": "active",
-  "feed_url": null,
-  "kind": null
- },
- {
-  "host": "tradewindsnews.com",
-  "base": "https://tradewindsnews.com/feed/",
-  "ref": "https://tradewindsnews.com/feed/",
-  "name": "TradeWinds",
-  "cat": "航运能源",
   "lang": "en",
   "status": "active",
   "feed_url": null,
@@ -15482,55 +13385,11 @@
   "kind": null
  },
  {
-  "host": "www.eeas.europa.eu",
-  "base": "https://www.eeas.europa.eu/eeas/latest-news_en",
-  "ref": "https://www.eeas.europa.eu/eeas/latest-news_en",
-  "name": "欧盟对外行动署EEAS",
-  "cat": "国防动态",
-  "lang": "en",
-  "status": "active",
-  "feed_url": null,
-  "kind": null
- },
- {
   "host": "www.mod.go.jp",
   "base": "https://www.mod.go.jp/e/press/",
   "ref": "https://www.mod.go.jp/e/press/",
   "name": "日本防卫省",
   "cat": "国防动态",
-  "lang": "en",
-  "status": "active",
-  "feed_url": null,
-  "kind": null
- },
- {
-  "host": "www.mnd.go.kr",
-  "base": "https://www.mnd.go.kr/mbshome/mbs/mndEN/",
-  "ref": "https://www.mnd.go.kr/mbshome/mbs/mndEN/",
-  "name": "韩国国防部",
-  "cat": "国防动态",
-  "lang": "en",
-  "status": "active",
-  "feed_url": null,
-  "kind": null
- },
- {
-  "host": "www.mod.gov.in",
-  "base": "https://www.mod.gov.in/press-releases",
-  "ref": "https://www.mod.gov.in/press-releases",
-  "name": "印度国防部",
-  "cat": "国防动态",
-  "lang": "en",
-  "status": "active",
-  "feed_url": null,
-  "kind": null
- },
- {
-  "host": "ofac.treasury.gov",
-  "base": "https://ofac.treasury.gov/recent-actions",
-  "ref": "https://ofac.treasury.gov/recent-actions",
-  "name": "美国财政部OFAC",
-  "cat": "出口管制",
   "lang": "en",
   "status": "active",
   "feed_url": null,
@@ -15559,17 +13418,6 @@
   "kind": null
  },
  {
-  "host": "www.worldbank.org",
-  "base": "https://www.worldbank.org/en/news",
-  "ref": "https://www.worldbank.org/en/news",
-  "name": "世界银行",
-  "cat": "出口管制",
-  "lang": "en",
-  "status": "active",
-  "feed_url": null,
-  "kind": null
- },
- {
   "host": "www.adb.org",
   "base": "https://www.adb.org/news",
   "ref": "https://www.adb.org/news",
@@ -15581,54 +13429,10 @@
   "kind": null
  },
  {
-  "host": "semiengineering.com",
-  "base": "https://semiengineering.com/",
-  "ref": "https://semiengineering.com/",
-  "name": "半导体工程SemiconductorEngineering",
-  "cat": "科技产业",
-  "lang": "en",
-  "status": "active",
-  "feed_url": null,
-  "kind": null
- },
- {
   "host": "www.eetimes.com",
   "base": "https://www.eetimes.com/",
   "ref": "https://www.eetimes.com/",
   "name": "电子工程时报EE Times",
-  "cat": "科技产业",
-  "lang": "en",
-  "status": "active",
-  "feed_url": null,
-  "kind": null
- },
- {
-  "host": "www.ijiwei.com",
-  "base": "https://www.ijiwei.com/",
-  "ref": "https://www.ijiwei.com/",
-  "name": "集微网",
-  "cat": "科技产业",
-  "lang": "en",
-  "status": "active",
-  "feed_url": null,
-  "kind": null
- },
- {
-  "host": "www.xinzhiyun.com",
-  "base": "https://www.xinzhiyun.com/",
-  "ref": "https://www.xinzhiyun.com/",
-  "name": "芯智讯",
-  "cat": "科技产业",
-  "lang": "en",
-  "status": "active",
-  "feed_url": null,
-  "kind": null
- },
- {
-  "host": "www.technologyreview.com",
-  "base": "https://www.technologyreview.com/",
-  "ref": "https://www.technologyreview.com/",
-  "name": "麻省理工科技评论",
   "cat": "科技产业",
   "lang": "en",
   "status": "active",
@@ -15647,76 +13451,10 @@
   "kind": null
  },
  {
-  "host": "spectrum.ieee.org",
-  "base": "https://spectrum.ieee.org/",
-  "ref": "https://spectrum.ieee.org/",
-  "name": "IEEE Spectrum",
-  "cat": "科技产业",
-  "lang": "en",
-  "status": "active",
-  "feed_url": null,
-  "kind": null
- },
- {
-  "host": "www.nature.com",
-  "base": "https://www.nature.com/news",
-  "ref": "https://www.nature.com/news",
-  "name": "自然新闻Nature",
-  "cat": "科技产业",
-  "lang": "en",
-  "status": "active",
-  "feed_url": null,
-  "kind": null
- },
- {
   "host": "www.science.org",
   "base": "https://www.science.org/news",
   "ref": "https://www.science.org/news",
   "name": "科学Science",
-  "cat": "科技产业",
-  "lang": "en",
-  "status": "active",
-  "feed_url": null,
-  "kind": null
- },
- {
-  "host": "thequantuminsider.com",
-  "base": "https://thequantuminsider.com/",
-  "ref": "https://thequantuminsider.com/",
-  "name": "量子计算报告",
-  "cat": "科技产业",
-  "lang": "en",
-  "status": "active",
-  "feed_url": null,
-  "kind": null
- },
- {
-  "host": "www.deeplearning.ai",
-  "base": "https://www.deeplearning.ai/the-batch/",
-  "ref": "https://www.deeplearning.ai/the-batch/",
-  "name": "AI前沿",
-  "cat": "科技产业",
-  "lang": "en",
-  "status": "active",
-  "feed_url": null,
-  "kind": null
- },
- {
-  "host": "www.nist.gov",
-  "base": "https://www.nist.gov/news-events/news",
-  "ref": "https://www.nist.gov/news-events/news",
-  "name": "美国国家标准与技术研究院NIST",
-  "cat": "科技产业",
-  "lang": "en",
-  "status": "active",
-  "feed_url": null,
-  "kind": null
- },
- {
-  "host": "www.nsf.gov",
-  "base": "https://www.nsf.gov/news/",
-  "ref": "https://www.nsf.gov/news/",
-  "name": "美国国家科学基金会NSF",
   "cat": "科技产业",
   "lang": "en",
   "status": "active",
@@ -15746,28 +13484,6 @@
   "kind": null
  },
  {
-  "host": "spaceref.com",
-  "base": "https://spaceref.com/",
-  "ref": "https://spaceref.com/",
-  "name": "航天科技新闻",
-  "cat": "网络安全",
-  "lang": "en",
-  "status": "active",
-  "feed_url": null,
-  "kind": null
- },
- {
-  "host": "www.satelliteevolution.com",
-  "base": "https://www.satelliteevolution.com/",
-  "ref": "https://www.satelliteevolution.com/",
-  "name": "卫星产业",
-  "cat": "网络安全",
-  "lang": "en",
-  "status": "active",
-  "feed_url": null,
-  "kind": null
- },
- {
   "host": "www.spacecom.mil",
   "base": "https://www.spacecom.mil/News/",
   "ref": "https://www.spacecom.mil/News/",
@@ -15779,32 +13495,10 @@
   "kind": null
  },
  {
-  "host": "www.itu.int",
-  "base": "https://www.itu.int/en/mediacentre/Pages/default.aspx",
-  "ref": "https://www.itu.int/en/mediacentre/Pages/default.aspx",
-  "name": "国际电信联盟ITU",
-  "cat": "网络安全",
-  "lang": "en",
-  "status": "active",
-  "feed_url": null,
-  "kind": null
- },
- {
   "host": "www.miningweekly.com",
   "base": "https://www.miningweekly.com/",
   "ref": "https://www.miningweekly.com/",
   "name": "矿业周刊MiningWeekly",
-  "cat": "资源能源",
-  "lang": "en",
-  "status": "active",
-  "feed_url": null,
-  "kind": null
- },
- {
-  "host": "www.metalbulletin.com",
-  "base": "https://www.metalbulletin.com/",
-  "ref": "https://www.metalbulletin.com/",
-  "name": "金属通报MetalBulletin",
   "cat": "资源能源",
   "lang": "en",
   "status": "active",
@@ -15834,17 +13528,6 @@
   "kind": null
  },
  {
-  "host": "www.world-nuclear.org",
-  "base": "https://www.world-nuclear.org/news",
-  "ref": "https://www.world-nuclear.org/news",
-  "name": "世界核协会WNA",
-  "cat": "资源能源",
-  "lang": "en",
-  "status": "active",
-  "feed_url": null,
-  "kind": null
- },
- {
   "host": "www.iaea.org",
   "base": "https://www.iaea.org/newscenter/news",
   "ref": "https://www.iaea.org/newscenter/news",
@@ -15867,17 +13550,6 @@
   "kind": null
  },
  {
-  "host": "news.smm.cn",
-  "base": "https://news.smm.cn/",
-  "ref": "https://news.smm.cn/",
-  "name": "上海有色网SMM",
-  "cat": "资源能源",
-  "lang": "en",
-  "status": "active",
-  "feed_url": null,
-  "kind": null
- },
- {
   "host": "www.thenewslens.com",
   "base": "https://www.thenewslens.com/",
   "ref": "https://www.thenewslens.com/",
@@ -15893,28 +13565,6 @@
   "base": "https://www.yomiuri.co.jp/",
   "ref": "https://www.yomiuri.co.jp/",
   "name": "读卖新闻",
-  "cat": "亚太媒体",
-  "lang": "en",
-  "status": "active",
-  "feed_url": null,
-  "kind": null
- },
- {
-  "host": "www.chosun.com",
-  "base": "https://www.chosun.com/",
-  "ref": "https://www.chosun.com/",
-  "name": "朝鲜日报",
-  "cat": "亚太媒体",
-  "lang": "en",
-  "status": "active",
-  "feed_url": null,
-  "kind": null
- },
- {
-  "host": "www.yna.co.kr",
-  "base": "https://www.yna.co.kr/",
-  "ref": "https://www.yna.co.kr/",
-  "name": "韩联社",
   "cat": "亚太媒体",
   "lang": "en",
   "status": "active",
@@ -15977,17 +13627,6 @@
   "kind": null
  },
  {
-  "host": "e.vnexpress.net",
-  "base": "https://e.vnexpress.net/",
-  "ref": "https://e.vnexpress.net/",
-  "name": "越南快讯",
-  "cat": "亚太媒体",
-  "lang": "en",
-  "status": "active",
-  "feed_url": null,
-  "kind": null
- },
- {
   "host": "www.theaustralian.com.au",
   "base": "https://www.theaustralian.com.au/",
   "ref": "https://www.theaustralian.com.au/",
@@ -16025,17 +13664,6 @@
   "base": "https://www.savetibet.org/",
   "ref": "https://www.savetibet.org/",
   "name": "国际声援西藏运动",
-  "cat": "台海",
-  "lang": "zh",
-  "status": "active",
-  "feed_url": null,
-  "kind": null
- },
- {
-  "host": "www.hkwatch.org",
-  "base": "https://www.hkwatch.org/",
-  "ref": "https://www.hkwatch.org/",
-  "name": "香港监察",
   "cat": "台海",
   "lang": "zh",
   "status": "active",
@@ -16098,17 +13726,6 @@
   "kind": null
  },
  {
-  "host": "www.jpost.com",
-  "base": "https://www.jpost.com/",
-  "ref": "https://www.jpost.com/",
-  "name": "耶路撒冷邮报",
-  "cat": "多边机制",
-  "lang": "en",
-  "status": "active",
-  "feed_url": null,
-  "kind": null
- },
- {
   "host": "www.lemonde.fr",
   "base": "https://www.lemonde.fr/en/",
   "ref": "https://www.lemonde.fr/en/",
@@ -16124,17 +13741,6 @@
   "base": "https://www.spiegel.de/",
   "ref": "https://www.spiegel.de/",
   "name": "德国明镜",
-  "cat": "多边机制",
-  "lang": "en",
-  "status": "active",
-  "feed_url": null,
-  "kind": null
- },
- {
-  "host": "www.osw.waw.pl",
-  "base": "https://www.osw.waw.pl/en",
-  "ref": "https://www.osw.waw.pl/en",
-  "name": "波兰东欧研究中心OSW",
   "cat": "多边机制",
   "lang": "en",
   "status": "active",
@@ -16164,32 +13770,10 @@
   "kind": null
  },
  {
-  "host": "www1.folha.uol.com.br",
-  "base": "https://www1.folha.uol.com.br/",
-  "ref": "https://www1.folha.uol.com.br/",
-  "name": "巴西圣保罗页报",
-  "cat": "多边机制",
-  "lang": "en",
-  "status": "active",
-  "feed_url": null,
-  "kind": null
- },
- {
   "host": "www.clarin.com",
   "base": "https://www.clarin.com/",
   "ref": "https://www.clarin.com/",
   "name": "阿根廷号角报",
-  "cat": "多边机制",
-  "lang": "en",
-  "status": "active",
-  "feed_url": null,
-  "kind": null
- },
- {
-  "host": "news.un.org",
-  "base": "https://news.un.org/",
-  "ref": "https://news.un.org/",
-  "name": "联合国新闻",
   "cat": "多边机制",
   "lang": "en",
   "status": "active",
@@ -16241,28 +13825,6 @@
   "china_hits": 0
  },
  {
-  "host": "globalinitiative.net",
-  "base": "https://globalinitiative.net/",
-  "ref": "https://globalinitiative.net/",
-  "name": "Global Initiative 跨国有组织犯罪倡议",
-  "cat": "leak",
-  "cats": [
-   "leak"
-  ],
-  "folders": [
-   "泄露文件与内部资料"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": "https://globalinitiative.net/feed/",
-  "kind": "rss",
-  "status": "active",
-  "latest": null,
-  "recent30": 0,
-  "china_hits": 0
- },
- {
   "host": "thesentry.org",
   "base": "https://thesentry.org/",
   "ref": "https://thesentry.org/",
@@ -16278,50 +13840,6 @@
   "region": "over",
   "bookmarks": 1,
   "feed_url": "https://thesentry.org/feed/",
-  "kind": "rss",
-  "status": "active",
-  "latest": null,
-  "recent30": 0,
-  "china_hits": 0
- },
- {
-  "host": "taxjustice.net",
-  "base": "https://taxjustice.net/",
-  "ref": "https://taxjustice.net/",
-  "name": "Tax Justice Network 税收正义网络",
-  "cat": "leak",
-  "cats": [
-   "leak"
-  ],
-  "folders": [
-   "泄露文件与内部资料"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": "https://taxjustice.net/feed/",
-  "kind": "rss",
-  "status": "active",
-  "latest": null,
-  "recent30": 0,
-  "china_hits": 0
- },
- {
-  "host": "source-material.org",
-  "base": "https://source-material.org/",
-  "ref": "https://source-material.org/",
-  "name": "Source Material 调查报道",
-  "cat": "leak",
-  "cats": [
-   "leak"
-  ],
-  "folders": [
-   "泄露文件与内部资料"
-  ],
-  "mode": "full",
-  "region": "over",
-  "bookmarks": 1,
-  "feed_url": "https://source-material.org/feed",
   "kind": "rss",
   "status": "active",
   "latest": null,
