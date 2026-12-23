@@ -1,33 +1,62 @@
 name: crawl-swarm
+# 在原文件基础上改三处：①加 checkout ②加 permissions ③末尾 commit out/
+# 直接整段替换仓库里的 .github/workflows/crawl_swarm.yml
 on:
   schedule:
     - cron: "*/30 * * * *"
   workflow_dispatch:
+
+permissions:
+  contents: write
+
 concurrency:
   group: crawl-swarm
   cancel-in-progress: false
+
 jobs:
   shard:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 25
     strategy:
       fail-fast: false
       matrix:
         shard: [0, 1, 2, 3, 4, 5, 6, 7]
     steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: fetch worker (跳过 checkout，避免卡拉取)
+
+      - name: fetch worker
         run: |
           mkdir -p crawl out
           curl -sSL --retry 3 --max-time 60 -o crawl/crawl_shard.py https://raw.githubusercontent.com/jaf624/x-collector/main/crawl/crawl_shard.py
           curl -sSL --retry 3 --max-time 60 -o crawl/sources.json https://raw.githubusercontent.com/jaf624/x-collector/main/crawl/sources.json
           ls -l crawl/
+
       - run: pip install requests
-      - name: crawl shard (只收最近24小时 + 硬事实)
+
+      - name: crawl shard
         run: python crawl/crawl_shard.py --shard ${{ matrix.shard }} --total 8 --n 120 --hours 24 --body-max 96 --sources crawl/sources.json --out out/crawl_${{ matrix.shard }}.json
+
       - uses: actions/upload-artifact@v4
         with:
           name: crawl-shard-${{ matrix.shard }}
           path: out/crawl_${{ matrix.shard }}.json
+
+      - name: commit shard result
+        run: |
+          git config user.name "crawl-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add out/crawl_${{ matrix.shard }}.json
+          if git diff --cached --quiet; then
+            echo "无变更"
+            exit 0
+          fi
+          git commit -m "out: crawl shard ${{ matrix.shard }} $(date -u +%Y%m%dT%H%M)"
+          for i in 1 2 3 4 5; do
+            git pull --rebase --autostash origin main && git push && { echo "push ok"; break; } || { echo "retry $i"; sleep 8; }
+          done
