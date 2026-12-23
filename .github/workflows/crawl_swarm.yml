@@ -1,10 +1,13 @@
 name: crawl-swarm
 # 在原文件基础上改三处：①加 checkout ②加 permissions ③末尾 commit out/
 # 直接整段替换仓库里的 .github/workflows/crawl_swarm.yml
+# v2：加 repository_dispatch（只需 Contents:write 即可主动触发，绕开 schedule 被丢弃的问题）
 on:
   schedule:
     - cron: "*/30 * * * *"
   workflow_dispatch:
+  repository_dispatch:
+    types: [crawl-now]
 
 permissions:
   contents: write
