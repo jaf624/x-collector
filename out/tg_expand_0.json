@@ -14,15 +14,6 @@
    ]
   },
   {
-   "host": "telegra.ph",
-   "channels": 3,
-   "by": [
-    "roc1912",
-    "times001",
-    "youarenotalonehk"
-   ]
-  },
-  {
    "host": "gofund.me",
    "channels": 3,
    "by": [
@@ -38,6 +29,22 @@
     "britonshk",
     "hkaiduk",
     "thepointsglobal"
+   ]
+  },
+  {
+   "host": "epochtimes.com",
+   "channels": 2,
+   "by": [
+    "djynews",
+    "xinjiyuan9"
+   ]
+  },
+  {
+   "host": "ntdtv.com",
+   "channels": 2,
+   "by": [
+    "ntdchinese",
+    "xinjiyuan9"
    ]
   },
   {
@@ -65,7 +72,43 @@
    ]
   },
   {
-   "host": "rfa.org",
+   "host": "telegra.ph",
+   "channels": 2,
+   "by": [
+    "roc1912",
+    "youarenotalonehk"
+   ]
+  },
+  {
+   "host": "aboluowang.com",
+   "channels": 1,
+   "by": [
+    "xinjiyuan9"
+   ]
+  },
+  {
+   "host": "minghui.org",
+   "channels": 1,
+   "by": [
+    "xinjiyuan9"
+   ]
+  },
+  {
+   "host": "news.creaders.net",
+   "channels": 1,
+   "by": [
+    "times001"
+   ]
+  },
+  {
+   "host": "rfi.fr",
+   "channels": 1,
+   "by": [
+    "times001"
+   ]
+  },
+  {
+   "host": "wenxuecity.com",
    "channels": 1,
    "by": [
     "times001"
@@ -79,10 +122,10 @@
    ]
   },
   {
-   "host": "epochtimes.com",
+   "host": "rfi.my",
    "channels": 1,
    "by": [
-    "djynews"
+    "xuexi_china"
    ]
   },
   {
@@ -185,6 +228,13 @@
   },
   {
    "host": "cntraveller.com",
+   "channels": 1,
+   "by": [
+    "zhuyis"
+   ]
+  },
+  {
+   "host": "outsideonline.com",
    "channels": 1,
    "by": [
     "zhuyis"
@@ -384,17 +434,26 @@
  "raw": {
   "domains": {
    "xinjiyuan9": [
-    "ganjingworld.com"
+    "aboluowang.com",
+    "epochtimes.com",
+    "ganjingworld.com",
+    "minghui.org",
+    "ntdtv.com"
    ],
    "times001": [
-    "rfa.org",
-    "telegra.ph"
+    "news.creaders.net",
+    "rfi.fr",
+    "wenxuecity.com"
    ],
    "ntdchinese": [
-    "ganjingworld.com"
+    "ganjingworld.com",
+    "ntdtv.com"
    ],
    "voachinese": [
     "voachinese.com"
+   ],
+   "xuexi_china": [
+    "rfi.my"
    ],
    "ntdbreakingnews": [
     "ganjingworld.com"
@@ -433,6 +492,7 @@
     "bbs.youxiake.com",
     "cntraveler.com",
     "cntraveller.com",
+    "outsideonline.com",
     "smh.com.au",
     "tgfind.io",
     "youxiake.com"
