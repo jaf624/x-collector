@@ -1,0 +1,69 @@
+{
+ "ts": "2026-12-24T21:55:12+00:00Z",
+ "sitemap": {
+  "gen": "2026-12-24T20:30:26.404127+00:00",
+  "age_h": 1.4,
+  "items": 808,
+  "sites_cfg": 68,
+  "urls": 2302,
+  "body_ok": 808,
+  "drop_short": 339,
+  "img_ok": 769,
+  "dup_title": 75,
+  "stale": 398,
+  "topic_avg": 0.5335,
+  "dup_ratio": 0.0849,
+  "img_ratio": 0.9517,
+  "quota": 1670,
+  "pool_fill": 1.378,
+  "short_ratio": 0.2956,
+  "sites_zero": [
+   "www.defenseone.com",
+   "usali.org",
+   "counterhate.com",
+   "www.manilatimes.net",
+   "news.un.org",
+   "www.folha.uol.com.br",
+   "www.nato.int",
+   "aviationweek.com",
+   "wilsoncenter.org",
+   "schneier.com",
+   "navalnews.com",
+   "fpri.org",
+   "piie.com",
+   "argusmedia.com",
+   "foreignpolicy.com",
+   "ecb.europa.eu",
+   "wto.org",
+   "rigzone.com",
+   "justice.gov"
+  ]
+ },
+ "feed": {
+  "feeds_active": 91,
+  "probe_n": 91,
+  "ok": 90,
+  "dead_n": 0,
+  "suspect_n": 1,
+  "dead": [],
+  "suspect": [
+   [
+    "www.nature.com",
+    "HTTP 503"
+   ]
+  ]
+ },
+ "ingest": {
+  "nodate": 0
+ },
+ "issues": [],
+ "score": 100,
+ "review": {
+  "prev_ts": null,
+  "prev_score": null,
+  "carried_over": [],
+  "fixed_since_prev": [],
+  "new": []
+ },
+ "fix_actions": []
+}
