@@ -1,0 +1,338 @@
+{
+ "ts": "2026-12-24T20:27:15.298265",
+ "total": 41,
+ "ok": 17,
+ "results": [
+  {
+   "name": "维基解密",
+   "url": "https://wikileaks.org/feed/",
+   "cat": "leak",
+   "status": "dead",
+   "err": "TimeoutError",
+   "entries": 0
+  },
+  {
+   "name": "DDoSecrets",
+   "url": "https://ddosecrets.org/feed.xml",
+   "cat": "leak",
+   "status": "http_404",
+   "entries": 0
+  },
+  {
+   "name": "DocumentCloud",
+   "url": "https://api.documentcloud.org/api/documents.json?per_page=25&order=created_at",
+   "cat": "leak",
+   "status": "dead",
+   "err": "URLError",
+   "entries": 0
+  },
+  {
+   "name": "ICIJ",
+   "url": "https://www.icij.org/feed/",
+   "cat": "leak",
+   "status": "ok",
+   "entries": 11,
+   "latest": "Wed, 25 Nov 2026 19:40:24",
+   "kind": "xml"
+  },
+  {
+   "name": "MuckRock",
+   "url": "https://www.muckrock.com/news/feed/",
+   "cat": "leak",
+   "status": "http_403",
+   "entries": 0
+  },
+  {
+   "name": "FBI Vault",
+   "url": "https://vault.fbi.gov/RSS/New%20Files",
+   "cat": "leak",
+   "status": "http_500",
+   "entries": 0
+  },
+  {
+   "name": "CIA FOIA",
+   "url": "https://www.cia.gov/readingroom/rss.xml",
+   "cat": "leak",
+   "status": "html_page",
+   "entries": 0
+  },
+  {
+   "name": "DOJ 新闻",
+   "url": "https://www.justice.gov/news/rss",
+   "cat": "leak",
+   "status": "ok",
+   "entries": 25,
+   "latest": "Wed, 27 Jan 2027 12:00:00",
+   "kind": "xml"
+  },
+  {
+   "name": "GOV.UK 发布",
+   "url": "https://www.gov.uk/government/publications.atom",
+   "cat": "leak",
+   "status": "http_404",
+   "entries": 0
+  },
+  {
+   "name": "GOV.UK 新闻",
+   "url": "https://www.gov.uk/search/news-and-communications.atom",
+   "cat": "leak",
+   "status": "ok",
+   "entries": 20,
+   "latest": "2026-12-24T14:00:03+00:00",
+   "kind": "xml"
+  },
+  {
+   "name": "The Intercept",
+   "url": "https://theintercept.com/feed/?rss",
+   "cat": "leak",
+   "status": "ok",
+   "entries": 20,
+   "latest": "Wed, 23 Dec 2026 19:31:04",
+   "kind": "xml"
+  },
+  {
+   "name": "Bellingcat",
+   "url": "https://www.bellingcat.com/feed/",
+   "cat": "leak",
+   "status": "ok",
+   "entries": 10,
+   "latest": "Wed, 16 Dec 2026 15:53:20",
+   "kind": "xml"
+  },
+  {
+   "name": "ProPublica",
+   "url": "https://www.propublica.org/feeds/propublica/main",
+   "cat": "leak",
+   "status": "ok",
+   "entries": 20,
+   "latest": "Wed, 23 Dec 2026 17:30:00",
+   "kind": "xml"
+  },
+  {
+   "name": "Europol",
+   "url": "https://www.europol.europa.eu/cms/api/rss/news",
+   "cat": "leak",
+   "status": "ok",
+   "entries": 10,
+   "latest": "",
+   "kind": "xml"
+  },
+  {
+   "name": "白宫",
+   "url": "https://www.whitehouse.gov/feed/",
+   "cat": "leader",
+   "status": "http_404",
+   "entries": 0
+  },
+  {
+   "name": "克里姆林宫",
+   "url": "http://en.kremlin.ru/rss",
+   "cat": "leader",
+   "status": "http_404",
+   "entries": 0
+  },
+  {
+   "name": "欧盟委员会",
+   "url": "https://ec.europa.eu/commission/presscorner/api/rss?language=en",
+   "cat": "leader",
+   "status": "ok",
+   "entries": 10,
+   "latest": "Wed, 23 Dec 2026 17:33:49",
+   "kind": "xml"
+  },
+  {
+   "name": "欧洲理事会",
+   "url": "https://www.consilium.europa.eu/en/rss/",
+   "cat": "leader",
+   "status": "http_403",
+   "entries": 0
+  },
+  {
+   "name": "Politico欧洲",
+   "url": "https://www.politico.eu/feed/",
+   "cat": "leader",
+   "status": "http_403",
+   "entries": 0
+  },
+  {
+   "name": "韩联社英文",
+   "url": "https://en.yna.co.kr/RSS/news.xml",
+   "cat": "leader",
+   "status": "ok",
+   "entries": 94,
+   "latest": "Wed, 23 Dec 2026 23:24:22",
+   "kind": "xml"
+  },
+  {
+   "name": "NHK英文",
+   "url": "https://www3.nhk.or.jp/nhkworld/en/news/rss/all.xml",
+   "cat": "leader",
+   "status": "http_404",
+   "entries": 0
+  },
+  {
+   "name": "NATO",
+   "url": "https://www.nato.int/cps/en/natohq/news_rss.htm",
+   "cat": "mil",
+   "status": "http_404",
+   "entries": 0
+  },
+  {
+   "name": "美陆军",
+   "url": "https://www.army.mil/rss/",
+   "cat": "mil",
+   "status": "http_403",
+   "entries": 0
+  },
+  {
+   "name": "美海军",
+   "url": "https://www.navy.mil/DesktopModules/ArticleCS/RSS.ashx?ContentType=1&Site=1060&max=25",
+   "cat": "mil",
+   "status": "empty",
+   "entries": 0,
+   "latest": "",
+   "kind": "xml"
+  },
+  {
+   "name": "美空军",
+   "url": "https://www.af.mil/DesktopModules/ArticleCS/RSS.ashx?ContentType=1&Site=16&max=25",
+   "cat": "mil",
+   "status": "empty",
+   "entries": 0,
+   "latest": "",
+   "kind": "xml"
+  },
+  {
+   "name": "美陆战队",
+   "url": "https://www.marines.mil/DesktopModules/ArticleCS/RSS.ashx?ContentType=1&Site=44&max=25",
+   "cat": "mil",
+   "status": "empty",
+   "entries": 0,
+   "latest": "",
+   "kind": "xml"
+  },
+  {
+   "name": "美太空军",
+   "url": "https://www.spaceforce.mil/DesktopModules/ArticleCS/RSS.ashx?ContentType=1&Site=20&max=25",
+   "cat": "mil",
+   "status": "empty",
+   "entries": 0,
+   "latest": "",
+   "kind": "xml"
+  },
+  {
+   "name": "USNI News",
+   "url": "https://news.usni.org/feed",
+   "cat": "mil",
+   "status": "ok",
+   "entries": 30,
+   "latest": "Wed, 23 Dec 2026 17:36:02",
+   "kind": "xml"
+  },
+  {
+   "name": "Defense News",
+   "url": "https://www.defensenews.com/arc/outboundfeeds/rss/?outputType=xml",
+   "cat": "mil",
+   "status": "ok",
+   "entries": 10,
+   "latest": "Wed, 23 Dec 2026 22:54:56",
+   "kind": "xml"
+  },
+  {
+   "name": "Military Times",
+   "url": "https://www.militarytimes.com/arc/outboundfeeds/rss/",
+   "cat": "mil",
+   "status": "ok",
+   "entries": 10,
+   "latest": "Thu, 24 Dec 2026 20:00:00",
+   "kind": "xml"
+  },
+  {
+   "name": "Breaking Defense",
+   "url": "https://breakingdefense.com/feed/",
+   "cat": "mil",
+   "status": "ok",
+   "entries": 15,
+   "latest": "Wed, 23 Dec 2026 20:42:43",
+   "kind": "xml"
+  },
+  {
+   "name": "Naval News",
+   "url": "https://www.navalnews.com/feed/",
+   "cat": "mil",
+   "status": "ok",
+   "entries": 10,
+   "latest": "Wed, 23 Dec 2026 14:59:56",
+   "kind": "xml"
+  },
+  {
+   "name": "Army Technology",
+   "url": "https://www.army-technology.com/feed/",
+   "cat": "mil",
+   "status": "http_403",
+   "entries": 0
+  },
+  {
+   "name": "Naval Technology",
+   "url": "https://www.naval-technology.com/feed/",
+   "cat": "mil",
+   "status": "http_403",
+   "entries": 0
+  },
+  {
+   "name": "Airforce Technology",
+   "url": "https://www.airforce-technology.com/feed/",
+   "cat": "mil",
+   "status": "http_403",
+   "entries": 0
+  },
+  {
+   "name": "War on the Rocks",
+   "url": "https://warontherocks.com/feed/",
+   "cat": "mil",
+   "status": "ok",
+   "entries": 100,
+   "latest": "Wed, 28 Oct 2026 19:45:24",
+   "kind": "xml"
+  },
+  {
+   "name": "RUSI",
+   "url": "https://rusi.org/rss/all",
+   "cat": "mil",
+   "status": "http_404",
+   "entries": 0
+  },
+  {
+   "name": "SIPRI",
+   "url": "https://www.sipri.org/rss/news",
+   "cat": "mil",
+   "status": "html_page",
+   "entries": 0
+  },
+  {
+   "name": "ISW",
+   "url": "https://www.understandingwar.org/backlinks/rss.xml",
+   "cat": "mil",
+   "status": "http_403",
+   "entries": 0
+  },
+  {
+   "name": "Defense One",
+   "url": "https://www.defenseone.com/rss/all/",
+   "cat": "mil",
+   "status": "ok",
+   "entries": 23,
+   "latest": "Wed, 23 Dec 2026 13:19:09",
+   "kind": "xml"
+  },
+  {
+   "name": "19FortyFive",
+   "url": "https://www.19fortyfive.com/feed/",
+   "cat": "mil",
+   "status": "ok",
+   "entries": 24,
+   "latest": "Wed, 16 Dec 2026 20:58:22",
+   "kind": "xml"
+  }
+ ]
+}
