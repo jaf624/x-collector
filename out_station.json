@@ -1,38 +1,349 @@
-===== diagtp =====
-pool: 3000
-
-URL: https://www.taipeitimes.com/News/world/archives/2026/11/05/2003867212
-  lastmod: 2026-12-24 22:23:08+08:00
-  code: 200 len: 46914
-  页面日期串: ['2026-10-31', '2026-11-02', '2026-11-04', '2026-11-05', '2026/10/30', '2026/10/31', '2026/11/01', '2026/11/02']
-  META: <meta property="article:published_time" content="2026-11-05T00:00:00+08:00" />
-  JSONLD datePublished: 2026-11-05T00:00:00+08:00
-  最终 extract_published: 2026-11-05 00:00:00+08:00
-  最终 extract_url_date: 2026-11-05 00:00:00+00:00
-
-URL: https://www.taipeitimes.com/News/world/archives/2026/11/05/2003867211
-  lastmod: 2026-12-24 22:23:08+08:00
-  code: 200 len: 46330
-  页面日期串: ['2026-10-31', '2026-11-02', '2026-11-04', '2026-11-05', '2026/10/30', '2026/10/31', '2026/11/01', '2026/11/02']
-  META: <meta property="article:published_time" content="2026-11-05T00:00:00+08:00" />
-  JSONLD datePublished: 2026-11-05T00:00:00+08:00
-  最终 extract_published: 2026-11-05 00:00:00+08:00
-  最终 extract_url_date: 2026-11-05 00:00:00+00:00
-
-URL: https://www.taipeitimes.com/News/world/archives/2026/11/05/2003867210
-  lastmod: 2026-12-24 22:23:08+08:00
-  code: 200 len: 46869
-  页面日期串: ['2026-11-05', '2026-11-18', '2026-11-19', '2026-11-21', '2026-11-22', '2026/11/05', '2026/11/17', '2026/11/18']
-  META: <meta property="article:published_time" content="2026-11-05T00:00:00+08:00" />
-  JSONLD datePublished: 2026-11-05T00:00:00+08:00
-  最终 extract_published: 2026-11-05 00:00:00+08:00
-  最终 extract_url_date: 2026-11-05 00:00:00+00:00
-
-URL: https://www.taipeitimes.com/News/world/archives/2026/11/05/2003867209
-  lastmod: 2026-12-24 22:23:08+08:00
-  code: 200 len: 46341
-  页面日期串: ['2026-10-31', '2026-11-02', '2026-11-04', '2026-11-05', '2026/10/30', '2026/10/31', '2026/11/01', '2026/11/02']
-  META: <meta property="article:published_time" content="2026-11-05T00:00:00+08:00" />
-  JSONLD datePublished: 2026-11-05T00:00:00+08:00
-  最终 extract_published: 2026-11-05 00:00:00+08:00
-  最终 extract_url_date: 2026-11-05 00:00:00+00:00
+===== taipeitimes.com =====
+{
+ "host": "taipeitimes.com",
+ "hours": 72,
+ "per_site": 8,
+ "cutoff": "2026-12-21 14:27:17",
+ "rows": [
+  {
+   "url": "ww.taipeitimes.com/News/world/archives/2026/12/24/2003870040",
+   "lastmod": "2026-12-24 00:00:00",
+   "code": 200,
+   "ctype": "text/html; charset=UTF-8",
+   "len": 5991,
+   "title": "World News Quick Take - Taipei Times",
+   "pub_meta": "2026-12-24 00:00:00",
+   "pub_url": "2026-12-24 00:00:00",
+   "diff_days": 1,
+   "stale": false,
+   "drop": null,
+   "KEEP": true
+  },
+  {
+   "url": "ww.taipeitimes.com/News/world/archives/2026/12/24/2003870039",
+   "lastmod": "2026-12-24 00:00:00",
+   "code": 200,
+   "ctype": "text/html; charset=UTF-8",
+   "len": 6044,
+   "title": "Singapore ‘Santa Claws’ spruces up stray",
+   "pub_meta": "2026-12-24 00:00:00",
+   "pub_url": "2026-12-24 00:00:00",
+   "diff_days": 1,
+   "stale": false,
+   "drop": null,
+   "KEEP": true
+  },
+  {
+   "url": "ww.taipeitimes.com/News/world/archives/2026/12/24/2003870038",
+   "lastmod": "2026-12-24 00:00:00",
+   "code": 200,
+   "ctype": "text/html; charset=UTF-8",
+   "len": 5763,
+   "title": "At least 31 dead in Peru mudslide linked",
+   "pub_meta": "2026-12-24 00:00:00",
+   "pub_url": "2026-12-24 00:00:00",
+   "diff_days": 1,
+   "stale": false,
+   "drop": null,
+   "KEEP": true
+  },
+  {
+   "url": "ww.taipeitimes.com/News/world/archives/2026/12/24/2003870037",
+   "lastmod": "2026-12-24 00:00:00",
+   "code": 200,
+   "ctype": "text/html; charset=UTF-8",
+   "len": 5000,
+   "title": "SpaceX nails first double catch of Stars",
+   "pub_meta": "2026-12-24 00:00:00",
+   "pub_url": "2026-12-24 00:00:00",
+   "diff_days": 1,
+   "stale": false,
+   "drop": null,
+   "KEEP": true
+  },
+  {
+   "url": "ww.taipeitimes.com/News/world/archives/2026/12/24/2003870036",
+   "lastmod": "2026-12-24 00:00:00",
+   "code": 200,
+   "ctype": "text/html; charset=UTF-8",
+   "len": 5186,
+   "title": "Sotto confirmed as new VP of the Philipp",
+   "pub_meta": "2026-12-24 00:00:00",
+   "pub_url": "2026-12-24 00:00:00",
+   "diff_days": 1,
+   "stale": false,
+   "drop": null,
+   "KEEP": true
+  },
+  {
+   "url": "ww.taipeitimes.com/News/world/archives/2026/12/24/2003870035",
+   "lastmod": "2026-12-24 00:00:00",
+   "code": 200,
+   "ctype": "text/html; charset=UTF-8",
+   "len": 5913,
+   "title": "Russia pummels Kyiv ahead of ceasefire -",
+   "pub_meta": "2026-12-24 00:00:00",
+   "pub_url": "2026-12-24 00:00:00",
+   "diff_days": 1,
+   "stale": false,
+   "drop": null,
+   "KEEP": true
+  },
+  {
+   "url": "w.taipeitimes.com/News/taiwan/archives/2026/12/24/2003870034",
+   "lastmod": "2026-12-24 00:00:00",
+   "code": 200,
+   "ctype": "text/html; charset=UTF-8",
+   "len": 2805,
+   "title": "O come, all ye faithful - Taipei Times",
+   "pub_meta": "2026-12-24 00:00:00",
+   "pub_url": "2026-12-24 00:00:00",
+   "diff_days": 1,
+   "stale": false,
+   "drop": null,
+   "KEEP": true
+  },
+  {
+   "url": "w.taipeitimes.com/News/taiwan/archives/2026/12/24/2003870033",
+   "lastmod": "2026-12-24 00:00:00",
+   "code": 200,
+   "ctype": "text/html; charset=UTF-8",
+   "len": 5615,
+   "title": "New Taipei police apologize after motorc",
+   "pub_meta": "2026-12-24 00:00:00",
+   "pub_url": "2026-12-24 00:00:00",
+   "diff_days": 1,
+   "stale": false,
+   "drop": null,
+   "KEEP": true
+  },
+  {
+   "url": "w.taipeitimes.com/News/taiwan/archives/2026/12/24/2003870032",
+   "lastmod": "2026-12-24 00:00:00",
+   "code": 200,
+   "ctype": "text/html; charset=UTF-8",
+   "len": 5125,
+   "title": "One-quarter of children overweight, nutr",
+   "pub_meta": "2026-12-24 00:00:00",
+   "pub_url": "2026-12-24 00:00:00",
+   "diff_days": 1,
+   "stale": false,
+   "drop": null,
+   "KEEP": true
+  },
+  {
+   "url": "w.taipeitimes.com/News/taiwan/archives/2026/12/24/2003870031",
+   "lastmod": "2026-12-24 00:00:00",
+   "code": 200,
+   "ctype": "text/html; charset=UTF-8",
+   "len": 3820,
+   "title": "Ministry, institute breed new moth orchi",
+   "pub_meta": "2026-12-24 00:00:00",
+   "pub_url": "2026-12-24 00:00:00",
+   "diff_days": 1,
+   "stale": false,
+   "drop": null,
+   "KEEP": true
+  },
+  {
+   "url": "w.taipeitimes.com/News/taiwan/archives/2026/12/24/2003870030",
+   "lastmod": "2026-12-24 00:00:00",
+   "code": 200,
+   "ctype": "text/html; charset=UTF-8",
+   "len": 4703,
+   "title": "Children’s life satisfaction declined la",
+   "pub_meta": "2026-12-24 00:00:00",
+   "pub_url": "2026-12-24 00:00:00",
+   "diff_days": 1,
+   "stale": false,
+   "drop": null,
+   "KEEP": true
+  },
+  {
+   "url": "w.taipeitimes.com/News/taiwan/archives/2026/12/24/2003870029",
+   "lastmod": "2026-12-24 00:00:00",
+   "code": 200,
+   "ctype": "text/html; charset=UTF-8",
+   "len": 5975,
+   "title": "Health ministry to look into name-change",
+   "pub_meta": "2026-12-24 00:00:00",
+   "pub_url": "2026-12-24 00:00:00",
+   "diff_days": 1,
+   "stale": false,
+   "drop": null,
+   "KEEP": true
+  },
+  {
+   "url": "w.taipeitimes.com/News/taiwan/archives/2026/12/24/2003870028",
+   "lastmod": "2026-12-24 00:00:00",
+   "code": 200,
+   "ctype": "text/html; charset=UTF-8",
+   "len": 5323,
+   "title": "Travelers should be careful of Nipah vir",
+   "pub_meta": "2026-12-24 00:00:00",
+   "pub_url": "2026-12-24 00:00:00",
+   "diff_days": 1,
+   "stale": false,
+   "drop": null,
+   "KEEP": true
+  },
+  {
+   "url": "w.taipeitimes.com/News/taiwan/archives/2026/12/24/2003870027",
+   "lastmod": "2026-12-24 00:00:00",
+   "code": 200,
+   "ctype": "text/html; charset=UTF-8",
+   "len": 4346,
+   "title": "Lawmaker urges e-scooter licenses - Taip",
+   "pub_meta": "2026-12-24 00:00:00",
+   "pub_url": "2026-12-24 00:00:00",
+   "diff_days": 1,
+   "stale": false,
+   "drop": null,
+   "KEEP": true
+  },
+  {
+   "url": "w.taipeitimes.com/News/taiwan/archives/2026/12/24/2003870026",
+   "lastmod": "2026-12-24 00:00:00",
+   "code": 200,
+   "ctype": "text/html; charset=UTF-8",
+   "len": 5346,
+   "title": "No timeline for Indian migrant labor - T",
+   "pub_meta": "2026-12-24 00:00:00",
+   "pub_url": "2026-12-24 00:00:00",
+   "diff_days": 1,
+   "stale": false,
+   "drop": null,
+   "KEEP": true
+  },
+  {
+   "url": "w.taipeitimes.com/News/taiwan/archives/2026/12/24/2003870025",
+   "lastmod": "2026-12-24 00:00:00",
+   "code": 200,
+   "ctype": "text/html; charset=UTF-8",
+   "len": 7164,
+   "title": "Remote Japanese isle growing in importan",
+   "pub_meta": "2026-12-24 00:00:00",
+   "pub_url": "2026-12-24 00:00:00",
+   "diff_days": 1,
+   "stale": false,
+   "drop": null,
+   "KEEP": true
+  },
+  {
+   "url": "w.taipeitimes.com/News/taiwan/archives/2026/12/24/2003870024",
+   "lastmod": "2026-12-24 00:00:00",
+   "code": 200,
+   "ctype": "text/html; charset=UTF-8",
+   "len": 3904,
+   "title": "New military advisers appointed - Taipei",
+   "pub_meta": "2026-12-24 00:00:00",
+   "pub_url": "2026-12-24 00:00:00",
+   "diff_days": 1,
+   "stale": false,
+   "drop": null,
+   "KEEP": true
+  },
+  {
+   "url": "w.taipeitimes.com/News/taiwan/archives/2026/12/24/2003870023",
+   "lastmod": "2026-12-24 00:00:00",
+   "code": 200,
+   "ctype": "text/html; charset=UTF-8",
+   "len": 5532,
+   "title": "Mayors-elect reveal more key staff - Tai",
+   "pub_meta": "2026-12-24 00:00:00",
+   "pub_url": "2026-12-24 00:00:00",
+   "diff_days": 1,
+   "stale": false,
+   "drop": null,
+   "KEEP": true
+  },
+  {
+   "url": "w.taipeitimes.com/News/taiwan/archives/2026/12/24/2003870022",
+   "lastmod": "2026-12-24 00:00:00",
+   "code": 200,
+   "ctype": "text/html; charset=UTF-8",
+   "len": 5690,
+   "title": "Scam text messages spiked last month: CI",
+   "pub_meta": "2026-12-24 00:00:00",
+   "pub_url": "2026-12-24 00:00:00",
+   "diff_days": 1,
+   "stale": false,
+   "drop": null,
+   "KEEP": true
+  },
+  {
+   "url": "w.taipeitimes.com/News/taiwan/archives/2026/12/24/2003870021",
+   "lastmod": "2026-12-24 00:00:00",
+   "code": 200,
+   "ctype": "text/html; charset=UTF-8",
+   "len": 6016,
+   "title": "FDA trialing morning-after pills for 16 ",
+   "pub_meta": "2026-12-24 00:00:00",
+   "pub_url": "2026-12-24 00:00:00",
+   "diff_days": 1,
+   "stale": false,
+   "drop": null,
+   "KEEP": true
+  },
+  {
+   "url": "ww.taipeitimes.com/News/sport/archives/2026/12/24/2003870020",
+   "lastmod": "2026-12-24 00:00:00",
+   "code": 200,
+   "ctype": "text/html; charset=UTF-8",
+   "len": 2769,
+   "title": "Champions - Taipei Times",
+   "pub_meta": "2026-12-24 00:00:00",
+   "pub_url": "2026-12-24 00:00:00",
+   "diff_days": 1,
+   "stale": false,
+   "drop": null,
+   "KEEP": true
+  },
+  {
+   "url": "ww.taipeitimes.com/News/sport/archives/2026/12/24/2003870019",
+   "lastmod": "2026-12-24 00:00:00",
+   "code": 200,
+   "ctype": "text/html; charset=UTF-8",
+   "len": 5639,
+   "title": "World News Quick Take - Taipei Times",
+   "pub_meta": "2026-12-24 00:00:00",
+   "pub_url": "2026-12-24 00:00:00",
+   "diff_days": 1,
+   "stale": false,
+   "drop": "dup_title"
+  },
+  {
+   "url": "ww.taipeitimes.com/News/sport/archives/2026/12/24/2003870018",
+   "lastmod": "2026-12-24 00:00:00",
+   "code": 200,
+   "ctype": "text/html; charset=UTF-8",
+   "len": 4843,
+   "title": "Nike weighed cutting ties with LeBron Ja",
+   "pub_meta": "2026-12-24 00:00:00",
+   "pub_url": "2026-12-24 00:00:00",
+   "diff_days": 1,
+   "stale": false,
+   "drop": null,
+   "KEEP": true
+  },
+  {
+   "url": "ww.taipeitimes.com/News/sport/archives/2026/12/24/2003870017",
+   "lastmod": "2026-12-24 00:00:00",
+   "code": 200,
+   "ctype": "text/html; charset=UTF-8",
+   "len": 4104,
+   "title": "Lara Colturi wins Courchevel slalom, sec",
+   "pub_meta": "2026-12-24 00:00:00",
+   "pub_url": "2026-12-24 00:00:00",
+   "diff_days": 1,
+   "stale": false,
+   "drop": null,
+   "KEEP": true
+  }
+ ],
+ "url_pool": 3000,
+ "kept": 23,
+ "drops": {
+  "dup_title": 1
+ }
+}
