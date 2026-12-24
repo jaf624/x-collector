@@ -48,6 +48,48 @@ NAV_TITLE = re.compile(r"^(home|homepage|ambassador'?s corner|news|press room|"
                        r"statements?|speeches?|media|events?|about us|contact)\W*$", re.I)
 
 
+_UDATE = [
+    re.compile(r"/(20\d{2})/(\d{1,2})/(\d{1,2})/"),
+    re.compile(r"/(20\d{2})(\d{2})(\d{2})[-_/]"),
+    re.compile(r"(20\d{2})-(\d{2})-(\d{2})"),
+    re.compile(r"_(20\d{2})_(\d{1,2})_(\d{1,2})"),
+]
+_UYM = re.compile(r"/(20\d{2})/(\d{2})/")
+
+
+def extract_url_date(u, last_modified=None):
+    """页面无发布时间元标签时，从 URL 结构取日期。
+    精确到日的模式直接用；只有年月的（/2026/12/xxx），用 Last-Modified 的日补齐，
+    补齐失败则取该月 1 日（宁可判旧，不把旧稿当新稿）。"""
+    for p in _UDATE:
+        m = p.search(u or "")
+        if m:
+            try:
+                y, mo, d = int(m.group(1)), int(m.group(2)), int(m.group(3))
+                if 2015 <= y <= 2027 and 1 <= mo <= 12 and 1 <= d <= 31:
+                    return datetime.datetime(y, mo, d, tzinfo=datetime.timezone.utc)
+            except Exception:
+                continue
+    m = _UYM.search(u or "")
+    if m:
+        try:
+            y, mo = int(m.group(1)), int(m.group(2))
+            if 2015 <= y <= 2027 and 1 <= mo <= 12:
+                day = 1
+                if last_modified:
+                    try:
+                        lm = datetime.datetime.strptime(last_modified[:16].strip(),
+                                                        "%a, %d %b %Y").date()
+                        if lm.year == y and lm.month == mo:
+                            day = lm.day
+                    except Exception:
+                        pass
+                return datetime.datetime(y, mo, day, tzinfo=datetime.timezone.utc)
+        except Exception:
+            pass
+    return None
+
+
 def extract_published(html):
     """从页面里取真实发布时间。sitemap 的 lastmod 大量被站点整体刷新，不可信。"""
     pats = (
@@ -339,8 +381,11 @@ def main():
                 # 真实发布时间过滤：lastmod 不可信，用页面里的 published_time
                 real_dt = extract_published(r.text)
                 if real_dt is None:
-                    stats["no_date"] = stats.get("no_date", 0) + 1
-                    continue
+                    real_dt = extract_url_date(u, r.headers.get("Last-Modified"))
+                    if real_dt is None:
+                        stats["no_date"] = stats.get("no_date", 0) + 1
+                        continue
+                    stats["date_from_url"] = stats.get("date_from_url", 0) + 1
                 if real_dt.tzinfo is None:
                     real_dt = real_dt.replace(tzinfo=datetime.timezone.utc)
                 if real_dt < datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=a.hours):
