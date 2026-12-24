@@ -23,7 +23,7 @@ jobs:
           set -e
           for h in $(echo "${{ github.event.client_payload.hosts }}" | tr ',' ' '); do
             echo "===== $h ====="
-            python crawl/diag_station.py "$h" || echo "failed $h"
+            if [ "$h" = "diagtp" ]; then python crawl/diag_tp.py || echo "failed"; else python crawl/diag_station.py "$h" || echo "failed $h"; fi
           done | tee out_station.json
       - name: commit
         if: always()
