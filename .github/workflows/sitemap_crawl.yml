@@ -1,0 +1,53 @@
+name: sitemap-crawl
+# 对没有 RSS 的官方站/行业媒体，用 sitemap 直接抓最近文章
+# 只覆盖"页面带真实发布时间"的站（lastmod 被整体刷新的站已剔除）
+on:
+  schedule:
+    - cron: "15 */3 * * *"
+  workflow_dispatch:
+  repository_dispatch:
+    types: [sitemap-now]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sitemap-crawl
+  cancel-in-progress: false
+
+jobs:
+  sitemap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - run: pip install requests
+
+      - name: fetch worker
+        run: |
+          mkdir -p out crawl
+          curl -sSL --retry 3 --max-time 60 -o sitemap_crawl.py https://raw.githubusercontent.com/jaf624/x-collector/main/crawl/sitemap_crawl.py
+          curl -sSL --retry 3 --max-time 60 -o sitemap_sites.json https://raw.githubusercontent.com/jaf624/x-collector/main/crawl/sitemap_sites.json
+          curl -sSL --retry 3 --max-time 60 -o crawl/topic_model.json https://raw.githubusercontent.com/jaf624/x-collector/main/crawl/topic_model.json || echo "WARN 模型拉取失败"
+          ls -l
+
+      - name: crawl sitemap
+        run: python sitemap_crawl.py --hours 48 --per-site 8 --sitemap-list sitemap_sites.json --out out/sitemap_0.json
+
+      - name: commit result
+        run: |
+          git config user.name "crawl-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add out/sitemap_0.json
+          if git diff --cached --quiet; then echo "无变更"; exit 0; fi
+          git commit -m "out: sitemap crawl $(date -u +%Y%m%dT%H%M)"
+          for i in 1 2 3 4 5; do
+            git pull --rebase --autostash origin main && git push && { echo "push ok"; break; } || { echo "retry $i"; sleep 8; }
+          done
