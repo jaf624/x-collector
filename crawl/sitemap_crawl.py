@@ -399,27 +399,34 @@ def parse_dt(s):
         return None
 
 
+def _fetch_xml(u, timeout=20, tries=3):
+    """sitemap 抓取带重试：政府站/大站偶发超时，一次失败整站归零。"""
+    for i in range(tries):
+        try:
+            r = requests.get(u, headers=UA, timeout=timeout)
+            if r.status_code == 200:
+                return r
+        except Exception:
+            pass
+        time.sleep(1 + i)
+    return None
+
+
 def collect_urls(sitemap, hours, cap=3000):
     """从一个 sitemap（可能是 index）里收集最近 hours 小时的 URL"""
     cutoff = datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=hours)
     urls = []
-    try:
-        r = requests.get(sitemap, headers=UA, timeout=15)
-    except Exception:
-        return urls
-    if r.status_code != 200:
+    r = _fetch_xml(sitemap)
+    if r is None:
         return urls
     txt = r.text
 
     if "<sitemapindex" in txt[:3000].lower():
         children = LOC_RE.findall(txt)
         # 子 sitemap 通常按时间倒序，取前若干个
-        for child in children[:6]:
-            try:
-                rc = requests.get(urljoin(sitemap, child), headers=UA, timeout=15)
-            except Exception:
-                continue
-            if rc.status_code != 200:
+        for child in children[:10]:
+            rc = _fetch_xml(urljoin(sitemap, child))
+            if rc is None:
                 continue
             for block in ENTRY_RE.findall(rc.text):
                 m = re.search(r"<loc>\s*([^<\s]+)\s*</loc>", block, re.I)
@@ -427,6 +434,10 @@ def collect_urls(sitemap, hours, cap=3000):
                     continue
                 lm = re.search(r"<lastmod>\s*([^<\s]+)\s*</lastmod>", block, re.I)
                 dt = parse_dt(lm.group(1)) if lm else None
+                if dt is None:
+                    # 政府站/智库站大量 sitemap 条目没有 lastmod，过去一律丢弃，
+                    # 导致 cfr/brookings/sipri 这类站整站零产出。改用 URL 里的日期结构推。
+                    dt = extract_url_date(m.group(1).strip())
                 if dt is None:
                     continue
                 if dt.tzinfo is None:
@@ -443,10 +454,11 @@ def collect_urls(sitemap, hours, cap=3000):
             if not m:
                 continue
             lm = re.search(r"<lastmod>\s*([^<\s]+)\s*</lastmod>", block, re.I)
-            # 关键：无 lastmod 一律丢弃。之前兜底成"现在"，把 2018 年的旧稿当新稿全抓了。
-            if not lm:
-                continue
-            dt = parse_dt(lm.group(1))
+            # 无 lastmod：不再一律丢弃（会把整类政府站挡在外面），改从 URL 日期结构推；
+            # URL 里也没有日期才丢 —— 宁可漏，不能把 2018 年的旧稿当新稿。
+            dt = parse_dt(lm.group(1)) if lm else None
+            if dt is None:
+                dt = extract_url_date(m.group(1).strip())
             if dt is None:
                 continue
             if dt.tzinfo is None:
