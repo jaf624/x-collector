@@ -41,18 +41,16 @@ def han(s):
     return len(re.findall(r"[\u4e00-\u9fa5]", s or ""))
 
 
-def fetch(ch, per=20):
-    url = "https://t.me/s/%s" % ch
-    try:
-        req = urllib.request.Request(url, headers={"User-Agent": UA,
-                                                   "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8"})
-        with urllib.request.urlopen(req, timeout=20) as r:
-            page = r.read().decode("utf-8", "ignore")
-    except Exception as e:
-        return ch, [], type(e).__name__
-    rows = []
-    segs = page.split('tgme_widget_message_wrap')[1:]
-    for seg in segs[-per:]:
+def _get(url):
+    req = urllib.request.Request(url, headers={"User-Agent": UA,
+                                               "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8"})
+    with urllib.request.urlopen(req, timeout=20) as r:
+        return r.read().decode("utf-8", "ignore")
+
+
+def _parse(page, per):
+    out = []
+    for seg in page.split('tgme_widget_message_wrap')[1:]:
         m = POST_RE.search(seg)
         if not m:
             continue
@@ -68,32 +66,67 @@ def fetch(ch, per=20):
             img = ""
         fw = FWD_RE.search(seg)
         title = re.sub(r"\s+", " ", body).strip()[:70]
+        out.append((post, tm.group(1) if tm else "", body, img,
+                    fw.group(1).strip() if fw else ""))
+    return out[-per:] if per else out
+
+
+def fetch(ch, per=20, pages=1):
+    """t.me/s/<ch>?before=<msg_id> 可翻页取更早的消息。
+    单轮只抓首页时，活跃度低的频道永远只出最新几条；翻 3 页能把单频道覆盖拉到 60 条量级。"""
+    url = "https://t.me/s/%s" % ch
+    seen, acc = set(), []
+    try:
+        for _ in range(max(1, pages)):
+            page = _get(url)
+            got = _parse(page, per)
+            fresh = [g for g in got if g[0] not in seen]
+            if not fresh:
+                break
+            for g in fresh:
+                seen.add(g[0])
+                acc.append(g)
+            ids = []
+            for g in got:
+                tail = g[0].rsplit("/", 1)[-1]
+                if tail.isdigit():
+                    ids.append(int(tail))
+            if not ids:
+                break
+            url = "https://t.me/s/%s?before=%d" % (ch, min(ids))
+    except Exception as e:
+        if not acc:
+            return ch, [], type(e).__name__
+    rows = []
+    for post, tm, body, img, fw in acc:
         rows.append({
             "url": "https://t.me/%s" % post,
-            "title": title,
+            "title": re.sub(r"\s+", " ", body).strip()[:70],
             "source": ch,
-            "published": (tm.group(1) if tm else "")[:25],
+            "published": tm[:25],
             "content": body[:6000],
             "image_url": img, "image": img,
             "body": body[:6000], "body_len": len(body),
             "route": "telegram",
             "lang": "zh" if han(body) >= 10 else "",
-            "forwarded_from": (fw.group(1).strip() if fw else ""),
+            "forwarded_from": fw,
         })
     return ch, rows, "ok"
 
 
 def main():
     out = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "out/tg_msgs_0.json")
-    per = 20
+    per, pages = 20, 1
     if "--per" in sys.argv:
         per = int(sys.argv[sys.argv.index("--per") + 1])
+    if "--pages" in sys.argv:
+        pages = int(sys.argv[sys.argv.index("--pages") + 1])
     cf = json.load(open(os.path.join(ROOT, "tg_channels.json"), encoding="utf-8"))
     chans = list(cf.keys()) if isinstance(cf, dict) else cf
-    print("频道清单 %d 个" % len(chans))
+    print("频道清单 %d 个，每频道 %d 条 × %d 页" % (len(chans), per, pages))
 
     with ThreadPoolExecutor(max_workers=8) as ex:
-        res = list(ex.map(lambda c: fetch(c, per), chans))
+        res = list(ex.map(lambda c: fetch(c, per, pages), chans))
 
     rows, stats = [], {"chans": len(chans), "ok": 0, "fail": 0, "msgs": 0, "fwd": 0}
     fails = []
