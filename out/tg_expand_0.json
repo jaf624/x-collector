@@ -48,6 +48,14 @@
    ]
   },
   {
+   "host": "github.com",
+   "channels": 2,
+   "by": [
+    "iyouport",
+    "xuexi_china"
+   ]
+  },
+  {
    "host": "petition.parliament.uk",
    "channels": 2,
    "by": [
@@ -80,21 +88,28 @@
    ]
   },
   {
-   "host": "aboluowang.com",
+   "host": "%e4%b8%89%e9%80%80%e9%82%ae%e7%ae%b1%ef%bc%9asantui@tuidang.org",
    "channels": 1,
    "by": [
     "xinjiyuan9"
    ]
   },
   {
-   "host": "minghui.org",
+   "host": "m.secretchina.com",
    "channels": 1,
    "by": [
     "xinjiyuan9"
    ]
   },
   {
-   "host": "news.creaders.net",
+   "host": "tuidang.epochtimes.com",
+   "channels": 1,
+   "by": [
+    "xinjiyuan9"
+   ]
+  },
+  {
+   "host": "rfa.org",
    "channels": 1,
    "by": [
     "times001"
@@ -108,17 +123,17 @@
    ]
   },
   {
-   "host": "wenxuecity.com",
-   "channels": 1,
-   "by": [
-    "times001"
-   ]
-  },
-  {
    "host": "voachinese.com",
    "channels": 1,
    "by": [
     "voachinese"
+   ]
+  },
+  {
+   "host": "jeffrey-leung8964.github.io",
+   "channels": 1,
+   "by": [
+    "xuexi_china"
    ]
   },
   {
@@ -213,6 +228,13 @@
    ]
   },
   {
+   "host": "reuters.com",
+   "channels": 1,
+   "by": [
+    "britonshk"
+   ]
+  },
+  {
    "host": "bbs.youxiake.com",
    "channels": 1,
    "by": [
@@ -294,13 +316,6 @@
    "channels": 1,
    "by": [
     "some_mixed_news"
-   ]
-  },
-  {
-   "host": "github.com",
-   "channels": 1,
-   "by": [
-    "iyouport"
    ]
   },
   {
@@ -434,16 +449,16 @@
  "raw": {
   "domains": {
    "xinjiyuan9": [
-    "aboluowang.com",
+    "%e4%b8%89%e9%80%80%e9%82%ae%e7%ae%b1%ef%bc%9asantui@tuidang.org",
     "epochtimes.com",
     "ganjingworld.com",
-    "minghui.org",
-    "ntdtv.com"
+    "m.secretchina.com",
+    "ntdtv.com",
+    "tuidang.epochtimes.com"
    ],
    "times001": [
-    "news.creaders.net",
-    "rfi.fr",
-    "wenxuecity.com"
+    "rfa.org",
+    "rfi.fr"
    ],
    "ntdchinese": [
     "ganjingworld.com",
@@ -453,6 +468,8 @@
     "voachinese.com"
    ],
    "xuexi_china": [
+    "github.com",
+    "jeffrey-leung8964.github.io",
     "rfi.my"
    ],
    "ntdbreakingnews": [
@@ -486,7 +503,8 @@
     "dan-solidarity.sumupstore.com",
     "gofund.me",
     "points-media.com",
-    "ptsplus.tv"
+    "ptsplus.tv",
+    "reuters.com"
    ],
    "zhuyis": [
     "bbs.youxiake.com",
