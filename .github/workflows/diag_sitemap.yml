@@ -19,13 +19,7 @@ jobs:
         with: {python-version: "3.11"}
       - run: pip install requests
       - name: run
-        run: |
-          curl -sSL -o sitemap_crawl.py https://raw.githubusercontent.com/jaf624/x-collector/main/crawl/sitemap_crawl.py
-          curl -sSL -o sitemap_sites.json https://raw.githubusercontent.com/jaf624/x-collector/main/crawl/sitemap_sites.json
-          curl -sSL -o crawl_topic_model.json https://raw.githubusercontent.com/jaf624/x-collector/main/crawl/topic_model.json
-          mkdir -p crawl && cp crawl_topic_model.json crawl/topic_model.json
-          curl -sSL -o crawl/topic_model_en.json https://raw.githubusercontent.com/jaf624/x-collector/main/crawl/topic_model_en.json || true
-          python diag_sitemap.py "${{ github.event.client_payload.hosts }}" > out_diag.json
+        run: python crawl/diag_sitemap.py "${{ github.event.client_payload.hosts }}" | tee out_diag.json
       - name: commit
         if: always()
         run: |
