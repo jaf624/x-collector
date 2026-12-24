@@ -5,6 +5,10 @@ on:
   workflow_dispatch: {}
   repository_dispatch:
     types: [collect-now]
+concurrency:
+  group: intel-feed
+  cancel-in-progress: false
+
 jobs:
   run:
     runs-on: ubuntu-latest
