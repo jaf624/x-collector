@@ -18,6 +18,7 @@ import time
 from urllib.parse import urljoin, urlparse
 
 import requests
+import html as html_mod
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
@@ -422,9 +423,28 @@ def collect_urls(sitemap, hours, cap=3000):
     txt = r.text
 
     if "<sitemapindex" in txt[:3000].lower():
-        children = LOC_RE.findall(txt)
-        # 子 sitemap 通常按时间倒序，取前若干个
-        for child in children[:10]:
+        # 子 sitemap 不是"前几个最新"：WordPress 的 post-sitemap5 比 post-sitemap 新，
+        # Drupal 的 ?page=87 比 ?page=1 新。必须按每个子项自带的 lastmod 排序取最新的。
+        blocks = re.findall(r"<sitemap\b[^>]*>(.*?)</sitemap>", txt, re.S | re.I)
+        kids = []
+        for b in blocks:
+            ml = re.search(r"<loc>\s*([^<\s]+)\s*</loc>", b, re.I)
+            if not ml:
+                continue
+            mm = re.search(r"<lastmod>\s*([^<\s]+)\s*</lastmod>", b, re.I)
+            kids.append((parse_dt(mm.group(1)) if mm else None,
+                         html_mod.unescape(ml.group(1).strip())))
+        if kids:
+            def _k(x):
+                d = x[0]
+                if d is None:
+                    return datetime.datetime(1970, 1, 1, tzinfo=datetime.timezone.utc)
+                return d if d.tzinfo else d.replace(tzinfo=datetime.timezone.utc)
+            kids.sort(key=_k, reverse=True)
+            children = [u for _, u in kids][:12]
+        else:
+            children = [html_mod.unescape(u) for u in LOC_RE.findall(txt)][:12]
+        for child in children:
             rc = _fetch_xml(urljoin(sitemap, child))
             if rc is None:
                 continue
