@@ -1,0 +1,39 @@
+name: social-collect
+# Bluesky + Reddit 公开内容采集（无账号、只读公开接口）
+on:
+  repository_dispatch:
+    types: [social-now]
+  schedule:
+    - cron: "7,37 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: social-collect
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: collect
+        env:
+          JINA_KEY: ${{ secrets.JINA_KEY }}
+        run: python3 social_collect.py || echo "采集异常，继续提交已有结果"
+      - name: commit
+        run: |
+          git config user.name "intel-bot"
+          git config user.email "bot@localhost"
+          git add out/bsky_0.json out/reddit_0.json || true
+          git diff --cached --quiet && echo "无变更" || git commit -m "social $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase origin main || true
+          git push || echo "push skipped"
