@@ -497,6 +497,20 @@ def collect_urls(sitemap, hours, cap=3000):
             if len(urls) >= cap:
                 break
 
+    # lastmod 被整站刷新的站（所有条目同一时刻，如 taipeitimes 全是 22:23:08）：
+    # 排序失效会拿到最老的稿，回落到 URL 里自带的归档日期重新排序。
+    if len(urls) >= 20:
+        try:
+            lms = [d for d, _ in urls]
+            if (max(lms) - min(lms)).total_seconds() < 3600:
+                fixed = []
+                for d, u in urls:
+                    ud = extract_url_date(u)
+                    fixed.append((ud if ud is not None else d, u))
+                urls = fixed
+        except Exception:
+            pass
+
     urls.sort(reverse=True)
     # 过掉音视频页/图库/多语种镜像
     urls = [(dt, u) for dt, u in urls
