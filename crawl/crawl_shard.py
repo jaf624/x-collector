@@ -33,6 +33,75 @@ BODY_MIN = 400
 BODY_MAX = 36
 HOURS = 24
 
+# ── 主题质心打分 ──────────────────────────────────────────────
+# 模型由服务器 build_topic_model.py 训练后推到仓库 crawl/topic_model.json。
+# 理论来源：《主题爬虫技术研究综述》主题判别 + 《基于质心向量的增量式主题爬行》
+# 字符口径与训练时标定的 scales_char 完全一致，因此两侧分数可比。
+_MODEL = None
+
+
+def _model():
+    global _MODEL
+    if _MODEL is None:
+        here = os.path.dirname(os.path.abspath(__file__))
+        for p in ("crawl/topic_model.json",
+                  os.path.join(here, "crawl", "topic_model.json"),
+                  "topic_model.json",
+                  os.path.join(here, "topic_model.json")):
+            try:
+                _MODEL = json.load(open(p, encoding="utf-8"))
+                break
+            except Exception:
+                continue
+        if _MODEL is None:
+            _MODEL = {"terms": {}, "scales_char": {}, "host_scores": {}, "path_patterns": []}
+    return _MODEL
+
+
+def topic_score(body):
+    """主题质心原始分（字符口径）。词表不可用时返回 0。"""
+    terms = _model().get("terms") or {}
+    if not terms or not body:
+        return 0.0
+    body = body[:8000]
+    hit = 0.0
+    for t, w in terms.items():
+        c = body.count(t)
+        if c:
+            hit += w * c
+    return round(hit / (len(body) ** 0.5), 3)
+
+
+def topic_norm(score):
+    """按训练分布 p10/p50/p90 换算成 0~1 相对位次"""
+    sc = _model().get("scales_char") or {}
+    p10 = sc.get("p10") or 0.5
+    p50 = sc.get("p50") or 2.2
+    p90 = sc.get("p90") or 9.0
+    if score <= p10:
+        return 0.0
+    if score <= p50:
+        return round((score - p10) / max(1e-6, p50 - p10) * 0.5, 3)
+    if score <= p90:
+        return round(0.5 + (score - p50) / max(1e-6, p90 - p50) * 0.4, 3)
+    return round(min(1.0, 0.9 + (score - p90) / max(1e-6, p90) * 0.1), 3)
+
+
+def host_quota(name, host):
+    """自适应配额：按源历史正文达标率调每源条目上限（OODA 环的"评估-决策"）"""
+    hs = _model().get("host_scores") or {}
+    info = hs.get((name or "")[:60]) or hs.get((host or "")[:80])
+    if not info:
+        return 60
+    rate = info.get("ok_rate")
+    if rate is None:
+        return 60
+    if rate < 0.10:
+        return 15
+    if rate < 0.25:
+        return 30
+    return 60
+
 
 def _ts(s):
     """把 RSS/网页里的发布时间解析成时间戳，解析不出来返回 0（当新料处理）"""
@@ -181,6 +250,12 @@ def _url_score(u):
         sc -= 4
     if tail.count("-") >= 2 and len(tail) >= 16:
         sc += 2          # slug 型英文详情页（mining.com/web/xxx-yyy-zzz/）
+    # URL 结构相关度：与已成功入库的栏目路径段重合则加分
+    # （《基于语义相关度主题爬虫的语料采集方法》用 URL 结构预测正文相关性）
+    for pat in (_model().get("path_patterns") or [])[:80]:
+        if pat in x:
+            sc += 2
+            break
     return sc
 
 
@@ -583,7 +658,8 @@ def main():
                 continue
             stats["src_ok"] += 1
             _ph(s.get("host"), "src_ok")
-            for it in items[:60]:
+            _cap = host_quota(s.get("name"), s.get("host"))
+            for it in items[:_cap]:
                 it["source"] = (s.get("name") or s.get("host") or "")[:60]
                 it["published"] = _fix_date(it)
                 it["host"] = (s.get("host") or "")[:80]
@@ -679,6 +755,9 @@ def main():
             stats["drop_nofact"] = stats.get("drop_nofact", 0) + 1
             _ph(x.get("host"), "drop_nofact")
             continue
+        # 主题质心分：只做排序与标记，不设硬门（避免繁体源与短稿被误杀）
+        x["topic_raw"] = topic_score(x.get("body", ""))
+        x["topic_n"] = topic_norm(x["topic_raw"])
         keep.append(x)
     # 跨索引页去重：同一篇文章常被 recent/external/edited 同时列出
     _seen, _uniq = set(), []
@@ -691,8 +770,12 @@ def main():
     stats["dedup_removed"] = len(keep) - len(_uniq)
     keep = _uniq
     # 事实多的排前面：服务器按顺序吃，先消化证据最足的
-    keep.sort(key=lambda x: (-x.get("fact_n", 0), -int(x.get("body_len") or 0)))
+    keep.sort(key=lambda x: (-x.get("fact_n", 0), -x.get("topic_n", 0), -int(x.get("body_len") or 0)))
     stats["items"] = len(keep)
+    _tv = sorted([x.get("topic_n", 0) for x in keep]) or [0]
+    stats["topic_avg"] = round(sum(_tv) / len(_tv), 3)
+    stats["topic_med"] = round(_tv[len(_tv) // 2], 3)
+    stats["topic_low"] = sum(1 for v in _tv if v < 0.1)
     stats["fact_ok"] = sum(1 for x in keep if x.get("fact_n", 0) >= 2)
     out = {"shard": a.shard, "generated_at": datetime.datetime.now().isoformat(timespec="seconds"),
            "stats": stats, "per_host": per_host, "rows": keep}
