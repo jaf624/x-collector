@@ -29,27 +29,34 @@ SENSITIVE = {"分裂", "军事"}
 
 
 def get(url, timeout=25, jina_fallback=True):
-    """直连优先；被墙(403/429)时走 r.jina.ai 境外代理取原始 JSON 文本。"""
+    """直连 -> 免费公共反代(codetabs/allorigins/corsproxy) -> jina。任一返回合法 JSON 即止。"""
     import os
-    hdr = {"User-Agent": "Mozilla/5.0 (compatible; intelhub-osint/1.0)", "Accept": "application/json"}
-    try:
-        r = urllib.request.Request(url, headers=hdr)
-        with urllib.request.urlopen(r, timeout=timeout) as f:
-            return json.loads(f.read().decode("utf-8", "ignore"))
-    except Exception as e:
-        if not jina_fallback:
-            raise
-        key = os.environ.get("JINA_KEY", "").strip()
-        h2 = {"User-Agent": hdr["User-Agent"], "Accept": "text/plain"}
-        if key:
-            h2["Authorization"] = "Bearer " + key
-        r2 = urllib.request.Request("https://r.jina.ai/" + url, headers=h2)
-        with urllib.request.urlopen(r2, timeout=max(timeout, 45)) as f:
-            txt = f.read().decode("utf-8", "ignore")
-        i, j = txt.find("{"), txt.rfind("}")
-        if i < 0 or j < i:
-            raise RuntimeError("jina 无 JSON 载荷: %s" % str(e)[:60])
-        return json.loads(txt[i:j + 1])
+    ua="Mozilla/5.0 (compatible; intelhub-osint/1.0)"
+    cands=[url,
+           "https://api.codetabs.com/v1/proxy?quest=" + urllib.parse.quote(url, safe=""),
+           "https://api.allorigins.win/raw?url=" + urllib.parse.quote(url, safe=""),
+           "https://corsproxy.io/?" + urllib.parse.quote(url, safe="")]
+    key=os.environ.get("JINA_KEY","").strip()
+    errs=[]
+    for i,u in enumerate(cands):
+        try:
+            h={"User-Agent":ua,"Accept":"application/json"}
+            r=urllib.request.Request(u,headers=h)
+            with urllib.request.urlopen(r,timeout=max(timeout,40)) as f:
+                raw=f.read().decode("utf-8","ignore")
+            a,b=raw.find("{"),raw.rfind("}")
+            if a<0 or b<a: raise RuntimeError("no json")
+            return json.loads(raw[a:b+1])
+        except Exception as e:
+            errs.append("%s:%s"%(i,str(e)[:40]))
+    if jina_fallback and key:
+        try:
+            r=urllib.request.Request("https://r.jina.ai/"+url,headers={"User-Agent":ua,"Accept":"text/plain","Authorization":"Bearer "+key})
+            with urllib.request.urlopen(r,timeout=45) as f: raw=f.read().decode("utf-8","ignore")
+            a,b=raw.find("{"),raw.rfind("}")
+            if a>=0 and b>a: return json.loads(raw[a:b+1])
+        except Exception as e: errs.append("jina:%s"%str(e)[:40])
+    raise RuntimeError("全部通道失败 "+" | ".join(errs))
 
 
 def cjk(t):
