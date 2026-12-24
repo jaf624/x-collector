@@ -592,7 +592,7 @@ def main():
                     stats["date_from_url"] = stats.get("date_from_url", 0) + 1
                 if real_dt.tzinfo is None:
                     real_dt = real_dt.replace(tzinfo=datetime.timezone.utc)
-                if real_dt < datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=a.hours):
+                if real_dt < datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=hrs):
                     stats["stale"] = stats.get("stale", 0) + 1
                     continue
                 dt = real_dt
