@@ -190,6 +190,53 @@ def trust_score(body, source="", host=""):
     return round(min(1.0, base + min(0.15, dens * 0.015)), 3)
 
 
+
+# ===== 英文主题质心（train_en_model.py 训练产出）=====
+# 与中文模型分开标定：英文按词、中文按字符。英文稿最终分 = 0.6*词表分 + 0.4*源信誉分，
+# 既保留区分度（西语生活稿被判 0），又避免一手源因词表偏窄而沉底。
+_EN_MODEL = None
+_EN_TOK = re.compile(r"[a-z][a-z'\-]{2,}")
+
+
+def _en_model():
+    global _EN_MODEL
+    if _EN_MODEL is None:
+        _EN_MODEL = {}
+        for f in ("crawl/topic_model_en.json", "topic_model_en.json"):
+            try:
+                _EN_MODEL = json.load(open(f, encoding="utf-8"))
+                break
+            except Exception:
+                continue
+    return _EN_MODEL
+
+
+def en_topic_norm(body):
+    """英文词表分（0~1）；无词表或无正文返回 None"""
+    m = _en_model()
+    terms = m.get("terms") or {}
+    sc = m.get("scales_word") or {}
+    if not terms or not body:
+        return None
+    toks = _EN_TOK.findall(body[:9000].lower())
+    if len(toks) < 80:
+        return None
+    from collections import Counter
+    c = Counter(toks)
+    hit = sum(w * c.get(t, 0) for t, w in terms.items())
+    r = hit / (len(toks) ** 0.5)
+    p10, p50, p90 = sc.get("p10"), sc.get("p50"), sc.get("p90")
+    if not (p10 and p50 and p90):
+        return None
+    if r <= p10:
+        return 0.0
+    if r <= p50:
+        return round((r - p10) / max(1e-6, p50 - p10) * 0.5, 3)
+    if r <= p90:
+        return round(0.5 + (r - p50) / max(1e-6, p90 - p50) * 0.4, 3)
+    return round(min(1.0, 0.9 + (r - p90) / max(1e-6, p90) * 0.1), 3)
+
+
 def load_topic():
     """复用 crawl_shard 的主题打分，拿不到就退化为 0"""
     for f in ("crawl/topic_model.json", "topic_model.json"):
@@ -404,7 +451,13 @@ def main():
                 raw = score(body)
                 tn = trust_score(body, host, host)
                 if tn is not None:
-                    n = tn
+                    en = en_topic_norm(body)
+                    if en is None:
+                        n = tn
+                        stats["en_trust_only"] = stats.get("en_trust_only", 0) + 1
+                    else:
+                        n = round(0.6 * en + 0.4 * tn, 3)
+                        stats["en_blend"] = stats.get("en_blend", 0) + 1
                     stats["en_trust"] = stats.get("en_trust", 0) + 1
                 else:
                     n = round(norm_score(raw, scales), 4)
