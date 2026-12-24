@@ -237,6 +237,56 @@ def en_topic_norm(body):
     return round(min(1.0, 0.9 + (r - p90) / max(1e-6, p90) * 0.1), 3)
 
 
+
+# ===== 主题种子词典 =====
+# 英文词表是"新闻通用词"（trump/president/state 权重高），导致白宫礼仪稿与政策稿同分。
+# 种子词典只收国安情报的核心关切，命中才加分，把礼仪稿压下去、把真政策抬上来。
+_SEED = [
+ # 关键矿产与出口管制
+ "rare earth", "critical mineral", "export control", "entity list", "export licence",
+ "export license", "dual-use", "gallium", "germanium", "graphite", "antimony",
+ "tungsten", "cobalt", "lithium", "nickel", "uranium", "bauxite", "potash",
+ # 芯片与算力
+ "semiconductor", "lithography", "wafer", "fab ", "chip export", "advanced chip",
+ "ai chip", "compute export", "hbm",
+ # 贸易与制裁手段
+ "sanction", "tariff", "anti-dumping", "countervailing", "safeguard measure",
+ "import restriction", "trade remedy", "section 232", "section 301", "export ban",
+ "asset freeze", "secondary sanction", "swift exclusion",
+ # 军事与部署
+ "missile", "warhead", "hypersonic", "ballistic", "air defense", "radar",
+ "carrier strike", "submarine", "destroyer", "frigate", "deployment", "mobilization",
+ "live-fire", "joint exercise", "arms transfer", "proliferation", "nuclear test",
+ "space launch", "reconnaissance satellite", "drone strike", "uav",
+ # 网络与间谍
+ "cyber attack", "cyber espionage", "ransomware", "zero-day", "backdoor",
+ "supply chain attack", "critical infrastructure", "data breach", "apt ",
+ # 地缘与海上
+ "south china sea", "taiwan strait", "strait of hormuz", "red sea", "bab el-mandeb",
+ "xinjiang", "tibet", "hong kong", "nine-dash", "exclusive economic zone",
+ "chokepoint", "tanker seizure", "freedom of navigation",
+ # 能源与航运链
+ "lng", "pipeline", "refinery", "oil tanker", "port congestion", "grain corridor",
+ "strategic petroleum reserve", "grid security",
+ # 非传统安全
+ "coup", "insurgency", "militant", "terrorist", "hostage", "border clash",
+ "ethnic unrest", "mass protest", "martial law",
+]
+_SEED_PAT = [(t, re.compile(r"\b" + re.escape(t.strip()) + r"", re.I)) for t in _SEED]
+
+
+def theme_bonus(body):
+    """主题种子命中：每命中 1 个 +0.06，最多 +0.3"""
+    if not body:
+        return 0.0, 0
+    b = body[:12000]
+    hit = 0
+    for _t, pat in _SEED_PAT:
+        if pat.search(b):
+            hit += 1
+    return round(min(0.3, hit * 0.06), 3), hit
+
+
 def load_topic():
     """复用 crawl_shard 的主题打分，拿不到就退化为 0"""
     for f in ("crawl/topic_model.json", "topic_model.json"):
@@ -452,11 +502,14 @@ def main():
                 tn = trust_score(body, host, host)
                 if tn is not None:
                     en = en_topic_norm(body)
+                    tb, th = theme_bonus(body)
+                    if th:
+                        stats["theme_hit"] = stats.get("theme_hit", 0) + 1
                     if en is None:
-                        n = tn
+                        n = round(min(1.0, tn + tb), 3)
                         stats["en_trust_only"] = stats.get("en_trust_only", 0) + 1
                     else:
-                        n = round(0.6 * en + 0.4 * tn, 3)
+                        n = round(min(1.0, 0.6 * en + 0.4 * tn + tb), 3)
                         stats["en_blend"] = stats.get("en_blend", 0) + 1
                     stats["en_trust"] = stats.get("en_trust", 0) + 1
                 else:
