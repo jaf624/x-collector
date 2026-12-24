@@ -28,10 +28,28 @@ CATS = {
 SENSITIVE = {"分裂", "军事"}
 
 
-def get(url, timeout=25):
-    r = urllib.request.Request(url, headers={"User-Agent": "intelhub-bsky/1.0"})
-    with urllib.request.urlopen(r, timeout=timeout) as f:
-        return json.loads(f.read().decode("utf-8", "ignore"))
+def get(url, timeout=25, jina_fallback=True):
+    """直连优先；被墙(403/429)时走 r.jina.ai 境外代理取原始 JSON 文本。"""
+    import os
+    hdr = {"User-Agent": "Mozilla/5.0 (compatible; intelhub-osint/1.0)", "Accept": "application/json"}
+    try:
+        r = urllib.request.Request(url, headers=hdr)
+        with urllib.request.urlopen(r, timeout=timeout) as f:
+            return json.loads(f.read().decode("utf-8", "ignore"))
+    except Exception as e:
+        if not jina_fallback:
+            raise
+        key = os.environ.get("JINA_KEY", "").strip()
+        h2 = {"User-Agent": hdr["User-Agent"], "Accept": "text/plain"}
+        if key:
+            h2["Authorization"] = "Bearer " + key
+        r2 = urllib.request.Request("https://r.jina.ai/" + url, headers=h2)
+        with urllib.request.urlopen(r2, timeout=max(timeout, 45)) as f:
+            txt = f.read().decode("utf-8", "ignore")
+        i, j = txt.find("{"), txt.rfind("}")
+        if i < 0 or j < i:
+            raise RuntimeError("jina 无 JSON 载荷: %s" % str(e)[:60])
+        return json.loads(txt[i:j + 1])
 
 
 def cjk(t):
