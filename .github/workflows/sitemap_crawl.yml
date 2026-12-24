@@ -36,7 +36,7 @@ jobs:
           curl -sSL --retry 3 --max-time 60 -o crawl/topic_model_en.json https://raw.githubusercontent.com/jaf624/x-collector/main/crawl/topic_model_en.json || echo "WARN 英文模型拉取失败"
           ls -l
       - name: crawl sitemap
-        run: python sitemap_crawl.py --hours 72 --per-site 0 --sitemap-list sitemap_sites.json --out out/sitemap_0.json
+        run: python sitemap_crawl.py --hours 0 --per-site 0 --sitemap-list sitemap_sites.json --out out/sitemap_0.json
       - name: commit result
         run: |
           git config user.name "crawl-bot"
