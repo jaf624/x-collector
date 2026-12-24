@@ -38,6 +38,7 @@ jobs:
           mkdir -p crawl out
           curl -sSL --retry 3 --max-time 60 -o crawl/crawl_shard.py https://raw.githubusercontent.com/jaf624/x-collector/main/crawl/crawl_shard.py
           curl -sSL --retry 3 --max-time 60 -o crawl/sources.json https://raw.githubusercontent.com/jaf624/x-collector/main/crawl/sources.json
+          curl -sSL --retry 3 --max-time 60 -o crawl/topic_model.json https://raw.githubusercontent.com/jaf624/x-collector/main/crawl/topic_model.json || echo "WARN topic_model 拉取失败，本轮退回无主题打分模式"
           ls -l crawl/
 
       - run: pip install requests
