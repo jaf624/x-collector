@@ -1,0 +1,93 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""Reddit 公开版块采集（无 token，走公开 .json 接口）。补 Discord 无法免登录取正文的缺口。
+合规：只读公开版块列表与该版公开帖，不登录、不评论、不下载媒体；敏感类只留短线索。
+产物并入 data/intel_feed.json，route=reddit。"""
+import os, re, json, time, hashlib, datetime, urllib.request, urllib.parse
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+DATA = os.path.join(ROOT, "data")
+FEED = os.path.join(DATA, "intel_feed.json")
+
+SUBS = [
+    "China", "China_irl", "Sino", "ChineseLanguage", "HongKong", "Taiwan", "Taiwanese",
+    "Xinjiang", "Tibet", "geopolitics", "worldnews", "LessCredibleDefence",
+    "CredibleDefense", "Chinesepolitics", "CCP", "china_news", "AsiaNews", "Chinabusiness",
+    "CyberSecurity", "netsec",
+]
+CATS = {
+    "政治": ("ccp", "communist", "protest", "dissident", "censor", "政治", "抗议"),
+    "分裂": ("taiwan", "tibet", "xinjiang", "uyghur", "independence", "dalai", "台独", "藏独", "疆独"),
+    "军事": ("military", "navy", "drill", "missile", "南海", "台海", "plaa"),
+    "科技": ("chip", "semiconductor", "export control", "sanction", "ai ", "芯片"),
+    "经济": ("economy", "trade", "tariff", "yuan", "stock", "经济"),
+    "网络": ("hack", "ransomware", "breach", "cyber", "漏洞", "攻击"),
+}
+SENSITIVE = {"分裂", "军事"}
+
+
+def get(url, timeout=25):
+    r = urllib.request.Request(url, headers={
+        "User-Agent": "Mozilla/5.0 (compatible; intelhub-osint/1.0)",
+        "Accept": "application/json"})
+    with urllib.request.urlopen(r, timeout=timeout) as f:
+        return json.loads(f.read().decode("utf-8", "ignore"))
+
+
+def main():
+    feed = json.load(open(FEED, encoding="utf-8")) if os.path.exists(FEED) else []
+    seen = {x.get("url") for x in feed}
+    n_new = 0
+    for sub in SUBS:
+        url = "https://www.reddit.com/r/%s/new.json?limit=60" % urllib.parse.quote(sub)
+        try:
+            d = get(url)
+        except Exception as e:
+            print("[rd] 版块失败", sub, e, flush=True)
+            time.sleep(3)
+            continue
+        for ch in (d.get("data") or {}).get("children", []):
+            p = ch.get("data") or {}
+            title = (p.get("title") or "").strip()
+            body = (p.get("selftext") or "").strip()
+            if not title or p.get("over_18"):
+                continue
+            text = title + "\n" + body
+            blob = text.lower()
+            cat, sens = "其他", False
+            for c, kws in CATS.items():
+                if any(k in blob for k in kws):
+                    cat = c
+                    sens = c in SENSITIVE
+                    break
+            if cat == "其他":
+                continue
+            link = "https://www.reddit.com" + (p.get("permalink") or "")
+            if not p.get("permalink") or link in seen:
+                continue
+            ts = datetime.datetime.utcfromtimestamp(int(p.get("created_utc") or 0)).isoformat(timespec="seconds")
+            item = {
+                "id": hashlib.sha1(link.encode()).hexdigest()[:16],
+                "title": ("【线索】" if sens else "") + re.sub(r"\s+", " ", title)[:80],
+                "url": link, "source": "Reddit r/" + sub, "lang": "en",
+                "cat": cat, "route": "reddit", "body_from": "lead" if sens else "full",
+                "quality_score": min(48, 24 + min(int((p.get("score") or 0) / 40), 20)) if not sens else 30,
+                "usable": not sens, "needs_deepdive": sens,
+                "published": ts, "date_inferred": False,
+                "fetched_at": datetime.datetime.utcnow().isoformat(timespec="seconds") + "Z",
+                "summary": re.sub(r"\s+", " ", text)[:240],
+                "content": text[:1500] if not sens else text[:200],
+            }
+            feed.append(item)
+            seen.add(link)
+            n_new += 1
+        time.sleep(2.5)
+
+    feed.sort(key=lambda x: str(x.get("published") or ""), reverse=True)
+    feed = feed[:800]
+    json.dump(feed, open(FEED, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print("[rd] 新增 %d 条，feed 现有 %d 条" % (n_new, len(feed)))
+
+
+if __name__ == "__main__":
+    main()
