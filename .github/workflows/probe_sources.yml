@@ -1,14 +1,38 @@
 name: probe-sources
+# 候选源批量探测：判定域名是否有可用 sitemap / feed，产出 out/probe_sources.json
 on:
-  workflow_dispatch: {}
+  workflow_dispatch:
+  repository_dispatch:
+    types: [probe-now]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: probe-sources
+  cancel-in-progress: true
+
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Probe free X-discovery sources from US runner
-        run: python3 probe_sources.py
+      - run: pip install requests
+      - name: probe
+        run: python crawl/probe_sources.py out/probe_sources.json
+      - name: commit
+        if: always()
+        run: |
+          git config user.name "intel-bot"
+          git config user.email "bot@local"
+          mkdir -p out
+          git add -f out/probe_sources.json || true
+          git commit -m "probe: $(date -u +%FT%TZ)" || echo "no change"
+          git pull --rebase --autostash origin main || true
+          git push origin main || echo "push failed"
