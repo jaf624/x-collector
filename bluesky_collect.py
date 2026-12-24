@@ -22,6 +22,9 @@ CATS = {
     "社会": ("示威", "rally", "罢工", "protest"),
 }
 SENSITIVE = {"分裂", "军事"}
+CN_HINT = ("china", "chinese", "ccp", "中共", "中国", "中华", "台湾", "taiwan", "香港", "hong kong",
+           "新疆", "xinjiang", "西藏", "tibet", "维吾尔", "uyghur", "南海", "台海", "华人", "diaspora",
+           "xi jinping", "beijing", "shanghai", "华为", "huawei")
 UA = "Mozilla/5.0 (compatible; intelhub-osint/1.0)"
 
 
@@ -96,11 +99,13 @@ def main():
                     if any(k.lower() in text.lower() for k in kws):
                         cat, sens = c, c in SENSITIVE
                         break
-                if cat == "其他" and tag not in ("China", "CCP"):
+                if not any(k in text.lower() for k in CN_HINT):
+                    continue
+                if cat == "其他" and len(text) < 80:
                     continue
                 item = {
                     "id": hashlib.sha1(link.encode()).hexdigest()[:16],
-                    "title": ("【线索】" if sens else "") + (text[:40] or title[:40]),
+                    "title": ("【线索】" if sens else "") + (text[:40] or title[:40]).replace("&nbsp;", " "),
                     "url": link, "source": "Mastodon@%s #%s" % (inst, tag),
                     "lang": "zh" if cjk(text) > 0.3 else "en",
                     "cat": cat, "route": "mastodon", "body_from": "lead" if sens else "full",
