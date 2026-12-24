@@ -36,6 +36,7 @@ jobs:
           curl -sSL --retry 3 --max-time 60 -o sitemap_crawl.py https://raw.githubusercontent.com/jaf624/x-collector/main/crawl/sitemap_crawl.py
           curl -sSL --retry 3 --max-time 60 -o sitemap_sites.json https://raw.githubusercontent.com/jaf624/x-collector/main/crawl/sitemap_sites.json
           curl -sSL --retry 3 --max-time 60 -o crawl/topic_model.json https://raw.githubusercontent.com/jaf624/x-collector/main/crawl/topic_model.json || echo "WARN 模型拉取失败"
+          curl -sSL --retry 3 --max-time 60 -o crawl/topic_model_en.json https://raw.githubusercontent.com/jaf624/x-collector/main/crawl/topic_model_en.json || echo "WARN 英文模型拉取失败"
           ls -l
 
       - name: crawl sitemap
