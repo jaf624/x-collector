@@ -74,12 +74,15 @@ def parse_num(s):
 
 
 def search(kw):
-    q = urllib.parse.quote("site:t.me " + kw)
+    """搜索引擎定向挖频道。bing 在 Actions 出口返回零结果（反爬），
+    改用 duckduckgo html 端点（服务端渲染）与 lyzem（Telegram 公开搜索）双通道。"""
+    q = urllib.parse.quote(kw)
     got = []
-    for url in ("https://www.bing.com/search?q=%s&count=30" % q,
-                "https://cn.bing.com/search?q=%s&count=30" % q):
+    # 通道一：DuckDuckGo html 版
+    for url in ("https://html.duckduckgo.com/html/?q=site%%3At.me+%s" % q,
+                "https://lite.duckduckgo.com/lite/?q=site%%3At.me+%s" % q):
         try:
-            page = get(url, 25)
+            page = get(url, 25, "https://duckduckgo.com/")
         except Exception:
             continue
         for m in CH_RE.finditer(page):
@@ -88,7 +91,16 @@ def search(kw):
                 got.append(c)
         if got:
             break
-    return kw, got
+    # 通道二：lyzem 频道搜索
+    try:
+        page = get("https://lyzem.com/search?q=%s&type=channels" % q, 25, "https://lyzem.com/")
+        for m in CH_RE.finditer(page):
+            c = m.group(1).lower()
+            if c not in BAD:
+                got.append(c)
+    except Exception:
+        pass
+    return kw, list(dict.fromkeys(got))
 
 
 def harvest_dir(src):
