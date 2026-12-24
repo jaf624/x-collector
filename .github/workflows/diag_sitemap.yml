@@ -1,0 +1,36 @@
+name: diag-sitemap
+on:
+  workflow_dispatch:
+  repository_dispatch:
+    types: [diag-sitemap-now]
+permissions:
+  contents: write
+concurrency:
+  group: diag-sitemap
+  cancel-in-progress: true
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 0}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install requests
+      - name: run
+        run: |
+          curl -sSL -o sitemap_crawl.py https://raw.githubusercontent.com/jaf624/x-collector/main/crawl/sitemap_crawl.py
+          curl -sSL -o sitemap_sites.json https://raw.githubusercontent.com/jaf624/x-collector/main/crawl/sitemap_sites.json
+          curl -sSL -o crawl_topic_model.json https://raw.githubusercontent.com/jaf624/x-collector/main/crawl/topic_model.json
+          mkdir -p crawl && cp crawl_topic_model.json crawl/topic_model.json
+          curl -sSL -o crawl/topic_model_en.json https://raw.githubusercontent.com/jaf624/x-collector/main/crawl/topic_model_en.json || true
+          python diag_sitemap.py "${{ github.event.client_payload.hosts }}" > out_diag.json
+      - name: commit
+        if: always()
+        run: |
+          git config user.name "bot"; git config user.email "bot@local"
+          git add -f out_diag.json || true
+          git commit -m "diag: $(date -u +%FT%TZ)" || echo skip
+          git pull --rebase --autostash origin main || true
+          git push origin main || echo "push fail"
