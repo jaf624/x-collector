@@ -443,7 +443,8 @@ def collect_urls(sitemap, hours, cap=3000):
                 if dt.tzinfo is None:
                     dt = dt.replace(tzinfo=datetime.timezone.utc)
                 if dt >= cutoff:
-                    urls.append((dt, m.group(1).strip()))
+                    urls.append((dt, urljoin(child if "://" in child else urljoin(sitemap, child),
+                                             m.group(1).strip())))
                 if len(urls) >= cap:
                     break
             if len(urls) >= cap:
@@ -464,7 +465,7 @@ def collect_urls(sitemap, hours, cap=3000):
             if dt.tzinfo is None:
                 dt = dt.replace(tzinfo=datetime.timezone.utc)
             if dt >= cutoff:
-                urls.append((dt, m.group(1).strip()))
+                urls.append((dt, urljoin(sitemap, m.group(1).strip())))
             if len(urls) >= cap:
                 break
 
