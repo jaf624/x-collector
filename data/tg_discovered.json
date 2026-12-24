@@ -262,7 +262,7 @@
    "politics": 1,
    "separatism": 1,
    "mobilization": 2,
-   "orgfunding": 1,
+   "orgfunding": 2,
    "economy": 1,
    "misc": 12
   },
@@ -789,7 +789,7 @@
   },
   "zh_ratio": 0.0409,
   "zh_text": 0.3778,
-  "score": 30,
+  "score": 29,
   "source": "lyzem",
   "status": "pending_review",
   "discovered_at": "2026-12-10T08:25:19Z",
@@ -884,11 +884,12 @@
    "leak": 1,
    "group": 2,
    "activity": 3,
+   "orgfunding": 1,
    "misc": 2
   },
   "zh_ratio": 0.0171,
   "zh_text": 0.4722,
-  "score": 27,
+  "score": 28,
   "source": "lyzem",
   "status": "pending_review",
   "discovered_at": "2026-12-10T08:25:19Z",
@@ -923,8 +924,8 @@
    "misc": 4
   },
   "zh_ratio": 0.0251,
-  "zh_text": 0.4577,
-  "score": 27,
+  "zh_text": 0.4579,
+  "score": 26,
   "source": "lyzem",
   "status": "pending_review",
   "discovered_at": "2026-12-10T08:25:19Z",
@@ -991,7 +992,7 @@
   "from_file": "intel_brief.json",
   "latest": "2024-07-18",
   "probed_at": "2026-12-24",
-  "zh_text": 0.5575
+  "zh_text": 0.5579
  },
  {
   "name": "reddithk_channel",
@@ -1001,9 +1002,9 @@
    "economy": 1,
    "misc": 3
   },
-  "zh_ratio": 0.0156,
-  "zh_text": 0.2822,
-  "score": 25,
+  "zh_ratio": 0.0154,
+  "zh_text": 0.2803,
+  "score": 24,
   "source": "lyzem",
   "status": "pending_review",
   "discovered_at": "2026-12-10T08:25:19Z",
@@ -1052,11 +1053,12 @@
   "posts_in_page": 20,
   "cat_hits": {
    "activity": 2,
+   "orgfunding": 1,
    "misc": 1
   },
   "zh_ratio": 0.0194,
   "zh_text": 0.4228,
-  "score": 23,
+  "score": 24,
   "source": "lyzem",
   "status": "pending_review",
   "discovered_at": "2026-12-10T08:25:19Z",
@@ -1834,7 +1836,7 @@
   "posts_in_page": 11,
   "cat_hits": {
    "leak": 1,
-   "orgfunding": 2,
+   "orgfunding": 1,
    "misc": 4
   },
   "zh_ratio": 0.0475,
@@ -1857,7 +1859,7 @@
   },
   "zh_ratio": 0.0134,
   "zh_text": 0.4121,
-  "score": 17,
+  "score": 16,
   "source": "lyzem",
   "status": "pending_review",
   "discovered_at": "2026-12-10T08:25:19Z",
@@ -1985,7 +1987,7 @@
    "misc": 3
   },
   "zh_ratio": 0.0268,
-  "zh_text": 0.4879,
+  "zh_text": 0.4877,
   "score": 13,
   "source": "lyzem",
   "status": "pending_review",
@@ -2069,7 +2071,7 @@
   },
   "zh_ratio": 0.0213,
   "zh_text": 0.482,
-  "score": 13,
+  "score": 12,
   "source": "lyzem",
   "status": "pending_review",
   "discovered_at": "2026-12-10T08:25:19Z",
@@ -2084,8 +2086,8 @@
    "group": 1
   },
   "zh_ratio": 0.0042,
-  "zh_text": 0.2543,
-  "score": 13,
+  "zh_text": 0.2541,
+  "score": 12,
   "source": "lyzem",
   "status": "pending_review",
   "discovered_at": "2026-12-10T08:25:19Z",
@@ -2677,23 +2679,25 @@
  },
  {
   "name": "hkhrftw",
-  "url": "https://t.me/hkhrftw",
+  "url": "https://t.me/s/hkhrftw",
   "preview": "https://t.me/s/hkhrftw",
   "title": "",
   "desc": "Time is running out 時間正在倒數 79歲的壹傳媒創辦人黎智英，日前已送往港島瑪麗醫院接受治療。 79-year-old Jimmy Lai was hospitalized at Queen Mary Hospital ",
   "china_hits": 0,
   "cat_hits": {
-   "group": 1,
-   "orgfunding": 1
+   "group": 1
   },
-  "score": 16.0,
+  "score": 21,
   "status": "pending_review",
   "src": "derive",
   "derive_hits": 2,
   "discovered_at": "2026-12-24",
   "latest": "2026-11-11",
   "posts_in_page": 20,
-  "probed_at": "2026-12-24"
+  "probed_at": "2026-12-24",
+  "zh_ratio": 0.0535,
+  "zh_text": 0.592,
+  "source": "own_feed"
  },
  {
   "name": "RobinSeun",
@@ -2710,5 +2714,19 @@
   "src": "derive",
   "derive_hits": 1,
   "discovered_at": "2026-12-24"
+ },
+ {
+  "name": "bingliu34173809",
+  "url": "https://t.me/s/bingliu34173809",
+  "posts_in_page": 3,
+  "cat_hits": {
+   "misc": 1
+  },
+  "zh_ratio": 0.0092,
+  "zh_text": 0.3437,
+  "score": 4,
+  "source": "pool_own_feed",
+  "status": "pending_review",
+  "discovered_at": "2026-12-24T11:22:18Z"
  }
 ]
