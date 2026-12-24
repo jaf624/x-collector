@@ -1,6 +1,10 @@
 name: telegram-discover-probe
 on:
   workflow_dispatch: {}
+concurrency:
+  group: intel-feed
+  cancel-in-progress: false
+
 jobs:
   probe:
     runs-on: ubuntu-latest
