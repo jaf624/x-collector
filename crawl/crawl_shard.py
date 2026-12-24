@@ -87,6 +87,87 @@ def topic_norm(score):
     return round(min(1.0, 0.9 + (score - p90) / max(1e-6, p90) * 0.1), 3)
 
 
+# ===== 英文稿源级信誉分 =====
+# 中文词表对英文正文命中恒为 0，topic_n 必然沉底；英文改按源信誉给分。
+# 口径：gov/国际组织/智库/军事/一手行业源 = 0.8，普通媒体 = 0.4，
+# 再按实据密度（数字、机构缩写）最多 +0.15，保留区分度而不引入新成本。
+_TRUST_HIGH = (
+    ".gov", "gov.uk", "whitehouse", "state.gov", "europa.eu", "nato.int",
+    "un.org", "nist.gov", "bis.org", "treasury.gov", "defense.gov",
+    "crisisgroup", "sipri", "rand.org", "usip", "swp-berlin", "iss.europa",
+    "carnegie", "brookings", "csis", "chathamhouse", "iiss", "cfr.org",
+    "ecfr", "rusi", "stimson", "cnas", "cigionline", "merics",
+    "defenseone", "defensenews", "theaviationist", "militaryleak", "hartpunkt",
+    "janes", "warzone", "twz.com",
+    "lloydslist", "tradewinds", "upstreamonline", "gcaptain", "rivieramm",
+    "semiengineering", "theinformation", "spectrum.ieee", "nature.com",
+    "woodmac", "policy.trade.ec.europa.eu",
+)
+_NUM_RE = re.compile(r"\d[\d,.]*")
+_CAP_RE = re.compile(r"\b[A-Z]{2,6}\b")
+
+
+def is_english(body):
+    b = (body or "")[:3000]
+    if not b:
+        return False
+    ascii_a = sum(1 for ch in b if ch.isascii() and ch.isalpha())
+    cjk = sum(1 for ch in b if "\u4e00" <= ch <= "\u9fff")
+    return ascii_a > 0.5 * len(b) and cjk < 0.02 * len(b)
+
+
+def trust_score(body, source="", host=""):
+    """英文稿按源信誉打 0~1；非英文返回 None 交由中文词表处理"""
+    if not is_english(body):
+        return None
+    key = ((source or "") + " " + (host or "")).lower()
+    base = 0.8 if any(t in key for t in _TRUST_HIGH) else 0.4
+    b = (body or "")[:4000]
+    dens = (len(_NUM_RE.findall(b)) + 0.5 * len(_CAP_RE.findall(b))) / max(1.0, len(b) / 1000.0)
+    return round(min(1.0, base + min(0.15, dens * 0.015)), 3)
+
+
+
+# ===== 英文稿源级信誉分 =====
+# 中文词表对英文正文命中恒为 0，topic_n 必然沉底；英文改按源信誉给分。
+# 口径：gov/国际组织/智库/军事/一手行业源 = 0.8，普通媒体 = 0.4，
+# 再按实据密度（数字、机构缩写）最多 +0.15，保留区分度而不引入新成本。
+_TRUST_HIGH = (
+    ".gov", "gov.uk", "whitehouse", "state.gov", "europa.eu", "nato.int",
+    "un.org", "nist.gov", "bis.org", "treasury.gov", "defense.gov",
+    "crisisgroup", "sipri", "rand.org", "usip", "swp-berlin", "iss.europa",
+    "carnegie", "brookings", "csis", "chathamhouse", "iiss", "cfr.org",
+    "ecfr", "rusi", "stimson", "cnas", "cigionline", "merics",
+    "defenseone", "defensenews", "theaviationist", "militaryleak", "hartpunkt",
+    "janes", "warzone", "twz.com",
+    "lloydslist", "tradewinds", "upstreamonline", "gcaptain", "rivieramm",
+    "semiengineering", "theinformation", "spectrum.ieee", "nature.com",
+    "woodmac", "policy.trade.ec.europa.eu",
+)
+_NUM_RE = re.compile(r"\d[\d,.]*")
+_CAP_RE = re.compile(r"\b[A-Z]{2,6}\b")
+
+
+def is_english(body):
+    b = (body or "")[:3000]
+    if not b:
+        return False
+    ascii_a = sum(1 for ch in b if ch.isascii() and ch.isalpha())
+    cjk = sum(1 for ch in b if "\u4e00" <= ch <= "\u9fff")
+    return ascii_a > 0.5 * len(b) and cjk < 0.02 * len(b)
+
+
+def trust_score(body, source="", host=""):
+    """英文稿按源信誉打 0~1；非英文返回 None 交由中文词表处理"""
+    if not is_english(body):
+        return None
+    key = ((source or "") + " " + (host or "")).lower()
+    base = 0.8 if any(t in key for t in _TRUST_HIGH) else 0.4
+    b = (body or "")[:4000]
+    dens = (len(_NUM_RE.findall(b)) + 0.5 * len(_CAP_RE.findall(b))) / max(1.0, len(b) / 1000.0)
+    return round(min(1.0, base + min(0.15, dens * 0.015)), 3)
+
+
 def host_quota(name, host):
     """自适应配额：按源历史正文达标率调每源条目上限（OODA 环的"评估-决策"）"""
     hs = _model().get("host_scores") or {}
@@ -757,7 +838,12 @@ def main():
             continue
         # 主题质心分：只做排序与标记，不设硬门（避免繁体源与短稿被误杀）
         x["topic_raw"] = topic_score(x.get("body", ""))
-        x["topic_n"] = topic_norm(x["topic_raw"])
+        _tn_en = trust_score(x.get("body", ""), str(x.get("name") or x.get("source") or ""), str(x.get("host") or ""))
+        if _tn_en is not None:
+            x["topic_n"] = _tn_en
+            stats["en_trust"] = stats.get("en_trust", 0) + 1
+        else:
+            x["topic_n"] = topic_norm(x["topic_raw"])
         keep.append(x)
     # 跨索引页去重：同一篇文章常被 recent/external/edited 同时列出
     _seen, _uniq = set(), []
