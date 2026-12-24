@@ -39,9 +39,17 @@ for dt, u in got[:per*3]:
             rec["drop"]="nav_title"; out["rows"].append(rec); continue
         real = sc.extract_published(r.text)
         rec["pub_meta"]=str(real)[:19] if real else None
-        if real is None:
-            real = sc.extract_url_date(u, r.headers.get("Last-Modified"))
-            rec["pub_url"]=str(real)[:19] if real else None
+        url_dt = sc.extract_url_date(u, r.headers.get("Last-Modified"))
+        rec["pub_url"]=str(url_dt)[:19] if url_dt else None
+        if real is not None and url_dt is not None:
+            rec["diff_days"]=abs((real-url_dt).days)
+            if rec["diff_days"] > 3:
+                real = url_dt; rec["use"]="url_date"
+        elif real is None:
+            real = url_dt
+            if real is not None: rec["use"]="url_date"
+        if real is None and dt is not None:
+            real = dt; rec["use"]="sitemap_lastmod"
         if real is None:
             rec["drop"]="no_date"; out["rows"].append(rec); continue
         if real.tzinfo is None: real = real.replace(tzinfo=datetime.timezone.utc)
