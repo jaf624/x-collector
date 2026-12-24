@@ -1,0 +1,310 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""sitemap_crawl.py — 对没有 RSS 的站，用 sitemap 直接抓最近文章
+
+思路：sitemap 给的是文章 URL 池（带 lastmod），按 lastmod 筛出最近 N 小时的新文章，
+直接抓正文，绕开 feed 层。产出格式与 crawl_shard.py 完全一致，可直接进 crawl_ingest。
+
+用法：
+  python3 sitemap_crawl.py --hours 24 --per-site 30 --out out/sitemap_0.json [--hosts a,b]
+"""
+import argparse
+import datetime
+import json
+import os
+import re
+import sys
+import time
+from urllib.parse import urljoin, urlparse
+
+import requests
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+
+UA = {
+    "User-Agent": ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+                   "(KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"),
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8",
+    "Referer": "https://www.google.com/",
+}
+LOC_RE = re.compile(r"<loc>\s*([^<\s]+)\s*</loc>", re.I)
+LASTMOD_RE = re.compile(r"<lastmod>\s*([^<\s]+)\s*</lastmod>", re.I)
+ENTRY_RE = re.compile(r"<url>(.*?)</url>", re.I | re.S)
+
+# ── URL 过滤：sitemap 里混着音视频页、图片库、多语种镜像，直接抓会全是重复和噪声 ──
+BAD_PATH = re.compile(
+    r"/multimedia/(audio|video|photos?)/|/(audio|video|podcast)s?/|/gallery/|"
+    r"\.(pdf|jpg|jpeg|png|gif|zip|mp3|mp4)$", re.I)
+# 非目标语言镜像（同内容的多语种版本，只保留主语言/英文）
+BAD_LANG = re.compile(r"_(es|fr|de|it|pt|nl|pl|ru|ar|tr|ja|ko|zh)(\.|$|/)", re.I)
+# 路径首段就是语言码的镜像站（/fr/... /es/...）
+LANG_SEG = re.compile(r"^/(fr|es|de|it|pt|nl|pl|ru|ar|tr|ja|ko|zh|en/fr|en/es)(/|$)", re.I)
+# 更像文章页的路径
+GOOD_HINT = re.compile(r"/(news|article|articles|press|story|stories|blog|analysis|"
+                       r"statement|statements|speech|speeches|report|reports|update)/", re.I)
+# 栏目页/首页特征（标题级别兜底）
+NAV_TITLE = re.compile(r"^(home|homepage|ambassador'?s corner|news|press room|"
+                       r"statements?|speeches?|media|events?|about us|contact)\W*$", re.I)
+
+
+def extract_published(html):
+    """从页面里取真实发布时间。sitemap 的 lastmod 大量被站点整体刷新，不可信。"""
+    pats = (
+        r'<meta[^>]+property=["\']article:published_time["\'][^>]+content=["\']([^"\']+)',
+        r'<meta[^>]+name=["\']article:published_time["\'][^>]+content=["\']([^"\']+)',
+        r'<meta[^>]+itemprop=["\']datePublished["\'][^>]+content=["\']([^"\']+)',
+        r'"datePublished"\s*:\s*"([^"]+)"',
+        r'<time[^>]+datetime=["\']([^"\']+)',
+    )
+    for p in pats:
+        m = re.search(p, html, re.I)
+        if m:
+            dt = parse_dt(m.group(1))
+            if dt:
+                return dt
+    return None
+
+
+def load_topic():
+    """复用 crawl_shard 的主题打分，拿不到就退化为 0"""
+    for f in ("crawl/topic_model.json", "topic_model.json"):
+        if os.path.exists(f):
+            try:
+                m = json.load(open(f, encoding="utf-8"))
+                terms = m.get("terms") or {}
+
+                def score(body):
+                    if not terms or not body:
+                        return 0.0
+                    body = body[:8000]
+                    s = 0.0
+                    for t, w in terms.items():
+                        s += w * body.count(t)
+                    return s / (len(body) ** 0.5 + 1e-9)
+                return score, m.get("scales_char", {})
+            except Exception:
+                pass
+    return (lambda b: 0.0), {}
+
+
+def norm_score(raw, sc):
+    p10, p50, p90 = sc.get("p10"), sc.get("p50"), sc.get("p90")
+    if not (p10 and p50 and p90):
+        return 0.0
+    if raw <= p10:
+        return max(0.0, raw / p10 * 0.3) if p10 else 0.0
+    if raw <= p50:
+        return 0.3 + (raw - p10) / (p50 - p10) * 0.3
+    if raw <= p90:
+        return 0.6 + (raw - p50) / (p90 - p50) * 0.3
+    return min(1.0, 0.9 + (raw - p90) / (p90 * 4) * 0.1)
+
+
+def parse_dt(s):
+    s = (s or "").strip()
+    for fmt in ("%Y-%m-%dT%H:%M:%S%z", "%Y-%m-%dT%H:%M:%SZ", "%Y-%m-%dT%H:%M:%S",
+                "%Y-%m-%d %H:%M:%S", "%Y-%m-%d"):
+        try:
+            return datetime.datetime.strptime(s.replace("Z", "+0000") if fmt.endswith("%z") else s, fmt)
+        except Exception:
+            continue
+    try:
+        return datetime.datetime.fromisoformat(s.replace("Z", "+00:00"))
+    except Exception:
+        return None
+
+
+def collect_urls(sitemap, hours, cap=3000):
+    """从一个 sitemap（可能是 index）里收集最近 hours 小时的 URL"""
+    cutoff = datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=hours)
+    urls = []
+    try:
+        r = requests.get(sitemap, headers=UA, timeout=15)
+    except Exception:
+        return urls
+    if r.status_code != 200:
+        return urls
+    txt = r.text
+
+    if "<sitemapindex" in txt[:3000].lower():
+        children = LOC_RE.findall(txt)
+        # 子 sitemap 通常按时间倒序，取前若干个
+        for child in children[:6]:
+            try:
+                rc = requests.get(urljoin(sitemap, child), headers=UA, timeout=15)
+            except Exception:
+                continue
+            if rc.status_code != 200:
+                continue
+            for block in ENTRY_RE.findall(rc.text):
+                m = re.search(r"<loc>\s*([^<\s]+)\s*</loc>", block, re.I)
+                if not m:
+                    continue
+                lm = re.search(r"<lastmod>\s*([^<\s]+)\s*</lastmod>", block, re.I)
+                dt = parse_dt(lm.group(1)) if lm else None
+                if dt is None:
+                    continue
+                if dt.tzinfo is None:
+                    dt = dt.replace(tzinfo=datetime.timezone.utc)
+                if dt >= cutoff:
+                    urls.append((dt, m.group(1).strip()))
+                if len(urls) >= cap:
+                    break
+            if len(urls) >= cap:
+                break
+    else:
+        for block in ENTRY_RE.findall(txt):
+            m = re.search(r"<loc>\s*([^<\s]+)\s*</loc>", block, re.I)
+            if not m:
+                continue
+            lm = re.search(r"<lastmod>\s*([^<\s]+)\s*</lastmod>", block, re.I)
+            # 关键：无 lastmod 一律丢弃。之前兜底成"现在"，把 2018 年的旧稿当新稿全抓了。
+            if not lm:
+                continue
+            dt = parse_dt(lm.group(1))
+            if dt is None:
+                continue
+            if dt.tzinfo is None:
+                dt = dt.replace(tzinfo=datetime.timezone.utc)
+            if dt >= cutoff:
+                urls.append((dt, m.group(1).strip()))
+            if len(urls) >= cap:
+                break
+
+    urls.sort(reverse=True)
+    # 过掉音视频页/图库/多语种镜像
+    urls = [(dt, u) for dt, u in urls
+            if not BAD_PATH.search(u)
+            and not BAD_LANG.search(urlparse(u).path)
+            and not LANG_SEG.search(urlparse(u).path)]
+    return urls
+
+
+def extract_title(html):
+    for pat in (r'<meta[^>]+property=["\']og:title["\'][^>]+content=["\']([^"\']+)',
+                r'<title[^>]*>(.*?)</title>'):
+        m = re.search(pat, html, re.I | re.S)
+        if m:
+            t = re.sub(r"\s+", " ", m.group(1)).strip()
+            if t:
+                return t[:200]
+    return ""
+
+
+def extract_image(html, page_url):
+    for pat in (r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)',
+                r'<meta[^>]+name=["\']twitter:image["\'][^>]+content=["\']([^"\']+)'):
+        m = re.search(pat, html, re.I)
+        if m:
+            return urljoin(page_url, m.group(1))
+    return ""
+
+
+def extract_body(html):
+    h = re.sub(r"(?is)<(script|style|nav|footer|header|aside|form)[^>]*>.*?</\1>", " ", html)
+    blocks = re.findall(r"(?is)<p[^>]*>(.*?)</p>", h)
+    txt = " ".join(re.sub(r"(?s)<[^>]+>", " ", b) for b in blocks)
+    txt = re.sub(r"&nbsp;|&#160;", " ", txt)
+    txt = re.sub(r"\s+", " ", txt).strip()
+    return txt
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--hours", type=int, default=24)
+    ap.add_argument("--per-site", type=int, default=30)
+    ap.add_argument("--body-min", type=int, default=400)
+    ap.add_argument("--out", default="out/sitemap.json")
+    ap.add_argument("--hosts", default="")
+    ap.add_argument("--sitemap-list", default="sitemap_ok.json")
+    a = ap.parse_args()
+
+    score, scales = load_topic()
+    all_sm = json.load(open(a.sitemap_list, encoding="utf-8"))
+    if a.hosts:
+        want = {x.strip().lower() for x in a.hosts.split(",") if x.strip()}
+        targets = [x for x in all_sm if x["host"].lower() in want]
+    else:
+        targets = all_sm
+
+    rows, stats = [], {"sites": 0, "urls": 0, "body_ok": 0, "drop_short": 0,
+                       "img_ok": 0, "topic_avg": 0.0, "dup_title": 0}
+    topics = []
+    seen_title = set()
+    for s in targets:
+        host = s["host"]
+        got = collect_urls(s["sitemap"], a.hours)[: a.per_site * 3]
+        stats["sites"] += 1
+        stats["urls"] += len(got)
+        got_n = 0
+        for dt, u in got:
+            if got_n >= a.per_site:
+                break
+            try:
+                r = requests.get(u, headers=UA, timeout=12)
+                if r.status_code != 200:
+                    continue
+                if "text/html" not in r.headers.get("Content-Type", "html"):
+                    continue
+                body = extract_body(r.text)
+                if len(body) < a.body_min:
+                    stats["drop_short"] += 1
+                    continue
+                title = extract_title(r.text)
+                if not title or NAV_TITLE.match(title):
+                    continue
+                # 真实发布时间过滤：lastmod 不可信，用页面里的 published_time
+                real_dt = extract_published(r.text)
+                if real_dt is None:
+                    stats["no_date"] = stats.get("no_date", 0) + 1
+                    continue
+                if real_dt.tzinfo is None:
+                    real_dt = real_dt.replace(tzinfo=datetime.timezone.utc)
+                if real_dt < datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=a.hours):
+                    stats["stale"] = stats.get("stale", 0) + 1
+                    continue
+                dt = real_dt
+                # 同站同标题只留一条（一份声明的 audio/video/photos 三版）
+                tk = (host, re.sub(r"\W+", "", title.lower())[:80])
+                if tk in seen_title:
+                    stats["dup_title"] += 1
+                    continue
+                seen_title.add(tk)
+                img = extract_image(r.text, u)
+                if img:
+                    stats["img_ok"] += 1
+                raw = score(body)
+                n = round(norm_score(raw, scales), 4)
+                topics.append(n)
+                rows.append({
+                    "url": u, "title": title, "source": host, "host": host,
+                    "published": dt.isoformat(), "fetched_at":
+                        datetime.datetime.now(datetime.timezone.utc).isoformat(),
+                    "body_len": len(body), "content": body[:6000],
+                    "image_url": img, "topic_raw": round(raw, 4), "topic_n": n,
+                    "via": "sitemap",
+                })
+                stats["body_ok"] += 1
+                got_n += 1
+            except Exception:
+                continue
+        print(f"  {host:32s} 取 {len(got):3d} url → 正文 {got_n}", flush=True)
+
+    if topics:
+        topics.sort()
+        stats["topic_avg"] = round(sum(topics) / len(topics), 4)
+        stats["topic_med"] = topics[len(topics) // 2]
+        stats["topic_low"] = sum(1 for x in topics if x < 0.1)
+    stats["items"] = len(rows)
+
+    os.makedirs(os.path.dirname(a.out) or ".", exist_ok=True)
+    json.dump({"shard": "sitemap", "ts": datetime.datetime.now(datetime.timezone.utc).isoformat(),
+               "stats": stats, "rows": rows}, open(a.out, "w", encoding="utf-8"),
+              ensure_ascii=False)
+    print(f"\n完成：{stats['sites']} 站 / {stats['urls']} URL / 正文 {stats['body_ok']} 条 / 出 {stats['items']} 条")
+    print(f"stats: {stats}")
+
+
+if __name__ == "__main__":
+    main()
