@@ -1,0 +1,45 @@
+name: discover-extra
+# 扩源专用：Telegram 目录站 + 互推导流 + 候选转正。
+# 触发：repository_dispatch(discover-now，只需 Contents 权限即可主动触发) / 每6小时 / 手动。
+on:
+  repository_dispatch:
+    types: [discover-now]
+  schedule:
+    - cron: "23 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: discover-extra
+  cancel-in-progress: false
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install requests
+
+      - name: 目录站发现
+        run: python3 tg_dir_collect.py || echo "dir 步骤异常，继续"
+      - name: 互推导流
+        run: python3 tg_link_hunt.py || echo "link 步骤异常，继续"
+      - name: 候选转正(阈值判定，全程留痕)
+        run: python3 telegram_promote.py || echo "promote 步骤异常，继续"
+
+      - name: 提交结果
+        run: |
+          git config user.name "intel-bot"
+          git config user.email "bot@localhost"
+          git add targets/telegram.json data/tg_discovered.json data/tg_promotions.json data/tg_pool_stats.json || true
+          git diff --cached --quiet && echo "无变更" || git commit -m "discover-extra $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase origin main || true
+          git push || echo "push skipped"
