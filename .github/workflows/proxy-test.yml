@@ -1,0 +1,11 @@
+name: proxy-test
+on:
+  repository_dispatch:
+    types: [proxy-test]
+  workflow_dispatch:
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 proxy_test.py
