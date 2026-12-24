@@ -100,9 +100,10 @@ def check_sitemap():
     got = Counter((r.get("source") or "") for r in rows)
     zero = [s.get("host") for s in sites if got.get(s.get("host"), 0) == 0]
     info["sites_zero"] = zero
-    if len(zero) > len(sites) * 0.4:
-        issues.append(("P1", "SITE_ZERO",
-                       f"{len(zero)}/{len(sites)} 站本轮零产出：{','.join(zero[:10])}"))
+    if len(zero) > len(sites) * 0.25:
+        issues.append(("P2", "SITE_ZERO",
+                       f"{len(zero)}/{len(sites)} 站本轮零产出（需区分窗口内无稿 / 解析坏）："
+                       + ",".join(zero[:10])))
     return issues, info
 
 def check_feed():
