@@ -3,6 +3,10 @@ on:
   schedule:
     - cron: "43 */2 * * *"
   workflow_dispatch: {}
+concurrency:
+  group: intel-feed
+  cancel-in-progress: false
+
 jobs:
   telegram:
     runs-on: ubuntu-latest
