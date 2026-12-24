@@ -93,7 +93,7 @@ def main():
 
     # 高置信直接进二级观察池（不进一级业务池，避免污染）
     hi = [d for d in disc if d.get("src") == "derive" and d.get("status") == "pending_review"
-          and float(d.get("score") or 0) >= 24 and int(d.get("derive_hits") or 0) >= 3]
+          and float(d.get("score") or 0) >= 16 and int(d.get("derive_hits") or 0) >= 2]
     watch = cfg.get("watch_channels") or []
     wn = {c.get("name") if isinstance(c, dict) else c for c in watch}
     cap = int(cfg.get("watch_cap_total", 120) or 120)
