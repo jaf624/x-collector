@@ -16,6 +16,7 @@ jobs:
           python-version: "3.11"
       - name: Bluesky 公开贴采集
         env:
+          INTEL_MAX_FEED: "2000"
           JINA_KEY: ${{ secrets.JINA_KEY }}
         run: python3 bluesky_collect.py
       - name: Commit
