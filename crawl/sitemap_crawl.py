@@ -448,7 +448,10 @@ def collect_urls(sitemap, hours, cap=3000):
             kids.sort(key=_k, reverse=True)
             children = [u for _, u in kids][:12]
         else:
-            children = [html_mod.unescape(u) for u in LOC_RE.findall(txt)][:12]
+            # index 里完全不写 lastmod（Drupal Simple XML Sitemap）时，排序无从下手。
+            # 这类站编号越大越新（?page=87 比 ?page=1 新），取末尾而不是开头。
+            _all = [html_mod.unescape(u) for u in LOC_RE.findall(txt)]
+            children = _all[-12:] if len(_all) > 12 else _all
         for child in children:
             rc = _fetch_xml(urljoin(sitemap, child))
             if rc is None:
@@ -582,14 +585,28 @@ def main():
                 title = extract_title(r.text)
                 if not title or NAV_TITLE.match(title):
                     continue
-                # 真实发布时间过滤：lastmod 不可信，用页面里的 published_time
+                # 真实发布时间，四级取值，按可信度从高到低：
+                # ① 页面 published_time  ② URL 日期（meta 与它相差过大时以 URL 为准）
+                # ③ Last-Modified  ④ sitemap 的 lastmod（本身就是文章更新时间）
                 real_dt = extract_published(r.text)
+                url_dt = extract_url_date(u, r.headers.get("Last-Modified"))
+                if real_dt is not None and url_dt is not None:
+                    # taipeitimes 这类站页面 meta 是模板残留（永远 11-05），URL 才是真实归档日
+                    if abs((real_dt - url_dt).days) > 3:
+                        real_dt = url_dt
+                        stats["date_url_over_meta"] = stats.get("date_url_over_meta", 0) + 1
+                elif real_dt is None:
+                    real_dt = url_dt
+                    if real_dt is not None:
+                        stats["date_from_url"] = stats.get("date_from_url", 0) + 1
                 if real_dt is None:
-                    real_dt = extract_url_date(u, r.headers.get("Last-Modified"))
-                    if real_dt is None:
-                        stats["no_date"] = stats.get("no_date", 0) + 1
-                        continue
-                    stats["date_from_url"] = stats.get("date_from_url", 0) + 1
+                    # csis 这类站：URL 无日期、页面无 meta，但 sitemap 的 lastmod 就在手上
+                    real_dt = dt
+                    if real_dt is not None:
+                        stats["date_from_lastmod"] = stats.get("date_from_lastmod", 0) + 1
+                if real_dt is None:
+                    stats["no_date"] = stats.get("no_date", 0) + 1
+                    continue
                 if real_dt.tzinfo is None:
                     real_dt = real_dt.replace(tzinfo=datetime.timezone.utc)
                 if real_dt < datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=hrs):
