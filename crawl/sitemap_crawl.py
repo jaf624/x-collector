@@ -299,7 +299,8 @@ def main():
     stats["items"] = len(rows)
 
     os.makedirs(os.path.dirname(a.out) or ".", exist_ok=True)
-    json.dump({"shard": "sitemap", "ts": datetime.datetime.now(datetime.timezone.utc).isoformat(),
+    now_iso = datetime.datetime.now(datetime.timezone.utc).isoformat()
+    json.dump({"shard": "sitemap", "ts": now_iso, "generated_at": now_iso,
                "stats": stats, "rows": rows}, open(a.out, "w", encoding="utf-8"),
               ensure_ascii=False)
     print(f"\n完成：{stats['sites']} 站 / {stats['urls']} URL / 正文 {stats['body_ok']} 条 / 出 {stats['items']} 条")
