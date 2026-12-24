@@ -1,0 +1,30 @@
+name: probe-feed-urls3
+on:
+  workflow_dispatch:
+  repository_dispatch:
+    types: [probe-feeds3-now]
+permissions:
+  contents: write
+concurrency:
+  group: probe-feed-urls3
+  cancel-in-progress: true
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python crawl/probe_feed_urls3.py
+      - name: commit
+        if: always()
+        run: |
+          git config user.name "intel-bot"
+          git config user.email "bot@local"
+          mkdir -p out
+          git add -f out/probe_feeds3.json || true
+          git commit -m "probe-feeds3: $(date -u +%FT%TZ)" || echo "no change"
+          git pull --rebase --autostash origin main || true
+          git push origin main || echo "push failed"
