@@ -1,6 +1,10 @@
 name: telegram-selftest
 on:
   workflow_dispatch: {}
+concurrency:
+  group: intel-feed
+  cancel-in-progress: false
+
 jobs:
   tg-selftest:
     runs-on: ubuntu-latest
