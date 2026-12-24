@@ -518,12 +518,14 @@ def main():
     seen_title = set()
     for s in targets:
         host = s["host"]
-        got = collect_urls(s["sitemap"], a.hours)[: a.per_site * 3]
+        # --per-site 0 = 用清单里每站自己的配额（大站给多、新站先给少）
+        per = a.per_site or int(s.get("per_site") or 10)
+        got = collect_urls(s["sitemap"], a.hours)[: per * 3]
         stats["sites"] += 1
         stats["urls"] += len(got)
         got_n = 0
         for dt, u in got:
-            if got_n >= a.per_site:
+            if got_n >= per:
                 break
             try:
                 r = requests.get(u, headers=UA, timeout=12)
