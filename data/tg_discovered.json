@@ -2749,5 +2749,21 @@
   "status": "pending_review",
   "source": "cascade",
   "discovered_at": "2026-12-24T17:38:30Z"
+ },
+ {
+  "name": "scholareducn",
+  "url": "https://t.me/scholareducn",
+  "preview": "https://t.me/s/scholareducn",
+  "title": "",
+  "desc": "安全预警：中国高校“国际学术资源通道”存在严重的中间人攻击（MITM）风险 近期，中国多家高校推广的所谓“国际学术资源（专用）通道”被发现存在严重的安全性漏洞。该系统通过强制用户安装定制浏览器（Open Browser）及命令行工具（Sch",
+  "china_hits": 1,
+  "cat_hits": {
+   "misc": 1
+  },
+  "score": 12.0,
+  "status": "pending_review",
+  "src": "derive",
+  "derive_hits": 1,
+  "discovered_at": "2026-12-24"
  }
 ]
