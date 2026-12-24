@@ -71,7 +71,7 @@ def _parse(page, per):
     return out[-per:] if per else out
 
 
-def fetch(ch, per=20, pages=1):
+def fetch(ch, per=20, pages=1, max_age=30):
     """t.me/s/<ch>?before=<msg_id> 可翻页取更早的消息。
     单轮只抓首页时，活跃度低的频道永远只出最新几条；翻 3 页能把单频道覆盖拉到 60 条量级。"""
     url = "https://t.me/s/%s" % ch
@@ -97,8 +97,18 @@ def fetch(ch, per=20, pages=1):
     except Exception as e:
         if not acc:
             return ch, [], type(e).__name__
-    rows = []
+    today = datetime.datetime.now(datetime.timezone.utc).date()
+    rows, stale = [], 0
     for post, tm, body, img, fw in acc:
+        # 翻页会翻到陈年旧稿（低频频道 3 页能翻到一年前），旧稿进库只堆量不提价值
+        if max_age and tm[:10]:
+            try:
+                d = datetime.date(*map(int, tm[:10].split("-")))
+                if (today - d).days > max_age:
+                    stale += 1
+                    continue
+            except Exception:
+                pass
         rows.append({
             "url": "https://t.me/%s" % post,
             "title": re.sub(r"\s+", " ", body).strip()[:70],
@@ -111,7 +121,7 @@ def fetch(ch, per=20, pages=1):
             "lang": "zh" if han(body) >= 10 else "",
             "forwarded_from": fw,
         })
-    return ch, rows, "ok"
+    return ch, rows, ("ok" if not stale else "ok/%d天外丢弃%d" % (max_age, stale))
 
 
 def main():
@@ -121,17 +131,20 @@ def main():
         per = int(sys.argv[sys.argv.index("--per") + 1])
     if "--pages" in sys.argv:
         pages = int(sys.argv[sys.argv.index("--pages") + 1])
+    max_age = 30
+    if "--max-age" in sys.argv:
+        max_age = int(sys.argv[sys.argv.index("--max-age") + 1])
     cf = json.load(open(os.path.join(ROOT, "tg_channels.json"), encoding="utf-8"))
     chans = list(cf.keys()) if isinstance(cf, dict) else cf
-    print("频道清单 %d 个，每频道 %d 条 × %d 页" % (len(chans), per, pages))
+    print("频道清单 %d 个，每频道 %d 条 × %d 页，时效窗 %d 天" % (len(chans), per, pages, max_age))
 
     with ThreadPoolExecutor(max_workers=8) as ex:
-        res = list(ex.map(lambda c: fetch(c, per, pages), chans))
+        res = list(ex.map(lambda c: fetch(c, per, pages, max_age), chans))
 
     rows, stats = [], {"chans": len(chans), "ok": 0, "fail": 0, "msgs": 0, "fwd": 0}
     fails = []
     for ch, rs, st in res:
-        if st == "ok":
+        if st.startswith("ok"):
             stats["ok"] += 1
             rows += rs
             stats["fwd"] += sum(1 for r in rs if r.get("forwarded_from"))
