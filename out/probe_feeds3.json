@@ -1,0 +1,215 @@
+{
+ "ts": "2026-12-24T20:32:05.355387",
+ "total": 26,
+ "ok": 11,
+ "results": [
+  {
+   "name": "GOV.UK 公告atom",
+   "url": "https://www.gov.uk/government/announcements.atom",
+   "cat": "leak",
+   "status": "http_404",
+   "entries": 0
+  },
+  {
+   "name": "GOV.UK 检索API",
+   "url": "https://www.gov.uk/api/search.json?filter_format=publication&order=-public_timestamp&count=30",
+   "cat": "leak",
+   "status": "empty",
+   "entries": 0,
+   "latest": "",
+   "kind": "xml"
+  },
+  {
+   "name": "DocumentCloud 主页API",
+   "url": "https://www.documentcloud.org/api/documents.json?per_page=20",
+   "cat": "leak",
+   "status": "http_403",
+   "entries": 0
+  },
+  {
+   "name": "OCCRP",
+   "url": "https://www.occrp.org/en/rss",
+   "cat": "leak",
+   "status": "http_404",
+   "entries": 0
+  },
+  {
+   "name": "Public Intelligence",
+   "url": "https://publicintelligence.net/feed/",
+   "cat": "leak",
+   "status": "dead",
+   "err": "URLError",
+   "entries": 0
+  },
+  {
+   "name": "调查报道局TBIJ",
+   "url": "https://www.thebureauinvestigates.com/feed/",
+   "cat": "leak",
+   "status": "http_404",
+   "entries": 0
+  },
+  {
+   "name": "Reveal",
+   "url": "https://www.revealnews.org/feed/",
+   "cat": "leak",
+   "status": "ok",
+   "entries": 10,
+   "latest": "Wed, 19 Mar 2025 10:00:00",
+   "kind": "xml"
+  },
+  {
+   "name": "Finance Uncovered",
+   "url": "https://financeuncovered.org/feed/",
+   "cat": "leak",
+   "status": "http_404",
+   "entries": 0
+  },
+  {
+   "name": "Property of the People",
+   "url": "https://propertyofthepeople.org/feed/",
+   "cat": "leak",
+   "status": "ok",
+   "entries": 10,
+   "latest": "Wed, 18 Jul 2018 18:36:40",
+   "kind": "xml"
+  },
+  {
+   "name": "Cryptome",
+   "url": "https://cryptome.org/cryptome.rss",
+   "cat": "leak",
+   "status": "http_403",
+   "entries": 0
+  },
+  {
+   "name": "MuckRock 修正",
+   "url": "https://www.muckrock.com/feed/",
+   "cat": "leak",
+   "status": "http_403",
+   "entries": 0
+  },
+  {
+   "name": "白宫新闻",
+   "url": "https://www.whitehouse.gov/news/feed/",
+   "cat": "leader",
+   "status": "ok",
+   "entries": 26,
+   "latest": "Wed, 23 Dec 2026 23:25:06",
+   "kind": "xml"
+  },
+  {
+   "name": "白宫行政令",
+   "url": "https://www.whitehouse.gov/presidential-actions/feed/",
+   "cat": "leader",
+   "status": "ok",
+   "entries": 30,
+   "latest": "Wed, 25 Nov 2026 14:30:00",
+   "kind": "xml"
+  },
+  {
+   "name": "克里姆林宫事件",
+   "url": "http://kremlin.ru/events/president/news.rss",
+   "cat": "leader",
+   "status": "http_404",
+   "entries": 0
+  },
+  {
+   "name": "印度PIB",
+   "url": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
+   "cat": "leader",
+   "status": "ok",
+   "entries": 20,
+   "latest": "",
+   "kind": "xml"
+  },
+  {
+   "name": "台湾总统府",
+   "url": "https://www.president.gov.tw/RSS/1",
+   "cat": "leader",
+   "status": "html_page",
+   "entries": 0
+  },
+  {
+   "name": "NATO rss",
+   "url": "https://www.nato.int/cps/en/natohq/rss.xml",
+   "cat": "mil",
+   "status": "http_404",
+   "entries": 0
+  },
+  {
+   "name": "TWZ 战区",
+   "url": "https://www.twz.com/feed",
+   "cat": "mil",
+   "status": "ok",
+   "entries": 26,
+   "latest": "Wed, 23 Dec 2026 16:30:47",
+   "kind": "xml"
+  },
+  {
+   "name": "Defense World",
+   "url": "https://www.defenseworld.net/feed",
+   "cat": "mil",
+   "status": "ok",
+   "entries": 72,
+   "latest": "Thu, 24 Dec 2026 08:02:44",
+   "kind": "xml"
+  },
+  {
+   "name": "Bulgarian Military",
+   "url": "https://bulgarianmilitary.com/feed/",
+   "cat": "mil",
+   "status": "dead",
+   "err": "URLError",
+   "entries": 0
+  },
+  {
+   "name": "Marine Corps Times",
+   "url": "https://www.marinecorpstimes.com/arc/outboundfeeds/rss/",
+   "cat": "mil",
+   "status": "ok",
+   "entries": 10,
+   "latest": "Thu, 24 Dec 2026 20:00:00",
+   "kind": "xml"
+  },
+  {
+   "name": "Navy Times",
+   "url": "https://www.navytimes.com/arc/outboundfeeds/rss/",
+   "cat": "mil",
+   "status": "ok",
+   "entries": 10,
+   "latest": "Thu, 24 Dec 2026 20:00:00",
+   "kind": "xml"
+  },
+  {
+   "name": "Air Force Times",
+   "url": "https://www.airforcetimes.com/arc/outboundfeeds/rss/",
+   "cat": "mil",
+   "status": "ok",
+   "entries": 10,
+   "latest": "Wed, 23 Dec 2026 18:56:57",
+   "kind": "xml"
+  },
+  {
+   "name": "Army Times",
+   "url": "https://www.armytimes.com/arc/outboundfeeds/rss/",
+   "cat": "mil",
+   "status": "ok",
+   "entries": 10,
+   "latest": "Wed, 23 Dec 2026 18:56:57",
+   "kind": "xml"
+  },
+  {
+   "name": "RUSI 修正",
+   "url": "https://rusi.org/rss/news",
+   "cat": "mil",
+   "status": "http_404",
+   "entries": 0
+  },
+  {
+   "name": "ISW 修正",
+   "url": "https://www.understandingwar.org/feed",
+   "cat": "mil",
+   "status": "http_403",
+   "entries": 0
+  }
+ ]
+}
