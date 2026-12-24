@@ -150,6 +150,17 @@ def check_feed():
                        f"{len(sus)}/{len(res)} 个源疑似出口受限（403/451/连接类），需换出口复核"))
     return issues, info
 
+def check_ingest():
+    """入库侧近似指标（真实 db 侧由服务器 backfill_catlead.py 兜底）"""
+    d = jload(os.path.join(OUT, "sitemap_0.json"), {})
+    rows = d.get("rows") or []
+    issues, info = [], {}
+    nodate = sum(1 for r in rows if not (r.get("published") or "").strip())
+    info["nodate"] = nodate
+    if rows and nodate / len(rows) > TH["nodate_ratio_max"]:
+        issues.append(("P1", "NODATE_HIGH", f"无日期 {nodate}/{len(rows)} 超 {TH['nodate_ratio_max']:.0%}"))
+    return issues, info
+
 # ───────────────── 自纠（只修硬错误） ─────────────────
 def autofix(report, fix_dead):
     """安全动作：只登记候选，不改 sources.json / 站点配置。
