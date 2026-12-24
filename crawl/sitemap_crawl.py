@@ -329,6 +329,27 @@ def strip_boiler(text, floor=400):
     return re.sub(r"\s{2,}", " ", " ".join(keep)).strip()
 
 
+
+def is_chinese(body):
+    b = (body or "")[:3000]
+    if not b:
+        return False
+    kana = sum(1 for ch in b if "\u3040" <= ch <= "\u30ff")
+    if kana > 0.03 * len(b):        # 有假名就是日语，不能按中文词表处理
+        return False
+    cjk = sum(1 for ch in b if "\u4e00" <= ch <= "\u9fff")
+    return cjk > 0.08 * len(b)
+
+
+def is_latin(body):
+    """拉丁字母语言（英/西/德/法/葡），与中文、韩日区分"""
+    b = (body or "")[:3000]
+    if not b:
+        return False
+    a = sum(1 for ch in b if ch.isascii() and ch.isalpha())
+    return a > 0.4 * len(b)
+
+
 def load_topic():
     """复用 crawl_shard 的主题打分，拿不到就退化为 0"""
     for f in ("crawl/topic_model.json", "topic_model.json"):
@@ -542,7 +563,14 @@ def main():
                     stats["img_ok"] += 1
                 raw = score(body)
                 tn = trust_score(body, host, host)
-                if tn is not None:
+                # 韩语、日语、阿拉伯语等第三种语言：没有可用词表，不能判 0。
+                # 按源信誉给底分，宁可粗也不能让整批稿沉底。
+                if tn is None and not is_chinese(body):
+                    base = 0.8 if any(t in (host or "").lower() for t in _TRUST_HIGH) else 0.4
+                    tb3, _th3 = theme_bonus(body)
+                    n = round(min(1.0, base + tb3), 3)
+                    stats["other_lang"] = stats.get("other_lang", 0) + 1
+                elif tn is not None:
                     en = en_topic_norm(body)
                     tb, th = theme_bonus(body)
                     if th:
