@@ -1,3 +1,4 @@
+import xml.etree.ElementTree as ET
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """Bluesky 公开贴采集（无需登录、无 token，走 public.api.bsky.app）。
@@ -26,6 +27,46 @@ CATS = {
     "社会": ("示威", "rally", "罢工", "抗议"),
 }
 SENSITIVE = {"分裂", "军事"}
+
+
+def fetch_text(url, timeout=20):
+    """匿名 r.jina.ai 取原文（不带 key，带 key 会 402）；失败回直连。"""
+    ua = "Mozilla/5.0 (compatible; intelhub-osint/1.0)"
+    for u in ("https://r.jina.ai/" + url, url):
+        try:
+            r = urllib.request.Request(u, headers={"User-Agent": ua, "Accept": "*/*"})
+            with urllib.request.urlopen(r, timeout=timeout) as f:
+                t = f.read().decode("utf-8", "ignore")
+            if "<entry" in t or "<item" in t or '"children"' in t:
+                return t
+        except Exception:
+            continue
+    return ""
+
+
+def parse_rss(xml):
+    """通用 RSS/Atom 解析 -> [(title, link, published, summary)]"""
+    out = []
+    if not xml:
+        return out
+    try:
+        root = ET.fromstring(xml)
+    except Exception:
+        return out
+    ns = {"a": "http://www.w3.org/2005/Atom"}
+    for e in root.iter():
+        tag = e.tag.split("}")[-1]
+        if tag not in ("entry", "item"):
+            continue
+        d = {}
+        for c in e:
+            k = c.tag.split("}")[-1]
+            if k == "link":
+                d.setdefault("link", c.get("href") or (c.text or ""))
+            else:
+                d[k] = (c.text or "").strip()
+        out.append((d.get("title", ""), d.get("link", ""), d.get("published") or d.get("updated") or d.get("pubDate", ""), d.get("summary") or d.get("content") or d.get("description", "")))
+    return out
 
 
 def get(url, timeout=25, jina_fallback=True):
