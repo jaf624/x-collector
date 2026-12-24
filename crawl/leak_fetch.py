@@ -36,8 +36,13 @@ SITES = [
      r'href="((?!https?:)[a-z0-9\-_]{4,40}\.htm)"', "http://cryptome.org/"),
     ("ICIJ", ["https://www.icij.org/investigations/", "https://www.icij.org/investigations/page/2/"],
      r'href="(https://www\.icij\.org/investigations/[a-z0-9\-]{4,60}/)"', "https://www.icij.org"),
-    ("NSArchive", ["https://nsarchive.gwu.edu/", "https://nsarchive.gwu.edu/briefing-book"],
-     r'href="(/briefing-book/[a-z0-9\-]{6,90}|/documents/[a-z0-9\-]{6,90})"', "https://nsarchive.gwu.edu"),
+    # NSArchive 正确栏目是 /postings/*（诊断实测 /briefing-book 已 404）；
+    # nsarchive2 老站 NSAEBB 是几千份解密简报书索引，价值最高
+    ("NSArchive", ["https://nsarchive.gwu.edu/postings/briefing-books",
+                   "https://nsarchive.gwu.edu/postings/all"],
+     r'href="(/(?:briefing-book|postings)/[a-z0-9\-]{8,90})"', "https://nsarchive.gwu.edu"),
+    ("NSAEBB", ["https://nsarchive2.gwu.edu/NSAEBB/index.html"],
+     r'href="(NSAEBB\d{2,4}/?[a-z0-9\-_]*\.?h?t?m?l?)"', "https://nsarchive2.gwu.edu/"),
     ("BlackVault", ["https://www.theblackvault.com/documentarchive/",
                     "https://www.theblackvault.com/documentarchive/page/2/"],
      r'href="(https://www\.theblackvault\.com/[a-z0-9\-/]{10,110})"', "https://www.theblackvault.com"),
@@ -101,7 +106,7 @@ def body_of(page):
 BAD_TITLE = re.compile(r'(\{\s*"|"\s*:|description|schema|window\.|var\s|All Categories|^Home\b|'
                        r'donate|category index|case files home|'
                        r'^wiki\s*leaks?\s*[-–]|what is wikileaks|^partners$|all (recently )?published|'
-                       r'document archive$|^(Index|Contents|Table of Contents|'
+                       r'document archive$|/postings/(all|news|briefing-books|sourcebooks|special-exhibits|blog)$|^(Index|Contents|Table of Contents|'
                        r'Search|Archive|Contact|About|News)s?$)', re.I)
 # 站点名后缀：条目标题末尾的 " - 站点名" 去掉，避免污染标题
 SITE_SUFFIX = re.compile(r'\s+[-–|]\s+(The Black Vault|Distributed Denial of Secrets|'
