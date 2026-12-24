@@ -1,45 +1,71 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""leak_fetch.py — 泄密/档案站列表页抓取（泄露文件线主通道）
+"""leak_fetch.py — 泄密/解密档案站列表页抓取（泄露文件线主通道）
 
 为什么不用 feed：Wikileaks、DDoSecrets、DocumentCloud、Public Intelligence
 都验证过没有可用 RSS（404/403/HTML 页），feed 线接不进来。
 改为直接解析列表页，取条目链接与标题，再回抓正文。
+
+v2（本轮）：
+  1. 加导航噪声黑名单 —— v1 把 ddosecrets.org/about 之类抓成条目（18 条里一半是导航页）
+  2. 加 Referer/Origin 头 —— Cryptome 对裸 UA 返 403
+  3. 站点从 5 个扩到 10 个，补国安向：GWU 国安档案、The Black Vault、DataBreaches、
+     CIA CREST 阅览室、MuckRock 新闻、Offshore Leaks
+  4. og:image 缺失时回落到正文首图
 
 输出 out/leak_msgs_0.json（rows 格式，供入库）
 用法：python3 crawl/leak_fetch.py [out.json] [--per 12]
 """
 import json, os, re, sys, html as htmlmod, datetime
 from concurrent.futures import ThreadPoolExecutor
-import urllib.request, urllib.error
+import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")
 
-# (名称, 列表页, 条目链接正则, 基址)
 SITES = [
-    ("DDoSecrets", "https://ddosecrets.org/", r'href="(/[a-z0-9\-_/]{3,80})"', "https://ddosecrets.org"),
-    ("WikiLeaks", "https://wikileaks.org/-Leaks-.html",
-     r'href="(https://wikileaks\.org/[^"]*?/news/[^"]+)"', "https://wikileaks.org"),
-    ("PublicIntelligence", "https://publicintelligence.net/",
-     r'href="(https://publicintelligence\.net/[a-z0-9\-]{6,80}/)"', "https://publicintelligence.net"),
-    ("Cryptome", "https://cryptome.org/", r'href="([a-z0-9\-_]{4,40}\.htm)"', "https://cryptome.org"),
-    ("ICIJ", "https://www.icij.org/investigations/",
-     r'href="(https://www\.icij\.org/investigations/[a-z0-9\-]{4,60}/)"', "https://www.icij.org"),
+    # name, 列表页, 条目正则, 基址
+    ("DDoSecrets", "https://ddosecrets.org/", r'href="(/(?!static|about|contact|donate|faq|search)[a-z0-9][a-z0-9\-_/]{4,90})"', "https://ddosecrets.org"),
+    ("DDoSecrets-DS", "https://ddosecrets.org/datasets", r'href="(/[a-z0-9][a-z0-9\-_/]{4,90})"', "https://ddosecrets.org"),
+    ("WikiLeaks", "https://wikileaks.org/-Leaks-.html", r'href="(https?://wikileaks\.org/(?!static|sites)[^"]{6,120}\.html)"', "https://wikileaks.org"),
+    ("PublicIntelligence", "https://publicintelligence.net/", r'href="(https://publicintelligence\.net/[a-z0-9\-]{6,80}/)"', "https://publicintelligence.net"),
+    ("Cryptome", "https://cryptome.org/", r'href="((?!https?:)[a-z0-9\-_]{4,40}\.htm)"', "https://cryptome.org/"),
+    ("ICIJ", "https://www.icij.org/investigations/", r'href="(https://www\.icij\.org/investigations/[a-z0-9\-]{4,60}/)"', "https://www.icij.org"),
+    ("NSArchive", "https://nsarchive.gwu.edu/briefing-book", r'href="(/briefing-book/[a-z0-9\-]{6,90})"', "https://nsarchive.gwu.edu"),
+    ("BlackVault", "https://www.theblackvault.com/documentarchive/", r'href="(https://www\.theblackvault\.com/[a-z0-9\-/]{10,110})"', "https://www.theblackvault.com"),
+    ("DataBreaches", "https://www.databreaches.net/", r'href="(https://www\.databreaches\.net/archives/\d{4,8})"', "https://www.databreaches.net"),
+    ("OffshoreLeaks", "https://offshoreleaks.icij.org/", r'href="(/[a-z0-9\-/]{6,90})"', "https://offshoreleaks.icij.org"),
 ]
 
+# 导航/功能页黑名单（路径段命中即丢）
+NAV = re.compile(
+    r"(^|/)(about|about-us|contact|contacts|donate|donation|privacy|terms|legal|login|signin|sign-in|"
+    r"register|account|search|subscribe|newsletter|rss|feed|feeds|tag|tags|category|categories|author|"
+    r"authors|page|pages|help|faq|jobs|careers|team|staff|press|media-kit|advertise|cookie|cookies|"
+    r"sitemap|index|home|404|wp-|assets|static|images|img|css|js|fonts|uploads|cdn|api|user|users|"
+    r"profile|settings|download|donate-now|join|shop|store|cart|checkout|events|calendar|podcast|"
+    r"video|videos|photos|gallery|topics|series|projects|resources|services|support|feedback|"
+    r"accessibility|disclaimer|imprint|sitemap\.xml|robots\.txt|manifest|favicon)(/|\.|$)", re.I)
+
+SKIP_EXT = re.compile(r"\.(css|js|png|jpe?g|gif|svg|ico|pdf|zip|mp4|mp3|xml|json|woff2?|ttf)$", re.I)
 TAG_RE = re.compile(r"<[^>]+>")
 TITLE_RE = re.compile(r"<title[^>]*>(.*?)</title>", re.S | re.I)
 OGIMG_RE = re.compile(r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)', re.I)
 DATE_RE = re.compile(r'<meta[^>]+property=["\']article:published_time["\'][^>]+content=["\']([^"\']+)', re.I)
+FIRSTIMG_RE = re.compile(r'<img[^>]+src=["\'](https?://[^"\']+\.(?:jpe?g|png|webp))["\']', re.I)
 BODY_MIN = 300
 
 
-def get(u, timeout=20):
-    req = urllib.request.Request(u, headers={"User-Agent": UA, "Accept-Language": "en;q=0.9"})
+def get(u, timeout=20, referer=""):
+    h = {"User-Agent": UA, "Accept": "text/html,application/xhtml+xml,*/*;q=0.8",
+         "Accept-Language": "en-US,en;q=0.9,zh-CN;q=0.8"}
+    if referer:
+        h["Referer"] = referer
+        h["Origin"] = referer.rstrip("/")
+    req = urllib.request.Request(u, headers=h)
     with urllib.request.urlopen(req, timeout=timeout) as r:
-        return r.read(250000).decode("utf-8", "ignore")
+        return r.read(300000).decode("utf-8", "ignore")
 
 
 def clean(t):
@@ -50,24 +76,46 @@ def clean(t):
 
 
 def body_of(page):
+    """优先取 <p> 段落聚合：档案站没有 article 语义标签，整页 clean 会把导航/
+    页脚/JSON-LD 一起带进来（v1 抓到 6000 字全是导航）。"""
+    ps = re.findall(r"<p[^>]*>(.*?)</p>", page, re.S | re.I)
+    ps = [clean(p) for p in ps]
+    ps = [p for p in ps if len(p) >= 60 and not BOILER.search(p)]
+    if sum(len(p) for p in ps) >= BODY_MIN:
+        return "\n".join(ps)[:6000]
     m = re.search(r"<article[^>]*>(.*?)</article>", page, re.S | re.I)
     seg = m.group(1) if m else page
     return clean(seg)[:6000]
+
+
+# 标题垃圾：JSON-LD 片段、分类页、纯站名
+BAD_TITLE = re.compile(r'(\{\s*"|"\s*:|description|schema|window\.|var\s|All Categories|^Home\b|'
+                       r'donate|category index|case files home|^(Index|Contents|Table of Contents|'
+                       r'Search|Archive|Contact|About)s?$)', re.I)
+# 正文样板段（搜索提示、cookie、订阅引导）
+BOILER = re.compile(r'(press enter to search|cookie|we use cookies|subscribe|sign up for|'
+                    r'newsletter|accept all|privacy policy|follow us on)', re.I)
 
 
 def one_site(args):
     name, lst, pat, base, per = args
     rows, err = [], ""
     try:
-        page = get(lst)
+        page = get(lst, 25, base)
     except Exception as e:
-        return name, [], "%s:%s" % (type(e).__name__, str(e)[:30])
-    urls, seen = [], set()
+        return name, [], "%s:%s" % (type(e).__name__, str(e)[:30]), 0
+    urls, seen, navdrop = [], set(), 0
     for m in re.finditer(pat, page):
         u = m.group(1)
         if u.startswith("/"):
             u = base + u
-        if u in seen or u.rstrip("/") == lst.rstrip("/"):
+        if not u.startswith("http") or SKIP_EXT.search(u):
+            continue
+        path = re.sub(r"^https?://[^/]+", "", u)
+        if NAV.search(path) or NAV.search(path.rsplit("/", 1)[-1]):
+            navdrop += 1
+            continue
+        if u.rstrip("/") == lst.rstrip("/") or u in seen or len(path) < 6:
             continue
         seen.add(u)
         urls.append(u)
@@ -75,13 +123,15 @@ def one_site(args):
 
     def grab(u):
         try:
-            p = get(u, 15)
+            p = get(u, 15, lst)
             t = TITLE_RE.search(p)
             title = clean(t.group(1)) if t else ""
+            if not title or BAD_TITLE.search(title):
+                return None
             b = body_of(p)
             if len(b) < BODY_MIN:
                 return None
-            im = OGIMG_RE.search(p)
+            im = OGIMG_RE.search(p) or FIRSTIMG_RE.search(p)
             dt = DATE_RE.search(p)
             return {"url": u, "title": (title or b[:60])[:120], "source": name,
                     "published": (dt.group(1)[:25] if dt else ""),
@@ -92,7 +142,7 @@ def one_site(args):
 
     with ThreadPoolExecutor(max_workers=4) as ex:
         rows = [r for r in ex.map(grab, urls) if r]
-    return name, rows, err
+    return name, rows, err, navdrop
 
 
 def main():
@@ -105,8 +155,8 @@ def main():
         res = list(ex.map(one_site, args))
 
     rows, detail = [], {}
-    for name, rs, err in res:
-        detail[name] = {"ok": len(rs), "err": err}
+    for name, rs, err, nav in res:
+        detail[name] = {"ok": len(rs), "navdrop": nav, "err": err}
         rows += rs
     seen, uniq = set(), []
     for r in rows:
@@ -118,13 +168,16 @@ def main():
     os.makedirs(os.path.dirname(out), exist_ok=True)
     json.dump({"ts": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),
                "stats": {"sites": len(SITES), "rows": len(uniq),
-                         "with_img": sum(1 for r in uniq if r.get("image_url"))},
+                         "with_img": sum(1 for r in uniq if r.get("image_url")),
+                         "with_date": sum(1 for r in uniq if r.get("published"))},
                "detail": detail, "rows": uniq},
               open(out, "w", encoding="utf-8"), ensure_ascii=False)
-    print("站点 %d 个，条目 %d 条（带图 %d）"
-          % (len(SITES), len(uniq), sum(1 for r in uniq if r.get("image_url"))))
+    print("站点 %d 个，条目 %d 条（带图 %d，带日期 %d）"
+          % (len(SITES), len(uniq),
+             sum(1 for r in uniq if r.get("image_url")),
+             sum(1 for r in uniq if r.get("published"))))
     for k, v in detail.items():
-        print("  %-20s ok=%-3d %s" % (k, v["ok"], v["err"]))
+        print("  %-20s ok=%-3d navdrop=%-3d %s" % (k, v["ok"], v["navdrop"], v["err"]))
     print("->", out)
 
 
