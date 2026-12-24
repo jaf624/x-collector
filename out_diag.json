@@ -1,121 +1,99 @@
 {
- "generated_at": "2026-12-24T08:55:52",
+ "generated_at": "2026-12-24T09:09:55",
  "rows": [
-  {
-   "host": "taipeitimes.com",
-   "cat": "media",
-   "sitemap": "https://www.taipeitimes.com/sitemapIndex.xml",
-   "urls_30d": 3000,
-   "sample": [
-    [
-     "2026-12-24 16:47:27",
-     "https://www.taipeitimes.com/News/world/archives/2026/11/19/2003868028"
-    ],
-    [
-     "2026-12-24 16:47:27",
-     "https://www.taipeitimes.com/News/world/archives/2026/11/19/2003868027"
-    ],
-    [
-     "2026-12-24 16:47:27",
-     "https://www.taipeitimes.com/News/world/archives/2026/11/19/2003868026"
-    ],
-    [
-     "2026-12-24 16:47:27",
-     "https://www.taipeitimes.com/News/world/archives/2026/11/19/2003868025"
-    ]
-   ],
-   "urls_72h": 3000,
-   "usable_of_3": 3,
-   "detail": [
-    {
-     "u": ".com/News/world/archives/2026/11/19/2003868028",
-     "len": 5921,
-     "pub": "2026-11-19 00:00:00",
-     "title": "World News Quick Take - Taipei Tim"
-    },
-    {
-     "u": ".com/News/world/archives/2026/11/19/2003868027",
-     "len": 5056,
-     "pub": "2026-11-19 00:00:00",
-     "title": "Democracy ‘had its day,’ NZ mayor "
-    },
-    {
-     "u": ".com/News/world/archives/2026/11/19/2003868026",
-     "len": 4806,
-     "pub": "2026-11-19 00:00:00",
-     "title": "Alaska win gives Dems 56-44 Senate"
-    }
-   ],
-   "sec": 6.6
-  },
   {
    "host": "cfr.org",
    "cat": "thinktank",
    "sitemap": "https://www.cfr.org/sitemap.xml",
-   "urls_30d": 0,
-   "sample": [],
-   "urls_72h": 0,
-   "usable_of_3": 0,
-   "detail": [],
-   "sec": 1.8
+   "urls_30d": 28,
+   "sample": [
+    [
+     "2026-12-23 17:09:58",
+     "https://www.cfr.org/reports/betting-on-democracy"
+    ],
+    [
+     "2026-12-23 17:08:44",
+     "https://www.cfr.org/articles/indias-parliament-expansion-favors-the-bjp-but-wont-decide-2029-election"
+    ],
+    [
+     "2026-12-23 17:07:48",
+     "https://www.cfr.org/books/the-realist"
+    ],
+    [
+     "2026-12-23 11:41:03",
+     "https://www.cfr.org/articles/how-the-war-in-ukraine-changed-in-2026-in-seven-charts"
+    ]
+   ],
+   "urls_72h": 12,
+   "usable_of_3": 3,
+   "detail": [
+    {
+     "u": "tps://www.cfr.org/reports/betting-on-democracy",
+     "len": 44611,
+     "pub": "2026-10-27 08:00:00",
+     "title": "Betting on Democracy | Council on "
+    },
+    {
+     "u": "n-favors-the-bjp-but-wont-decide-2029-election",
+     "len": 7863,
+     "pub": "2026-12-12 16:40:02",
+     "title": "India’s Parliament Expansion Favor"
+    },
+    {
+     "u": "https://www.cfr.org/books/the-realist",
+     "len": 7740,
+     "pub": "2026-02-17 14:07:40",
+     "title": "The Realist | Council on Foreign R"
+    }
+   ],
+   "sec": 6.1
   },
   {
    "host": "defensedaily.com",
    "cat": "mil",
    "sitemap": "https://defensedaily.com/sitemap.xml",
-   "urls_30d": 0,
-   "sample": [],
-   "urls_72h": 0,
-   "usable_of_3": 0,
-   "detail": [],
-   "sec": 1.5
-  },
-  {
-   "host": "sipri.org",
-   "cat": "thinktank",
-   "sitemap": "https://www.sipri.org/sitemap.xml",
-   "urls_30d": 136,
+   "urls_30d": 295,
    "sample": [
     [
-     "2026-12-17 14:18:21",
-     "https://www.sipri.org/zh-hans/node/6151"
+     "2026-12-23 20:58:18",
+     "https://www.defensedaily.com/publications/dd/"
     ],
     [
-     "2026-12-17 14:18:21",
-     "https://www.sipri.org/uk/node/6151"
+     "2026-12-23 20:58:18",
+     "https://www.defensedaily.com/issues/defense-daily-thursday-december-24-2026-vol-312-issue-62-pdf/"
     ],
     [
-     "2026-12-17 14:18:21",
-     "https://www.sipri.org/sv/node/6151"
+     "2026-12-23 20:58:18",
+     "https://www.defensedaily.com/issues/"
     ],
     [
-     "2026-12-17 14:18:21",
-     "https://www.sipri.org/pt-br/node/6151"
+     "2026-12-23 20:57:12",
+     "https://www.defensedaily.com/issues/defense-daily-thursday-december-24-2026-vol-312-issue-62-html/"
     ]
    ],
-   "urls_72h": 0,
-   "usable_of_3": 3,
+   "urls_72h": 56,
+   "usable_of_3": 0,
    "detail": [
     {
-     "u": "https://www.sipri.org/zh-hans/node/6151",
-     "len": 3358,
-     "pub": "2023-02-22 12:00:00",
-     "title": "Statement by Dan Smith, SIPRI Dire"
+     "u": "https://www.defensedaily.com/publications/dd/",
+     "len": 2714,
+     "pub": null,
+     "title": "Defense Daily Archives - Defense D"
     },
     {
-     "u": "https://www.sipri.org/uk/node/6151",
-     "len": 3358,
-     "pub": "2023-02-22 12:00:00",
-     "title": "Statement by Dan Smith, SIPRI Dire"
+     "u": "hursday-december-24-2026-vol-312-issue-62-pdf/",
+     "len": 152,
+     "pub": "2013-11-21 19:07:23",
+     "title": "Subscriber Login - Defense Daily"
     },
     {
-     "u": "https://www.sipri.org/sv/node/6151",
-     "len": 3358,
-     "pub": "2023-02-22 12:00:00",
-     "title": "Statement by Dan Smith, SIPRI Dire"
+     "u": "https://www.defensedaily.com/issues/",
+     "len": 0,
+     "pub": null,
+     "title": "E-Letters Archive - Defense Daily"
     }
    ],
-   "sec": 18.9
+   "sec": 3.7
   },
   {
    "host": "aviationweek.com",
@@ -126,7 +104,7 @@
    "urls_72h": 0,
    "usable_of_3": 0,
    "detail": [],
-   "sec": 1.3
+   "sec": 10.2
   },
   {
    "host": "wilsoncenter.org",
@@ -137,30 +115,148 @@
    "urls_72h": 0,
    "usable_of_3": 0,
    "detail": [],
-   "sec": 0.6
+   "sec": 2.1
   },
   {
    "host": "mining.com",
    "cat": "energy",
    "sitemap": "https://www.mining.com/sitemap_index.xml",
-   "urls_30d": 1,
+   "urls_30d": 579,
    "sample": [
     [
      "2026-12-24 00:50:45",
-     "https://www.mining.com/"
+     "https://www.mining.com/region/latin-america/"
+    ],
+    [
+     "2026-12-24 00:50:45",
+     "https://www.mining.com/commodity/copper/"
+    ],
+    [
+     "2026-12-24 00:50:45",
+     "https://www.mining.com/chile-orders-open-ended-halt-of-anglos-los-bronces-mine/"
+    ],
+    [
+     "2026-12-24 00:50:45",
+     "https://www.mining.com/category/top-companies/"
     ]
    ],
-   "urls_72h": 1,
+   "urls_72h": 96,
+   "usable_of_3": 1,
+   "detail": [
+    {
+     "u": "https://www.mining.com/region/latin-america/",
+     "len": 1342,
+     "pub": null,
+     "title": "Latin America Archives"
+    },
+    {
+     "u": "https://www.mining.com/commodity/copper/",
+     "len": 1526,
+     "pub": null,
+     "title": "Copper Archives"
+    },
+    {
+     "u": "rs-open-ended-halt-of-anglos-los-bronces-mine/",
+     "len": 4949,
+     "pub": "2026-12-24 00:44:04",
+     "title": "Chile orders open-ended halt of An"
+    }
+   ],
+   "sec": 4.8
+  },
+  {
+   "host": "airandspaceforces.com",
+   "cat": "mil",
+   "sitemap": "https://www.airandspaceforces.com/sitemap_index.xml",
+   "urls_30d": 206,
+   "sample": [
+    [
+     "2026-12-24 00:43:40",
+     "https://www.airandspaceforces.com/tag/royal-australian-air-force/"
+    ],
+    [
+     "2026-12-24 00:43:40",
+     "https://www.airandspaceforces.com/tag/republic-of-korea-air-force/"
+    ],
+    [
+     "2026-12-24 00:43:40",
+     "https://www.airandspaceforces.com/tag/micronesia/"
+    ],
+    [
+     "2026-12-24 00:43:40",
+     "https://www.airandspaceforces.com/tag/marshall-islands/"
+    ]
+   ],
+   "urls_72h": 54,
    "usable_of_3": 0,
    "detail": [
     {
-     "u": "https://www.mining.com/",
-     "len": 2725,
+     "u": "paceforces.com/tag/royal-australian-air-force/",
+     "len": 304,
      "pub": null,
-     "title": "MINING.COM"
+     "title": "Royal Australian Air Force Archive"
+    },
+    {
+     "u": "aceforces.com/tag/republic-of-korea-air-force/",
+     "len": 304,
+     "pub": null,
+     "title": "Republic of Korea Air Force Archiv"
+    },
+    {
+     "u": "ps://www.airandspaceforces.com/tag/micronesia/",
+     "len": 304,
+     "pub": null,
+     "title": "Micronesia Archives | Air &amp; Sp"
     }
    ],
-   "sec": 0.7
+   "sec": 16.4
+  },
+  {
+   "host": "navalnews.com",
+   "cat": "mil",
+   "sitemap": "https://www.navalnews.com/sitemap_index.xml",
+   "urls_30d": 382,
+   "sample": [
+    [
+     "2026-12-23 15:00:01",
+     "https://www.navalnews.com/tag/italian-navy/"
+    ],
+    [
+     "2026-12-23 15:00:01",
+     "https://www.navalnews.com/tag/fremm-evo/"
+    ],
+    [
+     "2026-12-23 15:00:01",
+     "https://www.navalnews.com/tag/fincantieri/"
+    ],
+    [
+     "2026-12-23 15:00:01",
+     "https://www.navalnews.com/naval-news/2026/12/fincantieri-lays-keel-second-italian-navy-fremm-evo-frigate/"
+    ]
+   ],
+   "urls_72h": 44,
+   "usable_of_3": 0,
+   "detail": [
+    {
+     "u": "https://www.navalnews.com/tag/italian-navy/",
+     "len": 2388,
+     "pub": null,
+     "title": "Italian Navy Archives"
+    },
+    {
+     "u": "https://www.navalnews.com/tag/fremm-evo/",
+     "len": 2540,
+     "pub": null,
+     "title": "FREMM EVO Archives"
+    },
+    {
+     "u": "https://www.navalnews.com/tag/fincantieri/",
+     "len": 2497,
+     "pub": null,
+     "title": "Fincantieri Archives"
+    }
+   ],
+   "sec": 31.1
   },
   {
    "host": "csis.org",
@@ -207,29 +303,101 @@
      "title": "The Evening: Temporary Local Cease"
     }
    ],
-   "sec": 1.3
+   "sec": 2.3
   },
   {
-   "host": "airandspaceforces.com",
-   "cat": "mil",
-   "sitemap": "https://www.airandspaceforces.com/sitemap_index.xml",
-   "urls_30d": 0,
-   "sample": [],
+   "host": "sipri.org",
+   "cat": "thinktank",
+   "sitemap": "https://www.sipri.org/sitemap.xml",
+   "urls_30d": 136,
+   "sample": [
+    [
+     "2026-12-17 14:18:21",
+     "https://www.sipri.org/zh-hans/node/6151"
+    ],
+    [
+     "2026-12-17 14:18:21",
+     "https://www.sipri.org/uk/node/6151"
+    ],
+    [
+     "2026-12-17 14:18:21",
+     "https://www.sipri.org/sv/node/6151"
+    ],
+    [
+     "2026-12-17 14:18:21",
+     "https://www.sipri.org/pt-br/node/6151"
+    ]
+   ],
    "urls_72h": 0,
-   "usable_of_3": 0,
-   "detail": [],
-   "sec": 463.0
+   "usable_of_3": 3,
+   "detail": [
+    {
+     "u": "https://www.sipri.org/zh-hans/node/6151",
+     "len": 3358,
+     "pub": "2023-02-22 12:00:00",
+     "title": "Statement by Dan Smith, SIPRI Dire"
+    },
+    {
+     "u": "https://www.sipri.org/uk/node/6151",
+     "len": 3358,
+     "pub": "2023-02-22 12:00:00",
+     "title": "Statement by Dan Smith, SIPRI Dire"
+    },
+    {
+     "u": "https://www.sipri.org/sv/node/6151",
+     "len": 3358,
+     "pub": "2023-02-22 12:00:00",
+     "title": "Statement by Dan Smith, SIPRI Dire"
+    }
+   ],
+   "sec": 33.1
   },
   {
-   "host": "navalnews.com",
-   "cat": "mil",
-   "sitemap": "https://www.navalnews.com/sitemap_index.xml",
-   "urls_30d": 0,
-   "sample": [],
-   "urls_72h": 0,
-   "usable_of_3": 0,
-   "detail": [],
-   "sec": 13.2
+   "host": "taipeitimes.com",
+   "cat": "media",
+   "sitemap": "https://www.taipeitimes.com/sitemapIndex.xml",
+   "urls_30d": 3000,
+   "sample": [
+    [
+     "2026-12-24 17:09:53",
+     "https://www.taipeitimes.com/News/world/archives/2026/11/19/2003868028"
+    ],
+    [
+     "2026-12-24 17:09:53",
+     "https://www.taipeitimes.com/News/world/archives/2026/11/19/2003868027"
+    ],
+    [
+     "2026-12-24 17:09:53",
+     "https://www.taipeitimes.com/News/world/archives/2026/11/19/2003868026"
+    ],
+    [
+     "2026-12-24 17:09:53",
+     "https://www.taipeitimes.com/News/world/archives/2026/11/19/2003868025"
+    ]
+   ],
+   "urls_72h": 3000,
+   "usable_of_3": 3,
+   "detail": [
+    {
+     "u": ".com/News/world/archives/2026/11/19/2003868028",
+     "len": 6447,
+     "pub": "2026-11-19 00:00:00",
+     "title": "World News Quick Take - Taipei Tim"
+    },
+    {
+     "u": ".com/News/world/archives/2026/11/19/2003868027",
+     "len": 5582,
+     "pub": "2026-11-19 00:00:00",
+     "title": "Democracy ‘had its day,’ NZ mayor "
+    },
+    {
+     "u": ".com/News/world/archives/2026/11/19/2003868026",
+     "len": 5332,
+     "pub": "2026-11-19 00:00:00",
+     "title": "Alaska win gives Dems 56-44 Senate"
+    }
+   ],
+   "sec": 7.1
   }
  ]
 }
