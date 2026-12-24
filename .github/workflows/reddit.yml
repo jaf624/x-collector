@@ -16,6 +16,7 @@ jobs:
           python-version: "3.11"
       - name: Reddit 公开版块采集
         env:
+          INTEL_MAX_FEED: "2000"
           JINA_KEY: ${{ secrets.JINA_KEY }}
         run: python3 reddit_collect.py
       - name: Commit
