@@ -1,0 +1,35 @@
+name: diag-station
+on:
+  workflow_dispatch:
+  repository_dispatch:
+    types: [diag-station-now]
+permissions:
+  contents: write
+concurrency:
+  group: diag-station
+  cancel-in-progress: true
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 0}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install requests
+      - name: run
+        run: |
+          set -e
+          for h in $(echo "${{ github.event.client_payload.hosts }}" | tr ',' ' '); do
+            echo "===== $h ====="
+            python crawl/diag_station.py "$h" || echo "failed $h"
+          done | tee out_station.json
+      - name: commit
+        if: always()
+        run: |
+          git config user.name "bot"; git config user.email "bot@local"
+          git add -f out_station.json || true
+          git commit -m "diagstation: $(date -u +%FT%TZ)" || echo skip
+          git pull --rebase --autostash origin main || true
+          git push origin main || echo "push fail"
