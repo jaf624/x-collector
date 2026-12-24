@@ -25,17 +25,26 @@ UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")
 
 SITES = [
-    # name, 列表页, 条目正则, 基址
-    ("DDoSecrets", "https://ddosecrets.org/", r'href="(/(?!static|about|contact|donate|faq|search)[a-z0-9][a-z0-9\-_/]{4,90})"', "https://ddosecrets.org"),
-    ("DDoSecrets-DS", "https://ddosecrets.org/datasets", r'href="(/[a-z0-9][a-z0-9\-_/]{4,90})"', "https://ddosecrets.org"),
-    ("WikiLeaks", "https://wikileaks.org/-Leaks-.html", r'href="(https?://wikileaks\.org/(?!static|sites)[^"]{6,120}\.html)"', "https://wikileaks.org"),
-    ("PublicIntelligence", "https://publicintelligence.net/", r'href="(https://publicintelligence\.net/[a-z0-9\-]{6,80}/)"', "https://publicintelligence.net"),
-    ("Cryptome", "https://cryptome.org/", r'href="((?!https?:)[a-z0-9\-_]{4,40}\.htm)"', "https://cryptome.org/"),
-    ("ICIJ", "https://www.icij.org/investigations/", r'href="(https://www\.icij\.org/investigations/[a-z0-9\-]{4,60}/)"', "https://www.icij.org"),
-    ("NSArchive", "https://nsarchive.gwu.edu/briefing-book", r'href="(/briefing-book/[a-z0-9\-]{6,90})"', "https://nsarchive.gwu.edu"),
-    ("BlackVault", "https://www.theblackvault.com/documentarchive/", r'href="(https://www\.theblackvault\.com/[a-z0-9\-/]{10,110})"', "https://www.theblackvault.com"),
-    ("DataBreaches", "https://www.databreaches.net/", r'href="(https://www\.databreaches\.net/archives/\d{4,8})"', "https://www.databreaches.net"),
-    ("OffshoreLeaks", "https://offshoreleaks.icij.org/", r'href="(/[a-z0-9\-/]{6,90})"', "https://offshoreleaks.icij.org"),
+    # name, 列表页（多个=翻页取更多新增）, 条目正则, 基址
+    ("DDoSecrets", ["https://ddosecrets.org/", "https://ddosecrets.org/datasets/all"],
+     r'href="(/(?!static|about|contact|donate|faq|search)[a-z0-9][a-z0-9\-_/]{4,90})"', "https://ddosecrets.org"),
+    ("WikiLeaks", ["https://wikileaks.org/-Leaks-.html", "https://wikileaks.org/"],
+     r'href="(https?://wikileaks\.org/(?!static|sites)[^"]{6,120}\.html)"', "https://wikileaks.org"),
+    ("PublicIntelligence", ["https://publicintelligence.net/", "https://publicintelligence.net/page/2/"],
+     r'href="(https://publicintelligence\.net/[a-z0-9\-]{6,80}/)"', "https://publicintelligence.net"),
+    ("Cryptome", ["http://cryptome.org/", "https://cryptome.org/"],
+     r'href="((?!https?:)[a-z0-9\-_]{4,40}\.htm)"', "http://cryptome.org/"),
+    ("ICIJ", ["https://www.icij.org/investigations/", "https://www.icij.org/investigations/page/2/"],
+     r'href="(https://www\.icij\.org/investigations/[a-z0-9\-]{4,60}/)"', "https://www.icij.org"),
+    ("NSArchive", ["https://nsarchive.gwu.edu/", "https://nsarchive.gwu.edu/briefing-book"],
+     r'href="(/briefing-book/[a-z0-9\-]{6,90}|/documents/[a-z0-9\-]{6,90})"', "https://nsarchive.gwu.edu"),
+    ("BlackVault", ["https://www.theblackvault.com/documentarchive/",
+                    "https://www.theblackvault.com/documentarchive/page/2/"],
+     r'href="(https://www\.theblackvault\.com/[a-z0-9\-/]{10,110})"', "https://www.theblackvault.com"),
+    ("DataBreaches", ["https://www.databreaches.net/", "https://www.databreaches.net/page/2/"],
+     r'href="(https://www\.databreaches\.net/archives/\d{4,8})"', "https://www.databreaches.net"),
+    ("OffshoreLeaks", ["https://offshoreleaks.icij.org/"],
+     r'href="(/[a-z0-9\-/]{6,90})"', "https://offshoreleaks.icij.org"),
 ]
 
 # 导航/功能页黑名单（路径段命中即丢）
@@ -98,12 +107,16 @@ BOILER = re.compile(r'(press enter to search|cookie|we use cookies|subscribe|sig
 
 
 def one_site(args):
-    name, lst, pat, base, per = args
-    rows, err = [], ""
-    try:
-        page = get(lst, 25, base)
-    except Exception as e:
-        return name, [], "%s:%s" % (type(e).__name__, str(e)[:30]), 0
+    name, lists, pat, base, per = args
+    err = ""
+    page = ""
+    for lst in lists:                      # 多列表页 = 翻页，提高单轮新增
+        try:
+            page += get(lst, 25, base)
+        except Exception as e:
+            err = "%s:%s" % (type(e).__name__, str(e)[:30])
+    if not page:
+        return name, [], err, 0
     urls, seen, navdrop = [], set(), 0
     for m in re.finditer(pat, page):
         u = m.group(1)
@@ -115,7 +128,7 @@ def one_site(args):
         if NAV.search(path) or NAV.search(path.rsplit("/", 1)[-1]):
             navdrop += 1
             continue
-        if u.rstrip("/") == lst.rstrip("/") or u in seen or len(path) < 6:
+        if u in seen or len(path) < 6:
             continue
         seen.add(u)
         urls.append(u)
@@ -123,7 +136,7 @@ def one_site(args):
 
     def grab(u):
         try:
-            p = get(u, 15, lst)
+            p = get(u, 15, lists[0])
             t = TITLE_RE.search(p)
             title = clean(t.group(1)) if t else ""
             if not title or BAD_TITLE.search(title):
