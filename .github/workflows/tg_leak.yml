@@ -1,0 +1,39 @@
+name: tg-leak
+# 群组线（Telegram 公开频道正文）+ 泄露文件线（档案站列表页）
+on:
+  schedule:
+    - cron: "23 */4 * * *"
+  workflow_dispatch:
+  repository_dispatch:
+    types: [tg-leak-now]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tg-leak
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: tg fetch
+        run: python crawl/tg_fetch.py out/tg_msgs_0.json --per 20
+      - name: leak fetch
+        run: python crawl/leak_fetch.py out/leak_msgs_0.json --per 12
+      - name: commit
+        if: always()
+        run: |
+          git config user.name "intel-bot"
+          git config user.email "bot@local"
+          git add -f out/tg_msgs_0.json out/leak_msgs_0.json || true
+          git commit -m "tg/leak: $(date -u +%FT%TZ)" || echo "no change"
+          for i in 1 2 3; do git pull --rebase --autostash origin main && git push && break || sleep 8; done
