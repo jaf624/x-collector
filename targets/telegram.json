@@ -1,8 +1,8 @@
 {
   "_comment": "Telegram 公开频道监测配置。合规红线：只抓 t.me/s/<name> 公开网页预览，不登录、不加入、不使用账号/API、不进任何非公开群组；图片/视频/文件一律不下载，仅标记；sensitive=true 类别命中后只保留短线索(标题+摘要+永久链接)，不留存正文与媒体本体，按程序上报。业务公开频道由使用者按单位掌握对象填入 business_channels（仅填频道用户名，不带 @ 和 t.me/）。",
-  "days": 14,
-  "max_pages": 8,
-  "max_per_channel": 150,
+  "days": 7,
+  "max_pages": 12,
+  "max_per_channel": 300,
   "quality_min": 50,
   "lead_chars": 180,
   "business_channels": [
@@ -944,7 +944,7 @@
     "verify_max": 64,
     "min_posts": 5,
     "min_related": 2,
-    "score_min": 22,
+    "score_min": 17,
     "keep_max": 300
   },
   "watch_max_per_channel": 60,
