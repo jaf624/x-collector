@@ -287,6 +287,48 @@ def theme_bonus(body):
     return round(min(0.3, hit * 0.06), 3), hit
 
 
+
+# ===== 正文模板清洗 =====
+# cookie 声明、订阅横幅、导航面包屑会污染三件事：主题打分（cookie 词拿高权重）、
+# 事实密度（模板里的年份数字被当实据）、摘要（开头是 cookie 提示）。
+_COOKIE_RE = re.compile(r"(we use (some )?(essential )?cookies|we use cookies|"
+                        r"this (site|website) uses cookies|by continuing to use|"
+                        r"cookie (policy|settings|preferences)|accept all cookies|"
+                        r"manage (your )?cookie|we’d like to set|we'd like to set)", re.I)
+_NAV_RE = re.compile(r"(skip to (main )?content|^home\s*[>»]|breadcrumb|you are here|"
+                     r"share (this|on)|follow us|sign up (for|to)|subscribe to our|"
+                     r"newsletter|download (the )?app|back to top|all rights reserved|"
+                     r"©\s*\d{4}|copyright \d{4})", re.I)
+
+
+def strip_boiler(text, floor=400):
+    """跳过开头的 cookie/导航段，再逐句剔除模板"""
+    if not text:
+        return ""
+    head = text[:1600]
+    if _COOKIE_RE.search(head) or _NAV_RE.search(head):
+        sents = re.split(r"(?<=[.!?])\s+", text)
+        i = 0
+        while i < min(len(sents), 14):
+            s0 = sents[i].strip()
+            if _COOKIE_RE.search(s0) or _NAV_RE.search(s0) or len(s0) < 90:
+                i += 1
+                continue
+            break
+        text = " ".join(sents[i:])
+    keep = []
+    for p0 in re.split(r"\n+|(?<=[.!?])\s{2,}", text):
+        p0 = p0.strip()
+        if not p0:
+            continue
+        if (_COOKIE_RE.search(p0) or _NAV_RE.search(p0)) and len(p0) < 900:
+            continue
+        if len(p0) < 80 and (p0.count("|") + p0.count(">") + p0.count("»")) >= 2:
+            continue
+        keep.append(p0)
+    return re.sub(r"\s{2,}", " ", " ".join(keep)).strip()
+
+
 def load_topic():
     """复用 crawl_shard 的主题打分，拿不到就退化为 0"""
     for f in ("crawl/topic_model.json", "topic_model.json"):
@@ -468,7 +510,7 @@ def main():
                     continue
                 if "text/html" not in r.headers.get("Content-Type", "html"):
                     continue
-                body = extract_body(r.text)
+                body = strip_boiler(extract_body(r.text))
                 if len(body) < a.body_min:
                     stats["drop_short"] += 1
                     continue
