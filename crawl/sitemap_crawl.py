@@ -559,7 +559,10 @@ def main():
         host = s["host"]
         # --per-site 0 = 用清单里每站自己的配额（大站给多、新站先给少）
         per = a.per_site or int(s.get("per_site") or 10)
-        got = collect_urls(s["sitemap"], a.hours)[: per * 3]
+        # --hours 0 = 用清单里每站自己的时间窗：媒体 72h、政府 168h、智库 720h。
+        # 政府站一周发几篇，统一 72h 会整站空转。
+        hrs = a.hours or int(s.get("hours") or 72)
+        got = collect_urls(s["sitemap"], hrs)[: per * 3]
         stats["sites"] += 1
         stats["urls"] += len(got)
         got_n = 0
