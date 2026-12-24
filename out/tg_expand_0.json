@@ -1,6 +1,6 @@
 {
- "probed": 83,
- "alive": 40,
+ "probed": 86,
+ "alive": 42,
  "domains": [
   {
    "host": "ganjingworld.com",
@@ -15,11 +15,31 @@
   },
   {
    "host": "gofund.me",
-   "channels": 3,
+   "channels": 5,
    "by": [
     "britonshk",
     "hk_schedule",
-    "hkposter777"
+    "hkgersinleeds",
+    "hkposter777",
+    "hongkongersuk"
+   ]
+  },
+  {
+   "host": "petition.parliament.uk",
+   "channels": 3,
+   "by": [
+    "hk_schedule",
+    "hkaiduk",
+    "hkgersinleeds"
+   ]
+  },
+  {
+   "host": "wangfuk.uk",
+   "channels": 3,
+   "by": [
+    "hk_schedule",
+    "hkaiduk",
+    "hongkongersuk"
    ]
   },
   {
@@ -56,19 +76,11 @@
    ]
   },
   {
-   "host": "petition.parliament.uk",
+   "host": "buymeacoffee.com",
    "channels": 2,
    "by": [
-    "hk_schedule",
-    "hkaiduk"
-   ]
-  },
-  {
-   "host": "wangfuk.uk",
-   "channels": 2,
-   "by": [
-    "hk_schedule",
-    "hkaiduk"
+    "britonshk",
+    "hongkongersuk"
    ]
   },
   {
@@ -85,6 +97,14 @@
    "by": [
     "roc1912",
     "youarenotalonehk"
+   ]
+  },
+  {
+   "host": "forms.gle",
+   "channels": 2,
+   "by": [
+    "hkaiduk",
+    "hongkongersuk"
    ]
   },
   {
@@ -211,13 +231,6 @@
    "channels": 1,
    "by": [
     "hk_schedule"
-   ]
-  },
-  {
-   "host": "buymeacoffee.com",
-   "channels": 1,
-   "by": [
-    "britonshk"
    ]
   },
   {
@@ -368,13 +381,6 @@
    ]
   },
   {
-   "host": "forms.gle",
-   "channels": 1,
-   "by": [
-    "hkaiduk"
-   ]
-  },
-  {
    "host": "metro.co.uk",
    "channels": 1,
    "by": [
@@ -442,6 +448,34 @@
    "channels": 1,
    "by": [
     "rivieramm"
+   ]
+  },
+  {
+   "host": "esea4labour.org",
+   "channels": 1,
+   "by": [
+    "hongkongersuk"
+   ]
+  },
+  {
+   "host": "hongkongers.org.uk",
+   "channels": 1,
+   "by": [
+    "hongkongersuk"
+   ]
+  },
+  {
+   "host": "eventbrite.co.uk",
+   "channels": 1,
+   "by": [
+    "hkgersinleeds"
+   ]
+  },
+  {
+   "host": "members.parliament.uk",
+   "channels": 1,
+   "by": [
+    "hkgersinleeds"
    ]
   }
  ],
@@ -571,6 +605,20 @@
    ],
    "rivieramm": [
     "avito.ru"
+   ],
+   "hongkongersuk": [
+    "buymeacoffee.com",
+    "esea4labour.org",
+    "forms.gle",
+    "gofund.me",
+    "hongkongers.org.uk",
+    "wangfuk.uk"
+   ],
+   "hkgersinleeds": [
+    "eventbrite.co.uk",
+    "gofund.me",
+    "members.parliament.uk",
+    "petition.parliament.uk"
    ]
   },
   "forwards": {}
