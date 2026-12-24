@@ -2,7 +2,7 @@ name: tg-leak
 # 群组线（Telegram 公开频道正文）+ 泄露文件线（档案站列表页）
 on:
   schedule:
-    - cron: "23 */4 * * *"
+    - cron: "23 */2 * * *"
   workflow_dispatch:
   repository_dispatch:
     types: [tg-leak-now]
@@ -26,7 +26,7 @@ jobs:
         with:
           python-version: "3.11"
       - name: tg fetch
-        run: python crawl/tg_fetch.py out/tg_msgs_0.json --per 20
+        run: python crawl/tg_fetch.py out/tg_msgs_0.json --per 40
       - name: leak fetch
         run: python crawl/leak_fetch.py out/leak_msgs_0.json --per 12
       - name: commit
