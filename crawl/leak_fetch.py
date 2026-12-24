@@ -99,8 +99,13 @@ def body_of(page):
 
 # 标题垃圾：JSON-LD 片段、分类页、纯站名
 BAD_TITLE = re.compile(r'(\{\s*"|"\s*:|description|schema|window\.|var\s|All Categories|^Home\b|'
-                       r'donate|category index|case files home|^(Index|Contents|Table of Contents|'
-                       r'Search|Archive|Contact|About)s?$)', re.I)
+                       r'donate|category index|case files home|'
+                       r'^wiki\s*leaks?\s*[-–]|what is wikileaks|^partners$|all (recently )?published|'
+                       r'document archive$|^(Index|Contents|Table of Contents|'
+                       r'Search|Archive|Contact|About|News)s?$)', re.I)
+# 站点名后缀：条目标题末尾的 " - 站点名" 去掉，避免污染标题
+SITE_SUFFIX = re.compile(r'\s+[-–|]\s+(The Black Vault|Distributed Denial of Secrets|'
+                         r'WikiLeaks|ICIJ|Public Intelligence|Offshore Leaks)\s*$', re.I)
 # 正文样板段（搜索提示、cookie、订阅引导）
 BOILER = re.compile(r'(press enter to search|cookie|we use cookies|subscribe|sign up for|'
                     r'newsletter|accept all|privacy policy|follow us on)', re.I)
@@ -139,6 +144,7 @@ def one_site(args):
             p = get(u, 15, lists[0])
             t = TITLE_RE.search(p)
             title = clean(t.group(1)) if t else ""
+            title = SITE_SUFFIX.sub("", title).strip()
             if not title or BAD_TITLE.search(title):
                 return None
             b = body_of(p)
