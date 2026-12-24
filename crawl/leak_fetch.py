@@ -136,6 +136,7 @@ def one_site(args):
             return {"url": u, "title": (title or b[:60])[:120], "source": name,
                     "published": (dt.group(1)[:25] if dt else ""),
                     "content": b, "image_url": (im.group(1) if im else ""),
+                    "image": (im.group(1) if im else ""), "body": b, "body_len": len(b),
                     "route": "leak", "lang": "en"}
         except Exception:
             return None
