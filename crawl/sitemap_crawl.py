@@ -35,8 +35,9 @@ ENTRY_RE = re.compile(r"<url>(.*?)</url>", re.I | re.S)
 
 # ── URL 过滤：sitemap 里混着音视频页、图片库、多语种镜像，直接抓会全是重复和噪声 ──
 # 归档/列表页：tag、category、region、author、archives、分页 —— 不是文章，别占配额
+# 注意 archives 只能匹配"结尾的归档页"，不能匹配 /News/world/archives/2026/12/24/xxx 这类正文路径
 ARCHIVE_RE = re.compile(r"/(?:tag|tags|category|categories|region|regions|topic|topics|"
-                        r"author|authors|archives?|page|publications/dd)(?:/|$)", re.I)
+                        r"author|authors)/|/page/\d+|/archives?/?$|/publications/dd/?$", re.I)
 
 BAD_PATH = re.compile(
     r"/multimedia/(audio|video|photos?)/|/(audio|video|podcast)s?/|/gallery/|"
