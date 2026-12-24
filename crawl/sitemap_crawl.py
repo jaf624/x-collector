@@ -34,6 +34,10 @@ LASTMOD_RE = re.compile(r"<lastmod>\s*([^<\s]+)\s*</lastmod>", re.I)
 ENTRY_RE = re.compile(r"<url>(.*?)</url>", re.I | re.S)
 
 # ── URL 过滤：sitemap 里混着音视频页、图片库、多语种镜像，直接抓会全是重复和噪声 ──
+# 归档/列表页：tag、category、region、author、archives、分页 —— 不是文章，别占配额
+ARCHIVE_RE = re.compile(r"/(?:tag|tags|category|categories|region|regions|topic|topics|"
+                        r"author|authors|archives?|page|publications/dd)(?:/|$)", re.I)
+
 BAD_PATH = re.compile(
     r"/multimedia/(audio|video|photos?)/|/(audio|video|podcast)s?/|/gallery/|"
     r"\.(pdf|jpg|jpeg|png|gif|zip|mp3|mp4)$", re.I)
@@ -493,6 +497,7 @@ def collect_urls(sitemap, hours, cap=3000):
     # 过掉音视频页/图库/多语种镜像
     urls = [(dt, u) for dt, u in urls
             if not BAD_PATH.search(u)
+            and not ARCHIVE_RE.search(urlparse(u).path)
             and not BAD_LANG.search(urlparse(u).path)
             and not LANG_SEG.search(urlparse(u).path)]
     return urls
