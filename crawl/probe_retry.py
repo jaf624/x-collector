@@ -1,9 +1,10 @@
 # -*- coding: utf-8 -*-
 """二次探测：对首轮 dead 的站加大超时、多 UA、多入口重试。"""
-import sys, json, time
+import sys, os, json, time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 import importlib.util
-spec = importlib.util.spec_from_file_location("ps", "probe_sources.py")
+_HERE = os.path.dirname(os.path.abspath(__file__))
+spec = importlib.util.spec_from_file_location("ps", os.path.join(_HERE, "probe_sources.py"))
 ps = importlib.util.module_from_spec(spec); spec.loader.exec_module(ps)
 
 UAS = [
