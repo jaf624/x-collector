@@ -1,0 +1,29 @@
+name: reddit-watch
+on:
+  schedule:
+    - cron: "37 * * * *"
+  workflow_dispatch: {}
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Reddit 公开版块采集
+        env:
+          JINA_KEY: ${{ secrets.JINA_KEY }}
+        run: python3 reddit_collect.py
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data targets
+          if ! git diff --staged --quiet; then
+            git commit -m "data: reddit-watch update"
+            for i in 1 2 3; do
+              git pull --rebase origin main && git push && break || sleep 5
+            done
+          fi
