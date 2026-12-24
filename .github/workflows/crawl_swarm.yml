@@ -13,7 +13,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: crawl-swarm
+  group: intel-feed
   cancel-in-progress: false
 
 jobs:
