@@ -29,11 +29,14 @@ jobs:
         run: python crawl/tg_fetch.py out/tg_msgs_0.json --per 20 --pages 3
       - name: leak fetch
         run: python crawl/leak_fetch.py out/leak_msgs_0.json --per 12
+      - name: leak2 fetch (DocumentCloud / InternetArchive)
+        continue-on-error: true
+        run: python crawl/leak2_fetch.py out/leak2_msgs_0.json --per 10
       - name: commit
         if: always()
         run: |
           git config user.name "intel-bot"
           git config user.email "bot@local"
-          git add -f out/tg_msgs_0.json out/leak_msgs_0.json || true
+          git add -f out/tg_msgs_0.json out/leak_msgs_0.json out/leak2_msgs_0.json || true
           git commit -m "tg/leak: $(date -u +%FT%TZ)" || echo "no change"
           for i in 1 2 3; do git pull --rebase --autostash origin main && git push && break || sleep 8; done
