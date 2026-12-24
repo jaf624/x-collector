@@ -14,6 +14,7 @@ UA = "Mozilla/5.0 (compatible; IntelHub/1.0)"
 OUT_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "out")
 os.makedirs(OUT_DIR, exist_ok=True)
 NOW = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ")
+ERRS = []
 
 
 def get(url, timeout=20, headers=None):
@@ -38,7 +39,7 @@ def bsky_one(q):
              % urllib.parse.quote(q))
         d = json.loads(get(u, 25))
     except Exception as e:
-        print("BSKY FAIL", q, str(e)[:80])
+        print("BSKY FAIL", q, str(e)[:80]); ERRS.append("bsky|"+q+"|"+str(e)[:70])
         return rows
     for p in d.get("posts", []) or []:
         try:
@@ -97,7 +98,7 @@ def reddit_one(sub):
             d = json.loads(txt[txt.find("{"):])
             break
         except Exception as e:
-            print("REDDIT FAIL", sub, str(e)[:70])
+            print("REDDIT FAIL", sub, str(e)[:70]); ERRS.append("reddit|"+sub+"|"+str(e)[:70])
     if not d:
         return rows
     for c in ((d.get("data") or {}).get("children") or []):
@@ -137,7 +138,7 @@ def dump(name, rows):
     for r in rows:
         per[r["host"]] = per.get(r["host"], 0) + 1
     d = {"shard": name, "generated_at": NOW,
-         "stats": {"src_ok": len(per), "rows": len(rows)},
+         "stats": {"src_ok": len(per), "rows": len(rows), "errs": ERRS[:10]},
          "per_host": per, "rows": rows}
     p = os.path.join(OUT_DIR, name)
     json.dump(d, open(p, "w", encoding="utf-8"), ensure_ascii=False)
