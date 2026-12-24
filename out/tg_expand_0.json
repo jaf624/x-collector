@@ -1,6 +1,6 @@
 {
- "probed": 35,
- "alive": 35,
+ "probed": 83,
+ "alive": 40,
  "domains": [
   {
    "host": "ganjingworld.com",
@@ -371,6 +371,13 @@
    "by": [
     "zozokun"
    ]
+  },
+  {
+   "host": "avito.ru",
+   "channels": 1,
+   "by": [
+    "rivieramm"
+   ]
   }
  ],
  "new_channels": [],
@@ -483,6 +490,9 @@
    ],
    "zozokun": [
     "docs.fzdn1.com"
+   ],
+   "rivieramm": [
+    "avito.ru"
    ]
   },
   "forwards": {}
