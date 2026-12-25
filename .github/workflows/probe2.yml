@@ -1,0 +1,40 @@
+name: gnews-sitemap-probe
+# 两件事一起探：
+#  1) GNews 正文回抓（Google News CBMi 加密跳转能不能解出原站 URL）
+#  2) sitemap 扩站（120 个候选 host 里有多少能拿到可用 sitemap）
+on:
+  workflow_dispatch: {}
+  repository_dispatch:
+    types: [probe2-now]
+
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: GNews 正文回抓探测
+        run: |
+          mkdir -p out
+          python3 probe_gnews_body.py out/gnews_body_probe.json 2>&1 | tail -40
+      - name: sitemap 扩站探测
+        run: |
+          python3 probe_sitemap_more.py out/sitemap_more.json 2>&1 | tail -140
+      - name: 提交结果
+        run: |
+          git config user.name "intel-bot"
+          git config user.email "bot@local"
+          git add out/gnews_body_probe.json || true
+          git add out/sitemap_more.json || true
+          git commit -m "probe: gnews body + sitemap expand $(date -u +%FT%TZ)" || true
+          git push || true
