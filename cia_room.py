@@ -25,7 +25,9 @@ CACHE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "
 def get(url, timeout=40, binary=False):
     r = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
     with urllib.request.urlopen(r, timeout=timeout) as f:
-        b = f.read(600000)
+        # 600KB 太小：多词命中多的查询返回体更大，被截断后 JSON 解析报
+        # "Unterminated string"（实测 chinese/pla/mao tse-tung/cultural revolution 四个词因此全丢）
+        b = f.read(4000000)
     return b if binary else b.decode("utf-8", "ignore")
 
 
