@@ -1,0 +1,63 @@
+name: probe3-light
+# 轻量版：只 sparse checkout 两个脚本，不用拉全仓库（全仓库 checkout 会卡死）
+# 结果用 contents API 回写，不靠 git push
+on:
+  workflow_dispatch: {}
+  repository_dispatch:
+    types: [probe3-now]
+
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout: |
+            probe_gnews_body.py
+            probe_sitemap_more.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: 两个探测
+        run: |
+          mkdir -p out
+          echo "===== GNews 正文回抓 ====="
+          python3 probe_gnews_body.py out/gnews_body_probe.json 2>&1 | tail -45
+          echo "===== sitemap 扩站 ====="
+          python3 probe_sitemap_more.py out/sitemap_more.json 2>&1 | tail -150
+      - name: 用 API 回写结果
+        env:
+          GH: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 - <<'EOF'
+          import os, json, base64, urllib.request
+          T = os.environ["GH"]; R = os.environ["GITHUB_REPOSITORY"]
+          def put(path):
+              try: data = open(path, "rb").read()
+              except Exception as e: print("skip", path, e); return
+              b = base64.b64encode(data).decode()
+              u = "https://api.github.com/repos/%s/contents/%s" % (R, path)
+              hdr = {"Authorization": "Bearer " + T, "Accept": "application/vnd.github+json", "User-Agent": "x"}
+              sha = None
+              try:
+                  sha = json.load(urllib.request.urlopen(urllib.request.Request(u, headers=hdr), timeout=40))["sha"]
+              except Exception:
+                  pass
+              body = {"message": "probe: " + path, "content": b, "branch": "main"}
+              if sha: body["sha"] = sha
+              r = urllib.request.Request(u, data=json.dumps(body).encode(), method="PUT",
+                  headers=dict(hdr, **{"Content-Type": "application/json"}))
+              print(path, json.load(urllib.request.urlopen(r, timeout=60))["commit"]["sha"][:10])
+          put("out/gnews_body_probe.json")
+          put("out/sitemap_more.json")
+          EOF
