@@ -1,5 +1,5 @@
 {
- "probed_at": "2026-12-24T21:51:33.100150Z",
+ "probed_at": "2026-12-25T01:05:48.983614Z",
  "results": [
   {
    "name": "GNEWS-路透",
@@ -7,7 +7,7 @@
    "status": 200,
    "items": 100,
    "is_feed": true,
-   "sample": "Trump to sign bill restricting China's access to AI chips; Beijing warns of countermeasures - Reuters",
+   "sample": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Reuters",
    "diag": [
     {
      "title": "Trump to sign bill restricting China's access to AI chips; B",
@@ -24,13 +24,6 @@
      "resolved": false
     },
     {
-     "title": "WHO says Chinese authorities reported no epidemiological lin",
-     "date": "2026-12-24",
-     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOHF0RXJ3ZDdtQTg3Z",
-     "real": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOHF0RXJ3ZDdtQTg3ZXVPMVFaczF5ZXJIMDNoM",
-     "resolved": false
-    },
-    {
      "title": "EXCLUSIVE: How China's Dreame went from $2 billion in state ",
      "date": "2026-12-24",
      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONFRVLTBXMUk1azRtd",
@@ -43,15 +36,60 @@
      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUF93cjFqNkFXN1JKO",
      "real": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUF93cjFqNkFXN1JKODRTYkg2QUgyWkNqR0dFM",
      "resolved": false
+    },
+    {
+     "title": "Wall Street ends higher on Christmas Eve on trade optimism, ",
+     "date": "2026-12-24",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN",
+     "real": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5O",
+     "resolved": false
     }
    ]
   },
   {
    "name": "GNEWS-AP",
    "url": "https://news.google.com/rss/search?q=site%3Aapnews.com%20%28china%20OR%20chinese%29&hl=en-US&gl=US&ceid=US:en",
-   "status": 429,
-   "items": 0,
-   "is_feed": false
+   "status": 200,
+   "items": 100,
+   "is_feed": true,
+   "sample": "Trump says he will sign a bill curbing China’s access to advanced US computing chips - AP News",
+   "diag": [
+    {
+     "title": "Trump says he will sign a bill curbing China’s access to adv",
+     "date": "2026-12-24",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPek9vODFCTnNNb2FWZ",
+     "real": "https://news.google.com/rss/articles/CBMingFBVV95cUxPek9vODFCTnNNb2FWZndmMFdiVGVpUm53R084U",
+     "resolved": false
+    },
+    {
+     "title": "US, China extend trade truce but Trump says he'll let contro",
+     "date": "2026-12-24",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbW11dGdaMVZWZWx5b",
+     "real": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbW11dGdaMVZWZWx5bmdBUHFwZnFuMTE0MEpvd",
+     "resolved": false
+    },
+    {
+     "title": "A chemical plant explosion rips through northern China, leav",
+     "date": "2026-12-24",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOGQwQXNETmJyd2pQc",
+     "real": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOGQwQXNETmJyd2pQcHJNbTBJbk1yQnl6bUk3S",
+     "resolved": false
+    },
+    {
+     "title": "Research says China’s labor programs in Tibet use coercion -",
+     "date": "2026-12-22",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQb2VUNnVRT0pEcXFfa",
+     "real": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQb2VUNnVRT0pEcXFfaEVFUXdKaFlDNjdPMkh2S",
+     "resolved": false
+    },
+    {
+     "title": "China fines Japanese companies over exports of critical mine",
+     "date": "2026-12-23",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMTQ4bDNVRFBZcG5YZ",
+     "real": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMTQ4bDNVRFBZcG5YZ1RJZGU5N0NBbEdBUWU3N",
+     "resolved": false
+    }
+   ]
   },
   {
    "name": "GNEWS-AFP",
@@ -59,8 +97,15 @@
    "status": 200,
    "items": 100,
    "is_feed": true,
-   "sample": "How the Nvidia scandal rattled the US in the AI race with China - France 24",
+   "sample": "US and China extend trade truce by six months, freezing tariffs until July - France 24",
    "diag": [
+    {
+     "title": "US and China extend trade truce by six months, freezing tari",
+     "date": "2026-12-24",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRXFHNWpCM1pkRjE1M",
+     "real": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRXFHNWpCM1pkRjE1M0daWmVULVpHSFFTbGo3U",
+     "resolved": false
+    },
     {
      "title": "How the Nvidia scandal rattled the US in the AI race with Ch",
      "date": "2026-12-22",
@@ -88,13 +133,6 @@
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdmpTakpybW5HR2hSR",
      "real": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdmpTakpybW5HR2hSR19KSlpMYkkyZkF2c0lLd",
      "resolved": false
-    },
-    {
-     "title": "France 24 - Noticias y actualidad internacional en vivo - Fr",
-     "date": "2018-08-06",
-     "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5aWUVWQTV5LXdHUFdVO",
-     "real": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5aWUVWQTV5LXdHUFdVOVFxRS1zYlM1UHhDR2kwd",
-     "resolved": false
     }
    ]
   },
@@ -114,13 +152,6 @@
      "resolved": false
     },
     {
-     "title": "S&P 500 Notches Back-to-Back Weekly Gains as China Truce Ext",
-     "date": "2026-12-24",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNY2JoYUxrNGZQc01mS",
-     "real": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNY2JoYUxrNGZQc01mSjZYdHJidlJPbDh6VkZ2U",
-     "resolved": false
-    },
-    {
      "title": "China Extends US Trade Truce, Delaying Showdown Over Chips -",
      "date": "2026-12-24",
      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa3VxNEJJODl4NDVwZ",
@@ -136,9 +167,16 @@
     },
     {
      "title": "US and China Agree to Extend Trade Truce by Another Six Mont",
-     "date": "2026-12-23",
+     "date": "2026-12-24",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcV91OW9PLWMyN3NkR",
      "real": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcV91OW9PLWMyN3NkRWtnR1k0eUpBN3h6YkV4U",
+     "resolved": false
+    },
+    {
+     "title": "Trump Signals Doubts Over Chip Curbs as China Weighs Retalia",
+     "date": "2026-12-23",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNHhyLXB5aUV0bHY3T",
+     "real": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNHhyLXB5aUV0bHY3TEVqRWtjcHozaU1OUWFFQ",
      "resolved": false
     }
    ]
@@ -194,8 +232,15 @@
    "status": 200,
    "items": 100,
    "is_feed": true,
-   "sample": "China’s export curbs on mini jet engines punish Ukraine’s war effort - Financial Times",
+   "sample": "Donald Trump set to impose export controls on AI chips to China - Financial Times",
    "diag": [
+    {
+     "title": "Donald Trump set to impose export controls on AI chips to Ch",
+     "date": "2026-12-24",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORGNOb253V05wTjdCe",
+     "real": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORGNOb253V05wTjdCek1DMHVQRzVwQTJ3SmVPZ",
+     "resolved": false
+    },
     {
      "title": "China’s export curbs on mini jet engines punish Ukraine’s wa",
      "date": "2026-12-24",
@@ -223,13 +268,6 @@
      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZUNrTVNfbVBTRzk4d",
      "real": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZUNrTVNfbVBTRzk4dE9ueEFmMnhMQS1IdERYb",
      "resolved": false
-    },
-    {
-     "title": "UK imports of prefabricated Chinese steel more than doubled ",
-     "date": "2026-12-24",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUEczMTJ2b0QyQlpKR",
-     "real": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUEczMTJ2b0QyQlpKRXNqSjBzc21GemR0SFd3a",
-     "resolved": false
     }
    ]
   },
@@ -249,6 +287,13 @@
      "resolved": false
     },
     {
+     "title": "Stocks Rise After U.S., China Extend Trade Truce - WSJ",
+     "date": "2026-12-24",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb1hweEVvbFZLOXE2T",
+     "real": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb1hweEVvbFZLOXE2TjBPbTlzV0dmanlDVUx6e",
+     "resolved": false
+    },
+    {
      "title": "The Morning Risk Report: U.S. and China Renew Trade Pause fo",
      "date": "2026-12-24",
      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVnFTdHRwSlprVjJJe",
@@ -256,24 +301,17 @@
      "resolved": false
     },
     {
+     "title": "U.S. Extends Trade Truce With China to July - WSJ",
+     "date": "2026-12-24",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWHFTNnBIZlIwdGVtc",
+     "real": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWHFTNnBIZlIwdGVtc1A2aElNTWdFb0plTHo1a",
+     "resolved": false
+    },
+    {
      "title": "The Accidental Detective Who Discovered Banned Nvidia Chips ",
      "date": "2026-12-23",
      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOakFKVnltWkd6Mk9PQ",
      "real": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOakFKVnltWkd6Mk9PQnBIaVlPU0JIcVlwSE5lZ",
-     "resolved": false
-    },
-    {
-     "title": "Exclusive | Trump Says Bill Restricting Chip Exports to Chin",
-     "date": "2026-12-23",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUVhGQ0trY05yMXh0d",
-     "real": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUVhGQ0trY05yMXh0d3lLUUJZSGZIa25HWlloU",
-     "resolved": false
-    },
-    {
-     "title": "Opinion | China’s Advantage in the AI Race - WSJ",
-     "date": "2026-12-22",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5zNEdIMGNmNFVDTGFiR",
-     "real": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5zNEdIMGNmNFVDTGFiREdZZTVaLTVSbHg0djhTU",
      "resolved": false
     }
    ]
@@ -301,13 +339,6 @@
      "resolved": false
     },
     {
-     "title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a N",
-     "date": "2026-12-24",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQLVgyRW5PbHNMeVlGW",
-     "real": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQLVgyRW5PbHNMeVlGWjZOVFB6NzBib1dVNC1fQ",
-     "resolved": false
-    },
-    {
      "title": "U.S. Firms Seek New Sources for Rare Earths Amid Trade Sparr",
      "date": "2026-12-23",
      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcC13YjVmR256UDBvY",
@@ -315,10 +346,17 @@
      "resolved": false
     },
     {
-     "title": "How Jensen Huang’s Affair Magnified the Battle for Nvidia’s ",
-     "date": "2026-12-23",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWHdDdDNUTGdKYnBuW",
-     "real": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWHdDdDNUTGdKYnBuWVdzYlF6MUlvN05pZHZ4T",
+     "title": "What to Know About the Mysterious New Coronavirus Cases in C",
+     "date": "2026-12-22",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPV3ExUGxycVB2NjdTT",
+     "real": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPV3ExUGxycVB2NjdTTnZkd1JzUFowUnIycFc5Z",
+     "resolved": false
+    },
+    {
+     "title": "‘Unnecessary and Unwise’: China, Europe and Japan Blast U.S.",
+     "date": "2026-12-22",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbTlvNkx6QVBVaW9Lc",
+     "real": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbTlvNkx6QVBVaW9Lc3FiVkNQWmZ5Zl9zeE5ON",
      "resolved": false
     }
    ]
@@ -384,13 +422,6 @@
      "resolved": false
     },
     {
-     "title": "US, China agree to extend trade truce for six months despite",
-     "date": "2026-12-24",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3c",
-     "real": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2R",
-     "resolved": false
-    },
-    {
      "title": "US rare earth miners rally after Reuters report on China exp",
      "date": "2026-12-23",
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS21PdS0zUDRIelFtY",
@@ -409,6 +440,13 @@
      "date": "2026-12-24",
      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1T",
      "real": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIa",
+     "resolved": false
+    },
+    {
+     "title": "US, China agree to extend trade truce for six months despite",
+     "date": "2026-12-23",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3c",
+     "real": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2R",
      "resolved": false
     }
    ]
@@ -590,7 +628,7 @@
    "status": 200,
    "items": 24,
    "is_feed": true,
-   "sample": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides"
+   "sample": "Trump says weighing whether Cuba military action necessary"
   },
   {
    "name": "JapanTimes",
