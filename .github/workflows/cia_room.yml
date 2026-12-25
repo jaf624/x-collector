@@ -27,12 +27,14 @@ jobs:
         with:
           python-version: "3.11"
       - name: cia reading room
-        run: python3 cia_room.py out/cia_msgs_0.json --per 20 --full 1 --ocr-max 40
+        run: python3 cia_room.py out/cia_msgs_0.json --per 20 --full 1
       - name: commit
         if: always()
         run: |
           git config user.name "intel-bot"
           git config user.email "bot@local"
-          git add -f out/cia_msgs_0.json data/cia_coll.txt || true
+          # 分开 add：任一路径不存在会让整条 git add 失败，把已生成的结果一起吞掉
+          git add -f out/cia_msgs_0.json || true
+          git add -f data/cia_coll.txt || true
           git commit -m "cia: reading room $(date -u +%FT%TZ)" || echo "no change"
           for i in 1 2 3; do git pull --rebase --autostash origin main && git push && break || sleep 8; done
