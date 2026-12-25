@@ -20,7 +20,9 @@ import json, os, sys, time, urllib.parse, urllib.request
 UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
       "Chrome/120.0 Safari/537.36")
 
-LEMMY = ["https://lemmy.ml", "https://lemmygrad.ml", "https://hexbear.net", "https://lemmy.world"]
+LEMMY = ["https://lemmy.ml", "https://lemmygrad.ml", "https://hexbear.net", "https://lemmy.world",
+         "https://beehaw.org", "https://sh.itjust.works", "https://lemmy.ca", "https://fedia.io",
+         "https://lemmy.dbzer0.com"]
 LEMMY_Q = ["china", "chinese", "taiwan", "hong kong", "xinjiang", "uyghur", "tibet", "ccp",
            "pla", "sino", "huawei", "semiconductor china"]
 BSKY_Q = ["china", "chinese taiwan", "hong kong", "xinjiang", "uyghur", "tibet",
@@ -41,7 +43,7 @@ def strip_md(t):
     return re.sub(r"\s+", " ", t).strip()
 
 
-def do_lemmy(per=15):
+def do_lemmy(per=25):
     rows = []
     for inst in LEMMY:
         for q in LEMMY_Q:
