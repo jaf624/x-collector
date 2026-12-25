@@ -1,0 +1,902 @@
+{
+ "ts": "2026-12-25T05:35:28",
+ "probed": 139,
+ "usable": 84,
+ "url_pool": 677768,
+ "sites": [
+  {
+   "sitemap": "https://hudson.org/sitemap.xml",
+   "urls": 8000,
+   "latest": "2022-08-10",
+   "is_index": true,
+   "host": "hudson.org",
+   "cat": "thinktank"
+  },
+  {
+   "sitemap": "https://csis.org/sitemap.xml",
+   "urls": 8000,
+   "latest": "2026-09-29",
+   "is_index": true,
+   "host": "csis.org",
+   "cat": "thinktank"
+  },
+  {
+   "sitemap": "https://gmfus.org/sitemap.xml",
+   "urls": 8000,
+   "latest": "2026-07-09",
+   "is_index": true,
+   "host": "gmfus.org",
+   "cat": "thinktank"
+  },
+  {
+   "sitemap": "https://www.rand.org/sitemap-index.xml",
+   "urls": 44054,
+   "latest": "2026-12-21",
+   "is_index": true,
+   "host": "rand.org",
+   "cat": "thinktank"
+  },
+  {
+   "sitemap": "https://fpri.org/sitemap.xml",
+   "urls": 737,
+   "latest": "2018-12-10",
+   "is_index": true,
+   "host": "fpri.org",
+   "cat": "thinktank"
+  },
+  {
+   "sitemap": "https://asiasociety.org/sitemap.xml",
+   "urls": 8000,
+   "latest": "2025-03-06",
+   "is_index": true,
+   "host": "asiasociety.org",
+   "cat": "thinktank"
+  },
+  {
+   "sitemap": "https://ecfr.eu/sitemap.xml",
+   "urls": 782,
+   "latest": "2026-05-22",
+   "is_index": true,
+   "host": "ecfr.eu",
+   "cat": "thinktank"
+  },
+  {
+   "sitemap": "https://www.lowyinstitute.org/sitemap.xml",
+   "urls": 9249,
+   "latest": "2026-12-25",
+   "is_index": false,
+   "host": "lowyinstitute.org",
+   "cat": "thinktank"
+  },
+  {
+   "sitemap": "https://thediplomat.com/sitemap.xml",
+   "urls": 3000,
+   "latest": "2026-12-16",
+   "is_index": true,
+   "host": "thediplomat.com",
+   "cat": "media"
+  },
+  {
+   "sitemap": "https://cepa.org/sitemap_index.xml",
+   "urls": 4000,
+   "latest": "2026-02-10",
+   "is_index": true,
+   "host": "cepa.org",
+   "cat": "thinktank"
+  },
+  {
+   "sitemap": "https://www.orfonline.org/sitemap.xml",
+   "urls": 3837,
+   "latest": "2026-09-20",
+   "is_index": true,
+   "host": "orfonline.org",
+   "cat": "thinktank"
+  },
+  {
+   "sitemap": "https://www.cnas.org/sitemap.xml",
+   "urls": 2067,
+   "latest": "2026-03-05",
+   "is_index": true,
+   "host": "cnas.org",
+   "cat": "thinktank"
+  },
+  {
+   "sitemap": "https://merics.org/en/sitemap.xml",
+   "urls": 2297,
+   "latest": "2026-12-23",
+   "is_index": false,
+   "host": "merics.org",
+   "cat": "thinktank"
+  },
+  {
+   "sitemap": "https://foreignpolicy.com/sitemap.xml",
+   "urls": 963,
+   "latest": "2026-12-23",
+   "is_index": true,
+   "host": "foreignpolicy.com",
+   "cat": "media"
+  },
+  {
+   "sitemap": "https://www.whitehouse.gov/sitemap_index.xml",
+   "urls": 2671,
+   "latest": "2026-12-24",
+   "is_index": true,
+   "host": "www.whitehouse.gov",
+   "cat": "gov"
+  },
+  {
+   "sitemap": "https://www.state.gov/sitemap_index.xml",
+   "urls": 4001,
+   "latest": "2026-10-20",
+   "is_index": true,
+   "host": "www.state.gov",
+   "cat": "gov"
+  },
+  {
+   "sitemap": "https://thinkchina.sg/sitemap.xml",
+   "urls": 3472,
+   "latest": "2026-01-02",
+   "is_index": true,
+   "host": "thinkchina.sg",
+   "cat": "thinktank"
+  },
+  {
+   "sitemap": "https://fas.org/sitemap_index.xml",
+   "urls": 1044,
+   "latest": "2026-12-01",
+   "is_index": true,
+   "host": "fas.org",
+   "cat": "thinktank"
+  },
+  {
+   "sitemap": "https://www.foreignaffairs.com/sitemap.xml",
+   "urls": 4000,
+   "latest": "2025-03-14",
+   "is_index": true,
+   "host": "foreignaffairs.com",
+   "cat": "media"
+  },
+  {
+   "sitemap": "https://www.cia.gov/sitemap/sitemap-0.xml",
+   "urls": 972,
+   "latest": "",
+   "is_index": false,
+   "host": "www.cia.gov",
+   "cat": "gov"
+  },
+  {
+   "sitemap": "https://www.dhs.gov/sitemap.xml",
+   "urls": 2000,
+   "latest": "2026-10-19",
+   "is_index": true,
+   "host": "www.dhs.gov",
+   "cat": "gov"
+  },
+  {
+   "sitemap": "https://www.newamerica.org/sitemap_index.xml",
+   "urls": 2158,
+   "latest": "2026-12-17",
+   "is_index": true,
+   "host": "newamerica.org",
+   "cat": "thinktank"
+  },
+  {
+   "sitemap": "https://eastasiaforum.org/sitemap_index.xml",
+   "urls": 3997,
+   "latest": "2025-04-15",
+   "is_index": true,
+   "host": "eastasiaforum.org",
+   "cat": "thinktank"
+  },
+  {
+   "sitemap": "https://www.mfa.gov.sg/sitemap.xml",
+   "urls": 8812,
+   "latest": "2026-12-24",
+   "is_index": false,
+   "host": "www.mfa.gov.sg",
+   "cat": "gov"
+  },
+  {
+   "sitemap": "https://www.icij.org/sitemap_index.xml",
+   "urls": 800,
+   "latest": "2025-05-27",
+   "is_index": true,
+   "host": "www.icij.org",
+   "cat": "media"
+  },
+  {
+   "sitemap": "https://www.gchq.gov.uk/sitemap.xml",
+   "urls": 503,
+   "latest": "2026-12-21",
+   "is_index": false,
+   "host": "www.gchq.gov.uk",
+   "cat": "gov"
+  },
+  {
+   "sitemap": "https://www.nato.int/sitemap-index.xml",
+   "urls": 18668,
+   "latest": "2026-12-08",
+   "is_index": true,
+   "host": "www.nato.int",
+   "cat": "gov"
+  },
+  {
+   "sitemap": "https://www.military.com/sitemap.xml",
+   "urls": 1677,
+   "latest": "2026-12-01",
+   "is_index": true,
+   "host": "www.military.com",
+   "cat": "mil"
+  },
+  {
+   "sitemap": "http://www.aspistrategist.org.au/sitemap.xml",
+   "urls": 4001,
+   "latest": "2017-07-28",
+   "is_index": true,
+   "host": "aspistrategist.org.au",
+   "cat": "thinktank"
+  },
+  {
+   "sitemap": "https://thedefensepost.com/sitemap_index.xml",
+   "urls": 4001,
+   "latest": "2021-03-30",
+   "is_index": true,
+   "host": "www.thedefensepost.com",
+   "cat": "mil"
+  },
+  {
+   "sitemap": "https://warontherocks.com/sitemap_index.xml",
+   "urls": 4000,
+   "latest": "2022-04-15",
+   "is_index": true,
+   "host": "warontherocks.com",
+   "cat": "thinktank"
+  },
+  {
+   "sitemap": "https://www.cisa.gov/sitemap.xml",
+   "urls": 20315,
+   "latest": "2025-09-10",
+   "is_index": true,
+   "host": "www.cisa.gov",
+   "cat": "gov"
+  },
+  {
+   "sitemap": "https://www.fbi.gov/sitemap.xml.gz",
+   "urls": 49285,
+   "latest": "2026-12-24",
+   "is_index": false,
+   "host": "www.fbi.gov",
+   "cat": "gov"
+  },
+  {
+   "sitemap": "https://www.twz.com/sitemap_index.xml",
+   "urls": 3876,
+   "latest": "2021-03-05",
+   "is_index": true,
+   "host": "www.twz.com",
+   "cat": "mil"
+  },
+  {
+   "sitemap": "https://www.janes.com/sitemap/sitemap-index.xml",
+   "urls": 19970,
+   "latest": "",
+   "is_index": true,
+   "host": "www.janes.com",
+   "cat": "mil"
+  },
+  {
+   "sitemap": "https://www.defenseone.com/sitemap.xml",
+   "urls": 2683,
+   "latest": "2026-02-01",
+   "is_index": true,
+   "host": "www.defenseone.com",
+   "cat": "mil"
+  },
+  {
+   "sitemap": "https://www.navalnews.com/sitemap_index.xml",
+   "urls": 3989,
+   "latest": "2022-05-19",
+   "is_index": true,
+   "host": "www.navalnews.com",
+   "cat": "mil"
+  },
+  {
+   "sitemap": "https://mofa.gov.vn:443/sitemap.xml",
+   "urls": 2104,
+   "latest": "",
+   "is_index": true,
+   "host": "www.mofa.gov.vn",
+   "cat": "gov"
+  },
+  {
+   "sitemap": "https://www.19fortyfive.com/sitemap_index.xml",
+   "urls": 4000,
+   "latest": "2022-04-27",
+   "is_index": true,
+   "host": "www.19fortyfive.com",
+   "cat": "mil"
+  },
+  {
+   "sitemap": "https://www.reuters.com/plus/sitemap-index.xml",
+   "urls": 393,
+   "latest": "2024-02-08",
+   "is_index": true,
+   "host": "www.reuters.com",
+   "cat": "media"
+  },
+  {
+   "sitemap": "https://www3.nhk.or.jp/nhkworld/sitemap.xml",
+   "urls": 2705,
+   "latest": "",
+   "is_index": true,
+   "host": "www3.nhk.or.jp",
+   "cat": "media"
+  },
+  {
+   "sitemap": "https://www.wsj.com/sitemap_topics.xml",
+   "urls": 623,
+   "latest": "2026-12-14",
+   "is_index": false,
+   "host": "www.wsj.com",
+   "cat": "media"
+  },
+  {
+   "sitemap": "https://www.bloomberg.com/sitemaps/news/index.xml",
+   "urls": 25805,
+   "latest": "2026-12-03",
+   "is_index": true,
+   "host": "www.bloomberg.com",
+   "cat": "media"
+  },
+  {
+   "sitemap": "https://www.axios.com/sitemap.xml",
+   "urls": 1791,
+   "latest": "2026-12-21",
+   "is_index": true,
+   "host": "www.axios.com",
+   "cat": "media"
+  },
+  {
+   "sitemap": "https://www.nbcnews.com/sitemap/nbcnews/sitemap-index",
+   "urls": 7605,
+   "latest": "2026-12-01",
+   "is_index": true,
+   "host": "www.nbcnews.com",
+   "cat": "media"
+  },
+  {
+   "sitemap": "https://www.scmp.com/sitemap/sitemap.xml",
+   "urls": 15898,
+   "latest": "2026-10-19",
+   "is_index": true,
+   "host": "www.scmp.com",
+   "cat": "media"
+  },
+  {
+   "sitemap": "http://www.theguardian.com/sitemaps/news.xml",
+   "urls": 369,
+   "latest": "2026-12-25",
+   "is_index": false,
+   "host": "www.theguardian.com",
+   "cat": "media"
+  },
+  {
+   "sitemap": "https://www.cnn.com/sitemap/article/cnn-underscored.xml",
+   "urls": 838,
+   "latest": "2026-12-01",
+   "is_index": true,
+   "host": "edition.cnn.com",
+   "cat": "media"
+  },
+  {
+   "sitemap": "https://www.dw.com/sitemap.xml",
+   "urls": 2534,
+   "latest": "2026-12-25",
+   "is_index": true,
+   "host": "www.dw.com",
+   "cat": "media"
+  },
+  {
+   "sitemap": "https://www.bbc.com/bbcx/audio_archive_sitemap.xml",
+   "urls": 40000,
+   "latest": "2026-12-01",
+   "is_index": true,
+   "host": "www.bbc.com",
+   "cat": "media"
+  },
+  {
+   "sitemap": "https://www.nikkei.com/sitemaps/topics_sitemap_index.xml",
+   "urls": 6906,
+   "latest": "",
+   "is_index": true,
+   "host": "www.nikkei.com",
+   "cat": "media"
+  },
+  {
+   "sitemap": "https://www.thehindu.com/sitemap/googlenews/all/all.xml",
+   "urls": 498,
+   "latest": "2026-12-25",
+   "is_index": false,
+   "host": "www.thehindu.com",
+   "cat": "media"
+  },
+  {
+   "sitemap": "https://thehill.com/sitemap.xml",
+   "urls": 1440,
+   "latest": "",
+   "is_index": true,
+   "host": "thehill.com",
+   "cat": "media"
+  },
+  {
+   "sitemap": "https://www.hindustantimes.com/sitemap/index.xml",
+   "urls": 10493,
+   "latest": "2026-12-24",
+   "is_index": true,
+   "host": "www.hindustantimes.com",
+   "cat": "media"
+  },
+  {
+   "sitemap": "https://timesofindia.indiatimes.com/staticsitemap/toi/category/city/sitemap-index.xml",
+   "urls": 32818,
+   "latest": "2026-12-14",
+   "is_index": true,
+   "host": "timesofindia.indiatimes.com",
+   "cat": "media"
+  },
+  {
+   "sitemap": "https://udn.com/sitemapxml/news/mapindex.xml",
+   "urls": 10592,
+   "latest": "2026-12-25",
+   "is_index": true,
+   "host": "udn.com",
+   "cat": "media"
+  },
+  {
+   "sitemap": "https://www.setn.com/sitemapindex.xml",
+   "urls": 2916,
+   "latest": "2026-12-22",
+   "is_index": true,
+   "host": "www.setn.com",
+   "cat": "media"
+  },
+  {
+   "sitemap": "https://www.dfat.gov.au/sitemap.xml",
+   "urls": 8000,
+   "latest": "2026-10-14",
+   "is_index": true,
+   "host": "www.dfat.gov.au",
+   "cat": "gov"
+  },
+  {
+   "sitemap": "https://www.voanews.com/sitemap.xml",
+   "urls": 60001,
+   "latest": "2025-08-31",
+   "is_index": true,
+   "host": "www.voanews.com",
+   "cat": "media"
+  },
+  {
+   "sitemap": "https://www.irrawaddy.com/sitemap_index.xml",
+   "urls": 4000,
+   "latest": "2023-01-19",
+   "is_index": true,
+   "host": "www.irrawaddy.com",
+   "cat": "media"
+  },
+  {
+   "sitemap": "https://www.straitstimes.com/sitemap.xml",
+   "urls": 860,
+   "latest": "2024-01-23",
+   "is_index": true,
+   "host": "www.straitstimes.com",
+   "cat": "media"
+  },
+  {
+   "sitemap": "https://www.malaymail.com/sitemap.xml",
+   "urls": 239,
+   "latest": "",
+   "is_index": false,
+   "host": "www.malaymail.com",
+   "cat": "media"
+  },
+  {
+   "sitemap": "https://www.c4isrnet.com/sitemap.xml",
+   "urls": 3000,
+   "latest": "2026-08-08",
+   "is_index": true,
+   "host": "www.c4isrnet.com",
+   "cat": "mil"
+  },
+  {
+   "sitemap": "https://www.chinatimes.com/sitemaps/sitemap_article_all_index_amp_0.xml",
+   "urls": 53090,
+   "latest": "2025-02-19",
+   "is_index": true,
+   "host": "www.chinatimes.com",
+   "cat": "media"
+  },
+  {
+   "sitemap": "https://thehackernews.com/downloads/label-sitemap.php",
+   "urls": 12645,
+   "latest": "2026-12-25",
+   "is_index": false,
+   "host": "thehackernews.com",
+   "cat": "osint"
+  },
+  {
+   "sitemap": "http://krebsonsecurity.com/sitemap.xml",
+   "urls": 2584,
+   "latest": "2026-12-21",
+   "is_index": true,
+   "host": "krebsonsecurity.com",
+   "cat": "osint"
+  },
+  {
+   "sitemap": "https://therecord.media/sitemap.xml",
+   "urls": 8000,
+   "latest": "2025-07-22",
+   "is_index": true,
+   "host": "therecord.media",
+   "cat": "osint"
+  },
+  {
+   "sitemap": "https://arstechnica.com/sitemap.xml",
+   "urls": 3001,
+   "latest": "2026-12-24",
+   "is_index": true,
+   "host": "arstechnica.com",
+   "cat": "media"
+  },
+  {
+   "sitemap": "https://techcrunch.com/sitemap.xml",
+   "urls": 800,
+   "latest": "2025-11-28",
+   "is_index": true,
+   "host": "techcrunch.com",
+   "cat": "media"
+  },
+  {
+   "sitemap": "https://fedscoop.com/sitemap_index.xml",
+   "urls": 4000,
+   "latest": "2016-12-26",
+   "is_index": true,
+   "host": "cyberscoop.com",
+   "cat": "osint"
+  },
+  {
+   "sitemap": "https://www.theregister.com/sitemapindex.xml",
+   "urls": 40000,
+   "latest": "2024-03-14",
+   "is_index": true,
+   "host": "www.theregister.com",
+   "cat": "media"
+  },
+  {
+   "sitemap": "https://www.tomshardware.com/sitemap.xml",
+   "urls": 1115,
+   "latest": "2026-12-25",
+   "is_index": true,
+   "host": "www.tomshardware.com",
+   "cat": "media"
+  },
+  {
+   "sitemap": "https://www.worldoil.com/sitemap.xml",
+   "urls": 8521,
+   "latest": "2022-10-07",
+   "is_index": false,
+   "host": "www.worldoil.com",
+   "cat": "energy"
+  },
+  {
+   "sitemap": "https://www.freightwaves.com/sitemap_index.xml",
+   "urls": 3972,
+   "latest": "2025-04-29",
+   "is_index": true,
+   "host": "www.freightwaves.com",
+   "cat": "energy"
+  },
+  {
+   "sitemap": "https://www.rigzone.com/GoogleSSLSiteMapIndex.asp",
+   "urls": 2460,
+   "latest": "2026-12-25",
+   "is_index": true,
+   "host": "www.rigzone.com",
+   "cat": "energy"
+  },
+  {
+   "sitemap": "https://acleddata.com/sitemap.xml",
+   "urls": 4307,
+   "latest": "2026-12-22",
+   "is_index": true,
+   "host": "www.acleddata.com",
+   "cat": "osint"
+  },
+  {
+   "sitemap": "https://www.bellingcat.com/sitemap_index.xml",
+   "urls": 2438,
+   "latest": "2026-12-17",
+   "is_index": true,
+   "host": "www.bellingcat.com",
+   "cat": "osint"
+  },
+  {
+   "sitemap": "https://oilprice.com/sitemap_index.xml",
+   "urls": 4312,
+   "latest": "2026-12-01",
+   "is_index": true,
+   "host": "oilprice.com",
+   "cat": "energy"
+  },
+  {
+   "sitemap": "https://www.asahi.com/sitemap.xml",
+   "urls": 214,
+   "latest": "",
+   "is_index": true,
+   "host": "www.asahi.com",
+   "cat": "media"
+  },
+  {
+   "sitemap": "https://ucdp.uu.se/sitemap.xml",
+   "urls": 3599,
+   "latest": "2026-12-25",
+   "is_index": false,
+   "host": "ucdp.uu.se",
+   "cat": "osint"
+  },
+  {
+   "sitemap": "https://www.bangkokpost.com/sitemap.xml",
+   "urls": 400,
+   "latest": "",
+   "is_index": true,
+   "host": "www.bangkokpost.com",
+   "cat": "media"
+  },
+  {
+   "sitemap": "https://www.defensenews.com/sitemap_index.xml",
+   "urls": 1000,
+   "latest": "2026-08-07",
+   "is_index": true,
+   "host": "www.defensenews.com",
+   "cat": "mil"
+  },
+  {
+   "sitemap": "https://www.airforcetimes.com/sitemap_index.xml",
+   "urls": 1000,
+   "latest": "2026-08-07",
+   "is_index": true,
+   "host": "www.airforcetimes.com",
+   "cat": "mil"
+  },
+  {
+   "sitemap": "https://semiengineering.com/sitemap_index.xml",
+   "urls": 4001,
+   "latest": "2017-04-27",
+   "is_index": true,
+   "host": "semiengineering.com",
+   "cat": "media"
+  }
+ ],
+ "failed": [
+  {
+   "host": "heritage.org",
+   "urls": 0
+  },
+  {
+   "host": "atlanticcouncil.org",
+   "urls": 0
+  },
+  {
+   "host": "chathamhouse.org",
+   "urls": 0
+  },
+  {
+   "host": "carnegieendowment.org",
+   "urls": 25
+  },
+  {
+   "host": "iiss.org",
+   "urls": 0
+  },
+  {
+   "host": "jamestown.org",
+   "urls": 0
+  },
+  {
+   "host": "nti.org",
+   "urls": 0
+  },
+  {
+   "host": "crisisgroup.org",
+   "urls": 0
+  },
+  {
+   "host": "usip.org",
+   "urls": 37
+  },
+  {
+   "host": "www.defense.gov",
+   "urls": 0
+  },
+  {
+   "host": "www.congress.gov",
+   "urls": 0
+  },
+  {
+   "host": "smallarmssurvey.org",
+   "urls": 0
+  },
+  {
+   "host": "www.mofa.go.jp",
+   "urls": 0
+  },
+  {
+   "host": "www.mea.gov.in",
+   "urls": 0
+  },
+  {
+   "host": "www.commerce.gov",
+   "urls": 0
+  },
+  {
+   "host": "www.treasury.gov",
+   "urls": 0
+  },
+  {
+   "host": "www.justice.gov",
+   "urls": 0
+  },
+  {
+   "host": "www.dni.gov",
+   "urls": 0
+  },
+  {
+   "host": "www.nsa.gov",
+   "urls": 0
+  },
+  {
+   "host": "dfa.gov.ph",
+   "urls": 0
+  },
+  {
+   "host": "www.uscirf.gov",
+   "urls": 58
+  },
+  {
+   "host": "breakingdefense.com",
+   "urls": 0
+  },
+  {
+   "host": "www.army-technology.com",
+   "urls": 0
+  },
+  {
+   "host": "www.naval-technology.com",
+   "urls": 0
+  },
+  {
+   "host": "www.airforce-technology.com",
+   "urls": 0
+  },
+  {
+   "host": "www.defenceconnect.com.au",
+   "urls": 0
+  },
+  {
+   "host": "apnews.com",
+   "urls": 0
+  },
+  {
+   "host": "www.japantimes.co.jp",
+   "urls": 0
+  },
+  {
+   "host": "www.politico.com",
+   "urls": 0
+  },
+  {
+   "host": "www.ft.com",
+   "urls": 5
+  },
+  {
+   "host": "www.npr.org",
+   "urls": 0
+  },
+  {
+   "host": "www.france24.com",
+   "urls": 0
+  },
+  {
+   "host": "www.rfi.fr",
+   "urls": 0
+  },
+  {
+   "host": "mainichi.jp",
+   "urls": 0
+  },
+  {
+   "host": "www.yomiuri.co.jp",
+   "urls": 0
+  },
+  {
+   "host": "www.koreaherald.com",
+   "urls": 161
+  },
+  {
+   "host": "www.koreatimes.co.kr",
+   "urls": 13
+  },
+  {
+   "host": "en.yna.co.kr",
+   "urls": 141
+  },
+  {
+   "host": "www.channelnewsasia.com",
+   "urls": 50
+  },
+  {
+   "host": "indianexpress.com",
+   "urls": 0
+  },
+  {
+   "host": "www.todayonline.com",
+   "urls": 0
+  },
+  {
+   "host": "www.armytimes.com",
+   "urls": 0
+  },
+  {
+   "host": "www.navytimes.com",
+   "urls": 0
+  },
+  {
+   "host": "www.bleepingcomputer.com",
+   "urls": 0
+  },
+  {
+   "host": "www.fiercewireless.com",
+   "urls": 0
+  },
+  {
+   "host": "www.lightreading.com",
+   "urls": 196
+  },
+  {
+   "host": "www.argusmedia.com",
+   "urls": 0
+  },
+  {
+   "host": "www.supplychaindive.com",
+   "urls": 0
+  },
+  {
+   "host": "www.spglobal.com",
+   "urls": 0
+  },
+  {
+   "host": "informnapalm.org",
+   "urls": 0
+  },
+  {
+   "host": "www.conflictarm.com",
+   "urls": 91
+  },
+  {
+   "host": "www.benarnews.org",
+   "urls": 0
+  },
+  {
+   "host": "www.militarytimes.com",
+   "urls": 0
+  },
+  {
+   "host": "www.marinecorpstimes.com",
+   "urls": 0
+  },
+  {
+   "host": "www.eetimes.com",
+   "urls": 0
+  }
+ ]
+}
