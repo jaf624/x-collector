@@ -264,7 +264,7 @@
    "misc": 12
   },
   "zh_ratio": 0.0553,
-  "score": 50,
+  "score": 49,
   "status": "pending_review",
   "discovered_at": "2026-12-10T01:20:01Z",
   "source": "lyzem",
@@ -881,7 +881,7 @@
   },
   "zh_ratio": 0.0171,
   "zh_text": 0.4722,
-  "score": 28,
+  "score": 27,
   "source": "lyzem",
   "status": "pending_review",
   "discovered_at": "2026-12-10T08:25:19Z",
@@ -937,7 +937,7 @@
    "misc": 4
   },
   "zh_ratio": 0.0251,
-  "zh_text": 0.4579,
+  "zh_text": 0.458,
   "score": 26,
   "source": "lyzem",
   "status": "pending_review",
@@ -976,7 +976,7 @@
    "mobilization": 1,
    "misc": 6
   },
-  "zh_ratio": 0.0314,
+  "zh_ratio": 0.0313,
   "score": 25,
   "status": "pending_review",
   "discovered_at": "2026-12-08T20:50:58Z",
@@ -984,19 +984,18 @@
   "from_file": "intel_brief.json",
   "latest": "2024-07-18",
   "probed_at": "2026-12-25",
-  "zh_text": 0.5579
+  "zh_text": 0.5575
  },
  {
   "name": "reddithk_channel",
   "url": "https://t.me/s/reddithk_channel",
   "posts_in_page": 20,
   "cat_hits": {
-   "orgfunding": 1,
    "economy": 1,
    "misc": 3
   },
-  "zh_ratio": 0.0154,
-  "zh_text": 0.2803,
+  "zh_ratio": 0.0156,
+  "zh_text": 0.2822,
   "score": 24,
   "source": "lyzem",
   "status": "pending_review",
@@ -1047,11 +1046,12 @@
   "cat_hits": {
    "activity": 2,
    "cyber": 1,
+   "orgfunding": 1,
    "misc": 1
   },
   "zh_ratio": 0.0194,
   "zh_text": 0.4228,
-  "score": 24,
+  "score": 25,
   "source": "lyzem",
   "status": "pending_review",
   "discovered_at": "2026-12-10T08:25:19Z",
@@ -1881,8 +1881,7 @@
   "cat_hits": {
    "group": 1,
    "activity": 1,
-   "politics": 1,
-   "orgfunding": 1
+   "politics": 1
   },
   "zh_ratio": 0.0134,
   "zh_text": 0.4121,
@@ -2015,11 +2014,10 @@
   "posts_in_page": 9,
   "cat_hits": {
    "group": 1,
-   "orgfunding": 1,
    "misc": 3
   },
   "zh_ratio": 0.0268,
-  "zh_text": 0.4877,
+  "zh_text": 0.4879,
   "score": 13,
   "source": "lyzem",
   "status": "pending_review",
@@ -2803,5 +2801,19 @@
   "src": "derive",
   "derive_hits": 1,
   "discovered_at": "2026-12-25"
+ },
+ {
+  "name": "hh06554468hh",
+  "url": "https://t.me/s/hh06554468hh",
+  "posts_in_page": 2,
+  "cat_hits": {
+   "orgfunding": 1
+  },
+  "zh_ratio": 0.0067,
+  "zh_text": 0.278,
+  "score": 3,
+  "source": "pool_own_feed",
+  "status": "pending_review",
+  "discovered_at": "2026-12-25T11:34:02Z"
  }
 ]
