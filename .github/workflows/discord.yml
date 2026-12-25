@@ -6,7 +6,7 @@ on:
   repository_dispatch:
     types: [collect-now]
 concurrency:
-  group: intel-feed
+  group: ${{ github.workflow }}
   cancel-in-progress: false
 
 jobs:
