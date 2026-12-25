@@ -3,17 +3,6 @@
  "alive": 49,
  "domains": [
   {
-   "host": "ganjingworld.com",
-   "channels": 5,
-   "by": [
-    "djynews",
-    "ntdbreakingnews",
-    "ntdchinese",
-    "roc1912",
-    "xinjiyuan9"
-   ]
-  },
-  {
    "host": "gofund.me",
    "channels": 5,
    "by": [
@@ -22,6 +11,15 @@
     "hkgersinleeds",
     "hkposter777",
     "hongkongersuk"
+   ]
+  },
+  {
+   "host": "ganjingworld.com",
+   "channels": 3,
+   "by": [
+    "ntdbreakingnews",
+    "roc1912",
+    "xinjiyuan9"
    ]
   },
   {
@@ -49,22 +47,6 @@
     "britonshk",
     "hkaiduk",
     "thepointsglobal"
-   ]
-  },
-  {
-   "host": "epochtimes.com",
-   "channels": 2,
-   "by": [
-    "djynews",
-    "xinjiyuan9"
-   ]
-  },
-  {
-   "host": "ntdtv.com",
-   "channels": 2,
-   "by": [
-    "ntdchinese",
-    "xinjiyuan9"
    ]
   },
   {
@@ -108,41 +90,6 @@
    ]
   },
   {
-   "host": "%e4%b8%89%e9%80%80%e9%82%ae%e7%ae%b1%ef%bc%9asantui@tuidang.org",
-   "channels": 1,
-   "by": [
-    "xinjiyuan9"
-   ]
-  },
-  {
-   "host": "m.secretchina.com",
-   "channels": 1,
-   "by": [
-    "xinjiyuan9"
-   ]
-  },
-  {
-   "host": "tuidang.epochtimes.com",
-   "channels": 1,
-   "by": [
-    "xinjiyuan9"
-   ]
-  },
-  {
-   "host": "rfa.org",
-   "channels": 1,
-   "by": [
-    "times001"
-   ]
-  },
-  {
-   "host": "rfi.fr",
-   "channels": 1,
-   "by": [
-    "times001"
-   ]
-  },
-  {
    "host": "voachinese.com",
    "channels": 1,
    "by": [
@@ -150,14 +97,14 @@
    ]
   },
   {
-   "host": "jeffrey-leung8964.github.io",
+   "host": "bililibi.net",
    "channels": 1,
    "by": [
     "xuexi_china"
    ]
   },
   {
-   "host": "rfi.my",
+   "host": "jeffrey-leung8964.github.io",
    "channels": 1,
    "by": [
     "xuexi_china"
@@ -409,14 +356,14 @@
    ]
   },
   {
-   "host": "my.ohserver.com",
+   "host": "mkcloud.net",
    "channels": 1,
    "by": [
     "zhujiwiki_info"
    ]
   },
   {
-   "host": "sadidc.com",
+   "host": "my.ohserver.com",
    "channels": 1,
    "by": [
     "zhujiwiki_info"
@@ -486,6 +433,13 @@
    ]
   },
   {
+   "host": "153.43.184.171:18026",
+   "channels": 1,
+   "by": [
+    "dnyxwcg"
+   ]
+  },
+  {
    "host": "pandanow.co",
    "channels": 1,
    "by": [
@@ -498,47 +452,23 @@
    "by": [
     "malaixiya789"
    ]
-  },
-  {
-   "host": "wa.me",
-   "channels": 1,
-   "by": [
-    "malaixiya789"
-   ]
   }
  ],
  "new_channels": [],
  "raw": {
   "domains": {
    "xinjiyuan9": [
-    "%e4%b8%89%e9%80%80%e9%82%ae%e7%ae%b1%ef%bc%9asantui@tuidang.org",
-    "epochtimes.com",
-    "ganjingworld.com",
-    "m.secretchina.com",
-    "ntdtv.com",
-    "tuidang.epochtimes.com"
-   ],
-   "times001": [
-    "rfa.org",
-    "rfi.fr"
-   ],
-   "ntdchinese": [
-    "ganjingworld.com",
-    "ntdtv.com"
+    "ganjingworld.com"
    ],
    "voachinese": [
     "voachinese.com"
    ],
    "xuexi_china": [
+    "bililibi.net",
     "github.com",
-    "jeffrey-leung8964.github.io",
-    "rfi.my"
+    "jeffrey-leung8964.github.io"
    ],
    "ntdbreakingnews": [
-    "ganjingworld.com"
-   ],
-   "djynews": [
-    "epochtimes.com",
     "ganjingworld.com"
    ],
    "aliyun_4k_movies": [
@@ -623,8 +553,8 @@
    "zhujiwiki_info": [
     "jzbk.net",
     "lowendtalk.com",
+    "mkcloud.net",
     "my.ohserver.com",
-    "sadidc.com",
     "server.tw",
     "zhujiwiki.com"
    ],
@@ -651,12 +581,14 @@
    "xw228": [
     "1221991.com"
    ],
+   "dnyxwcg": [
+    "153.43.184.171:18026"
+   ],
    "pxiongmaonews": [
     "pandanow.co"
    ],
    "malaixiya789": [
-    "%e5%ae%98%e6%96%b9%e7%bd%91%e7%ab%99%ef%bc%9ayaochispa.com",
-    "wa.me"
+    "%e5%ae%98%e6%96%b9%e7%bd%91%e7%ab%99%ef%bc%9ayaochispa.com"
    ]
   },
   "forwards": {}
