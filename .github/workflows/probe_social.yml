@@ -1,0 +1,31 @@
+name: probe-social
+# 一次性探测：非 Telegram 群组通道（Lemmy/Reddit/Discord/Matrix/Groups.io/Bluesky/HN）
+# + CIA Reading Room 在 archive.org 的集合标识
+on:
+  workflow_dispatch: {}
+  repository_dispatch:
+    types: [probe-social-now]
+
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: probe
+        run: python3 probe_social.py out/probe_social.json
+      - name: commit
+        if: always()
+        run: |
+          git config user.name "intel-bot"
+          git config user.email "bot@local"
+          git add -f out/probe_social.json || true
+          git commit -m "probe: social channels $(date -u +%FT%TZ)" || echo "no change"
+          for i in 1 2 3; do git pull --rebase --autostash origin main && git push && break || sleep 6; done
