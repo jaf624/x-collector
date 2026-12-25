@@ -1,0 +1,48 @@
+name: probe-gnews-only
+# 只跑 GNews 正文回抓探测，2 分钟出结果，结果用 API 回写
+on:
+  workflow_dispatch: {}
+  repository_dispatch:
+    types: [probe-g-now]
+
+permissions:
+  contents: write
+
+jobs:
+  g:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout: |
+            probe_gnews_body.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: |
+          mkdir -p out
+          python3 probe_gnews_body.py out/gnews_body_probe.json 2>&1 | tail -60
+      - env:
+          GH: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 - <<'EOF'
+          import os, json, base64, urllib.request
+          T = os.environ["GH"]; R = os.environ["GITHUB_REPOSITORY"]
+          path = "out/gnews_body_probe.json"
+          data = open(path, "rb").read()
+          u = "https://api.github.com/repos/%s/contents/%s" % (R, path)
+          hdr = {"Authorization": "Bearer " + T, "Accept": "application/vnd.github+json", "User-Agent": "x"}
+          sha = None
+          try:
+              sha = json.load(urllib.request.urlopen(urllib.request.Request(u, headers=hdr), timeout=40))["sha"]
+          except Exception:
+              pass
+          body = {"message": "probe: gnews body", "content": base64.b64encode(data).decode(), "branch": "main"}
+          if sha: body["sha"] = sha
+          r = urllib.request.Request(u, data=json.dumps(body).encode(), method="PUT",
+              headers=dict(hdr, **{"Content-Type": "application/json"}))
+          print("put", json.load(urllib.request.urlopen(r, timeout=60))["commit"]["sha"][:10])
+          EOF
