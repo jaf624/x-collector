@@ -16,6 +16,7 @@ import json
 import re
 import sys
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor, as_completed
 
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/120.0 Safari/537.36")
@@ -85,7 +86,7 @@ CAND = [
 ]
 
 
-def fetch(url, timeout=25, maxbytes=3_000_000):
+def fetch(url, timeout=12, maxbytes=2_000_000):
     try:
         req = urllib.request.Request(url, headers={
             "User-Agent": UA, "Accept": "application/xml,text/xml,*/*",
@@ -102,7 +103,7 @@ def fetch(url, timeout=25, maxbytes=3_000_000):
 
 
 def smaps_from_robots(host):
-    st, txt = fetch("https://%s/robots.txt" % host, timeout=15, maxbytes=200_000)
+    st, txt = fetch("https://%s/robots.txt" % host, timeout=8, maxbytes=200_000)
     if st != 200:
         return []
     return [m.group(1).strip() for m in re.finditer(r"(?im)^\s*Sitemap:\s*(\S+)", txt)][:4]
@@ -124,8 +125,8 @@ def probe_one(host):
         n = 0
         latest = ""
         if is_index:
-            for sub in locs[:6]:
-                st2, b2 = fetch(sub, timeout=25)
+            for sub in locs[:4]:
+                st2, b2 = fetch(sub, timeout=12)
                 if st2 != 200:
                     continue
                 n += len(re.findall(r"<loc>", b2))
@@ -147,15 +148,23 @@ def main():
     if "--limit" in sys.argv:
         limit = int(sys.argv[sys.argv.index("--limit") + 1])
     ok, bad = [], []
-    for host, cat in CAND[:limit]:
-        b = probe_one(host)
-        if b and b["urls"] >= 200:
-            b.update(host=host, cat=cat)
-            ok.append(b)
-            print("  OK  %-32s %8d  %s" % (host, b["urls"], b["latest"]))
-        else:
-            bad.append({"host": host, "urls": (b or {}).get("urls", 0)})
-            print("  --  %-32s %s" % (host, (b or {}).get("urls", 0)))
+    cand = CAND[:limit]
+    print("并发探测 %d 个 host（12 线程）..." % len(cand))
+    with ThreadPoolExecutor(max_workers=12) as ex:
+        futs = {ex.submit(probe_one, h): (h, ct) for h, ct in cand}
+        for fu in as_completed(futs):
+            host, cat = futs[fu]
+            try:
+                b = fu.result()
+            except Exception:
+                b = None
+            if b and b["urls"] >= 200:
+                b.update(host=host, cat=cat)
+                ok.append(b)
+                print("  OK  %-32s %8d  %s" % (host, b["urls"], b["latest"]))
+            else:
+                bad.append({"host": host, "urls": (b or {}).get("urls", 0)})
+                print("  --  %-32s %s" % (host, (b or {}).get("urls", 0)))
     print("=== 可用 %d / 探测 %d，URL 池 %d ===" %
           (len(ok), len(CAND[:limit]), sum(x["urls"] for x in ok)))
     with open(outp, "w", encoding="utf-8") as f:
