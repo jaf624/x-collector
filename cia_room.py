@@ -29,8 +29,13 @@ def get(url, timeout=40, binary=False):
     return b if binary else b.decode("utf-8", "ignore")
 
 
+# 实测（Actions 境外出口）：collection:cia-readingroom / central-intelligence-agency 均 0 命中；
+# 正确检索式是 title 字段精确匹配，numFound = 1,047,706（一百零四万份解密文档）
+SEARCH_Q = 'title:("CIA Reading Room") AND %s'
+
+
 def search(coll, term, per, page=1):
-    q = "collection:%s AND %s" % (coll, term)
+    q = SEARCH_Q % term if coll in (None, "", "title") else "collection:%s AND %s" % (coll, term)
     u = ("https://archive.org/advancedsearch.php?q=%s"
          "&fl%%5B%%5D=identifier&fl%%5B%%5D=title&fl%%5B%%5D=date"
          "&fl%%5B%%5D=description&fl%%5B%%5D=mediatype"
@@ -40,23 +45,8 @@ def search(coll, term, per, page=1):
 
 
 def pick_coll(per=5):
-    """自动判定：集合名不对时 numFound 会是 0，用出数的那个并缓存。"""
-    best, best_n = None, -1
-    for c in COLLS:
-        try:
-            n = len(search(c, "china", per))
-        except Exception:
-            n = -1
-        print("  集合试探 %-32s -> %d" % (c, n))
-        if n > best_n:
-            best, best_n = c, n
-    if best:
-        try:
-            os.makedirs(os.path.dirname(CACHE), exist_ok=True)
-            open(CACHE, "w").write(best)
-        except Exception:
-            pass
-    return best
+    """实测结论：用 title 精确检索，返回的 identifier 形如 cia-readingroom-document-<hash>。"""
+    return "title"
 
 
 def ocr_text(ident, limit=3000):
@@ -80,14 +70,8 @@ def main():
         per = int(sys.argv[sys.argv.index("--per") + 1])
     full = "--full" in sys.argv and sys.argv[sys.argv.index("--full") + 1] == "1"
 
-    coll = None
-    try:
-        coll = open(CACHE).read().strip()
-    except Exception:
-        pass
-    if not coll:
-        coll = pick_coll()
-    print("CIA 通道使用集合: %s，每词 %d 条" % (coll, per))
+    coll = pick_coll()
+    print("CIA 通道检索式: %s，每词 %d 条" % (SEARCH_Q % "<term>", per))
 
     rows, seen, stats = [], set(), {}
     for term in TERMS:
