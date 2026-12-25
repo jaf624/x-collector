@@ -1,0 +1,38 @@
+name: social-multi
+# 非 Telegram 群组线：Lemmy 联邦社区（4 实例）+ Bluesky + HackerNews
+# 实测：Lemmy 四实例全通、api.bsky.app 通、public.api.bsky.app 403、Reddit 四种取法全死
+on:
+  schedule:
+    - cron: "13 */3 * * *"
+  workflow_dispatch: {}
+  repository_dispatch:
+    types: [social-multi-now]
+
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: social multi
+        run: python3 social_multi.py out/social_msgs_0.json --per 15
+      - name: commit
+        if: always()
+        run: |
+          git config user.name "intel-bot"
+          git config user.email "bot@local"
+          git add -f out/social_msgs_0.json || true
+          git commit -m "social: lemmy/bsky/hn $(date -u +%FT%TZ)" || echo "no change"
+          for i in 1 2 3; do git pull --rebase --autostash origin main && git push && break || sleep 8; done
