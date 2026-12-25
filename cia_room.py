@@ -69,6 +69,11 @@ def main():
     if "--per" in sys.argv:
         per = int(sys.argv[sys.argv.index("--per") + 1])
     full = "--full" in sys.argv and sys.argv[sys.argv.index("--full") + 1] == "1"
+    # OCR 逐条抓很慢（每条一次 download 请求），限量做：先出条目，正文够用的不抓全文
+    ocr_max = 40
+    if "--ocr-max" in sys.argv:
+        ocr_max = int(sys.argv[sys.argv.index("--ocr-max") + 1])
+    ocr_used = 0
 
     coll = pick_coll()
     print("CIA 通道检索式: %s，每词 %d 条" % (SEARCH_Q % "<term>", per))
@@ -93,8 +98,9 @@ def main():
             desc = re.sub(r"<[^>]+>", " ", str(desc))
             desc = re.sub(r"\s+", " ", desc).strip()
             body, src = desc, "desc"
-            if full:
+            if full and ocr_used < ocr_max and len(desc) < 1200:
                 t, s2 = ocr_text(ident)
+                ocr_used += 1
                 if len(t) > len(desc):
                     body, src = t, s2 or "ocr"
             rows.append({
@@ -118,7 +124,7 @@ def main():
     os.makedirs(os.path.dirname(outp) or ".", exist_ok=True)
     json.dump({"ts": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
                "stats": {"collection": coll, "terms": stats, "rows": len(rows),
-                         "full_ocr": bool(full)},
+                         "full_ocr": bool(full), "ocr_used": ocr_used},
                "fails": [], "rows": rows},
               open(outp, "w", encoding="utf-8"), ensure_ascii=False)
     print("合计 %d 条 -> %s" % (len(rows), outp))
