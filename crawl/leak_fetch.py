@@ -41,8 +41,9 @@ SITES = [
     ("NSArchive", ["https://nsarchive.gwu.edu/postings/briefing-books",
                    "https://nsarchive.gwu.edu/postings/all"],
      r'href="(/(?:briefing-book|postings)/[a-z0-9\-]{8,90})"', "https://nsarchive.gwu.edu"),
+    # 真实链接是绝对 URL：.../NSAEBB/NSAEBB601-描述slug/，共 544 份，取 href 全串
     ("NSAEBB", ["https://nsarchive2.gwu.edu/NSAEBB/index.html"],
-     r'href="(NSAEBB\d{2,4}/?[a-z0-9\-_]*\.?h?t?m?l?)"', "https://nsarchive2.gwu.edu/"),
+     r'href="([^"]*/NSAEBB\d{3}-[A-Za-z0-9\-]{4,120}/?)"', "https://nsarchive2.gwu.edu"),
     ("BlackVault", ["https://www.theblackvault.com/documentarchive/",
                     "https://www.theblackvault.com/documentarchive/page/2/"],
      r'href="(https://www\.theblackvault\.com/[a-z0-9\-/]{10,110})"', "https://www.theblackvault.com"),
@@ -110,7 +111,8 @@ BAD_TITLE = re.compile(r'(\{\s*"|"\s*:|description|schema|window\.|var\s|All Cat
                        r'Search|Archive|Contact|About|News)s?$)', re.I)
 # 站点名后缀：条目标题末尾的 " - 站点名" 去掉，避免污染标题
 SITE_SUFFIX = re.compile(r'\s+[-–|]\s+(The Black Vault|Distributed Denial of Secrets|'
-                         r'WikiLeaks|ICIJ|Public Intelligence|Offshore Leaks)\s*$', re.I)
+                         r'WikiLeaks|ICIJ|Public Intelligence|Offshore Leaks|'
+                         r'(The )?National Security Archive|nsarchive\.gwu\.edu)\s*$', re.I)
 # 正文样板段（搜索提示、cookie、订阅引导）
 BOILER = re.compile(r'(press enter to search|cookie|we use cookies|subscribe|sign up for|'
                     r'newsletter|accept all|privacy policy|follow us on)', re.I)
@@ -142,7 +144,9 @@ def one_site(args):
             continue
         seen.add(u)
         urls.append(u)
-    urls = urls[:per]
+    # 索引型站点（一份索引挂几百份文档）单独给高配额，否则一轮只取到十几份
+    cap = {"NSAEBB": 30, "NSArchive": 24, "DDoSecrets": 20}.get(name, per)
+    urls = urls[:cap]
 
     def grab(u):
         try:
