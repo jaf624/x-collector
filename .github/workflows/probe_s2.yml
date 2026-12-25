@@ -1,0 +1,51 @@
+name: probe-sitemap-b2
+# sitemap 第二批扩站（140 -> 160+），复用 probe_sitemap_more 的探测函数
+on:
+  workflow_dispatch: {}
+  repository_dispatch:
+    types: [probe-s2-now]
+
+permissions:
+  contents: write
+
+jobs:
+  s2:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout: |
+            probe_sitemap_more.py
+            probe_sitemap_b2.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: |
+          mkdir -p out
+          python3 probe_sitemap_b2.py out/sitemap_more2.json 2>&1 | tail -60
+      - env:
+          GH: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 - <<'EOF'
+          import os, json, base64, urllib.request
+          T = os.environ["GH"]; R = os.environ["GITHUB_REPOSITORY"]
+          path = "out/sitemap_more2.json"
+          try: data = open(path, "rb").read()
+          except Exception as e:
+              print("skip", e); raise SystemExit(0)
+          u = "https://api.github.com/repos/%s/contents/%s" % (R, path)
+          hdr = {"Authorization": "Bearer " + T, "Accept": "application/vnd.github+json", "User-Agent": "x"}
+          sha = None
+          try:
+              sha = json.load(urllib.request.urlopen(urllib.request.Request(u, headers=hdr), timeout=40))["sha"]
+          except Exception:
+              pass
+          body = {"message": "probe: sitemap batch2", "content": base64.b64encode(data).decode(), "branch": "main"}
+          if sha: body["sha"] = sha
+          r = urllib.request.Request(u, data=json.dumps(body).encode(), method="PUT",
+              headers=dict(hdr, **{"Content-Type": "application/json"}))
+          print("put", json.load(urllib.request.urlopen(r, timeout=60))["commit"]["sha"][:10])
+          EOF
