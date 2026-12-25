@@ -27,7 +27,7 @@ jobs:
         with:
           python-version: "3.11"
       - name: cia reading room
-        run: python3 cia_room.py out/cia_msgs_0.json --per 20 --full 1
+        run: python3 cia_room.py out/cia_msgs_0.json --per 20 --full 1 --ocr-max 40
       - name: commit
         if: always()
         run: |
