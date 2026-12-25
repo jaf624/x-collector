@@ -90,7 +90,7 @@ def ocr_text(ident, limit=3000):
 
 def main():
     outp = sys.argv[1] if len(sys.argv) > 1 else "out/cia_msgs_0.json"
-    per = 20
+    per = 40
     if "--per" in sys.argv:
         per = int(sys.argv[sys.argv.index("--per") + 1])
     full = "--full" in sys.argv and sys.argv[sys.argv.index("--full") + 1] == "1"
