@@ -17,6 +17,29 @@ UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
 TERMS = ["china", "chinese", "chicom", "pla", "taiwan", "hong kong", "xinjiang", "tibet",
          "mao tse-tung", "cultural revolution", "korean war", "sino-soviet",
          "quemoy", "offshore islands", "people's republic of china"]
+
+
+def load_terms():
+    """手工词表 + 自繁殖词表（term_forge.py 从已入库档案标题抽出的新词）合并去重。
+    裂变闭环：抓到的 167 条档案 -> 抽出 FBIS/USSR/ARMY/Hainan/SAM site 等新词
+    -> 下一轮检索面扩大数倍。"""
+    out, seen = [], set()
+    for t in TERMS:
+        k = t.lower()
+        if k not in seen:
+            seen.add(k); out.append(t)
+    for p in ("terms_cia.json", "data/terms_cia.json", "crawl/terms_cia.json"):
+        try:
+            d = json.load(open(p, encoding="utf-8"))
+        except Exception:
+            continue
+        for t in (d.get("en") or []):
+            t = (t or "").strip()
+            if t and t.lower() not in seen:
+                seen.add(t.lower()); out.append(t)
+        print("  词表合并 %s -> 共 %d 词" % (p, len(out)))
+        break
+    return out
 # 集合候选：哪个出数多用哪个（首次运行自动判定并缓存）
 COLLS = ["cia-readingroom", "central-intelligence-agency"]
 CACHE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "cia_coll.txt")
@@ -80,8 +103,10 @@ def main():
     coll = pick_coll()
     print("CIA 通道检索式: %s，每词 %d 条" % (SEARCH_Q % "<term>", per))
 
+    terms = load_terms()
+    print("CIA 检索词 %d 个（手工 %d + 自繁殖）" % (len(terms), len(TERMS)))
     rows, seen, stats = [], set(), {}
-    for term in TERMS:
+    for term in terms:
         try:
             docs = search(coll, term, per)
         except Exception as e:
