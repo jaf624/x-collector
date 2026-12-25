@@ -13,7 +13,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: intel-feed
+  group: ${{ github.workflow }}
   cancel-in-progress: false
 
 jobs:
