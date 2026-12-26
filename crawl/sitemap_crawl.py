@@ -19,8 +19,27 @@ from urllib.parse import urljoin, urlparse
 
 import requests
 import html as html_mod
+from concurrent.futures import ThreadPoolExecutor
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+
+# 正文抓取并发度。串行时 163 个站 × 每站十几篇在 45 分钟里跑不完，
+# 实测 8 线程能把单轮从"几百条"推到"两三千条"。
+PER_WORKERS = int(os.environ.get("SITEMAP_WORKERS") or 8)
+
+
+def fetch_page(u, timeout=12):
+    """抓一篇文章页，返回 {ok, text, lastmod}。异常一律返回 ok=False，不抛出。"""
+    try:
+        r = requests.get(u, headers=UA, timeout=timeout)
+        if r.status_code != 200:
+            return {"ok": False, "text": "", "lastmod": None}
+        if "text/html" not in r.headers.get("Content-Type", "html"):
+            return {"ok": False, "text": "", "lastmod": None}
+        return {"ok": True, "text": r.text, "lastmod": r.headers.get("Last-Modified")}
+    except Exception:
+        return {"ok": False, "text": "", "lastmod": None}
+
 
 UA = {
     "User-Agent": ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
@@ -579,31 +598,33 @@ def main():
         # --hours 0 = 用清单里每站自己的时间窗：媒体 72h、政府 168h、智库 720h。
         # 政府站一周发几篇，统一 72h 会整站空转。
         hrs = a.hours or int(s.get("hours") or 72)
-        got = collect_urls(s["sitemap"], hrs)[: per * 3]
+        got = collect_urls(s["sitemap"], hrs)[: max(per * 2, 4)]
         stats["sites"] += 1
         stats["urls"] += len(got)
+        # 并发预取本站候选页（原来串行 requests，站点一多整轮跑不完）
+        pages = [{"ok": False, "text": "", "lastmod": None}] * len(got)
+        if got:
+            with ThreadPoolExecutor(max_workers=min(PER_WORKERS, len(got))) as ex:
+                pages = list(ex.map(lambda du: fetch_page(du[1]), got))
         got_n = 0
-        for dt, u in got:
+        for (dt, u), pg in zip(got, pages):
             if got_n >= per:
                 break
             try:
-                r = requests.get(u, headers=UA, timeout=12)
-                if r.status_code != 200:
+                if not pg["ok"]:
                     continue
-                if "text/html" not in r.headers.get("Content-Type", "html"):
-                    continue
-                body = strip_boiler(extract_body(r.text))
+                body = strip_boiler(extract_body(pg["text"]))
                 if len(body) < a.body_min:
                     stats["drop_short"] += 1
                     continue
-                title = extract_title(r.text)
+                title = extract_title(pg["text"])
                 if not title or NAV_TITLE.match(title):
                     continue
                 # 真实发布时间，四级取值，按可信度从高到低：
                 # ① 页面 published_time  ② URL 日期（meta 与它相差过大时以 URL 为准）
                 # ③ Last-Modified  ④ sitemap 的 lastmod（本身就是文章更新时间）
-                real_dt = extract_published(r.text)
-                url_dt = extract_url_date(u, r.headers.get("Last-Modified"))
+                real_dt = extract_published(pg["text"])
+                url_dt = extract_url_date(u, pg["lastmod"])
                 if real_dt is not None and url_dt is not None:
                     # taipeitimes 这类站页面 meta 是模板残留（永远 11-05），URL 才是真实归档日
                     if abs((real_dt - url_dt).days) > 3:
@@ -633,7 +654,7 @@ def main():
                     stats["dup_title"] += 1
                     continue
                 seen_title.add(tk)
-                img = extract_image(r.text, u)
+                img = extract_image(pg["text"], u)
                 if img:
                     stats["img_ok"] += 1
                 raw = score(body)
