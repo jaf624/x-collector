@@ -25,7 +25,9 @@ jobs:
           sparse-checkout: |
             out
             degrade_build.py
+            build_portal.py
             brief
+            portal
 
       - uses: actions/setup-python@v5
         with:
@@ -34,12 +36,15 @@ jobs:
       - name: build brief
         run: python degrade_build.py
 
+      - name: build portal
+        run: python build_portal.py
+
       - name: commit brief
         run: |
           # sparse-checkout 下新目录不会自动纳入索引，先关掉再提交
           git sparse-checkout disable || true
           git config user.name "x-collector"
           git config user.email "bot@users.noreply.github.com"
-          git add -f brief/
+          git add -f brief/ portal/
           git diff --cached --quiet || git commit -m "brief: $(date -u +%FT%TZ)"
           git push
