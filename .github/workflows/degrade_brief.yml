@@ -1,0 +1,42 @@
+name: degrade-brief
+
+# 服务器不可用时的降级选题链：直接吃 out/ 采集产物，出每日素材单。
+# 采集本身一直在本仓库 Actions 上跑，所以这条链不依赖任何一台自建服务器。
+on:
+  schedule:
+    - cron: "40 23 * * *"   # 北京 07:40
+  workflow_dispatch:
+  repository_dispatch:
+    types: [degrade-now]
+
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: true
+
+jobs:
+  brief:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: checkout (只拉采集产物和脚本，避免全仓库 checkout 卡死)
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout: |
+            out
+            degrade_build.py
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: build brief
+        run: python degrade_build.py
+
+      - name: commit brief
+        run: |
+          git config user.name "x-collector"
+          git config user.email "bot@users.noreply.github.com"
+          git add -f brief/ out 2>/dev/null || git add -f brief/
+          git diff --cached --quiet || git commit -m "brief: $(date -u +%FT%TZ)"
+          git push
