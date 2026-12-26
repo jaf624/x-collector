@@ -1,5 +1,5 @@
 {
- "probed_at": "2026-12-26T00:23:41.321952Z",
+ "probed_at": "2026-12-26T01:20:14.503220Z",
  "results": [
   {
    "name": "GNEWS-路透",
@@ -56,7 +56,7 @@
    "diag": [
     {
      "title": "Trump says he will sign a bill curbing China’s access to adv",
-     "date": "2026-12-24",
+     "date": "2026-12-25",
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPek9vODFCTnNNb2FWZ",
      "real": "https://news.google.com/rss/articles/CBMingFBVV95cUxPek9vODFCTnNNb2FWZndmMFdiVGVpUm53R084U",
      "resolved": false
@@ -76,17 +76,17 @@
      "resolved": false
     },
     {
-     "title": "US stocks rise to the finish of a second straight winning we",
-     "date": "2026-12-24",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMFlxRDlZMjlOSjdmR",
-     "real": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMFlxRDlZMjlOSjdmR05KaGtfVnFBdE50bFl3d",
-     "resolved": false
-    },
-    {
      "title": "A chemical plant explosion rips through northern China, leav",
      "date": "2026-12-24",
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOGQwQXNETmJyd2pQc",
      "real": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOGQwQXNETmJyd2pQcHJNbTBJbk1yQnl6bUk3S",
+     "resolved": false
+    },
+    {
+     "title": "China fines Japanese companies over exports of critical mine",
+     "date": "2026-12-23",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMTQ4bDNVRFBZcG5YZ",
+     "real": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMTQ4bDNVRFBZcG5YZ1RJZGU5N0NBbEdBUWU3N",
      "resolved": false
     }
    ]
@@ -211,17 +211,17 @@
      "resolved": false
     },
     {
-     "title": "Tokyo startup Atom teams with chipmaker Renesas on robots ma",
-     "date": "2026-12-24",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNclNtT2x6VjREZWxBS",
-     "real": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNclNtT2x6VjREZWxBSnlzd2pveVFPVC1XT1VYb",
-     "resolved": false
-    },
-    {
      "title": "Chinese, Western firms eye East Timor gas field, oil ministe",
      "date": "2026-12-24",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbnVYdzJJOUgzaXdfa",
      "real": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbnVYdzJJOUgzaXdfa3MyNWtmaDRTQmlyRVBHT",
+     "resolved": false
+    },
+    {
+     "title": "Tokyo startup Atom teams with chipmaker Renesas on robots ma",
+     "date": "2026-12-24",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNclNtT2x6VjREZWxBS",
+     "real": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNclNtT2x6VjREZWxBSnlzd2pveVFPVC1XT1VYb",
      "resolved": false
     }
    ]
@@ -676,10 +676,9 @@
   {
    "name": "BreakingDefense",
    "url": "https://breakingdefense.com/feed/",
-   "status": 200,
-   "items": 15,
-   "is_feed": true,
-   "sample": "Five videos, and video programs, of note: 2026 in review"
+   "status": 403,
+   "items": 0,
+   "is_feed": false
   },
   {
    "name": "MiningWeekly",
