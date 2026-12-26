@@ -1,0 +1,19 @@
+name: server-check
+# 从 Actions 境外出口测服务器门户是否活着（本机 IP 疑似被 fail2ban 全封）
+on:
+  workflow_dispatch: {}
+  repository_dispatch:
+    types: [server-check-now]
+
+jobs:
+  chk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - run: |
+          echo "== 门户 =="
+          curl -s -o /dev/null -w "intel/  %{http_code}  %{time_total}s\n" --max-time 25 http://8.163.52.214/intel/ || echo "门户 FAIL"
+          echo "== 接口 =="
+          curl -s -o /dev/null -w "intelapi %{http_code}\n" --max-time 25 "http://8.163.52.214/intelapi/items?cat=%E6%B3%84%E9%9C%B2%E6%96%87%E4%BB%B6%E4%B8%8E%E5%86%85%E9%83%A8%E8%B5%84%E6%96%99&d=0&limit=3" || echo "接口 FAIL"
+          echo "== SSH 端口 =="
+          timeout 12 bash -c 'cat < /dev/null > /dev/tcp/8.163.52.214/22' && echo "22 端口通" || echo "22 端口不通"
