@@ -26,6 +26,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 # 正文抓取并发度。串行时 163 个站 × 每站十几篇在 45 分钟里跑不完，
 # 实测 8 线程能把单轮从"几百条"推到"两三千条"。
 PER_WORKERS = int(os.environ.get("SITEMAP_WORKERS") or 8)
+# 子 sitemap 并发数（跟正文抓取分开调：这两个瓶颈不同）
+SUB_WORKERS = int(os.environ.get("SITEMAP_SUB_WORKERS", "6"))
 
 
 def fetch_page(u, timeout=12):
@@ -471,8 +473,12 @@ def collect_urls(sitemap, hours, cap=3000):
             # 这类站编号越大越新（?page=87 比 ?page=1 新），取末尾而不是开头。
             _all = [html_mod.unescape(u) for u in LOC_RE.findall(txt)]
             children = _all[-12:] if len(_all) > 12 else _all
-        for child in children:
-            rc = _fetch_xml(urljoin(sitemap, child))
+        # 子 sitemap 并发拉取：串行时一站最多 12 个子 sitemap、每个 2–5 秒，
+        # 163 站累计能把整轮拖到 40 分钟以上，贴着 45 分钟超时线。
+        curls = [urljoin(sitemap, c) for c in children]
+        with ThreadPoolExecutor(max_workers=min(SUB_WORKERS, len(curls) or 1)) as _ex:
+            cdocs = list(_ex.map(_fetch_xml, curls))
+        for child, rc in zip(curls, cdocs):
             if rc is None:
                 continue
             for block in ENTRY_RE.findall(rc.text):
@@ -490,8 +496,7 @@ def collect_urls(sitemap, hours, cap=3000):
                 if dt.tzinfo is None:
                     dt = dt.replace(tzinfo=datetime.timezone.utc)
                 if dt >= cutoff:
-                    urls.append((dt, urljoin(child if "://" in child else urljoin(sitemap, child),
-                                             m.group(1).strip())))
+                    urls.append((dt, urljoin(child, m.group(1).strip())))
                 if len(urls) >= cap:
                     break
             if len(urls) >= cap:
