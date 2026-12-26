@@ -3,10 +3,21 @@
   {
    "code": "SITE_ZERO",
    "level": "P2",
-   "detail": "71/163 站本轮零产出（需区分窗口内无稿 / 解析坏）：www.manilatimes.net,aviationweek.com,news.un.org,wilsoncenter.org,www.voanews.com,www.chinatimes.com,www.fbi.gov,www.nato.int,www.bbc.com,www.theregister.com",
+   "detail": "65/163 站本轮零产出（需区分窗口内无稿 / 解析坏）：taipeitimes.com,www.manilatimes.net,aviationweek.com,www.nist.gov,news.un.org,wilsoncenter.org,www.voanews.com,www.chinatimes.com,www.fbi.gov,www.nato.int",
    "first_seen": "2026-12-25T06:07:35+00:00Z",
-   "last_seen": "2026-12-25T18:46:58+00:00Z",
-   "recur": 1,
+   "last_seen": "2026-12-26T05:58:44+00:00Z",
+   "recur": 2,
+   "status": "open",
+   "fix": "",
+   "verified_at": ""
+  },
+  {
+   "code": "IMG_LOW",
+   "level": "P1",
+   "detail": "配图率 89.1% 低于 90%",
+   "first_seen": "2026-12-26T05:58:44+00:00Z",
+   "last_seen": "2026-12-26T05:58:44+00:00Z",
+   "recur": 0,
    "status": "open",
    "fix": "",
    "verified_at": ""
