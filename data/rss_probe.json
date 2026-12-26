@@ -1,12 +1,50 @@
 {
- "probed_at": "2026-12-26T21:02:26.468176Z",
+ "probed_at": "2026-12-26T22:41:56.001942Z",
  "results": [
   {
    "name": "GNEWS-路透",
    "url": "https://news.google.com/rss/search?q=site%3Areuters.com%20%28china%20OR%20chinese%29&hl=en-US&gl=US&ceid=US:en",
-   "status": 429,
-   "items": 0,
-   "is_feed": false
+   "status": 200,
+   "items": 100,
+   "is_feed": true,
+   "sample": "China's lab-grown diamond boom, fading demand squeeze global industry - Reuters",
+   "diag": [
+    {
+     "title": "China's lab-grown diamond boom, fading demand squeeze global",
+     "date": "2026-12-26",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcC1WVnNjZjV0eEpJT",
+     "real": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcC1WVnNjZjV0eEpJTUJfdkNqX3RaZnlWbF92Z",
+     "resolved": false
+    },
+    {
+     "title": "Myanmar's military-backed leader to visit China ahead of pea",
+     "date": "2026-12-26",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNEI0VHI1VEJ1YzBoR",
+     "real": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNEI0VHI1VEJ1YzBoRXJYdDVyUTQ3MXh5NTVyQ",
+     "resolved": false
+    },
+    {
+     "title": "China plans to boost spending next year to prop up economy -",
+     "date": "2026-12-25",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOFZiZlVHelJNUjRra",
+     "real": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOFZiZlVHelJNUjRra2JfazkwV2l3ZDFNUTdvZ",
+     "resolved": false
+    },
+    {
+     "title": "Trump to sign bill restricting China's access to AI chips; B",
+     "date": "2026-12-24",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQ",
+     "real": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR",
+     "resolved": false
+    },
+    {
+     "title": "EXCLUSIVE: How China's Dreame went from $2 billion in state ",
+     "date": "2026-12-24",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONFRVLTBXMUk1azRtd",
+     "real": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONFRVLTBXMUk1azRtd0xJdXZMZFhZb1lIaFFwU",
+     "resolved": false
+    }
+   ]
   },
   {
    "name": "GNEWS-AP",
@@ -83,17 +121,17 @@
      "resolved": false
     },
     {
+     "title": "North Korea's Kim opens ski resort as daughter hits slopes -",
+     "date": "2026-12-26",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcUFxdEQ0RmVhbWtJR",
+     "real": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcUFxdEQ0RmVhbWtJRUxLUy1tc1ZUR2J2Y2pOd",
+     "resolved": false
+    },
+    {
      "title": "Business - EU 'regrets' adoption of new US chip export restr",
      "date": "2026-12-22",
      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQM0pDRENBN01mSTF1Z",
      "real": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQM0pDRENBN01mSTF1ZUVKZWYyckhCMTBGNHptM",
-     "resolved": false
-    },
-    {
-     "title": "China threatens 'countermeasures' over US chip restrictions ",
-     "date": "2026-12-21",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeEVTRkdndHM1dlBzT",
-     "real": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeEVTRkdndHM1dlBzTld3QXpTUGpRbnhHclY0Z",
      "resolved": false
     }
    ]
@@ -180,10 +218,10 @@
      "resolved": false
     },
     {
-     "title": "China robot vacuum maker Dreame catches lifeline from JD.com",
+     "title": "Japan's car part imports jump 70% in 5 years as automakers t",
      "date": "2026-12-24",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYWt0ZElRY01xeU4wM",
-     "real": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYWt0ZElRY01xeU4wMU1nOFpFSTdkeTRqaktPe",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN040dlExU1R3QTFqb",
+     "real": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN040dlExU1R3QTFqb19CLWI3ejd5MDdjOFIxW",
      "resolved": false
     }
    ]
@@ -590,7 +628,7 @@
    "status": 200,
    "items": 24,
    "is_feed": true,
-   "sample": "Hezbollah supporters keep up Beirut airport roads blockade in fresh protests"
+   "sample": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends"
   },
   {
    "name": "JapanTimes",
