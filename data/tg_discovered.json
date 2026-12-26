@@ -787,11 +787,12 @@
   "posts_in_page": 20,
   "cat_hits": {
    "activity": 7,
-   "mobilization": 2
+   "mobilization": 2,
+   "orgfunding": 1
   },
   "zh_ratio": 0.0409,
   "zh_text": 0.3778,
-  "score": 29,
+  "score": 30,
   "source": "lyzem",
   "status": "pending_review",
   "discovered_at": "2026-12-10T08:25:19Z",
@@ -883,7 +884,6 @@
    "leak": 1,
    "group": 2,
    "activity": 3,
-   "orgfunding": 1,
    "misc": 2
   },
   "zh_ratio": 0.0171,
@@ -943,8 +943,8 @@
    "orgfunding": 1,
    "misc": 4
   },
-  "zh_ratio": 0.0251,
-  "zh_text": 0.458,
+  "zh_ratio": 0.025,
+  "zh_text": 0.4577,
   "score": 26,
   "source": "lyzem",
   "status": "pending_review",
@@ -981,17 +981,18 @@
    "activity": 7,
    "politics": 1,
    "mobilization": 1,
+   "orgfunding": 1,
    "misc": 6
   },
-  "zh_ratio": 0.0313,
-  "score": 25,
+  "zh_ratio": 0.0314,
+  "score": 26,
   "status": "pending_review",
   "discovered_at": "2026-12-08T20:50:58Z",
   "source": "own_feed",
   "from_file": "intel_brief.json",
   "latest": "2024-07-18",
   "probed_at": "2026-12-26",
-  "zh_text": 0.5575
+  "zh_text": 0.5579
  },
  {
   "name": "hkppljpschedule",
@@ -999,11 +1000,12 @@
   "posts_in_page": 20,
   "cat_hits": {
    "activity": 2,
+   "orgfunding": 1,
    "misc": 1
   },
   "zh_ratio": 0.0194,
   "zh_text": 0.4228,
-  "score": 25,
+  "score": 24,
   "source": "lyzem",
   "status": "pending_review",
   "discovered_at": "2026-12-10T08:25:19Z",
@@ -1056,7 +1058,7 @@
   },
   "zh_ratio": 0.0164,
   "zh_text": 0.4315,
-  "score": 24,
+  "score": 25,
   "source": "lyzem",
   "status": "pending_review",
   "discovered_at": "2026-12-10T08:25:19Z",
@@ -1920,11 +1922,12 @@
   "cat_hits": {
    "group": 1,
    "activity": 1,
-   "politics": 1
+   "politics": 1,
+   "orgfunding": 1
   },
   "zh_ratio": 0.0134,
   "zh_text": 0.4121,
-  "score": 16,
+  "score": 17,
   "source": "lyzem",
   "status": "pending_review",
   "discovered_at": "2026-12-10T08:25:19Z",
@@ -1970,7 +1973,7 @@
  },
  {
   "name": "vawongsir",
-  "url": "https://t.me/vawongsir",
+  "url": "https://t.me/s/vawongsir",
   "preview": "https://t.me/s/vawongsir",
   "title": "",
   "desc": "願平安 Hong Kong's Jimmy Lai hospitalised #FreeJimmyLai #黎智英 #JimmyLai #蘋果日報 #AppleDaily #新聞自由無價 #壹傳媒 #滅聲 #欲加之罪 #政治犯 Art so",
@@ -1980,7 +1983,7 @@
    "orgfunding": 1,
    "misc": 2
   },
-  "score": 16.0,
+  "score": 24,
   "status": "pending_review",
   "src": "derive",
   "derive_hits": 2,
@@ -1988,7 +1991,10 @@
   "latest": "2026-12-21",
   "recent7": 3,
   "posts_in_page": 20,
-  "probed_at": "2026-12-26"
+  "probed_at": "2026-12-26",
+  "zh_ratio": 0.0226,
+  "zh_text": 0.4339,
+  "source": "own_feed"
  },
  {
   "name": "reporterxiaowu",
@@ -2106,11 +2112,12 @@
   "posts_in_page": 9,
   "cat_hits": {
    "group": 1,
+   "orgfunding": 1,
    "misc": 3
   },
   "zh_ratio": 0.0268,
   "zh_text": 0.4879,
-  "score": 13,
+  "score": 14,
   "source": "lyzem",
   "status": "pending_review",
   "discovered_at": "2026-12-10T08:25:19Z",
@@ -2207,7 +2214,7 @@
    "group": 1
   },
   "zh_ratio": 0.0042,
-  "zh_text": 0.2541,
+  "zh_text": 0.2543,
   "score": 12,
   "source": "lyzem",
   "status": "pending_review",
@@ -2688,7 +2695,7 @@
    "orgfunding": 1
   },
   "zh_ratio": 0.0044,
-  "zh_text": 0.2055,
+  "zh_text": 0.2052,
   "score": 6,
   "status": "pending_review",
   "discovered_at": "2026-12-14T21:36:49Z",
