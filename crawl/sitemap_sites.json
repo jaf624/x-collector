@@ -3,7 +3,7 @@
   "host": "cfr.org",
   "cat": "thinktank",
   "hours": 720,
-  "per_site": 15,
+  "per_site": 8,
   "urls": 1823124,
   "sitemap": "https://www.cfr.org/sitemap.xml",
   "feed": "https://cfr.org/feed",
@@ -17,13 +17,13 @@
   "latest": "2026-12-18",
   "cat": "media",
   "hours": 72,
-  "per_site": 40
+  "per_site": 12
  },
  {
   "host": "taipeitimes.com",
   "cat": "media",
   "hours": 72,
-  "per_site": 15,
+  "per_site": 12,
   "urls": 373350,
   "sitemap": "https://www.taipeitimes.com/sitemapIndex.xml"
  },
@@ -34,13 +34,13 @@
   "latest": null,
   "cat": "media",
   "hours": 72,
-  "per_site": 40
+  "per_site": 12
  },
  {
   "host": "aviationweek.com",
   "cat": "mil",
   "hours": 168,
-  "per_site": 15,
+  "per_site": 20,
   "urls": 174000,
   "sitemap": "https://aviationweek.com/sitemap.xml",
   "feed": "https://aviationweek.com/rss.xml"
@@ -52,13 +52,13 @@
   "latest": "2026-11-04",
   "cat": "media",
   "hours": 72,
-  "per_site": 40
+  "per_site": 12
  },
  {
   "host": "sipri.org",
   "cat": "thinktank",
   "hours": 720,
-  "per_site": 15,
+  "per_site": 8,
   "urls": 114000,
   "sitemap": "https://www.sipri.org/sitemap.xml"
  },
@@ -69,12 +69,12 @@
   "latest": "2026-12-22",
   "cat": "media",
   "hours": 72,
-  "per_site": 40
+  "per_site": 12
  },
  {
   "host": "mining.com",
   "cat": "energy",
-  "hours": 72,
+  "hours": 168,
   "per_site": 15,
   "urls": 108036,
   "sitemap": "https://www.mining.com/sitemap_index.xml",
@@ -84,7 +84,7 @@
   "host": "eeas.europa.eu",
   "cat": "gov",
   "hours": 168,
-  "per_site": 15,
+  "per_site": 25,
   "urls": 105000,
   "sitemap": "https://eeas.europa.eu/sitemap.xml"
  },
@@ -92,7 +92,7 @@
   "host": "defensedaily.com",
   "cat": "mil",
   "hours": 168,
-  "per_site": 15,
+  "per_site": 20,
   "urls": 102000,
   "sitemap": "https://defensedaily.com/sitemap.xml",
   "feed": "https://defensedaily.com/feed"
@@ -104,7 +104,7 @@
   "latest": null,
   "cat": "gov",
   "hours": 168,
-  "per_site": 40
+  "per_site": 25
  },
  {
   "host": "china.kyodonews.net",
@@ -113,13 +113,13 @@
   "latest": "2026-12-16",
   "cat": "media",
   "hours": 72,
-  "per_site": 40
+  "per_site": 12
  },
  {
   "host": "brookings.edu",
   "cat": "thinktank",
   "hours": 720,
-  "per_site": 15,
+  "per_site": 8,
   "urls": 77220,
   "sitemap": "https://www.brookings.edu/sitemap_index.xml",
   "revived_from": "need_jina",
@@ -129,7 +129,7 @@
   "host": "wilsoncenter.org",
   "cat": "thinktank",
   "hours": 720,
-  "per_site": 15,
+  "per_site": 8,
   "urls": 63000,
   "sitemap": "https://www.wilsoncenter.org/sitemap.xml"
  },
@@ -140,7 +140,7 @@
   "latest": "2025-08-31",
   "cat": "media",
   "hours": 72,
-  "per_round": 8
+  "per_site": 12
  },
  {
   "host": "www.chinatimes.com",
@@ -149,7 +149,7 @@
   "latest": "2025-02-19",
   "cat": "media",
   "hours": 72,
-  "per_round": 8
+  "per_site": 12
  },
  {
   "host": "www.fbi.gov",
@@ -157,8 +157,8 @@
   "urls": 49285,
   "latest": "2026-12-24",
   "cat": "gov",
-  "hours": 72,
-  "per_round": 8
+  "hours": 168,
+  "per_site": 25
  },
  {
   "host": "www.nato.int",
@@ -166,14 +166,14 @@
   "urls": 47749,
   "latest": null,
   "cat": "军事安全",
-  "hours": 72,
-  "per_site": 40
+  "hours": 168,
+  "per_site": 20
  },
  {
   "host": "csis.org",
   "cat": "thinktank",
   "hours": 720,
-  "per_site": 15,
+  "per_site": 8,
   "urls": 42000,
   "sitemap": "https://csis.org/sitemap.xml",
   "feed": "https://csis.org/rss.xml",
@@ -187,7 +187,7 @@
   "latest": "2026-12-01",
   "cat": "media",
   "hours": 72,
-  "per_round": 8
+  "per_site": 12
  },
  {
   "host": "www.theregister.com",
@@ -196,13 +196,13 @@
   "latest": "2024-03-14",
   "cat": "media",
   "hours": 72,
-  "per_round": 8
+  "per_site": 12
  },
  {
   "host": "schneier.com",
   "cat": "cyber",
-  "hours": 72,
-  "per_site": 15,
+  "hours": 168,
+  "per_site": 20,
   "urls": 36012,
   "sitemap": "https://www.schneier.com/sitemap_index.xml",
   "feed": "https://schneier.com/feed"
@@ -214,13 +214,13 @@
   "latest": "2026-12-14",
   "cat": "media",
   "hours": 72,
-  "per_round": 8
+  "per_site": 12
  },
  {
   "host": "airandspaceforces.com",
   "cat": "mil",
   "hours": 168,
-  "per_site": 15,
+  "per_site": 20,
   "urls": 31000,
   "sitemap": "https://www.airandspaceforces.com/sitemap_index.xml",
   "feed": "https://airandspaceforces.com/feed"
@@ -229,7 +229,7 @@
   "host": "cnas.org",
   "cat": "thinktank",
   "hours": 720,
-  "per_site": 15,
+  "per_site": 8,
   "urls": 27972,
   "sitemap": "https://www.cnas.org/sitemap.xml",
   "revived_from": "need_jina",
@@ -242,7 +242,7 @@
   "latest": "2026-12-03",
   "cat": "media",
   "hours": 72,
-  "per_round": 8
+  "per_site": 12
  },
  {
   "host": "www.whitehouse.gov",
@@ -251,7 +251,7 @@
   "latest": "2026-12-23",
   "cat": "media",
   "hours": 72,
-  "per_site": 40
+  "per_site": 12
  },
  {
   "host": "whitehouse.gov",
@@ -260,13 +260,13 @@
   "latest": "2026-12-23",
   "cat": "media",
   "hours": 72,
-  "per_site": 40
+  "per_site": 12
  },
  {
   "host": "justsecurity.org",
   "cat": "thinktank",
   "hours": 720,
-  "per_site": 15,
+  "per_site": 8,
   "urls": 24008,
   "sitemap": "https://www.justsecurity.org/sitemap_index.xml",
   "feed": "https://justsecurity.org/feed"
@@ -275,7 +275,7 @@
   "host": "rusi.org",
   "cat": "thinktank",
   "hours": 720,
-  "per_site": 15,
+  "per_site": 8,
   "urls": 21030,
   "sitemap": "https://www.rusi.org/sitemap-index.xml"
  },
@@ -283,7 +283,7 @@
   "host": "c4isrnet.com",
   "cat": "mil",
   "hours": 168,
-  "per_site": 15,
+  "per_site": 20,
   "urls": 21007,
   "sitemap": "https://www.c4isrnet.com/sitemap_index.xml",
   "feed": "https://c4isrnet.com/feed"
@@ -292,7 +292,7 @@
   "host": "aspistrategist.org.au",
   "cat": "thinktank",
   "hours": 720,
-  "per_site": 15,
+  "per_site": 8,
   "urls": 21007,
   "sitemap": "http://www.aspistrategist.org.au/sitemap.xml",
   "feed": "https://aspistrategist.org.au/feed"
@@ -303,8 +303,8 @@
   "urls": 20315,
   "latest": "2025-09-10",
   "cat": "gov",
-  "hours": 72,
-  "per_round": 8
+  "hours": 168,
+  "per_site": 25
  },
  {
   "host": "www.janes.com",
@@ -312,8 +312,8 @@
   "urls": 19970,
   "latest": "",
   "cat": "mil",
-  "hours": 72,
-  "per_round": 8
+  "hours": 168,
+  "per_site": 20
  },
  {
   "host": "www.cybersecurity-insiders.com",
@@ -322,13 +322,13 @@
   "latest": "2026-12-16",
   "cat": "media",
   "hours": 72,
-  "per_site": 40
+  "per_site": 12
  },
  {
   "host": "navalnews.com",
   "cat": "mil",
   "hours": 168,
-  "per_site": 15,
+  "per_site": 20,
   "urls": 17940,
   "sitemap": "https://www.navalnews.com/sitemap_index.xml",
   "feed": "https://navalnews.com/feed"
@@ -337,7 +337,7 @@
   "host": "military.com",
   "cat": "mil",
   "hours": 168,
-  "per_site": 15,
+  "per_site": 20,
   "urls": 17402,
   "sitemap": "https://www.military.com/sitemap.xml",
   "feed": "https://military.com/feed"
@@ -349,13 +349,13 @@
   "latest": "2026-10-19",
   "cat": "media",
   "hours": 72,
-  "per_round": 8
+  "per_site": 12
  },
  {
   "host": "lowyinstitute.org",
   "cat": "thinktank",
   "hours": 720,
-  "per_site": 15,
+  "per_site": 8,
   "urls": 15593,
   "sitemap": "https://www.lowyinstitute.org/sitemap.xml",
   "feed": "https://lowyinstitute.org/feed"
@@ -366,14 +366,14 @@
   "urls": 14944,
   "latest": "2026-12-23",
   "cat": "energy",
-  "hours": 72,
-  "per_round": 6
+  "hours": 168,
+  "per_site": 15
  },
  {
   "host": "commission.europa.eu",
   "cat": "gov",
   "hours": 168,
-  "per_site": 15,
+  "per_site": 25,
   "urls": 14904,
   "sitemap": "https://commission.europa.eu/sitemap.xml",
   "feed": "https://commission.europa.eu/news/feed"
@@ -385,13 +385,13 @@
   "latest": "2026-01-02",
   "cat": "media",
   "hours": 72,
-  "per_round": 6
+  "per_site": 12
  },
  {
   "host": "newamerica.org",
   "cat": "thinktank",
   "hours": 720,
-  "per_site": 15,
+  "per_site": 8,
   "urls": 13896,
   "sitemap": "https://www.newamerica.org/sitemap_index.xml",
   "feed": "https://newamerica.org/feed"
@@ -402,8 +402,8 @@
   "urls": 12645,
   "latest": "2026-12-25",
   "cat": "osint",
-  "hours": 72,
-  "per_round": 8
+  "hours": 168,
+  "per_site": 20
  },
  {
   "host": "www.defenseone.com",
@@ -412,7 +412,7 @@
   "latest": "2026-12-23",
   "cat": "media",
   "hours": 72,
-  "per_site": 40
+  "per_site": 12
  },
  {
   "host": "rand.org",
@@ -421,7 +421,7 @@
   "latest": "2026-12-16",
   "cat": "media",
   "hours": 72,
-  "per_site": 40
+  "per_site": 12
  },
  {
   "host": "udn.com",
@@ -430,7 +430,7 @@
   "latest": "2026-12-25",
   "cat": "media",
   "hours": 72,
-  "per_round": 8
+  "per_site": 12
  },
  {
   "host": "www.hindustantimes.com",
@@ -439,13 +439,13 @@
   "latest": "2026-12-24",
   "cat": "media",
   "hours": 72,
-  "per_round": 8
+  "per_site": 12
  },
  {
   "host": "fpri.org",
   "cat": "thinktank",
   "hours": 720,
-  "per_site": 15,
+  "per_site": 8,
   "urls": 9666,
   "sitemap": "https://fpri.org/sitemap.xml",
   "feed": "https://fpri.org/news/feed",
@@ -456,7 +456,7 @@
   "host": "trade.gov",
   "cat": "gov",
   "hours": 168,
-  "per_site": 15,
+  "per_site": 25,
   "urls": 9000,
   "sitemap": "https://trade.gov/sitemap.xml",
   "feed": "https://trade.gov/rss.xml"
@@ -465,7 +465,7 @@
   "host": "piie.com",
   "cat": "thinktank",
   "hours": 720,
-  "per_site": 15,
+  "per_site": 8,
   "urls": 9000,
   "sitemap": "https://piie.com/sitemap.xml",
   "revived_from": "need_jina",
@@ -475,7 +475,7 @@
   "host": "mfa.gov.sg",
   "cat": "gov",
   "hours": 168,
-  "per_site": 15,
+  "per_site": 25,
   "urls": 8812,
   "sitemap": "https://www.mfa.gov.sg/sitemap.xml"
  },
@@ -485,8 +485,8 @@
   "urls": 8812,
   "latest": "2026-12-24",
   "cat": "gov",
-  "hours": 72,
-  "per_round": 8
+  "hours": 168,
+  "per_site": 25
  },
  {
   "host": "www.worldoil.com",
@@ -494,14 +494,14 @@
   "urls": 8521,
   "latest": "2022-10-07",
   "cat": "energy",
-  "hours": 72,
-  "per_round": 8
+  "hours": 168,
+  "per_site": 15
  },
  {
   "host": "diplomatie.gouv.fr",
   "cat": "gov",
   "hours": 168,
-  "per_site": 15,
+  "per_site": 25,
   "urls": 8337,
   "sitemap": "https://diplomatie.gouv.fr/sitemap.xml"
  },
@@ -511,8 +511,8 @@
   "urls": 8000,
   "latest": "2022-08-10",
   "cat": "thinktank",
-  "hours": 72,
-  "per_round": 8
+  "hours": 720,
+  "per_site": 8
  },
  {
   "host": "asiasociety.org",
@@ -520,8 +520,8 @@
   "urls": 8000,
   "latest": "2025-03-06",
   "cat": "thinktank",
-  "hours": 72,
-  "per_round": 8
+  "hours": 720,
+  "per_site": 8
  },
  {
   "host": "www.dfat.gov.au",
@@ -529,8 +529,8 @@
   "urls": 8000,
   "latest": "2026-10-14",
   "cat": "gov",
-  "hours": 72,
-  "per_round": 8
+  "hours": 168,
+  "per_site": 25
  },
  {
   "host": "therecord.media",
@@ -538,8 +538,8 @@
   "urls": 8000,
   "latest": "2025-07-22",
   "cat": "osint",
-  "hours": 72,
-  "per_round": 8
+  "hours": 168,
+  "per_site": 20
  },
  {
   "host": "www.middleeasteye.net",
@@ -548,7 +548,7 @@
   "latest": "2021-03-29",
   "cat": "media",
   "hours": 72,
-  "per_round": 6
+  "per_site": 12
  },
  {
   "host": "www.nbcnews.com",
@@ -557,13 +557,13 @@
   "latest": "2026-12-01",
   "cat": "media",
   "hours": 72,
-  "per_round": 8
+  "per_site": 12
  },
  {
   "host": "dhs.gov",
   "cat": "gov",
   "hours": 168,
-  "per_site": 15,
+  "per_site": 25,
   "urls": 7500,
   "sitemap": "https://www.dhs.gov/sitemap.xml",
   "revived_from": "need_jina",
@@ -573,7 +573,7 @@
   "host": "cset.georgetown.edu",
   "cat": "thinktank",
   "hours": 720,
-  "per_site": 15,
+  "per_site": 8,
   "urls": 6925,
   "sitemap": "https://cset.georgetown.edu/sitemap_index.xml",
   "feed": "https://cset.georgetown.edu/feed"
@@ -585,7 +585,7 @@
   "latest": "",
   "cat": "media",
   "hours": 72,
-  "per_round": 8
+  "per_site": 12
  },
  {
   "host": "www.militaryaerospace.com",
@@ -593,8 +593,8 @@
   "urls": 6283,
   "latest": "2026-12-02",
   "cat": "mil",
-  "hours": 72,
-  "per_round": 6
+  "hours": 168,
+  "per_site": 20
  },
  {
   "host": "www.woodmac.com",
@@ -603,13 +603,13 @@
   "latest": "2026-12-22",
   "cat": "media",
   "hours": 72,
-  "per_site": 40
+  "per_site": 12
  },
  {
   "host": "gmfus.org",
   "cat": "thinktank",
   "hours": 720,
-  "per_site": 15,
+  "per_site": 8,
   "urls": 6000,
   "sitemap": "https://gmfus.org/sitemap.xml",
   "feed": "https://gmfus.org/rss.xml"
@@ -618,7 +618,7 @@
   "host": "mindef.gov.sg",
   "cat": "gov",
   "hours": 168,
-  "per_site": 15,
+  "per_site": 25,
   "urls": 5730,
   "sitemap": "https://www.mindef.gov.sg/sitemap.xml"
  },
@@ -629,7 +629,7 @@
   "latest": "2026-12-22",
   "cat": "media",
   "hours": 72,
-  "per_site": 40
+  "per_site": 12
  },
  {
   "host": "www.iss.europa.eu",
@@ -637,8 +637,8 @@
   "urls": 4784,
   "latest": "2026-12-20",
   "cat": "thinktank",
-  "hours": 72,
-  "per_round": 6
+  "hours": 720,
+  "per_site": 8
  },
  {
   "host": "www.nationthailand.com",
@@ -647,7 +647,7 @@
   "latest": "2026-12-08",
   "cat": "media",
   "hours": 72,
-  "per_round": 6
+  "per_site": 12
  },
  {
   "host": "oilprice.com",
@@ -655,8 +655,8 @@
   "urls": 4312,
   "latest": "2026-12-01",
   "cat": "energy",
-  "hours": 72,
-  "per_round": 8
+  "hours": 168,
+  "per_site": 15
  },
  {
   "host": "www.acleddata.com",
@@ -664,14 +664,14 @@
   "urls": 4307,
   "latest": "2026-12-22",
   "cat": "osint",
-  "hours": 72,
-  "per_round": 8
+  "hours": 168,
+  "per_site": 20
  },
  {
   "host": "defensie.nl",
   "cat": "gov",
   "hours": 168,
-  "per_site": 15,
+  "per_site": 25,
   "urls": 4011,
   "sitemap": "https://www.defensiedichtbij.nl/sitemap.xml"
  },
@@ -681,8 +681,8 @@
   "urls": 4001,
   "latest": "2026-10-20",
   "cat": "gov",
-  "hours": 72,
-  "per_round": 8
+  "hours": 168,
+  "per_site": 25
  },
  {
   "host": "www.thedefensepost.com",
@@ -690,8 +690,8 @@
   "urls": 4001,
   "latest": "2021-03-30",
   "cat": "mil",
-  "hours": 72,
-  "per_round": 8
+  "hours": 168,
+  "per_site": 20
  },
  {
   "host": "semiengineering.com",
@@ -700,7 +700,7 @@
   "latest": "2017-04-27",
   "cat": "media",
   "hours": 72,
-  "per_round": 8
+  "per_site": 12
  },
  {
   "host": "www.rappler.com",
@@ -709,7 +709,7 @@
   "latest": "2012-06-09",
   "cat": "media",
   "hours": 72,
-  "per_round": 6
+  "per_site": 12
  },
  {
   "host": "www.securityweek.com",
@@ -717,8 +717,8 @@
   "urls": 4001,
   "latest": "2013-09-25",
   "cat": "osint",
-  "hours": 72,
-  "per_round": 6
+  "hours": 168,
+  "per_site": 20
  },
  {
   "host": "cepa.org",
@@ -726,8 +726,8 @@
   "urls": 4000,
   "latest": "2026-02-10",
   "cat": "thinktank",
-  "hours": 72,
-  "per_round": 8
+  "hours": 720,
+  "per_site": 8
  },
  {
   "host": "foreignaffairs.com",
@@ -736,7 +736,7 @@
   "latest": "2025-03-14",
   "cat": "media",
   "hours": 72,
-  "per_round": 8
+  "per_site": 12
  },
  {
   "host": "warontherocks.com",
@@ -744,8 +744,8 @@
   "urls": 4000,
   "latest": "2022-04-15",
   "cat": "thinktank",
-  "hours": 72,
-  "per_round": 8
+  "hours": 720,
+  "per_site": 8
  },
  {
   "host": "www.19fortyfive.com",
@@ -753,8 +753,8 @@
   "urls": 4000,
   "latest": "2022-04-27",
   "cat": "mil",
-  "hours": 72,
-  "per_round": 8
+  "hours": 168,
+  "per_site": 20
  },
  {
   "host": "www.irrawaddy.com",
@@ -763,7 +763,7 @@
   "latest": "2023-01-19",
   "cat": "media",
   "hours": 72,
-  "per_round": 8
+  "per_site": 12
  },
  {
   "host": "cyberscoop.com",
@@ -771,8 +771,8 @@
   "urls": 4000,
   "latest": "2016-12-26",
   "cat": "osint",
-  "hours": 72,
-  "per_round": 8
+  "hours": 168,
+  "per_site": 20
  },
  {
   "host": "www.stimson.org",
@@ -780,8 +780,8 @@
   "urls": 4000,
   "latest": "2022-11-28",
   "cat": "thinktank",
-  "hours": 72,
-  "per_round": 6
+  "hours": 720,
+  "per_site": 8
  },
  {
   "host": "www.airandspaceforces.com",
@@ -789,8 +789,8 @@
   "urls": 4000,
   "latest": "2006-08-04",
   "cat": "mil",
-  "hours": 72,
-  "per_round": 6
+  "hours": 168,
+  "per_site": 20
  },
  {
   "host": "eastasiaforum.org",
@@ -798,8 +798,8 @@
   "urls": 3997,
   "latest": "2025-04-15",
   "cat": "thinktank",
-  "hours": 72,
-  "per_round": 8
+  "hours": 720,
+  "per_site": 8
  },
  {
   "host": "www.navalnews.com",
@@ -807,8 +807,8 @@
   "urls": 3989,
   "latest": "2022-05-19",
   "cat": "mil",
-  "hours": 72,
-  "per_round": 8
+  "hours": 168,
+  "per_site": 20
  },
  {
   "host": "www.freightwaves.com",
@@ -816,8 +816,8 @@
   "urls": 3972,
   "latest": "2025-04-29",
   "cat": "energy",
-  "hours": 72,
-  "per_round": 8
+  "hours": 168,
+  "per_site": 15
  },
  {
   "host": "www.twz.com",
@@ -825,8 +825,8 @@
   "urls": 3876,
   "latest": "2021-03-05",
   "cat": "mil",
-  "hours": 72,
-  "per_round": 8
+  "hours": 168,
+  "per_site": 20
  },
  {
   "host": "orfonline.org",
@@ -834,13 +834,13 @@
   "urls": 3837,
   "latest": "2026-09-20",
   "cat": "thinktank",
-  "hours": 72,
-  "per_round": 8
+  "hours": 720,
+  "per_site": 8
  },
  {
   "host": "argusmedia.com",
   "cat": "energy",
-  "hours": 72,
+  "hours": 168,
   "per_site": 15,
   "urls": 3688,
   "sitemap": "https://www.argusmedia.com/sitemap.xml"
@@ -852,7 +852,7 @@
   "latest": "2011-09-04",
   "cat": "media",
   "hours": 72,
-  "per_round": 6
+  "per_site": 12
  },
  {
   "host": "ucdp.uu.se",
@@ -860,8 +860,8 @@
   "urls": 3599,
   "latest": "2026-12-25",
   "cat": "osint",
-  "hours": 72,
-  "per_round": 8
+  "hours": 168,
+  "per_site": 20
  },
  {
   "host": "thinkchina.sg",
@@ -869,8 +869,8 @@
   "urls": 3472,
   "latest": "2026-01-02",
   "cat": "thinktank",
-  "hours": 72,
-  "per_round": 8
+  "hours": 720,
+  "per_site": 8
  },
  {
   "host": "kyivindependent.com",
@@ -879,7 +879,7 @@
   "latest": "2026-11-10",
   "cat": "media",
   "hours": 72,
-  "per_round": 6
+  "per_site": 12
  },
  {
   "host": "arstechnica.com",
@@ -888,7 +888,7 @@
   "latest": "2026-12-24",
   "cat": "media",
   "hours": 72,
-  "per_round": 8
+  "per_site": 12
  },
  {
   "host": "thediplomat.com",
@@ -897,7 +897,7 @@
   "latest": "2026-12-16",
   "cat": "media",
   "hours": 72,
-  "per_round": 8
+  "per_site": 12
  },
  {
   "host": "www.c4isrnet.com",
@@ -905,8 +905,8 @@
   "urls": 3000,
   "latest": "2026-08-08",
   "cat": "mil",
-  "hours": 72,
-  "per_round": 8
+  "hours": 168,
+  "per_site": 20
  },
  {
   "host": "www.setn.com",
@@ -915,7 +915,7 @@
   "latest": "2026-12-22",
   "cat": "media",
   "hours": 72,
-  "per_round": 8
+  "per_site": 12
  },
  {
   "host": "defensepriorities.org",
@@ -923,8 +923,8 @@
   "urls": 2812,
   "latest": "2026-12-23",
   "cat": "thinktank",
-  "hours": 72,
-  "per_round": 6
+  "hours": 720,
+  "per_site": 8
  },
  {
   "host": "www3.nhk.or.jp",
@@ -933,7 +933,7 @@
   "latest": "",
   "cat": "media",
   "hours": 72,
-  "per_round": 8
+  "per_site": 12
  },
  {
   "host": "krebsonsecurity.com",
@@ -941,8 +941,8 @@
   "urls": 2584,
   "latest": "2026-12-21",
   "cat": "osint",
-  "hours": 72,
-  "per_round": 8
+  "hours": 168,
+  "per_site": 20
  },
  {
   "host": "www.dw.com",
@@ -951,7 +951,7 @@
   "latest": "2026-12-25",
   "cat": "media",
   "hours": 72,
-  "per_round": 8
+  "per_site": 12
  },
  {
   "host": "www.rigzone.com",
@@ -959,8 +959,8 @@
   "urls": 2460,
   "latest": "2026-12-25",
   "cat": "energy",
-  "hours": 72,
-  "per_round": 8
+  "hours": 168,
+  "per_site": 15
  },
  {
   "host": "www.bellingcat.com",
@@ -968,8 +968,8 @@
   "urls": 2438,
   "latest": "2026-12-17",
   "cat": "osint",
-  "hours": 72,
-  "per_round": 8
+  "hours": 168,
+  "per_site": 20
  },
  {
   "host": "merics.org",
@@ -977,8 +977,8 @@
   "urls": 2297,
   "latest": "2026-12-23",
   "cat": "thinktank",
-  "hours": 72,
-  "per_round": 8
+  "hours": 720,
+  "per_site": 8
  },
  {
   "host": "www.swp-berlin.org",
@@ -986,8 +986,8 @@
   "urls": 2277,
   "latest": "2026-12-22",
   "cat": "thinktank",
-  "hours": 72,
-  "per_round": 6
+  "hours": 720,
+  "per_site": 8
  },
  {
   "host": "www.mofa.gov.vn",
@@ -995,14 +995,14 @@
   "urls": 2104,
   "latest": "",
   "cat": "gov",
-  "hours": 72,
-  "per_round": 8
+  "hours": 168,
+  "per_site": 25
  },
  {
   "host": "government.nl",
   "cat": "gov",
   "hours": 168,
-  "per_site": 15,
+  "per_site": 25,
   "urls": 2030,
   "sitemap": "https://www.government.nl/sitemap.xml"
  },
@@ -1012,8 +1012,8 @@
   "urls": 2000,
   "latest": "2026-10-19",
   "cat": "gov",
-  "hours": 72,
-  "per_round": 8
+  "hours": 168,
+  "per_site": 25
  },
  {
   "host": "www.al-monitor.com",
@@ -1022,7 +1022,7 @@
   "latest": "2021-03-02",
   "cat": "media",
   "hours": 72,
-  "per_round": 6
+  "per_site": 12
  },
  {
   "host": "usali.org",
@@ -1031,7 +1031,7 @@
   "latest": "2026-12-18",
   "cat": "media",
   "hours": 72,
-  "per_site": 40
+  "per_site": 12
  },
  {
   "host": "www.rivieramm.com",
@@ -1040,7 +1040,7 @@
   "latest": "2026-12-23",
   "cat": "media",
   "hours": 72,
-  "per_site": 40
+  "per_site": 12
  },
  {
   "host": "www.axios.com",
@@ -1049,7 +1049,7 @@
   "latest": "2026-12-21",
   "cat": "media",
   "hours": 72,
-  "per_round": 8
+  "per_site": 12
  },
  {
   "host": "www.military.com",
@@ -1057,8 +1057,8 @@
   "urls": 1677,
   "latest": "2026-12-01",
   "cat": "mil",
-  "hours": 72,
-  "per_round": 8
+  "hours": 168,
+  "per_site": 20
  },
  {
   "host": "policy.trade.ec.europa.eu",
@@ -1067,7 +1067,7 @@
   "latest": "2026-12-21",
   "cat": "media",
   "hours": 72,
-  "per_site": 40
+  "per_site": 12
  },
  {
   "host": "thehill.com",
@@ -1076,7 +1076,7 @@
   "latest": "",
   "cat": "media",
   "hours": 72,
-  "per_round": 8
+  "per_site": 12
  },
  {
   "host": "www.tomshardware.com",
@@ -1085,7 +1085,7 @@
   "latest": "2026-12-25",
   "cat": "media",
   "hours": 72,
-  "per_round": 8
+  "per_site": 12
  },
  {
   "host": "fas.org",
@@ -1093,8 +1093,8 @@
   "urls": 1044,
   "latest": "2026-12-01",
   "cat": "thinktank",
-  "hours": 72,
-  "per_round": 8
+  "hours": 720,
+  "per_site": 8
  },
  {
   "host": "intelnews.org",
@@ -1102,8 +1102,8 @@
   "urls": 1001,
   "latest": "2026-12-23",
   "cat": "osint",
-  "hours": 72,
-  "per_round": 6
+  "hours": 168,
+  "per_site": 20
  },
  {
   "host": "www.defensenews.com",
@@ -1111,8 +1111,8 @@
   "urls": 1000,
   "latest": "2026-08-07",
   "cat": "mil",
-  "hours": 72,
-  "per_round": 8
+  "hours": 168,
+  "per_site": 20
  },
  {
   "host": "www.airforcetimes.com",
@@ -1120,8 +1120,8 @@
   "urls": 1000,
   "latest": "2026-08-07",
   "cat": "mil",
-  "hours": 72,
-  "per_round": 8
+  "hours": 168,
+  "per_site": 20
  },
  {
   "host": "www.hk01.com",
@@ -1130,7 +1130,7 @@
   "latest": "",
   "cat": "media",
   "hours": 72,
-  "per_round": 6
+  "per_site": 12
  },
  {
   "host": "theprint.in",
@@ -1139,7 +1139,7 @@
   "latest": "2017-11-07",
   "cat": "media",
   "hours": 72,
-  "per_round": 6
+  "per_site": 12
  },
  {
   "host": "www.cia.gov",
@@ -1147,14 +1147,14 @@
   "urls": 972,
   "latest": "",
   "cat": "gov",
-  "hours": 72,
-  "per_round": 8
+  "hours": 168,
+  "per_site": 25
  },
  {
   "host": "foreignpolicy.com",
   "cat": "thinktank",
   "hours": 720,
-  "per_site": 15,
+  "per_site": 8,
   "urls": 963,
   "sitemap": "https://foreignpolicy.com/sitemap.xml",
   "feed": "https://foreignpolicy.com/feed",
@@ -1165,7 +1165,7 @@
   "host": "rhg.com",
   "cat": "thinktank",
   "hours": 720,
-  "per_site": 15,
+  "per_site": 8,
   "urls": 930,
   "sitemap": "https://rhg.com/sitemap.xml",
   "feed": "https://rhg.com/feed"
@@ -1177,7 +1177,7 @@
   "latest": "2024-01-23",
   "cat": "media",
   "hours": 72,
-  "per_round": 8
+  "per_site": 12
  },
  {
   "host": "edition.cnn.com",
@@ -1186,7 +1186,7 @@
   "latest": "2026-12-01",
   "cat": "media",
   "hours": 72,
-  "per_round": 8
+  "per_site": 12
  },
  {
   "host": "www.icij.org",
@@ -1195,7 +1195,7 @@
   "latest": "2025-05-27",
   "cat": "media",
   "hours": 72,
-  "per_round": 8
+  "per_site": 12
  },
  {
   "host": "techcrunch.com",
@@ -1204,7 +1204,7 @@
   "latest": "2025-11-28",
   "cat": "media",
   "hours": 72,
-  "per_round": 8
+  "per_site": 12
  },
  {
   "host": "ecfr.eu",
@@ -1212,8 +1212,8 @@
   "urls": 782,
   "latest": "2026-05-22",
   "cat": "thinktank",
-  "hours": 72,
-  "per_round": 8
+  "hours": 720,
+  "per_site": 8
  },
  {
   "host": "cftni.org",
@@ -1221,8 +1221,8 @@
   "urls": 662,
   "latest": "2026-12-21",
   "cat": "thinktank",
-  "hours": 72,
-  "per_round": 6
+  "hours": 720,
+  "per_site": 8
  },
  {
   "host": "www.wsj.com",
@@ -1231,13 +1231,13 @@
   "latest": "2026-12-14",
   "cat": "media",
   "hours": 72,
-  "per_round": 8
+  "per_site": 12
  },
  {
   "host": "thehindu.com",
   "cat": "media",
   "hours": 72,
-  "per_site": 15,
+  "per_site": 12,
   "urls": 543,
   "sitemap": "https://www.thehindu.com/sitemap/googlenews/all/all.xml"
  },
@@ -1247,8 +1247,8 @@
   "urls": 503,
   "latest": "2026-12-21",
   "cat": "gov",
-  "hours": 72,
-  "per_round": 8
+  "hours": 168,
+  "per_site": 25
  },
  {
   "host": "www.thehindu.com",
@@ -1257,13 +1257,13 @@
   "latest": "2026-12-25",
   "cat": "media",
   "hours": 72,
-  "per_round": 8
+  "per_site": 12
  },
  {
   "host": "worldbank.org",
   "cat": "gov",
   "hours": 168,
-  "per_site": 15,
+  "per_site": 25,
   "urls": 488,
   "sitemap": "https://www.worldbank.org/sitemap.xml"
  },
@@ -1271,7 +1271,7 @@
   "host": "ecb.europa.eu",
   "cat": "gov",
   "hours": 168,
-  "per_site": 15,
+  "per_site": 25,
   "urls": 485,
   "sitemap": "https://www.ecb.europa.eu/sitemap.xml"
  },
@@ -1282,7 +1282,7 @@
   "latest": "2026-12-18",
   "cat": "media",
   "hours": 72,
-  "per_site": 40
+  "per_site": 12
  },
  {
   "host": "www.bangkokpost.com",
@@ -1291,13 +1291,13 @@
   "latest": "",
   "cat": "media",
   "hours": 72,
-  "per_round": 8
+  "per_site": 12
  },
  {
   "host": "wto.org",
   "cat": "gov",
   "hours": 168,
-  "per_site": 15,
+  "per_site": 25,
   "urls": 396,
   "sitemap": "https://www.wto.org/sitemap.xml"
  },
@@ -1308,7 +1308,7 @@
   "latest": "2024-02-08",
   "cat": "media",
   "hours": 72,
-  "per_round": 8
+  "per_site": 12
  },
  {
   "host": "www.defense-aerospace.com",
@@ -1316,8 +1316,8 @@
   "urls": 392,
   "latest": "2026-09-24",
   "cat": "mil",
-  "hours": 72,
-  "per_round": 6
+  "hours": 168,
+  "per_site": 20
  },
  {
   "host": "www.theguardian.com",
@@ -1326,7 +1326,7 @@
   "latest": "2026-12-25",
   "cat": "media",
   "hours": 72,
-  "per_round": 8
+  "per_site": 12
  },
  {
   "host": "www.jpost.com",
@@ -1335,7 +1335,7 @@
   "latest": "2026-12-24",
   "cat": "media",
   "hours": 72,
-  "per_site": 40
+  "per_site": 12
  },
  {
   "host": "www.carnegiecouncil.org",
@@ -1343,13 +1343,13 @@
   "urls": 290,
   "latest": "2026-12-16",
   "cat": "thinktank",
-  "hours": 72,
-  "per_round": 6
+  "hours": 720,
+  "per_site": 8
  },
  {
   "host": "rigzone.com",
   "cat": "energy",
-  "hours": 72,
+  "hours": 168,
   "per_site": 15,
   "urls": 244,
   "sitemap": "https://www.rigzone.com/GoogleSSLSiteMapIndex.asp"
@@ -1361,7 +1361,7 @@
   "latest": "",
   "cat": "media",
   "hours": 72,
-  "per_round": 8
+  "per_site": 12
  },
  {
   "host": "scroll.in",
@@ -1370,7 +1370,7 @@
   "latest": "2026-12-25",
   "cat": "media",
   "hours": 72,
-  "per_round": 6
+  "per_site": 12
  },
  {
   "host": "www.asahi.com",
@@ -1379,7 +1379,7 @@
   "latest": "",
   "cat": "media",
   "hours": 72,
-  "per_round": 8
+  "per_site": 12
  },
  {
   "host": "thecipherbrief.com",
@@ -1387,8 +1387,8 @@
   "urls": 200,
   "latest": "2026-12-09",
   "cat": "osint",
-  "hours": 72,
-  "per_round": 6
+  "hours": 168,
+  "per_site": 20
  },
  {
   "host": "www.irishtimes.com",
@@ -1397,7 +1397,7 @@
   "latest": "2026-12-23",
   "cat": "media",
   "hours": 72,
-  "per_site": 40
+  "per_site": 12
  },
  {
   "host": "www.chosun.com",
@@ -1406,7 +1406,7 @@
   "latest": "2026-12-24",
   "cat": "media",
   "hours": 72,
-  "per_site": 40
+  "per_site": 12
  },
  {
   "host": "www.upstreamonline.com",
@@ -1415,7 +1415,7 @@
   "latest": "2026-12-23",
   "cat": "media",
   "hours": 72,
-  "per_site": 40
+  "per_site": 12
  },
  {
   "host": "tradewindsnews.com",
@@ -1424,7 +1424,7 @@
   "latest": "2026-12-23",
   "cat": "media",
   "hours": 72,
-  "per_site": 40
+  "per_site": 12
  },
  {
   "host": "www.eluniversal.com.mx",
@@ -1433,7 +1433,7 @@
   "latest": "2026-12-23",
   "cat": "media",
   "hours": 72,
-  "per_site": 40
+  "per_site": 12
  },
  {
   "host": "www.kitco.com",
@@ -1441,8 +1441,8 @@
   "urls": null,
   "latest": null,
   "cat": "资源能源",
-  "hours": 72,
-  "per_site": 40
+  "hours": 168,
+  "per_site": 15
  },
  {
   "host": "www.folha.uol.com.br",
@@ -1451,13 +1451,13 @@
   "latest": null,
   "cat": "media",
   "hours": 72,
-  "per_site": 40
+  "per_site": 12
  },
  {
   "host": "justice.gov",
   "cat": "gov",
   "hours": 168,
-  "per_site": 15,
+  "per_site": 25,
   "urls": 0,
   "feed": "https://justice.gov/rss.xml",
   "sitemap": "https://justice.gov/sitemap.xml",
