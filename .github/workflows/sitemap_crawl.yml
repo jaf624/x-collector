@@ -22,7 +22,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 0
+          fetch-depth: 1
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
@@ -36,6 +36,8 @@ jobs:
           curl -sSL --retry 3 --max-time 60 -o crawl/topic_model_en.json https://raw.githubusercontent.com/jaf624/x-collector/main/crawl/topic_model_en.json || echo "WARN 英文模型拉取失败"
           ls -l
       - name: crawl sitemap
+        env:
+          SITEMAP_WORKERS: "8"
         run: python sitemap_crawl.py --hours 0 --per-site 0 --sitemap-list sitemap_sites.json --out out/sitemap_0.json
       - name: commit result
         run: |
