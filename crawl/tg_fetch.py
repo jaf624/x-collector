@@ -22,7 +22,11 @@ TEXT_RE = re.compile(r'<div class="tgme_widget_message_text[^"]*"[^>]*>(.*?)</di
 TIME_RE = re.compile(r'<time[^>]*datetime="([^"]+)"')
 IMG_RE = re.compile(r"background-image:url\('([^']+)'\)")
 POST_RE = re.compile(r'data-post="([^"]+)"')
-FWD_RE = re.compile(r'Forwarded from\s*(?:<a[^>]*>)?([^<]{2,40})', re.I)
+# 原正则抓的是 "Forwarded from" 后面紧跟的文本，但真实页面那一段是
+# <div class="tgme_widget_message_forwarded_from"><a href="https://t.me/xxx"><span>频道名</span></a>
+# 结果 243 条转发全部抓成 "&nbsp;"，等于群内互推导流一直在吃空数据。
+# 改为直接从 href 里取频道 username —— 这才是能拿去做候选池的字段。
+FWD_RE = re.compile(r'forwarded_from.{0,600}?href="https?://t\.me/(?:s/)?([A-Za-z0-9_]{3,32})"', re.S | re.I)
 TAG_RE = re.compile(r"<[^>]+>")
 
 DROP_IMG = re.compile(r"(emoji|sticker|\.svg)", re.I)
