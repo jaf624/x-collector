@@ -1,24 +1,23 @@
 {
- "ts": "2026-12-26T05:58:44+00:00Z",
+ "ts": "2026-12-26T17:45:43+00:00Z",
  "sitemap": {
-  "gen": "2026-12-26T02:02:25.283307+00:00",
-  "age_h": 3.9,
-  "items": 1002,
+  "gen": "2026-12-26T10:04:14.265159+00:00",
+  "age_h": 7.7,
+  "items": 1003,
   "sites_cfg": 163,
-  "urls": 2416,
-  "body_ok": 1002,
-  "drop_short": 321,
-  "img_ok": 893,
-  "dup_title": 36,
-  "stale": 367,
-  "topic_avg": 0.5441,
-  "dup_ratio": 0.0347,
-  "img_ratio": 0.8912,
+  "urls": 2380,
+  "body_ok": 1003,
+  "drop_short": 320,
+  "img_ok": 900,
+  "dup_title": 28,
+  "stale": 337,
+  "topic_avg": 0.5394,
+  "dup_ratio": 0.0272,
+  "img_ratio": 0.8973,
   "quota": 2390,
-  "pool_fill": 1.011,
-  "short_ratio": 0.2426,
+  "pool_fill": 0.996,
+  "short_ratio": 0.2419,
   "sites_zero": [
-   "taipeitimes.com",
    "www.manilatimes.net",
    "aviationweek.com",
    "www.nist.gov",
@@ -44,7 +43,6 @@
    "www.middleeasteye.net",
    "www.nikkei.com",
    "www.militaryaerospace.com",
-   "www.infosecurity-magazine.com",
    "oilprice.com",
    "www.state.gov",
    "cepa.org",
@@ -88,14 +86,30 @@
  "feed": {
   "feeds_active": 91,
   "probe_n": 91,
-  "ok": 89,
+  "ok": 86,
   "dead_n": 0,
-  "suspect_n": 1,
+  "suspect_n": 5,
   "dead": [],
   "suspect": [
    [
     "www.nature.com",
     "HTTP 503"
+   ],
+   [
+    "energyandcleanair.org",
+    "HTTP 415"
+   ],
+   [
+    "hackread.com",
+    "HTTP 415"
+   ],
+   [
+    "navalnews.com",
+    "HTTP 503"
+   ],
+   [
+    "19fortyfive.com",
+    "HTTP 415"
    ]
   ]
  },
@@ -106,24 +120,30 @@
   {
    "level": "P1",
    "code": "IMG_LOW",
-   "detail": "配图率 89.1% 低于 90%"
+   "detail": "配图率 89.7% 低于 90%"
+  },
+  {
+   "level": "P1",
+   "code": "TOPIC_ZERO",
+   "detail": "有 2 条主题分为 0"
   },
   {
    "level": "P2",
    "code": "SITE_ZERO",
-   "detail": "65/163 站本轮零产出（需区分窗口内无稿 / 解析坏）：taipeitimes.com,www.manilatimes.net,aviationweek.com,www.nist.gov,news.un.org,wilsoncenter.org,www.voanews.com,www.chinatimes.com,www.fbi.gov,www.nato.int"
+   "detail": "63/163 站本轮零产出（需区分窗口内无稿 / 解析坏）：www.manilatimes.net,aviationweek.com,www.nist.gov,news.un.org,wilsoncenter.org,www.voanews.com,www.chinatimes.com,www.fbi.gov,www.nato.int,www.bbc.com"
   }
  ],
- "score": 89,
+ "score": 81,
  "review": {
-  "prev_ts": "2026-12-25T18:46:58+00:00Z",
-  "prev_score": 97,
+  "prev_ts": "2026-12-26T05:58:44+00:00Z",
+  "prev_score": 89,
   "carried_over": [
+   "IMG_LOW",
    "SITE_ZERO"
   ],
   "fixed_since_prev": [],
   "new": [
-   "IMG_LOW"
+   "TOPIC_ZERO"
   ]
  },
  "fix_actions": []
