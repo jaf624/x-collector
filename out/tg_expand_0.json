@@ -14,24 +14,6 @@
    ]
   },
   {
-   "host": "ganjingworld.com",
-   "channels": 3,
-   "by": [
-    "ntdbreakingnews",
-    "roc1912",
-    "xinjiyuan9"
-   ]
-  },
-  {
-   "host": "telegra.ph",
-   "channels": 3,
-   "by": [
-    "roc1912",
-    "xinjiyuan9",
-    "youarenotalonehk"
-   ]
-  },
-  {
    "host": "petition.parliament.uk",
    "channels": 3,
    "by": [
@@ -59,11 +41,11 @@
    ]
   },
   {
-   "host": "github.com",
+   "host": "ganjingworld.com",
    "channels": 2,
    "by": [
-    "iyouport",
-    "xuexi_china"
+    "roc1912",
+    "xinjiyuan9"
    ]
   },
   {
@@ -91,11 +73,11 @@
    ]
   },
   {
-   "host": "ptsplus.tv",
+   "host": "telegra.ph",
    "channels": 2,
    "by": [
-    "britonshk",
-    "hkposter777"
+    "roc1912",
+    "youarenotalonehk"
    ]
   },
   {
@@ -104,20 +86,6 @@
    "by": [
     "hkaiduk",
     "hongkongersuk"
-   ]
-  },
-  {
-   "host": "minghui.org",
-   "channels": 1,
-   "by": [
-    "xinjiyuan9"
-   ]
-  },
-  {
-   "host": "rfi.fr",
-   "channels": 1,
-   "by": [
-    "times001"
    ]
   },
   {
@@ -143,13 +111,6 @@
   },
   {
    "host": "bililibi.net",
-   "channels": 1,
-   "by": [
-    "xuexi_china"
-   ]
-  },
-  {
-   "host": "jeffrey-leung8964.github.io",
    "channels": 1,
    "by": [
     "xuexi_china"
@@ -247,6 +208,13 @@
    ]
   },
   {
+   "host": "threads.com",
+   "channels": 1,
+   "by": [
+    "britonshk"
+   ]
+  },
+  {
    "host": "bbs.youxiake.com",
    "channels": 1,
    "by": [
@@ -296,6 +264,13 @@
    ]
   },
   {
+   "host": "ptsplus.tv",
+   "channels": 1,
+   "by": [
+    "hkposter777"
+   ]
+  },
+  {
    "host": "bilibili.com",
    "channels": 1,
    "by": [
@@ -328,6 +303,13 @@
    "channels": 1,
    "by": [
     "some_mixed_news"
+   ]
+  },
+  {
+   "host": "github.com",
+   "channels": 1,
+   "by": [
+    "iyouport"
    ]
   },
   {
@@ -416,13 +398,6 @@
   },
   {
    "host": "my.ohserver.com",
-   "channels": 1,
-   "by": [
-    "zhujiwiki_info"
-   ]
-  },
-  {
-   "host": "server.tw",
    "channels": 1,
    "by": [
     "zhujiwiki_info"
@@ -555,34 +530,6 @@
    ]
   },
   {
-   "host": "i8149.vip",
-   "channels": 1,
-   "by": [
-    "dnyxwcg"
-   ]
-  },
-  {
-   "host": "i8374.vip",
-   "channels": 1,
-   "by": [
-    "dnyxwcg"
-   ]
-  },
-  {
-   "host": "i87566.vip",
-   "channels": 1,
-   "by": [
-    "dnyxwcg"
-   ]
-  },
-  {
-   "host": "i88336.vip",
-   "channels": 1,
-   "by": [
-    "dnyxwcg"
-   ]
-  },
-  {
    "host": "pandanow.co",
    "channels": 1,
    "by": [
@@ -632,13 +579,6 @@
    ]
   },
   {
-   "host": "wa.me",
-   "channels": 1,
-   "by": [
-    "malaixiya789"
-   ]
-  },
-  {
    "host": "y30820.com",
    "channels": 1,
    "by": [
@@ -650,12 +590,7 @@
  "raw": {
   "domains": {
    "xinjiyuan9": [
-    "ganjingworld.com",
-    "minghui.org",
-    "telegra.ph"
-   ],
-   "times001": [
-    "rfi.fr"
+    "ganjingworld.com"
    ],
    "ntdchinese": [
     "ntdtv.com"
@@ -665,12 +600,7 @@
     "voachinese.com"
    ],
    "xuexi_china": [
-    "bililibi.net",
-    "github.com",
-    "jeffrey-leung8964.github.io"
-   ],
-   "ntdbreakingnews": [
-    "ganjingworld.com"
+    "bililibi.net"
    ],
    "djynews": [
     "epochtimes.com"
@@ -701,8 +631,8 @@
     "patreon.com",
     "payme.hsbc",
     "points-media.com",
-    "ptsplus.tv",
-    "reuters.com"
+    "reuters.com",
+    "threads.com"
    ],
    "zhuyis": [
     "bbs.youxiake.com",
@@ -763,7 +693,6 @@
     "lowendtalk.com",
     "mkcloud.net",
     "my.ohserver.com",
-    "server.tw",
     "zhujiwiki.com"
    ],
    "zozokun": [
@@ -801,11 +730,7 @@
     "153.43.184.171:18026",
     "6g567.com",
     "6g604.com",
-    "6g608.com",
-    "i8149.vip",
-    "i8374.vip",
-    "i87566.vip",
-    "i88336.vip"
+    "6g608.com"
    ],
    "pxiongmaonews": [
     "pandanow.co"
@@ -817,7 +742,6 @@
     "k50282.com",
     "kxok7.com",
     "n1467.com",
-    "wa.me",
     "y30820.com"
    ]
   },
