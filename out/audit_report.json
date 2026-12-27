@@ -1,22 +1,22 @@
 {
- "ts": "2026-12-27T05:52:13+00:00Z",
+ "ts": "2026-12-27T18:09:14+00:00Z",
  "sitemap": {
-  "gen": "2026-12-26T21:58:02.291334+00:00",
-  "age_h": 7.9,
-  "items": 971,
+  "gen": "2026-12-27T13:25:56.565646+00:00",
+  "age_h": 4.7,
+  "items": 900,
   "sites_cfg": 163,
-  "urls": 2308,
-  "body_ok": 971,
-  "drop_short": 320,
-  "img_ok": 879,
-  "dup_title": 39,
-  "stale": 307,
-  "topic_avg": 0.5403,
-  "dup_ratio": 0.0386,
-  "img_ratio": 0.9053,
+  "urls": 2236,
+  "body_ok": 900,
+  "drop_short": 340,
+  "img_ok": 818,
+  "dup_title": 40,
+  "stale": 299,
+  "topic_avg": 0.5464,
+  "dup_ratio": 0.0426,
+  "img_ratio": 0.9089,
   "quota": 2390,
-  "pool_fill": 0.966,
-  "short_ratio": 0.2479,
+  "pool_fill": 0.936,
+  "short_ratio": 0.2742,
   "sites_zero": [
    "www.manilatimes.net",
    "aviationweek.com",
@@ -46,14 +46,17 @@
    "www.woodmac.com",
    "oilprice.com",
    "www.state.gov",
+   "semiengineering.com",
    "cepa.org",
    "foreignaffairs.com",
+   "www.19fortyfive.com",
    "eastasiaforum.org",
    "www.navalnews.com",
    "argusmedia.com",
    "ucdp.uu.se",
+   "arstechnica.com",
    "thediplomat.com",
-   "www.dw.com",
+   "www.c4isrnet.com",
    "www.rigzone.com",
    "www.bellingcat.com",
    "www.mofa.gov.vn",
@@ -81,6 +84,8 @@
    "rigzone.com",
    "www.malaymail.com",
    "www.asahi.com",
+   "www.chosun.com",
+   "www.upstreamonline.com",
    "www.folha.uol.com.br",
    "justice.gov"
   ]
@@ -123,20 +128,18 @@
   {
    "level": "P2",
    "code": "SITE_ZERO",
-   "detail": "65/163 站本轮零产出（需区分窗口内无稿 / 解析坏）：www.manilatimes.net,aviationweek.com,www.nist.gov,news.un.org,wilsoncenter.org,www.voanews.com,www.chinatimes.com,www.fbi.gov,www.nato.int,www.bbc.com"
+   "detail": "70/163 站本轮零产出（需区分窗口内无稿 / 解析坏）：www.manilatimes.net,aviationweek.com,www.nist.gov,news.un.org,wilsoncenter.org,www.voanews.com,www.chinatimes.com,www.fbi.gov,www.nato.int,www.bbc.com"
   }
  ],
  "score": 89,
  "review": {
-  "prev_ts": "2026-12-26T17:45:43+00:00Z",
-  "prev_score": 81,
+  "prev_ts": "2026-12-27T05:52:13+00:00Z",
+  "prev_score": 89,
   "carried_over": [
    "SITE_ZERO",
    "TOPIC_ZERO"
   ],
-  "fixed_since_prev": [
-   "IMG_LOW"
-  ],
+  "fixed_since_prev": [],
   "new": []
  },
  "fix_actions": []
