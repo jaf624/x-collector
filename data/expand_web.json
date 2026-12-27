@@ -1,0 +1,338 @@
+{
+ "generated_at": "2026-12-27T02:13:20.237017Z",
+ "topics": {
+  "export_control": 0,
+  "rare_earth": 0,
+  "critical_minerals": 26,
+  "mil_exercise": 0,
+  "defense_contract": 0,
+  "cyber_espionage": 0,
+  "sanctions": 0,
+  "maritime": 6,
+  "infra_attack": 9,
+  "drone_war": 57,
+  "hypersonic": 0,
+  "arms_transfer": 2,
+  "intel_report": 0,
+  "instability": 0,
+  "supply_chain": 0,
+  "semiconductor": 0,
+  "energy_security": 0,
+  "food_security": 0,
+  "border": 0,
+  "nuclear": 0,
+  "space_mil": 0,
+  "data_leak": 0,
+  "disinfo": 0,
+  "election": 14,
+  "terror": 0,
+  "migration": 0,
+  "strait": 0,
+  "south_china_sea": 4,
+  "belt_road": 1,
+  "currency": 4
+ },
+ "domains_seen": 115,
+ "domains_probed": 108,
+ "feeds_found": 37,
+ "elapsed_sec": 1541.7,
+ "feeds": {
+  "smh.com.au": {
+   "feed": "https://smh.com.au/rss/feed.xml",
+   "items": 20,
+   "hits": 1,
+   "topics": [
+    "critical_minerals"
+   ]
+  },
+  "news24.com": {
+   "feed": "https://news24.com/feed",
+   "items": 41,
+   "hits": 1,
+   "topics": [
+    "critical_minerals"
+   ]
+  },
+  "plusinfo.mk": {
+   "feed": "https://plusinfo.mk/feed/",
+   "items": 10,
+   "hits": 1,
+   "topics": [
+    "critical_minerals"
+   ]
+  },
+  "thehindubusinessline.com": {
+   "feed": "https://www.thehindubusinessline.com/feeder/default.rss",
+   "items": 60,
+   "hits": 1,
+   "topics": [
+    "critical_minerals"
+   ]
+  },
+  "thisdaylive.com": {
+   "feed": "https://thisdaylive.com/feed",
+   "items": 25,
+   "hits": 1,
+   "topics": [
+    "critical_minerals"
+   ]
+  },
+  "sofokleousin.gr": {
+   "feed": "https://www.sofokleousin.gr/feed/",
+   "items": 10,
+   "hits": 1,
+   "topics": [
+    "critical_minerals"
+   ]
+  },
+  "abc17news.com": {
+   "feed": "https://abc17news.com/feed/",
+   "items": 47,
+   "hits": 1,
+   "topics": [
+    "maritime"
+   ]
+  },
+  "peakoil.com": {
+   "feed": "https://peakoil.com/feed",
+   "items": 30,
+   "hits": 1,
+   "topics": [
+    "critical_minerals"
+   ]
+  },
+  "ksby.com": {
+   "feed": "https://www.ksby.com/index.rss",
+   "items": 3,
+   "hits": 1,
+   "topics": [
+    "infra_attack"
+   ]
+  },
+  "seapowermagazine.org": {
+   "feed": "https://seapowermagazine.org/feed/",
+   "items": 10,
+   "hits": 1,
+   "topics": [
+    "maritime"
+   ]
+  },
+  "10news.com": {
+   "feed": "https://www.10news.com/index.rss",
+   "items": 3,
+   "hits": 1,
+   "topics": [
+    "infra_attack"
+   ]
+  },
+  "macaudailytimes.com.mo": {
+   "feed": "https://macaudailytimes.com.mo/feed",
+   "items": 10,
+   "hits": 1,
+   "topics": [
+    "infra_attack"
+   ]
+  },
+  "turnto23.com": {
+   "feed": "https://www.turnto23.com/index.rss",
+   "items": 3,
+   "hits": 1,
+   "topics": [
+    "infra_attack"
+   ]
+  },
+  "foxnews.com": {
+   "feed": "https://moxie.foxnews.com/google-publisher/latest.xml",
+   "items": 25,
+   "hits": 1,
+   "topics": [
+    "drone_war"
+   ]
+  },
+  "naturalnews.com": {
+   "feed": "https://naturalnews.com/rss.xml",
+   "items": 31,
+   "hits": 1,
+   "topics": [
+    "infra_attack"
+   ]
+  },
+  "topky.sk": {
+   "feed": "https://www.topky.sk/rss/8/TOPKY",
+   "items": 20,
+   "hits": 1,
+   "topics": [
+    "infra_attack"
+   ]
+  },
+  "moneycontrol.com": {
+   "feed": "https://www.moneycontrol.com/rss/latestnews.xml",
+   "items": 15,
+   "hits": 1,
+   "topics": [
+    "drone_war"
+   ]
+  },
+  "abc7news.com": {
+   "feed": "https://abc7news.com/feed/",
+   "items": 20,
+   "hits": 1,
+   "topics": [
+    "drone_war"
+   ]
+  },
+  "cheknews.ca": {
+   "feed": "https://cheknews.ca/feed/",
+   "items": 10,
+   "hits": 1,
+   "topics": [
+    "drone_war"
+   ]
+  },
+  "biobiochile.cl": {
+   "feed": "https://feeds.feedburner.com/radiobiobio/NNeJ",
+   "items": 20,
+   "hits": 1,
+   "topics": [
+    "drone_war"
+   ]
+  },
+  "hngnews.com": {
+   "feed": "http://www.hngnews.com/search/?f=rss&amp;t=article&amp;l=50&amp;s=start_time&amp;sd=desc&amp;k%5B%5D=%23topstory",
+   "items": 10,
+   "hits": 1,
+   "topics": [
+    "drone_war"
+   ]
+  },
+  "econotimes.com": {
+   "feed": "https://econotimes.com/rss",
+   "items": 50,
+   "hits": 1,
+   "topics": [
+    "drone_war"
+   ]
+  },
+  "kesq.com": {
+   "feed": "https://kesq.com/feed/",
+   "items": 43,
+   "hits": 1,
+   "topics": [
+    "drone_war"
+   ]
+  },
+  "ilpost.it": {
+   "feed": "https://ilpost.it/feed",
+   "items": 106,
+   "hits": 1,
+   "topics": [
+    "drone_war"
+   ]
+  },
+  "bendigoadvertiser.com.au": {
+   "feed": "https://bendigoadvertiser.com.au/rss.xml",
+   "items": 20,
+   "hits": 1,
+   "topics": [
+    "drone_war"
+   ]
+  },
+  "toronto.citynews.ca": {
+   "feed": "https://toronto.citynews.ca/feed",
+   "items": 15,
+   "hits": 1,
+   "topics": [
+    "drone_war"
+   ]
+  },
+  "savonanews.it": {
+   "feed": "https://www.savonanews.it/links/rss/argomenti/savonanewsit/rss.xml",
+   "items": 20,
+   "hits": 1,
+   "topics": [
+    "drone_war"
+   ]
+  },
+  "bankingnews.gr": {
+   "feed": "https://bankingnews.gr/rss",
+   "items": 100,
+   "hits": 2,
+   "topics": [
+    "drone_war",
+    "infra_attack"
+   ]
+  },
+  "ghanamma.com": {
+   "feed": "https://ghanamma.com/feed",
+   "items": 10,
+   "hits": 1,
+   "topics": [
+    "drone_war"
+   ]
+  },
+  "n-tv.de": {
+   "feed": "https://www.n-tv.de/rss",
+   "items": 50,
+   "hits": 1,
+   "topics": [
+    "drone_war"
+   ]
+  },
+  "middleeasteye.net": {
+   "feed": "https://middleeasteye.net/rss.xml",
+   "items": 10,
+   "hits": 1,
+   "topics": [
+    "drone_war"
+   ]
+  },
+  "dailyliberal.com.au": {
+   "feed": "https://dailyliberal.com.au/rss.xml",
+   "items": 20,
+   "hits": 1,
+   "topics": [
+    "drone_war"
+   ]
+  },
+  "enbeauce.com": {
+   "feed": "https://enbeauce.com/feed",
+   "items": 20,
+   "hits": 1,
+   "topics": [
+    "drone_war"
+   ]
+  },
+  "oann.com": {
+   "feed": "https://oann.com/feed/",
+   "items": 6,
+   "hits": 1,
+   "topics": [
+    "election"
+   ]
+  },
+  "jezebel.com": {
+   "feed": "https://www.jezebel.com/rss.xml",
+   "items": 4,
+   "hits": 1,
+   "topics": [
+    "election"
+   ]
+  },
+  "globalist.it": {
+   "feed": "https://globalist.it/feed",
+   "items": 10,
+   "hits": 1,
+   "topics": [
+    "drone_war"
+   ]
+  },
+  "postcourier.com.pg": {
+   "feed": "https://www.postcourier.com.pg/feed/",
+   "items": 10,
+   "hits": 1,
+   "topics": [
+    "belt_road"
+   ]
+  }
+ }
+}
