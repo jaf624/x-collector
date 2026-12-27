@@ -1,22 +1,22 @@
 {
- "ts": "2026-12-26T17:45:43+00:00Z",
+ "ts": "2026-12-27T05:52:13+00:00Z",
  "sitemap": {
-  "gen": "2026-12-26T10:04:14.265159+00:00",
-  "age_h": 7.7,
-  "items": 1003,
+  "gen": "2026-12-26T21:58:02.291334+00:00",
+  "age_h": 7.9,
+  "items": 971,
   "sites_cfg": 163,
-  "urls": 2380,
-  "body_ok": 1003,
+  "urls": 2308,
+  "body_ok": 971,
   "drop_short": 320,
-  "img_ok": 900,
-  "dup_title": 28,
-  "stale": 337,
-  "topic_avg": 0.5394,
-  "dup_ratio": 0.0272,
-  "img_ratio": 0.8973,
+  "img_ok": 879,
+  "dup_title": 39,
+  "stale": 307,
+  "topic_avg": 0.5403,
+  "dup_ratio": 0.0386,
+  "img_ratio": 0.9053,
   "quota": 2390,
-  "pool_fill": 0.996,
-  "short_ratio": 0.2419,
+  "pool_fill": 0.966,
+  "short_ratio": 0.2479,
   "sites_zero": [
    "www.manilatimes.net",
    "aviationweek.com",
@@ -43,20 +43,23 @@
    "www.middleeasteye.net",
    "www.nikkei.com",
    "www.militaryaerospace.com",
+   "www.woodmac.com",
    "oilprice.com",
    "www.state.gov",
    "cepa.org",
    "foreignaffairs.com",
-   "www.19fortyfive.com",
    "eastasiaforum.org",
    "www.navalnews.com",
    "argusmedia.com",
    "ucdp.uu.se",
    "thediplomat.com",
+   "www.dw.com",
    "www.rigzone.com",
    "www.bellingcat.com",
+   "www.mofa.gov.vn",
    "www.al-monitor.com",
    "usali.org",
+   "www.rivieramm.com",
    "www.axios.com",
    "policy.trade.ec.europa.eu",
    "thehill.com",
@@ -78,7 +81,6 @@
    "rigzone.com",
    "www.malaymail.com",
    "www.asahi.com",
-   "www.chosun.com",
    "www.folha.uol.com.br",
    "justice.gov"
   ]
@@ -86,9 +88,9 @@
  "feed": {
   "feeds_active": 91,
   "probe_n": 91,
-  "ok": 86,
+  "ok": 87,
   "dead_n": 0,
-  "suspect_n": 5,
+  "suspect_n": 4,
   "dead": [],
   "suspect": [
    [
@@ -104,10 +106,6 @@
     "HTTP 415"
    ],
    [
-    "navalnews.com",
-    "HTTP 503"
-   ],
-   [
     "19fortyfive.com",
     "HTTP 415"
    ]
@@ -119,32 +117,27 @@
  "issues": [
   {
    "level": "P1",
-   "code": "IMG_LOW",
-   "detail": "配图率 89.7% 低于 90%"
-  },
-  {
-   "level": "P1",
    "code": "TOPIC_ZERO",
-   "detail": "有 2 条主题分为 0"
+   "detail": "有 1 条主题分为 0"
   },
   {
    "level": "P2",
    "code": "SITE_ZERO",
-   "detail": "63/163 站本轮零产出（需区分窗口内无稿 / 解析坏）：www.manilatimes.net,aviationweek.com,www.nist.gov,news.un.org,wilsoncenter.org,www.voanews.com,www.chinatimes.com,www.fbi.gov,www.nato.int,www.bbc.com"
+   "detail": "65/163 站本轮零产出（需区分窗口内无稿 / 解析坏）：www.manilatimes.net,aviationweek.com,www.nist.gov,news.un.org,wilsoncenter.org,www.voanews.com,www.chinatimes.com,www.fbi.gov,www.nato.int,www.bbc.com"
   }
  ],
- "score": 81,
+ "score": 89,
  "review": {
-  "prev_ts": "2026-12-26T05:58:44+00:00Z",
-  "prev_score": 89,
+  "prev_ts": "2026-12-26T17:45:43+00:00Z",
+  "prev_score": 81,
   "carried_over": [
-   "IMG_LOW",
-   "SITE_ZERO"
-  ],
-  "fixed_since_prev": [],
-  "new": [
+   "SITE_ZERO",
    "TOPIC_ZERO"
-  ]
+  ],
+  "fixed_since_prev": [
+   "IMG_LOW"
+  ],
+  "new": []
  },
  "fix_actions": []
 }
