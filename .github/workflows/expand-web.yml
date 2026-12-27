@@ -1,0 +1,39 @@
+name: expand-web
+
+on:
+  workflow_dispatch:
+    inputs:
+      note:
+        description: "手动触发备注"
+        required: false
+  schedule:
+    - cron: "20 3 * * *"   # 每天 UTC 03:20（北京 11:20）扩一轮源
+
+jobs:
+  expand:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: 主题扩源（GDelt → RSS 探测）
+        run: python3 expand_web.py
+      - name: 提交结果
+        run: |
+          git add data/expand_web.json
+          if ! git diff --staged --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "4189828+github-actions[bot]@users.noreply.github.com"
+            git commit -m "expand: web 源主题扩源结果 $(date -u +%Y%m%d)"
+            for i in 1 2 3; do
+              git pull --rebase origin main && git push && break || { echo "push retry $i"; sleep 6; }
+            done
+          else
+            echo "no change"
+          fi
+      - name: 摘要
+        run: python3 -c "import json;d=json.load(open('data/expand_web.json'));print('扫到域名',d.get('domains_seen'),'| 探测',d.get('domains_probed'),'| 新源',d.get('feeds_found'));[print('  %-30s hits=%d items=%d %s'%(h,v['hits'],v['items'],','.join(v['topics'][:3]))) for h,v in sorted((d.get('feeds') or {}).items(),key=lambda z:-z[1]['hits'])[:40]]"
