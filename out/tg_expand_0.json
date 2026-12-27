@@ -3,6 +3,15 @@
  "alive": 35,
  "domains": [
   {
+   "host": "telegra.ph",
+   "channels": 3,
+   "by": [
+    "roc1912",
+    "times001",
+    "youarenotalonehk"
+   ]
+  },
+  {
    "host": "gofund.me",
    "channels": 3,
    "by": [
@@ -61,21 +70,6 @@
    ]
   },
   {
-   "host": "telegra.ph",
-   "channels": 2,
-   "by": [
-    "roc1912",
-    "youarenotalonehk"
-   ]
-  },
-  {
-   "host": "aboluowang.com",
-   "channels": 1,
-   "by": [
-    "xinjiyuan9"
-   ]
-  },
-  {
    "host": "rfi.fr",
    "channels": 1,
    "by": [
@@ -105,6 +99,13 @@
   },
   {
    "host": "archive.ph",
+   "channels": 1,
+   "by": [
+    "xuexi_china"
+   ]
+  },
+  {
+   "host": "megalodon.jp",
    "channels": 1,
    "by": [
     "xuexi_china"
@@ -217,13 +218,6 @@
   },
   {
    "host": "bbs.youxiake.com",
-   "channels": 1,
-   "by": [
-    "zhuyis"
-   ]
-  },
-  {
-   "host": "cntraveler.com",
    "channels": 1,
    "by": [
     "zhuyis"
@@ -430,11 +424,11 @@
  "raw": {
   "domains": {
    "xinjiyuan9": [
-    "aboluowang.com",
     "ganjingworld.com"
    ],
    "times001": [
-    "rfi.fr"
+    "rfi.fr",
+    "telegra.ph"
    ],
    "ntdchinese": [
     "ntdtv.com"
@@ -444,7 +438,8 @@
     "voachinese.com"
    ],
    "xuexi_china": [
-    "archive.ph"
+    "archive.ph",
+    "megalodon.jp"
    ],
    "djynews": [
     "epochtimes.com"
@@ -480,7 +475,6 @@
    ],
    "zhuyis": [
     "bbs.youxiake.com",
-    "cntraveler.com",
     "cntraveller.com",
     "outsideonline.com",
     "smh.com.au",
