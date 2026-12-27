@@ -1,5 +1,5 @@
 {
- "probed_at": "2026-12-27T23:11:07.018622Z",
+ "probed_at": "2026-12-27T23:23:01.311501Z",
  "results": [
   {
    "name": "GNEWS-路透",
@@ -7,8 +7,15 @@
    "status": 200,
    "items": 100,
    "is_feed": true,
-   "sample": "China completes US trade barrier probes, holds back findings - Reuters",
+   "sample": "Trump won't sign China AI chip bill but will let it become law - Reuters",
    "diag": [
+    {
+     "title": "Trump won't sign China AI chip bill but will let it become l",
+     "date": "2026-12-27",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PY",
+     "real": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIe",
+     "resolved": false
+    },
     {
      "title": "China completes US trade barrier probes, holds back findings",
      "date": "2026-12-27",
@@ -35,13 +42,6 @@
      "date": "2026-12-27",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVTlMbGpKQWJxLTFxN",
      "real": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVTlMbGpKQWJxLTFxNkE4Tm93aWgwM0JVdTZ0b",
-     "resolved": false
-    },
-    {
-     "title": "Trump says he will let export-control bill become law withou",
-     "date": "2026-12-27",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PY",
-     "real": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIe",
      "resolved": false
     }
    ]
@@ -142,10 +142,10 @@
    "status": 200,
    "items": 100,
    "is_feed": true,
-   "sample": "Trump Signals He’ll Allow China Chip Restrictions to Take Effect - Bloomberg.com",
+   "sample": "Trump Signals He’ll Allow China Chip Curbs to Become Law - Bloomberg.com",
    "diag": [
     {
-     "title": "Trump Signals He’ll Allow China Chip Restrictions to Take Ef",
+     "title": "Trump Signals He’ll Allow China Chip Curbs to Become Law - B",
      "date": "2026-12-27",
      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeDA4TGhRNGtXcEhCY",
      "real": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeDA4TGhRNGtXcEhCYjhaOEFOVUtTRXBjYTBqQ",
@@ -476,10 +476,9 @@
   {
    "name": "日经中文",
    "url": "https://cn.nikkei.com/rss/rss.xml",
-   "status": 202,
+   "status": 504,
    "items": 0,
-   "is_feed": false,
-   "sample": ""
+   "is_feed": false
   },
   {
    "name": "BBC中文",
