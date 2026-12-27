@@ -1,0 +1,950 @@
+{
+ "generated_at": "2026-12-27T02:05:23.205406Z",
+ "probed": 1147,
+ "feeds_found": 157,
+ "elapsed_sec": 1015.9,
+ "feeds": {
+  "arc.gov": {
+   "feed": "https://arc.gov/feed/",
+   "items": 10,
+   "org": "Appalachian Regional Commission",
+   "type": "Federal - Executive"
+  },
+  "cftc.gov": {
+   "feed": "https://cftc.gov/rss.xml",
+   "items": 10,
+   "org": "Commodity Futures Trading Commission",
+   "type": "Federal - Executive"
+  },
+  "whistleblower.gov": {
+   "feed": "https://whistleblower.gov/rss.xml",
+   "items": 10,
+   "org": "Commodity Futures Trading Commission",
+   "type": "Federal - Executive"
+  },
+  "americorps.gov": {
+   "feed": "https://americorps.gov/rss.xml",
+   "items": 10,
+   "org": "Corporation for National and Community Service",
+   "type": "Federal - Executive"
+  },
+  "asc.gov": {
+   "feed": "https://asc.gov/rss.xml",
+   "items": 10,
+   "org": "Appraisal Subcommittee of the Federal Financial Institutions Examination Council",
+   "type": "Federal - Executive"
+  },
+  "denali.gov": {
+   "feed": "https://denali.gov/feed/",
+   "items": 10,
+   "org": "Denali Commission",
+   "type": "Federal - Executive"
+  },
+  "americorpsoig.gov": {
+   "feed": "https://americorpsoig.gov/rss.xml",
+   "items": 10,
+   "org": "Corporation for National and Community Service",
+   "type": "Federal - Executive"
+  },
+  "nafri.gov": {
+   "feed": "https://nafri.gov/rss.xml",
+   "items": 10,
+   "org": "Department of Agriculture",
+   "type": "Federal - Executive"
+  },
+  "csosa.gov": {
+   "feed": "https://csosa.gov/feed/",
+   "items": 10,
+   "org": "Court Services and Offender Supervision Agency for the District of Columbia",
+   "type": "Federal - Executive"
+  },
+  "nwcg.gov": {
+   "feed": "https://nwcg.gov/rss.xml",
+   "items": 10,
+   "org": "Department of Agriculture",
+   "type": "Federal - Executive"
+  },
+  "wildfire.gov": {
+   "feed": "https://wildfire.gov/rss.xml",
+   "items": 10,
+   "org": "Department of Agriculture",
+   "type": "Federal - Executive"
+  },
+  "bea.gov": {
+   "feed": "https://bea.gov/feed",
+   "items": 52,
+   "org": "Department of Commerce",
+   "type": "Federal - Executive"
+  },
+  "climate.gov": {
+   "feed": "https://climate.gov/rss.xml",
+   "items": 10,
+   "org": "Department of Commerce",
+   "type": "Federal - Executive"
+  },
+  "firstnet.gov": {
+   "feed": "https://firstnet.gov/rss.xml",
+   "items": 10,
+   "org": "Department of Commerce",
+   "type": "Federal - Executive"
+  },
+  "hurricanes.gov": {
+   "feed": "https://hurricanes.gov/gtwo.xml",
+   "items": 3,
+   "org": "Department of Commerce",
+   "type": "Federal - Executive"
+  },
+  "drought.gov": {
+   "feed": "https://drought.gov/rss.xml",
+   "items": 4,
+   "org": "Department of Commerce",
+   "type": "Federal - Executive"
+  },
+  "gps.gov": {
+   "feed": "https://gps.gov/rss.xml",
+   "items": 10,
+   "org": "Department of Commerce",
+   "type": "Federal - Executive"
+  },
+  "noaa.gov": {
+   "feed": "https://www.noaa.gov/rss.xml",
+   "items": 10,
+   "org": "Department of Commerce",
+   "type": "Federal - Executive"
+  },
+  "mgi.gov": {
+   "feed": "https://mgi.gov/rss.xml",
+   "items": 9,
+   "org": "Department of Commerce",
+   "type": "Federal - Executive"
+  },
+  "ntia.gov": {
+   "feed": "https://ntia.gov/rss.xml",
+   "items": 10,
+   "org": "Department of Commerce",
+   "type": "Federal - Executive"
+  },
+  "trade.gov": {
+   "feed": "https://trade.gov/rss.xml",
+   "items": 10,
+   "org": "Department of Commerce",
+   "type": "Federal - Executive"
+  },
+  "uspto.gov": {
+   "feed": "https://uspto.gov/rss.xml",
+   "items": 500,
+   "org": "Department of Commerce",
+   "type": "Federal - Executive"
+  },
+  "wwtg.gov": {
+   "feed": "https://wwtg.gov/feed.xml",
+   "items": 4,
+   "org": "Department of Commerce",
+   "type": "Federal - Executive"
+  },
+  "casl.gov": {
+   "feed": "https://www.casl.gov/feed/",
+   "items": 10,
+   "org": "Department of Energy",
+   "type": "Federal - Executive"
+  },
+  "nnss.gov": {
+   "feed": "https://nnss.gov/feed/",
+   "items": 10,
+   "org": "Department of Energy",
+   "type": "Federal - Executive"
+  },
+  "nersc.gov": {
+   "feed": "https://nersc.gov/rss",
+   "items": 190,
+   "org": "Department of Energy",
+   "type": "Federal - Executive"
+  },
+  "srs.gov": {
+   "feed": "https://public.srs.gov/feed/",
+   "items": 10,
+   "org": "Department of Energy",
+   "type": "Federal - Executive"
+  },
+  "srnl.gov": {
+   "feed": "https://www.srnl.gov/feed/podcast",
+   "items": 8,
+   "org": "Department of Energy",
+   "type": "Federal - Executive"
+  },
+  "wapa.gov": {
+   "feed": "https://www.wapa.gov/feed/",
+   "items": 10,
+   "org": "Department of Energy",
+   "type": "Federal - Executive"
+  },
+  "acf.gov": {
+   "feed": "https://acf.gov/rss.xml",
+   "items": 10,
+   "org": "Department of Health and Human Services",
+   "type": "Federal - Executive"
+  },
+  "arpa-h.gov": {
+   "feed": "https://arpa-h.gov/rss.xml",
+   "items": 10,
+   "org": "Department of Health and Human Services",
+   "type": "Federal - Executive"
+  },
+  "arpah.gov": {
+   "feed": "https://arpah.gov/rss.xml",
+   "items": 10,
+   "org": "Department of Health and Human Services",
+   "type": "Federal - Executive"
+  },
+  "fitness.gov": {
+   "feed": "https://fitness.gov/feed/",
+   "items": 8,
+   "org": "Department of Health and Human Services",
+   "type": "Federal - Executive"
+  },
+  "health.gov": {
+   "feed": "https://health.gov/rss.xml",
+   "items": 10,
+   "org": "Department of Health and Human Services",
+   "type": "Federal - Executive"
+  },
+  "healthit.gov": {
+   "feed": "https://healthit.gov/comments/feed/",
+   "items": 10,
+   "org": "Department of Health and Human Services",
+   "type": "Federal - Executive"
+  },
+  "nnlm.gov": {
+   "feed": "https://nnlm.gov/rss.xml",
+   "items": 10,
+   "org": "Department of Health and Human Services",
+   "type": "Federal - Executive"
+  },
+  "therealcost.gov": {
+   "feed": "https://therealcost.gov/rss.xml",
+   "items": 10,
+   "org": "Department of Health and Human Services",
+   "type": "Federal - Executive"
+  },
+  "tox21.gov": {
+   "feed": "https://tox21.gov/feed",
+   "items": 10,
+   "org": "Department of Health and Human Services",
+   "type": "Federal - Executive"
+  },
+  "womenshealth.gov": {
+   "feed": "https://womenshealth.gov/rss.xml",
+   "items": 10,
+   "org": "Department of Health and Human Services",
+   "type": "Federal - Executive"
+  },
+  "youth.gov": {
+   "feed": "https://youth.gov/rss.xml",
+   "items": 10,
+   "org": "Department of Health and Human Services",
+   "type": "Federal - Executive"
+  },
+  "cbp.gov": {
+   "feed": "https://cbp.gov/rss.xml",
+   "items": 10,
+   "org": "Department of Homeland Security",
+   "type": "Federal - Executive"
+  },
+  "cisa.gov": {
+   "feed": "https://cisa.gov/rss.xml",
+   "items": 10,
+   "org": "Department of Homeland Security",
+   "type": "Federal - Executive"
+  },
+  "cybersecurity.gov": {
+   "feed": "https://cybersecurity.gov/rss.xml",
+   "items": 10,
+   "org": "Department of Homeland Security",
+   "type": "Federal - Executive"
+  },
+  "fleta.gov": {
+   "feed": "https://fleta.gov/rss.xml",
+   "items": 10,
+   "org": "Department of Homeland Security",
+   "type": "Federal - Executive"
+  },
+  "fletc.gov": {
+   "feed": "https://fletc.gov/rss.xml",
+   "items": 10,
+   "org": "Department of Homeland Security",
+   "type": "Federal - Executive"
+  },
+  "ice.gov": {
+   "feed": "https://ice.gov/rss.xml",
+   "items": 10,
+   "org": "Department of Homeland Security",
+   "type": "Federal - Executive"
+  },
+  "secretservice.gov": {
+   "feed": "https://secretservice.gov/rss.xml",
+   "items": 6,
+   "org": "Department of Homeland Security",
+   "type": "Federal - Executive"
+  },
+  "tsa.gov": {
+   "feed": "https://tsa.gov/rss.xml",
+   "items": 10,
+   "org": "Department of Homeland Security",
+   "type": "Federal - Executive"
+  },
+  "uscis.gov": {
+   "feed": "https://uscis.gov/rss.xml",
+   "items": 2,
+   "org": "Department of Homeland Security",
+   "type": "Federal - Executive"
+  },
+  "us-cert.gov": {
+   "feed": "https://us-cert.gov/rss.xml",
+   "items": 10,
+   "org": "Department of Homeland Security",
+   "type": "Federal - Executive"
+  },
+  "biometriccoe.gov": {
+   "feed": "https://fbibiospecs.fbi.gov/RSS",
+   "items": 15,
+   "org": "Department of Justice",
+   "type": "Federal - Executive"
+  },
+  "dsac.gov": {
+   "feed": "https://www.dsac.gov/RSS",
+   "items": 12,
+   "org": "Department of Justice",
+   "type": "Federal - Executive"
+  },
+  "fbi.gov": {
+   "feed": "https://www.fbi.gov/news/stories/RSS",
+   "items": 15,
+   "org": "Department of Justice",
+   "type": "Federal - Executive"
+  },
+  "fbijobs.gov": {
+   "feed": "https://www.fbijobs.gov/rss.xml",
+   "items": 15,
+   "org": "Department of Justice",
+   "type": "Federal - Executive"
+  },
+  "ic3.gov": {
+   "feed": "https://ic3.gov/PSA/rss",
+   "items": 5,
+   "org": "Department of Justice",
+   "type": "Federal - Executive"
+  },
+  "iprcenter.gov": {
+   "feed": "https://www.iprcenter.gov/RSS",
+   "items": 15,
+   "org": "Department of Justice",
+   "type": "Federal - Executive"
+  },
+  "justice.gov": {
+   "feed": "https://justice.gov/rss.xml",
+   "items": 10,
+   "org": "Department of Justice",
+   "type": "Federal - Executive"
+  },
+  "nicic.gov": {
+   "feed": "https://nicic.gov/rss.xml",
+   "items": 10,
+   "org": "Department of Justice",
+   "type": "Federal - Executive"
+  },
+  "rcfl.gov": {
+   "feed": "https://www.rcfl.gov/RSS",
+   "items": 15,
+   "org": "Department of Justice",
+   "type": "Federal - Executive"
+  },
+  "vcf.gov": {
+   "feed": "https://vcf.gov/rss.xml",
+   "items": 10,
+   "org": "Department of Justice",
+   "type": "Federal - Executive"
+  },
+  "usconsulate.gov": {
+   "feed": "https://www.usembassy.gov/feed/",
+   "items": 10,
+   "org": "Department of State",
+   "type": "Federal - Executive"
+  },
+  "usembassy.gov": {
+   "feed": "https://www.usembassy.gov/feed/",
+   "items": 10,
+   "org": "Department of State",
+   "type": "Federal - Executive"
+  },
+  "usmission.gov": {
+   "feed": "https://www.usembassy.gov/feed/",
+   "items": 10,
+   "org": "Department of State",
+   "type": "Federal - Executive"
+  },
+  "bia.gov": {
+   "feed": "https://bia.gov/rss.xml",
+   "items": 10,
+   "org": "Department of the Interior",
+   "type": "Federal - Executive"
+  },
+  "boem.gov": {
+   "feed": "https://boem.gov/rss.xml",
+   "items": 10,
+   "org": "Department of the Interior",
+   "type": "Federal - Executive"
+  },
+  "bsee.gov": {
+   "feed": "https://bsee.gov/rss.xml",
+   "items": 10,
+   "org": "Department of the Interior",
+   "type": "Federal - Executive"
+  },
+  "doioig.gov": {
+   "feed": "https://doioig.gov/rss.xml",
+   "items": 10,
+   "org": "Department of the Interior",
+   "type": "Federal - Executive"
+  },
+  "fws.gov": {
+   "feed": "https://fws.gov/rss.xml",
+   "items": 10,
+   "org": "Department of the Interior",
+   "type": "Federal - Executive"
+  },
+  "indianaffairs.gov": {
+   "feed": "https://indianaffairs.gov/rss.xml",
+   "items": 10,
+   "org": "Department of the Interior",
+   "type": "Federal - Executive"
+  },
+  "mtbs.gov": {
+   "feed": "https://mtbs.gov/rss.xml",
+   "items": 63,
+   "org": "Department of the Interior",
+   "type": "Federal - Executive"
+  },
+  "osmre.gov": {
+   "feed": "https://osmre.gov/rss.xml",
+   "items": 10,
+   "org": "Department of the Interior",
+   "type": "Federal - Executive"
+  },
+  "sierrawild.gov": {
+   "feed": "https://sierrawild.gov/index.xml",
+   "items": 44,
+   "org": "Department of the Interior",
+   "type": "Federal - Executive"
+  },
+  "cfius.gov": {
+   "feed": "https://cfius.gov/index.xml",
+   "items": 45,
+   "org": "Department of the Treasury",
+   "type": "Federal - Executive"
+  },
+  "cdfifund.gov": {
+   "feed": "https://cdfifund.gov/index.xml",
+   "items": 1402,
+   "org": "Department of the Treasury",
+   "type": "Federal - Executive"
+  },
+  "financialresearch.gov": {
+   "feed": "https://www.financialresearch.gov/feed.rss",
+   "items": 10,
+   "org": "Department of the Treasury",
+   "type": "Federal - Executive"
+  },
+  "fincen.gov": {
+   "feed": "https://fincen.gov/index.xml",
+   "items": 230,
+   "org": "Department of the Treasury",
+   "type": "Federal - Executive"
+  },
+  "irsauctions.gov": {
+   "feed": "https://irsauctions.gov/rss.xml",
+   "items": 172,
+   "org": "Department of the Treasury",
+   "type": "Federal - Executive"
+  },
+  "mymoney.gov": {
+   "feed": "https://mymoney.gov/index.xml",
+   "items": 337,
+   "org": "Department of the Treasury",
+   "type": "Federal - Executive"
+  },
+  "trumpaccounts.gov": {
+   "feed": "https://trumpaccounts.gov/index.xml",
+   "items": 7,
+   "org": "Department of the Treasury",
+   "type": "Federal - Executive"
+  },
+  "ttb.gov": {
+   "feed": "https://ttb.gov/rss.xml",
+   "items": 5,
+   "org": "Department of the Treasury",
+   "type": "Federal - Executive"
+  },
+  "eac.gov": {
+   "feed": "https://eac.gov/rss.xml",
+   "items": 10,
+   "org": "Election Assistance Commission",
+   "type": "Federal - Executive"
+  },
+  "energystar.gov": {
+   "feed": "https://energystar.gov/rss.xml",
+   "items": 10,
+   "org": "Environmental Protection Agency",
+   "type": "Federal - Executive"
+  },
+  "eeoc.gov": {
+   "feed": "https://eeoc.gov/rss.xml",
+   "items": 20,
+   "org": "Equal Employment Opportunity Commission",
+   "type": "Federal - Executive"
+  },
+  "nano.gov": {
+   "feed": "https://www.nano.gov/feed/",
+   "items": 10,
+   "org": "Executive Office of the President",
+   "type": "Federal - Executive"
+  },
+  "nepa.gov": {
+   "feed": "https://nepa.gov/rss.xml",
+   "items": 10,
+   "org": "Executive Office of the President",
+   "type": "Federal - Executive"
+  },
+  "nitrd.gov": {
+   "feed": "https://www.nitrd.gov/feed/",
+   "items": 10,
+   "org": "Executive Office of the President",
+   "type": "Federal - Executive"
+  },
+  "ustr.gov": {
+   "feed": "https://ustr.gov/rss.xml",
+   "items": 10,
+   "org": "Executive Office of the President",
+   "type": "Federal - Executive"
+  },
+  "wh.gov": {
+   "feed": "https://wh.gov/news/feed",
+   "items": 15,
+   "org": "Executive Office of the President",
+   "type": "Federal - Executive"
+  },
+  "whitehouse.gov": {
+   "feed": "https://whitehouse.gov/news/feed",
+   "items": 15,
+   "org": "Executive Office of the President",
+   "type": "Federal - Executive"
+  },
+  "fmc.gov": {
+   "feed": "https://www.fmc.gov/feed/",
+   "items": 3,
+   "org": "Federal Maritime Commission",
+   "type": "Federal - Executive"
+  },
+  "fmcs.gov": {
+   "feed": "https://www.fmcs.gov/feed/",
+   "items": 10,
+   "org": "Federal Mediation and Conciliation Service",
+   "type": "Federal - Executive"
+  },
+  "fmshrc.gov": {
+   "feed": "https://fmshrc.gov/rss.xml",
+   "items": 10,
+   "org": "Federal Mine Safety and Health Review Commission",
+   "type": "Federal - Executive"
+  },
+  "400yaahc.gov": {
+   "feed": "https://www.400yaahc.gov/feed/",
+   "items": 3,
+   "org": "General Services Administration",
+   "type": "Federal - Executive"
+  },
+  "acquisition.gov": {
+   "feed": "https://acquisition.gov/rss.xml",
+   "items": 10,
+   "org": "General Services Administration",
+   "type": "Federal - Executive"
+  },
+  "fai.gov": {
+   "feed": "https://fai.gov/rss.xml",
+   "items": 10,
+   "org": "General Services Administration",
+   "type": "Federal - Executive"
+  },
+  "gsa.gov": {
+   "feed": "https://gsa.gov/rss.xml",
+   "items": 10,
+   "org": "General Services Administration",
+   "type": "Federal - Executive"
+  },
+  "gsaig.gov": {
+   "feed": "https://gsaig.gov/news/feed",
+   "items": 10,
+   "org": "General Services Administration",
+   "type": "Federal - Executive"
+  },
+  "performance.gov": {
+   "feed": "https://performance.gov/feed.xml",
+   "items": 10,
+   "org": "General Services Administration",
+   "type": "Federal - Executive"
+  },
+  "sam.gov": {
+   "feed": "https://sam.gov/rss.xml",
+   "items": 10,
+   "org": "General Services Administration",
+   "type": "Federal - Executive"
+  },
+  "section508.gov": {
+   "feed": "https://section508.gov/feed.xml",
+   "items": 10,
+   "org": "General Services Administration",
+   "type": "Federal - Executive"
+  },
+  "informationliteracy.gov": {
+   "feed": "https://informationliteracy.gov/rss.xml",
+   "items": 2,
+   "org": "Institute of Museum and Library Services",
+   "type": "Federal - Executive"
+  },
+  "lsc.gov": {
+   "feed": "https://lsc.gov/rss.xml",
+   "items": 10,
+   "org": "Legal Services Corporation",
+   "type": "Federal - Executive"
+  },
+  "jusfc.gov": {
+   "feed": "https://jusfc.gov/feed",
+   "items": 10,
+   "org": "Japan-United States Friendship Commission",
+   "type": "Federal - Executive"
+  },
+  "nasa.gov": {
+   "feed": "https://www.nasa.gov/feed/",
+   "items": 10,
+   "org": "National Aeronautics and Space Administration",
+   "type": "Federal - Executive"
+  },
+  "archives.gov": {
+   "feed": "https://www.archives.gov/rss.xml",
+   "items": 10,
+   "org": "National Archives and Records Administration",
+   "type": "Federal - Executive"
+  },
+  "bidenwhitehouse.gov": {
+   "feed": "https://bidenwhitehouse.gov/feed",
+   "items": 10,
+   "org": "National Archives and Records Administration",
+   "type": "Federal - Executive"
+  },
+  "clintonlibrary.gov": {
+   "feed": "https://clintonlibrary.gov/rss.xml",
+   "items": 10,
+   "org": "National Archives and Records Administration",
+   "type": "Federal - Executive"
+  },
+  "eisenhowerlibrary.gov": {
+   "feed": "https://eisenhowerlibrary.gov/rss.xml",
+   "items": 3,
+   "org": "National Archives and Records Administration",
+   "type": "Federal - Executive"
+  },
+  "history.gov": {
+   "feed": "https://www.archives.gov/rss.xml",
+   "items": 10,
+   "org": "National Archives and Records Administration",
+   "type": "Federal - Executive"
+  },
+  "nara.gov": {
+   "feed": "https://www.archives.gov/rss.xml",
+   "items": 10,
+   "org": "National Archives and Records Administration",
+   "type": "Federal - Executive"
+  },
+  "nixonlibrary.gov": {
+   "feed": "https://nixonlibrary.gov/rss.xml",
+   "items": 10,
+   "org": "National Archives and Records Administration",
+   "type": "Federal - Executive"
+  },
+  "obamalibrary.gov": {
+   "feed": "https://obamalibrary.gov/rss.xml",
+   "items": 10,
+   "org": "National Archives and Records Administration",
+   "type": "Federal - Executive"
+  },
+  "amtrakoig.gov": {
+   "feed": "https://amtrakoig.gov/rss.xml",
+   "items": 10,
+   "org": "National Railroad Passenger Corporation, Office of Inspector General",
+   "type": "Federal - Executive"
+  },
+  "ncd.gov": {
+   "feed": "https://ncd.gov/feed.xml",
+   "items": 10,
+   "org": "National Council on Disability",
+   "type": "Federal - Executive"
+  },
+  "oshrc.gov": {
+   "feed": "https://www.oshrc.gov/feed/",
+   "items": 10,
+   "org": "Occupational Safety and Health Review Commission",
+   "type": "Federal - Executive"
+  },
+  "nbrc.gov": {
+   "feed": "https://nbrc.gov/rss.xml",
+   "items": 10,
+   "org": "Northern Border Regional Commission",
+   "type": "Federal - Executive"
+  },
+  "business.gov": {
+   "feed": "https://www.sba.gov/feed/",
+   "items": 10,
+   "org": "Small Business Administration",
+   "type": "Federal - Executive"
+  },
+  "sba.gov": {
+   "feed": "https://www.sba.gov/feed/",
+   "items": 10,
+   "org": "Small Business Administration",
+   "type": "Federal - Executive"
+  },
+  "nwbc.gov": {
+   "feed": "https://www.sba.gov/feed/",
+   "items": 10,
+   "org": "Small Business Administration",
+   "type": "Federal - Executive"
+  },
+  "sbir.gov": {
+   "feed": "https://sbir.gov/rss.xml",
+   "items": 10,
+   "org": "Small Business Administration",
+   "type": "Federal - Executive"
+  },
+  "prc.gov": {
+   "feed": "https://prc.gov/rss.xml",
+   "items": 10,
+   "org": "Postal Regulatory Commission",
+   "type": "Federal - Executive"
+  },
+  "scrc.gov": {
+   "feed": "https://scrc.gov/rss.xml",
+   "items": 10,
+   "org": "Southeast Crescent Regional Commission",
+   "type": "Federal - Executive"
+  },
+  "ssab.gov": {
+   "feed": "https://ssab.gov/rss.xml",
+   "items": 50,
+   "org": "Social Security Advisory Board",
+   "type": "Federal - Executive"
+  },
+  "stb.gov": {
+   "feed": "https://stb.gov/feed",
+   "items": 10,
+   "org": "Surface Transportation Board",
+   "type": "Federal - Executive"
+  },
+  "ustda.gov": {
+   "feed": "https://ustda.gov/feed/",
+   "items": 10,
+   "org": "Trade And Development Agency",
+   "type": "Federal - Executive"
+  },
+  "usadf.gov": {
+   "feed": "https://usadf.gov/rss.xml",
+   "items": 10,
+   "org": "United States African Development Foundation",
+   "type": "Federal - Executive"
+  },
+  "bbg.gov": {
+   "feed": "https://www.usagm.gov/feed/",
+   "items": 10,
+   "org": "United States Agency for Global Media",
+   "type": "Federal - Executive"
+  },
+  "ibb.gov": {
+   "feed": "https://www.usagm.gov/feed/",
+   "items": 10,
+   "org": "United States Agency for Global Media",
+   "type": "Federal - Executive"
+  },
+  "usagm.gov": {
+   "feed": "https://www.usagm.gov/feed/",
+   "items": 10,
+   "org": "United States Agency for Global Media",
+   "type": "Federal - Executive"
+  },
+  "voa.gov": {
+   "feed": "https://voa.gov/api/",
+   "items": 20,
+   "org": "United States Agency for Global Media",
+   "type": "Federal - Executive"
+  },
+  "dfc.gov": {
+   "feed": "https://dfc.gov/rss.xml",
+   "items": 10,
+   "org": "United States International Development Finance Corporation",
+   "type": "Federal - Executive"
+  },
+  "heritageabroad.gov": {
+   "feed": "https://www.heritageabroad.gov/feed",
+   "items": 8,
+   "org": "U.S. Commission for the Preservation of Americas Heritage Abroad",
+   "type": "Federal - Executive"
+  },
+  "cssbmb.gov": {
+   "feed": "https://cssbmb.gov/feed/",
+   "items": 8,
+   "org": "U.S. Commission on Civil Rights",
+   "type": "Federal - Executive"
+  },
+  "usccr.gov": {
+   "feed": "https://usccr.gov/feed",
+   "items": 10,
+   "org": "U.S. Commission on Civil Rights",
+   "type": "Federal - Executive"
+  },
+  "uspsoig.gov": {
+   "feed": "https://uspsoig.gov/rss.xml",
+   "items": 10,
+   "org": "United States Postal Service",
+   "type": "Federal - Executive"
+  },
+  "uscourts.gov": {
+   "feed": "https://uscourts.gov/feed",
+   "items": 10,
+   "org": "Administrative Office of the United States Courts",
+   "type": "Federal - Judicial"
+  },
+  "adams.gov": {
+   "feed": "https://adams.gov/index.xml",
+   "items": 2,
+   "org": "Adams Memorial Commission",
+   "type": "Federal - Legislative"
+  },
+  "aocoig.gov": {
+   "feed": "https://aocoig.gov/rss.xml",
+   "items": 7,
+   "org": "Architect of the Capitol, Office of Inspector General",
+   "type": "Federal - Legislative"
+  },
+  "fasab.gov": {
+   "feed": "https://fasab.gov/feed/",
+   "items": 4,
+   "org": "Government Accountability Office",
+   "type": "Federal - Legislative"
+  },
+  "fdlp.gov": {
+   "feed": "https://fdlp.gov/rss",
+   "items": 10,
+   "org": "Government Publishing Office",
+   "type": "Federal - Legislative"
+  },
+  "govinfo.gov": {
+   "feed": "https://govinfo.gov/rss.xml",
+   "items": 10,
+   "org": "Government Publishing Office",
+   "type": "Federal - Legislative"
+  },
+  "copyright.gov": {
+   "feed": "https://copyright.gov/rss.xml",
+   "items": 25,
+   "org": "Library of Congress",
+   "type": "Federal - Legislative"
+  },
+  "macpac.gov": {
+   "feed": "https://www.macpac.gov/feed/",
+   "items": 10,
+   "org": "Medicaid and CHIP Payment and Access Commission",
+   "type": "Federal - Legislative"
+  },
+  "medpac.gov": {
+   "feed": "https://www.medpac.gov/feed/",
+   "items": 10,
+   "org": "Medicare Payment Advisory Commission",
+   "type": "Federal - Legislative"
+  },
+  "stennis.gov": {
+   "feed": "https://stennis.gov/feed/",
+   "items": 10,
+   "org": "Stennis Center for Public Service",
+   "type": "Federal - Legislative"
+  },
+  "cecc.gov": {
+   "feed": "https://cecc.gov/rss.xml",
+   "items": 10,
+   "org": "United States House of Representatives",
+   "type": "Federal - Legislative"
+  },
+  "csce.gov": {
+   "feed": "https://csce.gov/rss.xml",
+   "items": 10,
+   "org": "United States House of Representatives",
+   "type": "Federal - Legislative"
+  },
+  "democraticleader.gov": {
+   "feed": "https://democraticleader.gov/rss.xml",
+   "items": 10,
+   "org": "United States House of Representatives",
+   "type": "Federal - Legislative"
+  },
+  "democraticwhip.gov": {
+   "feed": "https://democraticwhip.gov/rss.xml",
+   "items": 10,
+   "org": "United States House of Representatives",
+   "type": "Federal - Legislative"
+  },
+  "gop.gov": {
+   "feed": "https://gop.gov/feed",
+   "items": 10,
+   "org": "United States House of Representatives",
+   "type": "Federal - Legislative"
+  },
+  "gopleader.gov": {
+   "feed": "https://gopleader.gov/news/rss.aspx",
+   "items": 10,
+   "org": "United States House of Representatives",
+   "type": "Federal - Legislative"
+  },
+  "majorityleader.gov": {
+   "feed": "https://majorityleader.gov/news/rss.aspx",
+   "items": 10,
+   "org": "United States House of Representatives",
+   "type": "Federal - Legislative"
+  },
+  "minoritywhip.gov": {
+   "feed": "https://minoritywhip.gov/rss.xml",
+   "items": 10,
+   "org": "United States House of Representatives",
+   "type": "Federal - Legislative"
+  },
+  "republicanleader.gov": {
+   "feed": "https://republicanleader.gov/news/rss.aspx",
+   "items": 10,
+   "org": "United States House of Representatives",
+   "type": "Federal - Legislative"
+  },
+  "speaker.gov": {
+   "feed": "https://www.speaker.gov/feed/",
+   "items": 10,
+   "org": "United States House of Representatives",
+   "type": "Federal - Legislative"
+  },
+  "uscpoig.gov": {
+   "feed": "https://uscpoig.gov/rss.xml",
+   "items": 3,
+   "org": "U.S. Capitol Police, Office of the Inspector General",
+   "type": "Federal - Legislative"
+  },
+  "uscirf.gov": {
+   "feed": "https://uscirf.gov/rss.xml",
+   "items": 10,
+   "org": "U.S. Commission on International Religious Freedom",
+   "type": "Federal - Legislative"
+  }
+ }
+}
