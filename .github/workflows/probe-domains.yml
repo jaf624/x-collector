@@ -1,0 +1,25 @@
+name: probe-domains
+on:
+  workflow_dispatch: {}
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: 探测政府站群 RSS
+        run: python3 probe_domains.py
+      - name: 提交
+        run: |
+          git add data/probe_result.json
+          if ! git diff --staged --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "4189828+github-actions[bot]@users.noreply.github.com"
+            git commit -m "probe: gov 站群 RSS 探测 $(date -u +%Y%m%d)"
+            for i in 1 2 3; do git pull --rebase origin main && git push && break || { echo retry $i; sleep 6; }; done
+          fi
