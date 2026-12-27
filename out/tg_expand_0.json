@@ -3,11 +3,21 @@
  "alive": 35,
  "domains": [
   {
+   "host": "ganjingworld.com",
+   "channels": 4,
+   "by": [
+    "djynews",
+    "ntdchinese",
+    "roc1912",
+    "xinjiyuan9"
+   ]
+  },
+  {
    "host": "telegra.ph",
    "channels": 3,
    "by": [
     "roc1912",
-    "times001",
+    "xinjiyuan9",
     "youarenotalonehk"
    ]
   },
@@ -30,11 +40,11 @@
    ]
   },
   {
-   "host": "ganjingworld.com",
+   "host": "bilibili.com",
    "channels": 2,
    "by": [
-    "roc1912",
-    "xinjiyuan9"
+    "chinesenationalsocialism",
+    "xuexi_china"
    ]
   },
   {
@@ -70,7 +80,35 @@
    ]
   },
   {
+   "host": "minghui.org",
+   "channels": 1,
+   "by": [
+    "xinjiyuan9"
+   ]
+  },
+  {
+   "host": "finance.creaders.net",
+   "channels": 1,
+   "by": [
+    "times001"
+   ]
+  },
+  {
+   "host": "news.creaders.net",
+   "channels": 1,
+   "by": [
+    "times001"
+   ]
+  },
+  {
    "host": "rfi.fr",
+   "channels": 1,
+   "by": [
+    "times001"
+   ]
+  },
+  {
+   "host": "sports.creaders.net",
    "channels": 1,
    "by": [
     "times001"
@@ -155,6 +193,13 @@
   },
   {
    "host": "change.org",
+   "channels": 1,
+   "by": [
+    "hk_schedule"
+   ]
+  },
+  {
+   "host": "e-services.judiciary.hk",
    "channels": 1,
    "by": [
     "hk_schedule"
@@ -263,13 +308,6 @@
    "channels": 1,
    "by": [
     "hkposter777"
-   ]
-  },
-  {
-   "host": "bilibili.com",
-   "channels": 1,
-   "by": [
-    "chinesenationalsocialism"
    ]
   },
   {
@@ -424,13 +462,18 @@
  "raw": {
   "domains": {
    "xinjiyuan9": [
-    "ganjingworld.com"
-   ],
-   "times001": [
-    "rfi.fr",
+    "ganjingworld.com",
+    "minghui.org",
     "telegra.ph"
    ],
+   "times001": [
+    "finance.creaders.net",
+    "news.creaders.net",
+    "rfi.fr",
+    "sports.creaders.net"
+   ],
    "ntdchinese": [
+    "ganjingworld.com",
     "ntdtv.com"
    ],
    "voachinese": [
@@ -439,10 +482,12 @@
    ],
    "xuexi_china": [
     "archive.ph",
+    "bilibili.com",
     "megalodon.jp"
    ],
    "djynews": [
-    "epochtimes.com"
+    "epochtimes.com",
+    "ganjingworld.com"
    ],
    "aliyun_4k_movies": [
     "alipan.com",
@@ -455,6 +500,7 @@
    "hk_schedule": [
     "call4hk.us",
     "change.org",
+    "e-services.judiciary.hk",
     "fb.com",
     "gofund.me",
     "instagr.am",
