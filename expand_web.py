@@ -24,42 +24,52 @@ UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.3
       "Accept-Language": "en-US,en;q=0.9,zh-CN;q=0.8"}
 
 GDELT = "https://api.gdeltproject.org/api/v2/doc/doc"
-SLEEP = 6.5           # GDelt 硬限速：1 次 / 5 秒
+SLEEP = 5.5           # GDelt 硬限速：1 次 / 5 秒
 MAXREC = 250
 WORKERS = 16
 
 # 主题词表：全部为中性情报题材，不用带立场的表述
 TOPICS = [
-    ("export_control",   '"export control" semiconductor'),
-    ("rare_earth",       '"rare earth" export restriction'),
-    ("critical_minerals", '"critical minerals" supply'),
-    ("mil_exercise",     '"military exercise" Pacific'),
-    ("defense_contract", '"defense contract" procurement'),
-    ("cyber_espionage",  '"cyber espionage" campaign'),
-    ("sanctions",        '"sanctions" evasion network'),
-    ("maritime",         '"maritime security" sea'),
-    ("infra_attack",     '"critical infrastructure" cyberattack'),
-    ("drone_war",        '"drone" strike military'),
-    ("hypersonic",       '"hypersonic" missile test'),
-    ("arms_transfer",    '"arms sale" transfer'),
-    ("intel_report",     '"intelligence report" assessment'),
-    ("instability",      '"coup" unrest government'),
-    ("supply_chain",     '"supply chain" chokepoint'),
-    ("semiconductor",    '"chip" fab technology ban'),
-    ("energy_security",  '"energy security" LNG pipeline'),
-    ("food_security",    '"food security" grain export'),
-    ("border",           '"border tension" troops'),
-    ("nuclear",          '"nuclear program" IAEA'),
-    ("space_mil",        '"space" military satellite'),
-    ("data_leak",        '"data leak" breach records'),
-    ("disinfo",          '"disinformation" campaign network'),
-    ("election",         '"election interference" foreign'),
-    ("terror",           '"terror attack" plot'),
-    ("migration",        '"migration" border crisis'),
-    ("strait",           '"Taiwan Strait" military'),
-    ("south_china_sea",  '"South China Sea" coast guard'),
-    ("belt_road",        '"Belt and Road" port debt'),
-    ("currency",         '"currency" devaluation capital'),
+    ("export_control",   "export control"),
+    ("rare_earth",       "rare earth"),
+    ("critical_minerals","critical minerals"),
+    ("semiconductor",    "semiconductor export"),
+    ("chip_ban",         "chip ban"),
+    ("sanctions",        "sanctions"),
+    ("mil_exercise",     "military exercise"),
+    ("defense_contract", "defense contract"),
+    ("arms_transfer",    "arms sale"),
+    ("cyber_espionage",  "cyber espionage"),
+    ("infra_attack",     "critical infrastructure attack"),
+    ("drone_war",        "drone strike"),
+    ("hypersonic",       "hypersonic missile"),
+    ("maritime",         "maritime security"),
+    ("south_china_sea",  "South China Sea"),
+    ("taiwan_strait",    "Taiwan Strait"),
+    ("nuclear",          "nuclear program"),
+    ("iaea",             "IAEA inspection"),
+    ("intel_report",     "intelligence assessment"),
+    ("coup",             "coup attempt"),
+    ("protest",          "mass protest"),
+    ("terror",           "terror plot"),
+    ("migration",        "border crisis"),
+    ("energy_security",  "energy security"),
+    ("lng",              "LNG terminal"),
+    ("grain",            "grain export"),
+    ("supply_chain",     "supply chain"),
+    ("chokepoint",       "shipping chokepoint"),
+    ("belt_road",        "Belt and Road"),
+    ("debt",             "sovereign debt"),
+    ("currency",         "currency devaluation"),
+    ("disinfo",          "disinformation campaign"),
+    ("election",         "election interference"),
+    ("data_leak",        "data breach"),
+    ("ransomware",       "ransomware attack"),
+    ("space_mil",        "military satellite"),
+    ("hypersonic_test",  "missile test"),
+    ("wargame",          "war game"),
+    ("border_tension",   "border tension"),
+    ("coup_belt",        "junta military"),
 ]
 
 FEED_PATHS = ["/feed", "/feed/", "/rss", "/rss.xml", "/feed.xml", "/atom.xml",
@@ -105,6 +115,32 @@ def gdelt(q):
                 print("  gdelt fail %s: %s" % (q[:30], e))
             time.sleep(SLEEP)
     return []
+
+
+
+def news_rss(topic_q):
+    """Google News + Bing News RSS 的 source 域名，返回 {domain}"""
+    doms = set()
+    q = urllib.parse.quote(topic_q)
+    urls = [
+        "https://news.google.com/rss/search?q=%s&hl=en-US&gl=US&ceid=US:en" % q,
+        "https://www.bing.com/news/search?q=%s&format=RSS" % q,
+    ]
+    for u in urls:
+        try:
+            body = http(u, timeout=25, limit=1500000)
+        except Exception:
+            continue
+        # Google: <source url="https://site">；Bing: <link>https://site/...</link>
+        for m in re.finditer(r'<source[^>]+url="(https?://[^"]+)"', body, re.I):
+            d = urllib.parse.urlparse(m.group(1)).netloc.lower().replace("www.", "").strip(".")
+            if d and "." in d:
+                doms.add(d)
+        for m in re.finditer(r"<link>(https?://[^<]+)</link>", body, re.I):
+            d = urllib.parse.urlparse(m.group(1)).netloc.lower().replace("www.", "").strip(".")
+            if d and "." in d and "bing.com" not in d and "google.com" not in d:
+                doms.add(d)
+    return doms
 
 
 def looks_feed(x):
@@ -163,12 +199,15 @@ def main():
     dom_topics = {}
     per_topic = {}
     for i, (tag, q) in enumerate(TOPICS, 1):
-        doms = gdelt(q)
-        per_topic[tag] = len(doms)
-        for d in doms:
+        doms = gdelt(q) if os.environ.get("ENABLE_GDELT") == "1" else []
+        same = news_rss(q)
+        got = set(doms) | same
+        per_topic[tag] = {"gdelt": len(doms), "news": len(same)}
+        for d in got:
             dom_topics.setdefault(d, set()).add(tag)
-        print("  [%02d/%d] %-18s 命中 %3d 篇 / 累计域名 %4d" % (i, len(TOPICS), tag, len(doms), len(dom_topics)))
-        time.sleep(SLEEP)
+        print("  [%02d/%d] %-18s gdelt %3d + news %3d = %4d 域名，累计 %5d"
+              % (i, len(TOPICS), tag, len(doms), len(same), len(got), len(dom_topics)))
+        time.sleep(2.0)
 
     # 过滤：已存在 / 明显非内容站
     DROP = ("facebook.com", "twitter.com", "x.com", "youtube.com", "instagram.com", "linkedin.com",
