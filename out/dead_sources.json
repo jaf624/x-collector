@@ -1,26 +1,23 @@
 {
- "ts": "2026-12-28T06:45:09+00:00Z",
- "dead": [],
+ "ts": "2026-12-28T22:33:36+00:00Z",
+ "dead": [
+  [
+   "ofac.treasury.gov",
+   "HTTP 404"
+  ],
+  [
+   "elcomercio.pe",
+   "HTTP 404"
+  ]
+ ],
  "suspect": [
+  [
+   "thesentry.org",
+   "HTTP 403"
+  ],
   [
    "www.nature.com",
    "HTTP 503"
-  ],
-  [
-   "energyandcleanair.org",
-   "HTTP 415"
-  ],
-  [
-   "hackread.com",
-   "HTTP 415"
-  ],
-  [
-   "navalnews.com",
-   "HTTP 503"
-  ],
-  [
-   "19fortyfive.com",
-   "HTTP 415"
   ]
  ]
 }
