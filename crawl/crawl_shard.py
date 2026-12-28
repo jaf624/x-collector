@@ -169,19 +169,29 @@ def trust_score(body, source="", host=""):
 
 
 def host_quota(name, host):
-    """自适应配额：按源历史正文达标率调每源条目上限（OODA 环的"评估-决策"）"""
+    """自适应配额：按源历史达标率 + 线索率定每源条目上限。
+
+    2026-12-28 修复：旧实现先用标题名匹配 host_scores，而那张表的键 99.7%
+    是标题串、只有 7 个是域名，导致 1363 个源几乎全部走默认 60 条额度，
+    新源一进来就灌满配额（hoodline 一轮 464 条、可用率 1.5%）。
+    现在只认域名键，未测过的源给 12 条试探额度，抓不出自动降档。
+    """
     hs = _model().get("host_scores") or {}
-    info = hs.get((name or "")[:60]) or hs.get((host or "")[:80])
+    h = (host or "").lower().replace("www.", "")
+    info = hs.get(h)
     if not info:
-        return 60
+        return 12                      # 新源试探额度，不占老大配额
     rate = info.get("ok_rate")
     if rate is None:
-        return 60
+        return 12
+    lead = info.get("lead_rate", 0) or 0
     if rate < 0.10:
-        return 15
+        return 5                       # 基本停抓，只留观察位
     if rate < 0.25:
+        return 15
+    if rate < 0.50:
         return 30
-    return 60
+    return 60 if lead > 0 else 45      # 达标但从不产线索的，压 15 条
 
 
 def _ts(s):
