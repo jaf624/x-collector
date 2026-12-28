@@ -13,38 +13,12 @@
    ]
   },
   {
-   "host": "telegra.ph",
-   "channels": 3,
-   "by": [
-    "roc1912",
-    "xinjiyuan9",
-    "youarenotalonehk"
-   ]
-  },
-  {
    "host": "gofund.me",
    "channels": 3,
    "by": [
     "britonshk",
     "hk_schedule",
     "hkposter777"
-   ]
-  },
-  {
-   "host": "points-media.com",
-   "channels": 3,
-   "by": [
-    "britonshk",
-    "hkaiduk",
-    "thepointsglobal"
-   ]
-  },
-  {
-   "host": "bilibili.com",
-   "channels": 2,
-   "by": [
-    "chinesenationalsocialism",
-    "xuexi_china"
    ]
   },
   {
@@ -80,45 +54,40 @@
    ]
   },
   {
-   "host": "minghui.org",
-   "channels": 1,
+   "host": "points-media.com",
+   "channels": 2,
    "by": [
-    "xinjiyuan9"
+    "hkaiduk",
+    "thepointsglobal"
    ]
   },
   {
-   "host": "finance.creaders.net",
+   "host": "telegra.ph",
+   "channels": 2,
+   "by": [
+    "roc1912",
+    "youarenotalonehk"
+   ]
+  },
+  {
+   "host": "archina.com",
    "channels": 1,
    "by": [
     "times001"
    ]
   },
   {
-   "host": "news.creaders.net",
+   "host": "ishare.ifeng.com",
    "channels": 1,
    "by": [
     "times001"
    ]
   },
   {
-   "host": "rfi.fr",
+   "host": "sasac.gov.cn",
    "channels": 1,
    "by": [
     "times001"
-   ]
-  },
-  {
-   "host": "sports.creaders.net",
-   "channels": 1,
-   "by": [
-    "times001"
-   ]
-  },
-  {
-   "host": "ntdtv.com",
-   "channels": 1,
-   "by": [
-    "ntdchinese"
    ]
   },
   {
@@ -136,7 +105,7 @@
    ]
   },
   {
-   "host": "archive.ph",
+   "host": "bililibi.net",
    "channels": 1,
    "by": [
     "xuexi_china"
@@ -287,6 +256,13 @@
    "channels": 1,
    "by": [
     "hkposter777"
+   ]
+  },
+  {
+   "host": "bilibili.com",
+   "channels": 1,
+   "by": [
+    "chinesenationalsocialism"
    ]
   },
   {
@@ -441,27 +417,22 @@
  "raw": {
   "domains": {
    "xinjiyuan9": [
-    "ganjingworld.com",
-    "minghui.org",
-    "telegra.ph"
+    "ganjingworld.com"
    ],
    "times001": [
-    "finance.creaders.net",
-    "news.creaders.net",
-    "rfi.fr",
-    "sports.creaders.net"
+    "archina.com",
+    "ishare.ifeng.com",
+    "sasac.gov.cn"
    ],
    "ntdchinese": [
-    "ganjingworld.com",
-    "ntdtv.com"
+    "ganjingworld.com"
    ],
    "voachinese": [
     "%e6%9b%b4%e5%a4%9a%ef%bc%9avoachinese.com",
     "voachinese.com"
    ],
    "xuexi_china": [
-    "archive.ph",
-    "bilibili.com"
+    "bililibi.net"
    ],
    "djynews": [
     "ganjingworld.com"
@@ -489,7 +460,6 @@
     "indexoncensorship.org",
     "patreon.com",
     "payme.hsbc",
-    "points-media.com",
     "reuters.com",
     "threads.com"
    ],
