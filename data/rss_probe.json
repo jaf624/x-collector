@@ -1,5 +1,5 @@
 {
- "probed_at": "2026-12-28T10:45:23.873519Z",
+ "probed_at": "2026-12-28T11:08:11.962437Z",
  "results": [
   {
    "name": "GNEWS-路透",
@@ -173,10 +173,10 @@
      "resolved": false
     },
     {
-     "title": "China Plans Controls for Solar, Battery Output Capacity in 2",
-     "date": "2026-12-26",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR1JyRmpHTGhKZXBSS",
-     "real": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR1JyRmpHTGhKZXBSSXdRLXV1N1FjNktweERkM",
+     "title": "China Tightens Corporate Payment Controls Following Cyberatt",
+     "date": "2026-12-28",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX1pQb2VNRE42RVpOQ",
+     "real": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX1pQb2VNRE42RVpOQ0F0a0dTbTZONDJzakFnZ",
      "resolved": false
     }
    ]
@@ -184,9 +184,47 @@
   {
    "name": "GNEWS-日经",
    "url": "https://news.google.com/rss/search?q=site%3Aasia.nikkei.com%20%28china%20OR%20chinese%29&hl=en-US&gl=US&ceid=US:en",
-   "status": 429,
-   "items": 0,
-   "is_feed": false
+   "status": 200,
+   "items": 100,
+   "is_feed": true,
+   "sample": "Trump says he will let China chip curb bill become law without signing it - Nikkei Asia",
+   "diag": [
+    {
+     "title": "Trump says he will let China chip curb bill become law witho",
+     "date": "2026-12-27",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNdFNxT1ZFTEc1UnNUT",
+     "real": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNdFNxT1ZFTEc1UnNUT21aNnF2T1gwcER3QjZLV",
+     "resolved": false
+    },
+    {
+     "title": "China's DeepSeek, Moonshot AI adopt Huawei chips to cut Nvid",
+     "date": "2026-12-27",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPa2lhanE4QkpCbm1vc",
+     "real": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPa2lhanE4QkpCbm1vc3BnQ09yY1I5RGxtOHBHN",
+     "resolved": false
+    },
+    {
+     "title": "China's local SOE bond yields near two-year high - Nikkei As",
+     "date": "2026-12-28",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbk16TnZleW56cENCb",
+     "real": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbk16TnZleW56cENCbmlnNmc5a3M2QmNvdlVGY",
+     "resolved": false
+    },
+    {
+     "title": "Young Chinese turn back to handwritten notebooks in age of A",
+     "date": "2026-12-27",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZ0d6MU5WbWJZUEtDZ",
+     "real": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZ0d6MU5WbWJZUEtDZ2ZlTHhnclRtYWlvLUFxQ",
+     "resolved": false
+    },
+    {
+     "title": "China's industrial profit growth slows to 3-month low in Nov",
+     "date": "2026-12-27",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNelBldFNjT3lqM25FS",
+     "real": "https://news.google.com/rss/articles/CBMingFBVV95cUxNelBldFNjT3lqM25FSjgtV0RXNi1yMmVKeTMxW",
+     "resolved": false
+    }
+   ]
   },
   {
    "name": "GNEWS-金融时报",
@@ -326,47 +364,9 @@
   {
    "name": "GNEWS-经济学人",
    "url": "https://news.google.com/rss/search?q=site%3Aeconomist.com%20%28china%20OR%20chinese%29&hl=en-US&gl=US&ceid=US:en",
-   "status": 200,
-   "items": 100,
-   "is_feed": true,
-   "sample": "Can America beat China in open AI models? - The Economist",
-   "diag": [
-    {
-     "title": "Can America beat China in open AI models? - The Economist",
-     "date": "2026-12-27",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNejBXcF9EVC1ZSGV6R",
-     "real": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNejBXcF9EVC1ZSGV6RkFsYlNxaEZUUk5ZTFJTX",
-     "resolved": false
-    },
-    {
-     "title": "China has an anaconda strategy for unifying with Taiwan - Th",
-     "date": "2026-12-24",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZG9XZUhlWjVielJWa",
-     "real": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZG9XZUhlWjVielJWaDk0YVlBNzFRTFF5bzNKb",
-     "resolved": false
-    },
-    {
-     "title": "The World in Brief: Russia-Ukraine Christmas ceasefire frays",
-     "date": "2026-12-25",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRVM0MGpkUUg3bjI4V",
-     "real": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRVM0MGpkUUg3bjI4V0NNbmxad09sZDR5V2ROc",
-     "resolved": false
-    },
-    {
-     "title": "Why China loves “Turandot”, an opera that paints it as barba",
-     "date": "2026-12-24",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU0pWZnNhSDFwVWY0d",
-     "real": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU0pWZnNhSDFwVWY0d0stbWFyaElkUGVWRUtlW",
-     "resolved": false
-    },
-    {
-     "title": "Global public opinion is shifting in China’s favour - The Ec",
-     "date": "2026-11-18",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNS3U2clZOak5MbExoY",
-     "real": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNS3U2clZOak5MbExoYjR2UXRreFFCU2hPVUdtS",
-     "resolved": false
-    }
-   ]
+   "status": 429,
+   "items": 0,
+   "is_feed": false
   },
   {
    "name": "GNEWS-路透-China",
