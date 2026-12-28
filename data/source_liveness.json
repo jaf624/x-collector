@@ -1,28 +1,28 @@
 {
- "probed_at": "2026-12-21T10:28:12",
+ "probed_at": "2026-12-28T11:18:21",
  "total_sources": 1050,
- "probed": 794,
+ "probed": 798,
  "counts": {
-  "alive": 409,
+  "alive": 404,
   "stale": 67,
-  "dead": 236,
-  "empty": 66
+  "dead": 244,
+  "empty": 67
  },
  "alive_but_stale": 67,
  "fresh_all": {
-  "le7": 348,
-  "8_30": 23,
-  "31_45": 6,
+  "le7": 324,
+  "8_30": 46,
+  "31_45": 4,
   "gt45": 67,
-  "unknown": 334
+  "unknown": 341
  },
  "fresh_alive": {
-  "le7": 348,
-  "8_30": 23,
-  "31_45": 6,
+  "le7": 324,
+  "8_30": 46,
+  "31_45": 4,
   "gt45": 67,
-  "unknown": 32
+  "unknown": 30
  },
- "alive_fresh7_share": 0.438,
- "secs": 49.3
+ "alive_fresh7_share": 0.406,
+ "secs": 64.3
 }
