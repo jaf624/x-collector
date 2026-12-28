@@ -4780,16 +4780,17 @@
   "mode": "full",
   "region": "over",
   "bookmarks": 2,
-  "feed_url": null,
+  "feed_url": "https://ipac.global/feed.xml",
   "kind": null,
-  "status": "need_jina",
+  "status": "active",
   "latest": null,
   "recent30": 0,
   "china_hits": 0,
   "grade": "B",
   "last_probe": "2026-12-28T11:03:00.956540",
-  "last_probe_status": -1,
-  "last_probe_items": 0
+  "last_probe_status": 200,
+  "last_probe_items": 0,
+  "recovered_at": "2026-12-28"
  },
  {
   "host": "hkdc.us",
