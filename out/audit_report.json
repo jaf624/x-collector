@@ -1,26 +1,27 @@
 {
- "ts": "2026-12-27T18:09:14+00:00Z",
+ "ts": "2026-12-28T06:45:09+00:00Z",
  "sitemap": {
-  "gen": "2026-12-27T13:25:56.565646+00:00",
-  "age_h": 4.7,
-  "items": 900,
+  "gen": "2026-12-28T01:13:46.374162+00:00",
+  "age_h": 5.5,
+  "items": 886,
   "sites_cfg": 163,
-  "urls": 2236,
-  "body_ok": 900,
-  "drop_short": 340,
-  "img_ok": 818,
-  "dup_title": 40,
-  "stale": 299,
-  "topic_avg": 0.5464,
-  "dup_ratio": 0.0426,
-  "img_ratio": 0.9089,
+  "urls": 2172,
+  "body_ok": 886,
+  "drop_short": 310,
+  "img_ok": 793,
+  "dup_title": 38,
+  "stale": 314,
+  "topic_avg": 0.5424,
+  "dup_ratio": 0.0411,
+  "img_ratio": 0.895,
   "quota": 2390,
-  "pool_fill": 0.936,
-  "short_ratio": 0.2742,
+  "pool_fill": 0.909,
+  "short_ratio": 0.2592,
   "sites_zero": [
    "www.manilatimes.net",
    "aviationweek.com",
    "www.nist.gov",
+   "eeas.europa.eu",
    "news.un.org",
    "wilsoncenter.org",
    "www.voanews.com",
@@ -28,14 +29,18 @@
    "www.fbi.gov",
    "www.nato.int",
    "www.bbc.com",
+   "www.theregister.com",
    "schneier.com",
    "timesofindia.indiatimes.com",
    "www.bloomberg.com",
+   "www.whitehouse.gov",
+   "whitehouse.gov",
    "www.janes.com",
    "navalnews.com",
    "www.themoscowtimes.com",
    "thehackernews.com",
    "www.defenseone.com",
+   "rand.org",
    "www.hindustantimes.com",
    "fpri.org",
    "www.worldoil.com",
@@ -44,6 +49,7 @@
    "www.nikkei.com",
    "www.militaryaerospace.com",
    "www.woodmac.com",
+   "www.infosecurity-magazine.com",
    "oilprice.com",
    "www.state.gov",
    "semiengineering.com",
@@ -56,10 +62,9 @@
    "ucdp.uu.se",
    "arstechnica.com",
    "thediplomat.com",
-   "www.c4isrnet.com",
+   "www.dw.com",
    "www.rigzone.com",
    "www.bellingcat.com",
-   "www.mofa.gov.vn",
    "www.al-monitor.com",
    "usali.org",
    "www.rivieramm.com",
@@ -86,6 +91,7 @@
    "www.asahi.com",
    "www.chosun.com",
    "www.upstreamonline.com",
+   "tradewindsnews.com",
    "www.folha.uol.com.br",
    "justice.gov"
   ]
@@ -93,9 +99,9 @@
  "feed": {
   "feeds_active": 91,
   "probe_n": 91,
-  "ok": 87,
+  "ok": 86,
   "dead_n": 0,
-  "suspect_n": 4,
+  "suspect_n": 5,
   "dead": [],
   "suspect": [
    [
@@ -111,6 +117,10 @@
     "HTTP 415"
    ],
    [
+    "navalnews.com",
+    "HTTP 503"
+   ],
+   [
     "19fortyfive.com",
     "HTTP 415"
    ]
@@ -122,25 +132,32 @@
  "issues": [
   {
    "level": "P1",
+   "code": "IMG_LOW",
+   "detail": "配图率 89.5% 低于 90%"
+  },
+  {
+   "level": "P1",
    "code": "TOPIC_ZERO",
    "detail": "有 1 条主题分为 0"
   },
   {
    "level": "P2",
    "code": "SITE_ZERO",
-   "detail": "70/163 站本轮零产出（需区分窗口内无稿 / 解析坏）：www.manilatimes.net,aviationweek.com,www.nist.gov,news.un.org,wilsoncenter.org,www.voanews.com,www.chinatimes.com,www.fbi.gov,www.nato.int,www.bbc.com"
+   "detail": "76/163 站本轮零产出（需区分窗口内无稿 / 解析坏）：www.manilatimes.net,aviationweek.com,www.nist.gov,eeas.europa.eu,news.un.org,wilsoncenter.org,www.voanews.com,www.chinatimes.com,www.fbi.gov,www.nato.int"
   }
  ],
- "score": 89,
+ "score": 81,
  "review": {
-  "prev_ts": "2026-12-27T05:52:13+00:00Z",
+  "prev_ts": "2026-12-27T18:09:14+00:00Z",
   "prev_score": 89,
   "carried_over": [
    "SITE_ZERO",
    "TOPIC_ZERO"
   ],
   "fixed_since_prev": [],
-  "new": []
+  "new": [
+   "IMG_LOW"
+  ]
  },
  "fix_actions": []
 }
