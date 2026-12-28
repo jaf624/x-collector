@@ -1,18 +1,20 @@
 {
- "feed": 1076,
- "todo": 909,
- "ok": 0,
- "fail": 80,
- "gnews_indexed": 6,
- "direct_n": 1070,
- "direct_body": 691,
- "direct_rate": 0.646,
- "comments_hit": 0,
+ "feed": 923,
+ "todo": 776,
+ "ok": 1,
+ "fail": 79,
+ "gnews_indexed": 59,
+ "direct_n": 864,
+ "direct_body": 575,
+ "direct_rate": 0.666,
+ "comments_hit": 1,
  "reasons": {
-  "no_long_paragraph": 80
+  "no_long_paragraph": 75,
+  "net": 3,
+  "offtopic": 1
  },
  "resolved": 0,
- "remain_empty": 915,
- "secs": 12.6,
- "ts": "2026-12-28T02:37:41Z"
+ "remain_empty": 834,
+ "secs": 12.2,
+ "ts": "2026-12-28T10:44:30Z"
 }
