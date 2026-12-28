@@ -3,13 +3,12 @@
  "alive": 35,
  "domains": [
   {
-   "host": "ganjingworld.com",
-   "channels": 4,
+   "host": "telegra.ph",
+   "channels": 3,
    "by": [
-    "djynews",
-    "ntdchinese",
     "roc1912",
-    "xinjiyuan9"
+    "xinjiyuan9",
+    "youarenotalonehk"
    ]
   },
   {
@@ -19,6 +18,30 @@
     "britonshk",
     "hk_schedule",
     "hkposter777"
+   ]
+  },
+  {
+   "host": "epochtimes.com",
+   "channels": 2,
+   "by": [
+    "djynews",
+    "xinjiyuan9"
+   ]
+  },
+  {
+   "host": "ganjingworld.com",
+   "channels": 2,
+   "by": [
+    "roc1912",
+    "xinjiyuan9"
+   ]
+  },
+  {
+   "host": "ntdtv.com",
+   "channels": 2,
+   "by": [
+    "ntdchinese",
+    "xinjiyuan9"
    ]
   },
   {
@@ -62,39 +85,38 @@
    ]
   },
   {
-   "host": "telegra.ph",
-   "channels": 2,
+   "host": "%e4%b8%89%e9%80%80%e9%82%ae%e7%ae%b1%ef%bc%9asantui@tuidang.org",
+   "channels": 1,
    "by": [
-    "roc1912",
-    "youarenotalonehk"
+    "xinjiyuan9"
    ]
   },
   {
-   "host": "archina.com",
+   "host": "aboluowang.com",
+   "channels": 1,
+   "by": [
+    "xinjiyuan9"
+   ]
+  },
+  {
+   "host": "tuidang.epochtimes.com",
+   "channels": 1,
+   "by": [
+    "xinjiyuan9"
+   ]
+  },
+  {
+   "host": "cn.nytimes.com",
    "channels": 1,
    "by": [
     "times001"
    ]
   },
   {
-   "host": "ishare.ifeng.com",
+   "host": "rfi.fr",
    "channels": 1,
    "by": [
     "times001"
-   ]
-  },
-  {
-   "host": "sasac.gov.cn",
-   "channels": 1,
-   "by": [
-    "times001"
-   ]
-  },
-  {
-   "host": "%e6%9b%b4%e5%a4%9a%ef%bc%9avoachinese.com",
-   "channels": 1,
-   "by": [
-    "voachinese"
    ]
   },
   {
@@ -105,7 +127,7 @@
    ]
   },
   {
-   "host": "bililibi.net",
+   "host": "rfi.my",
    "channels": 1,
    "by": [
     "xuexi_china"
@@ -130,6 +152,13 @@
    "channels": 1,
    "by": [
     "aliyun_4k_movies"
+   ]
+  },
+  {
+   "host": "renminbao.com",
+   "channels": 1,
+   "by": [
+    "renminbao1"
    ]
   },
   {
@@ -322,6 +351,13 @@
    ]
   },
   {
+   "host": "denean.com",
+   "channels": 1,
+   "by": [
+    "dragonsden2k"
+   ]
+  },
+  {
    "host": "%e4%ba%86%e8%a7%a3%e8%a9%b3%e6%83%85%ef%bc%9ahkaid.org.uk",
    "channels": 1,
    "by": [
@@ -417,30 +453,37 @@
  "raw": {
   "domains": {
    "xinjiyuan9": [
-    "ganjingworld.com"
+    "%e4%b8%89%e9%80%80%e9%82%ae%e7%ae%b1%ef%bc%9asantui@tuidang.org",
+    "aboluowang.com",
+    "epochtimes.com",
+    "ganjingworld.com",
+    "ntdtv.com",
+    "telegra.ph",
+    "tuidang.epochtimes.com"
    ],
    "times001": [
-    "archina.com",
-    "ishare.ifeng.com",
-    "sasac.gov.cn"
+    "cn.nytimes.com",
+    "rfi.fr"
    ],
    "ntdchinese": [
-    "ganjingworld.com"
+    "ntdtv.com"
    ],
    "voachinese": [
-    "%e6%9b%b4%e5%a4%9a%ef%bc%9avoachinese.com",
     "voachinese.com"
    ],
    "xuexi_china": [
-    "bililibi.net"
+    "rfi.my"
    ],
    "djynews": [
-    "ganjingworld.com"
+    "epochtimes.com"
    ],
    "aliyun_4k_movies": [
     "alipan.com",
     "pan.baidu.com",
     "pan.quark.cn"
+   ],
+   "renminbao1": [
+    "renminbao.com"
    ],
    "hk_schedule": [
     "call4hk.us",
@@ -503,6 +546,9 @@
    "chinaworkerisa": [
     "%e5%a6%82%e6%9e%9c%e6%9c%89%e5%85%b4%e8%b6%a3%e8%ae%a2%e9%98%85%e3%80%8a%e7%a4%be%e4%bc%9a%e4%b8%bb%e4%b9%89%e8%80%85%e3%80%8b%e6%9d%82%e5%bf%97%ef%bc%8c%e5%8f%af%e5%8f%91%e7%94%b5%e9%82%ae%e8%87%b3%ef%bc%9achinaworker.isa@gmail.com",
     "chinaworker.info"
+   ],
+   "dragonsden2k": [
+    "denean.com"
    ],
    "hkaiduk": [
     "%e4%ba%86%e8%a7%a3%e8%a9%b3%e6%83%85%ef%bc%9ahkaid.org.uk",
