@@ -1,0 +1,38 @@
+name: update-host-scores
+on:
+  workflow_dispatch: {}
+  schedule:
+    - cron: "10 22 * * *"   # 每天 UTC 22:10（北京 06:10），赶在早班采集前刷新配额
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: 从服务器拉域名聚合
+        env:
+          SSHKEY: ${{ secrets.INTELHUB_SSH_KEY_B64 }}
+        run: |
+          echo "$SSHKEY" | base64 -d > /tmp/k && chmod 600 /tmp/k
+          ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o ConnectTimeout=25 \
+              -i /tmp/k root@8.163.52.214 "python3 /opt/intelhub/host_agg.py | base64 -w0" > /tmp/agg.b64
+          base64 -d /tmp/agg.b64 > data/host_agg.json
+          rm -f /tmp/k
+      - name: 重建域名级评分
+        run: python3 update_host_scores.py --apply
+      - name: 提交
+        run: |
+          git add crawl/topic_model.json data/host_agg.json data/host_scores_dom.json
+          if ! git diff --staged --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "4189828+github-actions[bot]@users.noreply.github.com"
+            git commit -m "quota: 源评分刷新 $(date -u +%Y%m%d)"
+            for i in 1 2 3; do git pull --rebase origin main && git push && break || { echo retry $i; sleep 6; }; done
+          else
+            echo "no change"
+          fi
