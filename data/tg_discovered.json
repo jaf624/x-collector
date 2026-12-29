@@ -1135,23 +1135,6 @@
   "zh_text": 0.5575
  },
  {
-  "name": "policr_blacklist_voting",
-  "url": "https://t.me/s/policr_blacklist_voting",
-  "posts_in_page": 20,
-  "cat_hits": {
-   "group": 3,
-   "misc": 1
-  },
-  "zh_ratio": 0.0164,
-  "zh_text": 0.4315,
-  "score": 24,
-  "source": "lyzem",
-  "status": "pending_review",
-  "discovered_at": "2026-12-10T08:25:19Z",
-  "latest": "2020-06-04",
-  "probed_at": "2026-12-29"
- },
- {
   "name": "realzalmaymk",
   "url": "https://t.me/s/realzalmaymk",
   "posts_in_page": 20,
@@ -1169,6 +1152,23 @@
   "source": "link",
   "from_file": "intel_brief.json",
   "latest": "2026-05-25",
+  "probed_at": "2026-12-29"
+ },
+ {
+  "name": "policr_blacklist_voting",
+  "url": "https://t.me/s/policr_blacklist_voting",
+  "posts_in_page": 20,
+  "cat_hits": {
+   "group": 3,
+   "misc": 1
+  },
+  "zh_ratio": 0.0164,
+  "zh_text": 0.4315,
+  "score": 24,
+  "source": "lyzem",
+  "status": "pending_review",
+  "discovered_at": "2026-12-10T08:25:19Z",
+  "latest": "2020-06-04",
   "probed_at": "2026-12-29"
  },
  {
@@ -2641,6 +2641,23 @@
   "probed_at": "2026-12-29"
  },
  {
+  "name": "uswpcolby",
+  "url": "https://t.me/s/uswpcolby",
+  "posts_in_page": 11,
+  "cat_hits": {
+   "activity": 1,
+   "orgfunding": 1
+  },
+  "zh_ratio": 0.0,
+  "score": 12,
+  "status": "pending_review",
+  "discovered_at": "2026-12-29T07:30:53Z",
+  "source": "link",
+  "from_file": "intel_feed.json",
+  "latest": "2026-10-16",
+  "probed_at": "2026-12-29"
+ },
+ {
   "name": "obsiwang98",
   "url": "https://t.me/s/obsiwang98",
   "posts_in_page": 9,
@@ -3298,22 +3315,5 @@
   "status": "pending_review",
   "source": "cascade",
   "discovered_at": "2026-12-26T02:48:38Z"
- },
- {
-  "name": "uswpcolby",
-  "url": "https://t.me/s/uswpcolby",
-  "posts_in_page": 11,
-  "cat_hits": {
-   "activity": 1,
-   "orgfunding": 1
-  },
-  "zh_ratio": 0.0,
-  "score": 12,
-  "status": "pending_review",
-  "discovered_at": "2026-12-29T07:30:53Z",
-  "source": "link",
-  "from_file": "intel_feed.json",
-  "latest": "2026-10-16",
-  "probed_at": "2026-12-29"
  }
 ]
