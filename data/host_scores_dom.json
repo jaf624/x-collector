@@ -7,6 +7,14 @@
 "yield": 5,
 "tier": "A"
 },
+"armstrongeconomics.com": {
+"n": 6,
+"ok_rate": 0.333,
+"lead_rate": 0.167,
+"score": 0.333,
+"yield": 2,
+"tier": "B"
+},
 "chinacongress.net": {
 "n": 8,
 "ok_rate": 0.75,
@@ -16,11 +24,11 @@
 "tier": "A"
 },
 "gofundme.com": {
-"n": 58,
-"ok_rate": 0.397,
+"n": 50,
+"ok_rate": 0.44,
 "lead_rate": 1.0,
-"score": 0.397,
-"yield": 23,
+"score": 0.44,
+"yield": 22,
 "tier": "B"
 },
 "asia.nikkei.com": {
@@ -32,918 +40,254 @@
 "tier": "A"
 },
 "news.google.com": {
-"n": 2582,
+"n": 1595,
 "ok_rate": 0.0,
-"lead_rate": 0.098,
+"lead_rate": 0.083,
 "score": 0.0,
 "yield": 0,
 "tier": "D"
 },
+"cn.nytimes.com": {
+"n": 42,
+"ok_rate": 0.905,
+"lead_rate": 0.571,
+"score": 0.905,
+"yield": 38,
+"tier": "A"
+},
 "t.me": {
-"n": 5224,
-"ok_rate": 0.297,
-"lead_rate": 0.039,
-"score": 0.297,
-"yield": 1551,
+"n": 4273,
+"ok_rate": 0.326,
+"lead_rate": 0.015,
+"score": 0.326,
+"yield": 1395,
 "tier": "B"
 },
-"atlanticcouncil.org": {
-"n": 29,
-"ok_rate": 1.0,
-"lead_rate": 0.276,
-"score": 1.0,
-"yield": 29,
-"tier": "A"
-},
-"twz.com": {
-"n": 27,
-"ok_rate": 0.963,
-"lead_rate": 0.704,
-"score": 0.963,
-"yield": 26,
-"tier": "A"
-},
-"news.usni.org": {
-"n": 40,
-"ok_rate": 0.975,
-"lead_rate": 1.0,
-"score": 0.975,
-"yield": 39,
-"tier": "A"
-},
-"globaltaiwan.org": {
+"meetup.com": {
 "n": 11,
-"ok_rate": 1.0,
+"ok_rate": 0.727,
 "lead_rate": 1.0,
-"score": 1.0,
-"yield": 11,
-"tier": "A"
-},
-"hudson.org": {
-"n": 22,
-"ok_rate": 1.0,
-"lead_rate": 0.591,
-"score": 1.0,
-"yield": 22,
-"tier": "A"
-},
-"nasaspaceflight.com": {
-"n": 5,
-"ok_rate": 1.0,
-"lead_rate": 1.0,
-"score": 1.0,
-"yield": 5,
+"score": 0.727,
+"yield": 8,
 "tier": "A"
 },
 "bbc.com": {
-"n": 75,
-"ok_rate": 0.893,
-"lead_rate": 0.587,
-"score": 0.893,
-"yield": 67,
-"tier": "A"
-},
-"federalregister.gov": {
-"n": 172,
-"ok_rate": 0.052,
-"lead_rate": 0.826,
-"score": 0.052,
-"yield": 9,
-"tier": "D"
-},
-"hongkongfp.com": {
-"n": 129,
-"ok_rate": 1.0,
-"lead_rate": 0.938,
-"score": 1.0,
-"yield": 129,
-"tier": "A"
-},
-"ecfr.eu": {
-"n": 7,
-"ok_rate": 1.0,
-"lead_rate": 0.714,
-"score": 1.0,
-"yield": 7,
-"tier": "A"
-},
-"navalnews.com": {
-"n": 40,
-"ok_rate": 1.0,
-"lead_rate": 0.725,
-"score": 1.0,
-"yield": 40,
-"tier": "A"
-},
-"gcaptain.com": {
-"n": 60,
-"ok_rate": 0.983,
-"lead_rate": 0.183,
-"score": 0.983,
-"yield": 59,
-"tier": "A"
-},
-"jamestown.org": {
-"n": 13,
-"ok_rate": 1.0,
-"lead_rate": 1.0,
-"score": 1.0,
-"yield": 13,
-"tier": "A"
-},
-"cepa.org": {
-"n": 23,
-"ok_rate": 1.0,
-"lead_rate": 0.565,
-"score": 1.0,
-"yield": 23,
-"tier": "A"
-},
-"ustr.gov": {
-"n": 6,
-"ok_rate": 1.0,
-"lead_rate": 0.667,
-"score": 1.0,
-"yield": 6,
-"tier": "A"
-},
-"breakingdefense.com": {
-"n": 71,
-"ok_rate": 1.0,
-"lead_rate": 0.676,
-"score": 1.0,
-"yield": 71,
-"tier": "A"
-},
-"pacom.mil": {
-"n": 12,
-"ok_rate": 1.0,
-"lead_rate": 1.0,
-"score": 1.0,
-"yield": 12,
-"tier": "A"
-},
-"c7f.navy.mil": {
-"n": 7,
-"ok_rate": 1.0,
-"lead_rate": 1.0,
-"score": 1.0,
-"yield": 7,
-"tier": "A"
-},
-"2newcenturynet.blogspot.com": {
-"n": 90,
-"ok_rate": 0.822,
-"lead_rate": 0.978,
-"score": 0.822,
-"yield": 74,
-"tier": "A"
-},
-"prospect.org": {
-"n": 6,
-"ok_rate": 1.0,
-"lead_rate": 1.0,
-"score": 1.0,
-"yield": 6,
-"tier": "A"
-},
-"minzhuzhongguo.org": {
-"n": 18,
-"ok_rate": 0.778,
-"lead_rate": 0.778,
-"score": 0.778,
-"yield": 14,
-"tier": "A"
-},
-"lowyinstitute.org": {
-"n": 7,
-"ok_rate": 1.0,
-"lead_rate": 1.0,
-"score": 1.0,
-"yield": 7,
-"tier": "A"
-},
-"mining.com": {
-"n": 67,
-"ok_rate": 1.0,
-"lead_rate": 0.313,
-"score": 1.0,
-"yield": 67,
-"tier": "A"
-},
-"chinademocrats.org": {
-"n": 8,
-"ok_rate": 1.0,
-"lead_rate": 1.0,
-"score": 1.0,
-"yield": 8,
-"tier": "A"
-},
-"secretchina.com": {
-"n": 125,
-"ok_rate": 0.192,
-"lead_rate": 0.328,
-"score": 0.192,
-"yield": 24,
-"tier": "C"
-},
-"straitstimes.com": {
-"n": 175,
-"ok_rate": 1.0,
-"lead_rate": 0.886,
-"score": 1.0,
-"yield": 175,
-"tier": "A"
-},
-"anticcp.nl": {
-"n": 8,
-"ok_rate": 1.0,
-"lead_rate": 1.0,
-"score": 1.0,
-"yield": 8,
-"tier": "A"
-},
-"france24.com": {
-"n": 68,
-"ok_rate": 1.0,
-"lead_rate": 0.75,
-"score": 1.0,
-"yield": 68,
-"tier": "A"
-},
-"focustaiwan.tw": {
-"n": 268,
-"ok_rate": 0.996,
-"lead_rate": 0.985,
-"score": 0.996,
-"yield": 267,
-"tier": "A"
-},
-"rfa.org": {
-"n": 7,
-"ok_rate": 1.0,
-"lead_rate": 0.714,
-"score": 1.0,
-"yield": 7,
-"tier": "A"
-},
-"miningweekly.com": {
-"n": 20,
-"ok_rate": 1.0,
-"lead_rate": 1.0,
-"score": 1.0,
-"yield": 20,
-"tier": "A"
-},
-"aljazeera.com": {
-"n": 317,
-"ok_rate": 0.845,
-"lead_rate": 0.076,
-"score": 0.845,
-"yield": 268,
-"tier": "A"
-},
-"epochtimes.com": {
-"n": 1358,
-"ok_rate": 0.163,
-"lead_rate": 0.206,
-"score": 0.163,
-"yield": 221,
-"tier": "C"
-},
-"hk01.com": {
-"n": 19,
-"ok_rate": 0.895,
-"lead_rate": 0.368,
-"score": 0.895,
-"yield": 17,
-"tier": "A"
-},
-"zaobao.com.sg": {
-"n": 400,
-"ok_rate": 1.0,
-"lead_rate": 0.352,
-"score": 1.0,
-"yield": 400,
-"tier": "A"
-},
-"rfi.fr": {
-"n": 48,
-"ok_rate": 1.0,
-"lead_rate": 1.0,
-"score": 1.0,
+"n": 61,
+"ok_rate": 0.787,
+"lead_rate": 0.41,
+"score": 0.787,
 "yield": 48,
 "tier": "A"
 },
-"cn.yna.co.kr": {
-"n": 12,
-"ok_rate": 1.0,
-"lead_rate": 0.917,
-"score": 1.0,
-"yield": 12,
-"tier": "A"
-},
-"japantimes.co.jp": {
-"n": 294,
-"ok_rate": 1.0,
-"lead_rate": 1.0,
-"score": 1.0,
-"yield": 294,
-"tier": "A"
-},
-"sankei.com": {
-"n": 335,
-"ok_rate": 0.821,
-"lead_rate": 1.0,
-"score": 0.821,
-"yield": 275,
-"tier": "A"
-},
-"bleepingcomputer.com": {
-"n": 45,
-"ok_rate": 0.311,
-"lead_rate": 0.311,
-"score": 0.311,
-"yield": 14,
-"tier": "B"
-},
-"thehackernews.com": {
-"n": 49,
-"ok_rate": 0.122,
-"lead_rate": 0.122,
-"score": 0.122,
-"yield": 6,
-"tier": "C"
-},
-"thediplomat.com": {
-"n": 50,
-"ok_rate": 0.98,
-"lead_rate": 0.84,
-"score": 0.98,
-"yield": 49,
-"tier": "A"
-},
-"theatlantic.com": {
-"n": 15,
-"ok_rate": 0.933,
-"lead_rate": 0.667,
-"score": 0.933,
-"yield": 14,
-"tier": "A"
-},
-"clb.org.hk": {
-"n": 600,
-"ok_rate": 0.978,
-"lead_rate": 0.723,
-"score": 0.978,
-"yield": 587,
-"tier": "A"
-},
-"defensenews.com": {
-"n": 73,
-"ok_rate": 1.0,
-"lead_rate": 0.616,
-"score": 1.0,
-"yield": 73,
-"tier": "A"
-},
-"cna.com.tw": {
-"n": 551,
-"ok_rate": 1.0,
-"lead_rate": 0.45,
-"score": 1.0,
-"yield": 551,
-"tier": "A"
-},
-"tomshardware.com": {
-"n": 58,
-"ok_rate": 1.0,
-"lead_rate": 0.966,
-"score": 1.0,
-"yield": 58,
-"tier": "A"
-},
-"allafrica.com": {
-"n": 24,
-"ok_rate": 1.0,
-"lead_rate": 1.0,
-"score": 1.0,
-"yield": 24,
-"tier": "A"
-},
-"en.yna.co.kr": {
-"n": 30,
-"ok_rate": 0.367,
-"lead_rate": 0.133,
-"score": 0.367,
-"yield": 11,
-"tier": "B"
-},
-"abc.net.au": {
-"n": 181,
-"ok_rate": 0.983,
-"lead_rate": 0.718,
-"score": 0.983,
-"yield": 178,
-"tier": "A"
-},
-"tass.com": {
-"n": 20,
-"ok_rate": 1.0,
-"lead_rate": 1.0,
-"score": 1.0,
-"yield": 20,
-"tier": "A"
-},
-"techcrunch.com": {
-"n": 84,
-"ok_rate": 0.976,
-"lead_rate": 0.571,
-"score": 0.976,
-"yield": 82,
-"tier": "A"
-},
-"med.navy.mil": {
-"n": 7,
-"ok_rate": 1.0,
-"lead_rate": 1.0,
-"score": 1.0,
-"yield": 7,
-"tier": "A"
-},
-"aboluowang.com": {
-"n": 102,
-"ok_rate": 0.99,
-"lead_rate": 0.461,
-"score": 0.99,
-"yield": 101,
-"tier": "A"
-},
-"cn.nytimes.com": {
-"n": 48,
-"ok_rate": 0.833,
-"lead_rate": 0.75,
-"score": 0.833,
-"yield": 40,
-"tier": "A"
-},
-"cnbc.com": {
+"occrp.org": {
 "n": 19,
-"ok_rate": 0.895,
-"lead_rate": 0.737,
-"score": 0.895,
-"yield": 17,
+"ok_rate": 0.947,
+"lead_rate": 0.105,
+"score": 0.947,
+"yield": 18,
 "tier": "A"
 },
-"lingbaxianzhang.blogspot.com": {
-"n": 60,
-"ok_rate": 0.933,
-"lead_rate": 0.767,
-"score": 0.933,
-"yield": 56,
-"tier": "A"
-},
-"botanwang.com": {
-"n": 288,
-"ok_rate": 0.979,
-"lead_rate": 0.965,
-"score": 0.979,
-"yield": 282,
-"tier": "A"
-},
-"space.com": {
-"n": 6,
-"ok_rate": 1.0,
-"lead_rate": 1.0,
-"score": 1.0,
-"yield": 6,
-"tier": "A"
-},
-"cdpweb.org": {
-"n": 7,
-"ok_rate": 0.857,
-"lead_rate": 1.0,
-"score": 0.857,
-"yield": 6,
-"tier": "A"
-},
-"theinitium.com": {
+"twz.com": {
 "n": 13,
-"ok_rate": 0.846,
-"lead_rate": 0.692,
-"score": 0.846,
-"yield": 11,
-"tier": "A"
-},
-"theaviationist.com": {
-"n": 6,
-"ok_rate": 0.667,
-"lead_rate": 1.0,
-"score": 0.667,
-"yield": 4,
-"tier": "A"
-},
-"news.china.com.au": {
-"n": 283,
-"ok_rate": 0.021,
-"lead_rate": 0.064,
-"score": 0.021,
-"yield": 6,
-"tier": "D"
-},
-"freightwaves.com": {
-"n": 27,
-"ok_rate": 1.0,
-"lead_rate": 0.481,
-"score": 1.0,
-"yield": 27,
-"tier": "A"
-},
-"molihua.org": {
-"n": 183,
-"ok_rate": 1.0,
-"lead_rate": 0.033,
-"score": 1.0,
-"yield": 183,
-"tier": "A"
-},
-"eastasiaforum.org": {
-"n": 11,
-"ok_rate": 1.0,
-"lead_rate": 0.909,
-"score": 1.0,
-"yield": 11,
-"tier": "A"
-},
-"smallwarsjournal.com": {
-"n": 37,
-"ok_rate": 0.703,
-"lead_rate": 0.811,
-"score": 0.703,
-"yield": 26,
-"tier": "A"
-},
-"motherjones.com": {
-"n": 5,
-"ok_rate": 1.0,
-"lead_rate": 1.0,
-"score": 1.0,
-"yield": 5,
-"tier": "A"
-},
-"chinaglobalsouth.com": {
-"n": 16,
-"ok_rate": 1.0,
-"lead_rate": 1.0,
-"score": 1.0,
-"yield": 16,
-"tier": "A"
-},
-"theregister.com": {
-"n": 44,
-"ok_rate": 0.955,
-"lead_rate": 0.318,
-"score": 0.955,
-"yield": 42,
-"tier": "A"
-},
-"militarywatchmagazine.com": {
-"n": 21,
-"ok_rate": 0.619,
-"lead_rate": 0.714,
-"score": 0.619,
-"yield": 13,
-"tier": "A"
-},
-"voachinese.com": {
-"n": 57,
-"ok_rate": 0.807,
-"lead_rate": 0.614,
-"score": 0.807,
-"yield": 46,
-"tier": "A"
-},
-"im-mining.com": {
-"n": 5,
-"ok_rate": 1.0,
-"lead_rate": 1.0,
-"score": 1.0,
-"yield": 5,
-"tier": "A"
-},
-"manilatimes.net": {
-"n": 51,
-"ok_rate": 1.0,
-"lead_rate": 1.0,
-"score": 1.0,
-"yield": 51,
-"tier": "A"
-},
-"cfr.org": {
-"n": 7,
-"ok_rate": 0.286,
-"lead_rate": 1.0,
-"score": 0.286,
-"yield": 2,
-"tier": "B"
-},
-"pv6.ltn.com.tw": {
-"n": 5,
-"ok_rate": 1.0,
-"lead_rate": 1.0,
-"score": 1.0,
-"yield": 5,
-"tier": "A"
-},
-"dset.tw": {
-"n": 13,
-"ok_rate": 1.0,
-"lead_rate": 0.385,
-"score": 1.0,
-"yield": 13,
-"tier": "A"
-},
-"reason.com": {
-"n": 7,
-"ok_rate": 1.0,
-"lead_rate": 1.0,
-"score": 1.0,
-"yield": 7,
-"tier": "A"
-},
-"technologyreview.com": {
-"n": 10,
-"ok_rate": 1.0,
-"lead_rate": 1.0,
-"score": 1.0,
+"ok_rate": 0.769,
+"lead_rate": 0.231,
+"score": 0.769,
 "yield": 10,
-"tier": "A"
-},
-"fastcompany.com": {
-"n": 11,
-"ok_rate": 1.0,
-"lead_rate": 1.0,
-"score": 1.0,
-"yield": 11,
-"tier": "A"
-},
-"hellenicshippingnews.com": {
-"n": 20,
-"ok_rate": 0.15,
-"lead_rate": 0.15,
-"score": 0.15,
-"yield": 3,
-"tier": "C"
-},
-"defence24.com": {
-"n": 7,
-"ok_rate": 0.143,
-"lead_rate": 0.143,
-"score": 0.143,
-"yield": 1,
-"tier": "C"
-},
-"udn.com": {
-"n": 3106,
-"ok_rate": 0.474,
-"lead_rate": 0.007,
-"score": 0.474,
-"yield": 1472,
-"tier": "B"
-},
-"rappler.com": {
-"n": 29,
-"ok_rate": 0.828,
-"lead_rate": 0.172,
-"score": 0.828,
-"yield": 24,
-"tier": "A"
-},
-"meetup.com": {
-"n": 18,
-"ok_rate": 0.833,
-"lead_rate": 1.0,
-"score": 0.833,
-"yield": 15,
-"tier": "A"
-},
-"elcomercio.pe": {
-"n": 30,
-"ok_rate": 0.067,
-"lead_rate": 0.033,
-"score": 0.067,
-"yield": 2,
-"tier": "D"
-},
-"gulfnews.com": {
-"n": 14,
-"ok_rate": 1.0,
-"lead_rate": 1.0,
-"score": 1.0,
-"yield": 14,
-"tier": "A"
-},
-"siliconangle.com": {
-"n": 8,
-"ok_rate": 1.0,
-"lead_rate": 0.5,
-"score": 1.0,
-"yield": 8,
-"tier": "A"
-},
-"hindustantimes.com": {
-"n": 5,
-"ok_rate": 1.0,
-"lead_rate": 1.0,
-"score": 1.0,
-"yield": 5,
-"tier": "A"
-},
-"oilprice.com": {
-"n": 20,
-"ok_rate": 0.85,
-"lead_rate": 0.05,
-"score": 0.85,
-"yield": 17,
-"tier": "A"
-},
-"thejakartapost.com": {
-"n": 20,
-"ok_rate": 1.0,
-"lead_rate": 1.0,
-"score": 1.0,
-"yield": 20,
-"tier": "A"
-},
-"cn.nikkei.com": {
-"n": 10,
-"ok_rate": 1.0,
-"lead_rate": 1.0,
-"score": 1.0,
-"yield": 10,
-"tier": "A"
-},
-"eurasiareview.com": {
-"n": 81,
-"ok_rate": 1.0,
-"lead_rate": 1.0,
-"score": 1.0,
-"yield": 81,
-"tier": "A"
-},
-"responsiblestatecraft.org": {
-"n": 11,
-"ok_rate": 1.0,
-"lead_rate": 1.0,
-"score": 1.0,
-"yield": 11,
-"tier": "A"
-},
-"militarytimes.com": {
-"n": 6,
-"ok_rate": 0.667,
-"lead_rate": 0.667,
-"score": 0.667,
-"yield": 4,
-"tier": "A"
-},
-"airforcetimes.com": {
-"n": 16,
-"ok_rate": 0.938,
-"lead_rate": 0.188,
-"score": 0.938,
-"yield": 15,
-"tier": "A"
-},
-"news.ltn.com.tw": {
-"n": 97,
-"ok_rate": 0.588,
-"lead_rate": 0.093,
-"score": 0.588,
-"yield": 57,
-"tier": "A"
-},
-"thequantuminsider.com": {
-"n": 6,
-"ok_rate": 0.833,
-"lead_rate": 0.667,
-"score": 0.833,
-"yield": 5,
-"tier": "A"
-},
-"nzz.ch": {
-"n": 11,
-"ok_rate": 1.0,
-"lead_rate": 1.0,
-"score": 1.0,
-"yield": 11,
-"tier": "A"
-},
-"dw.com": {
-"n": 27,
-"ok_rate": 0.741,
-"lead_rate": 0.037,
-"score": 0.741,
-"yield": 20,
 "tier": "A"
 },
 "defenseone.com": {
-"n": 9,
-"ok_rate": 0.889,
-"lead_rate": 0.889,
-"score": 0.889,
-"yield": 8,
-"tier": "A"
-},
-"occrp.org": {
-"n": 20,
-"ok_rate": 1.0,
-"lead_rate": 0.2,
-"score": 1.0,
-"yield": 20,
-"tier": "A"
-},
-"timesca.com": {
-"n": 6,
-"ok_rate": 1.0,
-"lead_rate": 1.0,
-"score": 1.0,
-"yield": 6,
-"tier": "A"
-},
-"dialogo-americas.com": {
-"n": 6,
-"ok_rate": 1.0,
-"lead_rate": 1.0,
-"score": 1.0,
-"yield": 6,
-"tier": "A"
-},
-"19fortyfive.com": {
-"n": 28,
+"n": 8,
 "ok_rate": 0.75,
-"lead_rate": 0.714,
+"lead_rate": 0.625,
 "score": 0.75,
-"yield": 21,
+"yield": 6,
 "tier": "A"
 },
-"navy.mil": {
+"news.usni.org": {
+"n": 26,
+"ok_rate": 0.885,
+"lead_rate": 0.923,
+"score": 0.885,
+"yield": 23,
+"tier": "A"
+},
+"federalregister.gov": {
+"n": 108,
+"ok_rate": 0.13,
+"lead_rate": 0.722,
+"score": 0.13,
+"yield": 14,
+"tier": "C"
+},
+"justsecurity.org": {
 "n": 5,
 "ok_rate": 1.0,
-"lead_rate": 1.0,
+"lead_rate": 0.6,
 "score": 1.0,
 "yield": 5,
 "tier": "A"
 },
-"merics.org": {
+"hongkongfp.com": {
+"n": 70,
+"ok_rate": 1.0,
+"lead_rate": 0.886,
+"score": 1.0,
+"yield": 70,
+"tier": "A"
+},
+"cfr.org": {
+"n": 6,
+"ok_rate": 0.667,
+"lead_rate": 0.333,
+"score": 0.667,
+"yield": 4,
+"tier": "A"
+},
+"ecfr.eu": {
+"n": 5,
+"ok_rate": 1.0,
+"lead_rate": 0.6,
+"score": 1.0,
+"yield": 5,
+"tier": "A"
+},
+"lingbaxianzhang.blogspot.com": {
+"n": 52,
+"ok_rate": 0.904,
+"lead_rate": 0.404,
+"score": 0.904,
+"yield": 47,
+"tier": "A"
+},
+"dset.tw": {
 "n": 12,
 "ok_rate": 1.0,
-"lead_rate": 1.0,
+"lead_rate": 0.333,
 "score": 1.0,
 "yield": 12,
 "tier": "A"
 },
-"stimson.org": {
-"n": 24,
+"cepa.org": {
+"n": 19,
 "ok_rate": 1.0,
-"lead_rate": 0.25,
+"lead_rate": 0.474,
 "score": 1.0,
-"yield": 24,
+"yield": 19,
 "tier": "A"
 },
-"astanatimes.com": {
-"n": 11,
-"ok_rate": 0.545,
-"lead_rate": 0.364,
-"score": 0.545,
-"yield": 6,
+"chinaglobalsouth.com": {
+"n": 7,
+"ok_rate": 1.0,
+"lead_rate": 1.0,
+"score": 1.0,
+"yield": 7,
+"tier": "A"
+},
+"19fortyfive.com": {
+"n": 19,
+"ok_rate": 0.474,
+"lead_rate": 0.368,
+"score": 0.474,
+"yield": 9,
+"tier": "B"
+},
+"eastasiaforum.org": {
+"n": 9,
+"ok_rate": 1.0,
+"lead_rate": 0.778,
+"score": 1.0,
+"yield": 9,
+"tier": "A"
+},
+"mining.com": {
+"n": 65,
+"ok_rate": 1.0,
+"lead_rate": 0.169,
+"score": 1.0,
+"yield": 65,
+"tier": "A"
+},
+"breakingdefense.com": {
+"n": 49,
+"ok_rate": 0.898,
+"lead_rate": 0.429,
+"score": 0.898,
+"yield": 44,
 "tier": "A"
 },
 "whitehouse.gov": {
 "n": 10,
 "ok_rate": 1.0,
-"lead_rate": 0.6,
+"lead_rate": 0.5,
 "score": 1.0,
 "yield": 10,
 "tier": "A"
 },
-"securityaffairs.com": {
-"n": 6,
-"ok_rate": 0.5,
-"lead_rate": 0.333,
-"score": 0.5,
-"yield": 3,
+"epochtimes.com": {
+"n": 1407,
+"ok_rate": 0.149,
+"lead_rate": 0.112,
+"score": 0.149,
+"yield": 210,
+"tier": "C"
+},
+"aboluowang.com": {
+"n": 100,
+"ok_rate": 0.98,
+"lead_rate": 0.31,
+"score": 0.98,
+"yield": 98,
 "tier": "A"
 },
-"thegatewaypundit.com": {
-"n": 12,
+"abc.net.au": {
+"n": 159,
+"ok_rate": 0.981,
+"lead_rate": 0.491,
+"score": 0.981,
+"yield": 156,
+"tier": "A"
+},
+"france24.com": {
+"n": 39,
+"ok_rate": 1.0,
+"lead_rate": 0.564,
+"score": 1.0,
+"yield": 39,
+"tier": "A"
+},
+"japantimes.co.jp": {
+"n": 141,
 "ok_rate": 1.0,
 "lead_rate": 1.0,
 "score": 1.0,
-"yield": 12,
+"yield": 141,
 "tier": "A"
 },
-"politico.eu": {
+"cna.com.tw": {
+"n": 530,
+"ok_rate": 1.0,
+"lead_rate": 0.277,
+"score": 1.0,
+"yield": 530,
+"tier": "A"
+},
+"voachinese.com": {
+"n": 42,
+"ok_rate": 0.786,
+"lead_rate": 0.476,
+"score": 0.786,
+"yield": 33,
+"tier": "A"
+},
+"eurasiareview.com": {
+"n": 44,
+"ok_rate": 1.0,
+"lead_rate": 1.0,
+"score": 1.0,
+"yield": 44,
+"tier": "A"
+},
+"thegatewaypundit.com": {
 "n": 8,
 "ok_rate": 1.0,
 "lead_rate": 1.0,
@@ -951,93 +295,269 @@
 "yield": 8,
 "tier": "A"
 },
-"spiegel.de": {
+"amnesty.org": {
+"n": 12,
+"ok_rate": 0.0,
+"lead_rate": 0.083,
+"score": 0.0,
+"yield": 0,
+"tier": "D"
+},
+"theregister.com": {
+"n": 45,
+"ok_rate": 0.867,
+"lead_rate": 0.2,
+"score": 0.867,
+"yield": 39,
+"tier": "A"
+},
+"smallwarsjournal.com": {
+"n": 25,
+"ok_rate": 0.8,
+"lead_rate": 0.68,
+"score": 0.8,
+"yield": 20,
+"tier": "A"
+},
+"2newcenturynet.blogspot.com": {
+"n": 55,
+"ok_rate": 0.873,
+"lead_rate": 0.964,
+"score": 0.873,
+"yield": 48,
+"tier": "A"
+},
+"merics.org": {
+"n": 7,
+"ok_rate": 1.0,
+"lead_rate": 1.0,
+"score": 1.0,
+"yield": 7,
+"tier": "A"
+},
+"clb.org.hk": {
+"n": 458,
+"ok_rate": 0.854,
+"lead_rate": 0.507,
+"score": 0.854,
+"yield": 391,
+"tier": "A"
+},
+"sankei.com": {
+"n": 179,
+"ok_rate": 0.754,
+"lead_rate": 1.0,
+"score": 0.754,
+"yield": 135,
+"tier": "A"
+},
+"thejakartapost.com": {
+"n": 12,
+"ok_rate": 1.0,
+"lead_rate": 1.0,
+"score": 1.0,
+"yield": 12,
+"tier": "A"
+},
+"rfi.fr": {
+"n": 15,
+"ok_rate": 1.0,
+"lead_rate": 1.0,
+"score": 1.0,
+"yield": 15,
+"tier": "A"
+},
+"botanwang.com": {
+"n": 155,
+"ok_rate": 0.968,
+"lead_rate": 0.935,
+"score": 0.968,
+"yield": 150,
+"tier": "A"
+},
+"thediplomat.com": {
+"n": 30,
+"ok_rate": 0.933,
+"lead_rate": 0.7,
+"score": 0.933,
+"yield": 28,
+"tier": "A"
+},
+"focustaiwan.tw": {
+"n": 136,
+"ok_rate": 0.993,
+"lead_rate": 0.963,
+"score": 0.993,
+"yield": 135,
+"tier": "A"
+},
+"straitstimes.com": {
+"n": 102,
+"ok_rate": 1.0,
+"lead_rate": 0.725,
+"score": 1.0,
+"yield": 102,
+"tier": "A"
+},
+"politico.eu": {
+"n": 7,
+"ok_rate": 1.0,
+"lead_rate": 1.0,
+"score": 1.0,
+"yield": 7,
+"tier": "A"
+},
+"militarywatchmagazine.com": {
+"n": 24,
+"ok_rate": 0.458,
+"lead_rate": 0.417,
+"score": 0.458,
+"yield": 11,
+"tier": "B"
+},
+"hudson.org": {
+"n": 15,
+"ok_rate": 1.0,
+"lead_rate": 0.4,
+"score": 1.0,
+"yield": 15,
+"tier": "A"
+},
+"zaobao.com.sg": {
+"n": 334,
+"ok_rate": 1.0,
+"lead_rate": 0.225,
+"score": 1.0,
+"yield": 334,
+"tier": "A"
+},
+"minzhuzhongguo.org": {
 "n": 7,
 "ok_rate": 0.429,
-"lead_rate": 0.286,
+"lead_rate": 0.429,
 "score": 0.429,
 "yield": 3,
 "tier": "B"
 },
-"cbsnews.com": {
+"gcaptain.com": {
+"n": 55,
+"ok_rate": 0.982,
+"lead_rate": 0.109,
+"score": 0.982,
+"yield": 54,
+"tier": "A"
+},
+"tomshardware.com": {
+"n": 36,
+"ok_rate": 0.972,
+"lead_rate": 0.889,
+"score": 0.972,
+"yield": 35,
+"tier": "A"
+},
+"navalnews.com": {
 "n": 26,
-"ok_rate": 0.154,
-"lead_rate": 0.038,
-"score": 0.154,
-"yield": 4,
+"ok_rate": 0.962,
+"lead_rate": 0.538,
+"score": 0.962,
+"yield": 25,
+"tier": "A"
+},
+"manilatimes.net": {
+"n": 32,
+"ok_rate": 1.0,
+"lead_rate": 1.0,
+"score": 1.0,
+"yield": 32,
+"tier": "A"
+},
+"defensenews.com": {
+"n": 51,
+"ok_rate": 0.922,
+"lead_rate": 0.255,
+"score": 0.922,
+"yield": 47,
+"tier": "A"
+},
+"theatlantic.com": {
+"n": 8,
+"ok_rate": 0.875,
+"lead_rate": 0.375,
+"score": 0.875,
+"yield": 7,
+"tier": "A"
+},
+"stimson.org": {
+"n": 20,
+"ok_rate": 1.0,
+"lead_rate": 0.1,
+"score": 1.0,
+"yield": 20,
+"tier": "A"
+},
+"bleepingcomputer.com": {
+"n": 45,
+"ok_rate": 0.133,
+"lead_rate": 0.133,
+"score": 0.133,
+"yield": 6,
 "tier": "C"
 },
-"digitimes.com": {
-"n": 10,
-"ok_rate": 0.5,
-"lead_rate": 0.1,
-"score": 0.5,
+"astanatimes.com": {
+"n": 15,
+"ok_rate": 0.333,
+"lead_rate": 0.2,
+"score": 0.333,
 "yield": 5,
-"tier": "A"
+"tier": "B"
 },
-"chinainperspective.com": {
-"n": 23,
-"ok_rate": 0.913,
-"lead_rate": 0.826,
-"score": 0.913,
-"yield": 21,
-"tier": "A"
-},
-"amnesty.org": {
-"n": 13,
-"ok_rate": 0.077,
-"lead_rate": 0.154,
-"score": 0.077,
+"secretchina.com": {
+"n": 87,
+"ok_rate": 0.011,
+"lead_rate": 0.023,
+"score": 0.011,
 "yield": 1,
 "tier": "D"
 },
-"justsecurity.org": {
-"n": 5,
+"tass.com": {
+"n": 13,
 "ok_rate": 1.0,
-"lead_rate": 0.8,
+"lead_rate": 1.0,
 "score": 1.0,
-"yield": 5,
-"tier": "A"
-},
-"wired.com": {
-"n": 74,
-"ok_rate": 0.838,
-"lead_rate": 0.014,
-"score": 0.838,
-"yield": 62,
-"tier": "A"
-},
-"thehindu.com": {
-"n": 229,
-"ok_rate": 0.214,
-"lead_rate": 0.009,
-"score": 0.214,
-"yield": 49,
-"tier": "C"
-},
-"freedomhouse.org": {
-"n": 5,
-"ok_rate": 0.8,
-"lead_rate": 0.8,
-"score": 0.8,
-"yield": 4,
-"tier": "A"
-},
-"nationalinterest.org": {
-"n": 10,
-"ok_rate": 0.9,
-"lead_rate": 0.9,
-"score": 0.9,
-"yield": 9,
+"yield": 13,
 "tier": "A"
 },
 "ft.com": {
-"n": 11,
-"ok_rate": 0.091,
-"lead_rate": 0.091,
-"score": 0.091,
-"yield": 1,
-"tier": "D"
+"n": 16,
+"ok_rate": 0.188,
+"lead_rate": 0.062,
+"score": 0.188,
+"yield": 3,
+"tier": "C"
+},
+"udn.com": {
+"n": 3936,
+"ok_rate": 0.629,
+"lead_rate": 0.004,
+"score": 0.629,
+"yield": 2475,
+"tier": "A"
+},
+"chinainperspective.com": {
+"n": 14,
+"ok_rate": 1.0,
+"lead_rate": 0.714,
+"score": 1.0,
+"yield": 14,
+"tier": "A"
+},
+"oilprice.com": {
+"n": 41,
+"ok_rate": 0.463,
+"lead_rate": 0.0,
+"score": 0.463,
+"yield": 19,
+"tier": "B"
 },
 "snopes.com": {
 "n": 14,
@@ -1046,6 +566,14 @@
 "score": 1.0,
 "yield": 14,
 "tier": "B"
+},
+"techcrunch.com": {
+"n": 71,
+"ok_rate": 0.93,
+"lead_rate": 0.451,
+"score": 0.93,
+"yield": 66,
+"tier": "A"
 },
 "mining-technology.com": {
 "n": 17,
@@ -1056,11 +584,43 @@
 "tier": "B"
 },
 "scmp.com": {
-"n": 94,
-"ok_rate": 0.691,
+"n": 124,
+"ok_rate": 0.645,
 "lead_rate": 0.0,
-"score": 0.691,
-"yield": 65,
+"score": 0.645,
+"yield": 80,
+"tier": "B"
+},
+"thehackernews.com": {
+"n": 50,
+"ok_rate": 0.0,
+"lead_rate": 0.0,
+"score": 0.0,
+"yield": 0,
+"tier": "D"
+},
+"aljazeera.com": {
+"n": 340,
+"ok_rate": 0.765,
+"lead_rate": 0.026,
+"score": 0.765,
+"yield": 260,
+"tier": "A"
+},
+"molihua.org": {
+"n": 181,
+"ok_rate": 1.0,
+"lead_rate": 0.022,
+"score": 1.0,
+"yield": 181,
+"tier": "A"
+},
+"wired.com": {
+"n": 81,
+"ok_rate": 0.753,
+"lead_rate": 0.0,
+"score": 0.753,
+"yield": 61,
 "tier": "B"
 },
 "voanews.com": {
@@ -1080,18 +640,18 @@
 "tier": "A"
 },
 "therecord.media": {
-"n": 42,
+"n": 48,
 "ok_rate": 1.0,
 "lead_rate": 0.0,
 "score": 1.0,
-"yield": 42,
+"yield": 48,
 "tier": "B"
 },
 "mediamatters.org": {
-"n": 11,
-"ok_rate": 0.909,
+"n": 12,
+"ok_rate": 0.833,
 "lead_rate": 0.0,
-"score": 0.909,
+"score": 0.833,
 "yield": 10,
 "tier": "B"
 },
@@ -1103,11 +663,35 @@
 "yield": 37,
 "tier": "A"
 },
+"anticcp.nl": {
+"n": 7,
+"ok_rate": 1.0,
+"lead_rate": 1.0,
+"score": 1.0,
+"yield": 7,
+"tier": "A"
+},
+"freightwaves.com": {
+"n": 30,
+"ok_rate": 0.8,
+"lead_rate": 0.233,
+"score": 0.8,
+"yield": 24,
+"tier": "A"
+},
+"rfa.org": {
+"n": 6,
+"ok_rate": 1.0,
+"lead_rate": 0.5,
+"score": 1.0,
+"yield": 6,
+"tier": "A"
+},
 "arstechnica.com": {
-"n": 39,
-"ok_rate": 0.974,
+"n": 44,
+"ok_rate": 0.864,
 "lead_rate": 0.0,
-"score": 0.974,
+"score": 0.864,
 "yield": 38,
 "tier": "B"
 },
@@ -1119,20 +703,44 @@
 "yield": 9,
 "tier": "B"
 },
+"atlanticcouncil.org": {
+"n": 23,
+"ok_rate": 0.957,
+"lead_rate": 0.043,
+"score": 0.957,
+"yield": 22,
+"tier": "A"
+},
 "thewirechina.com": {
-"n": 10,
-"ok_rate": 0.9,
+"n": 12,
+"ok_rate": 0.75,
 "lead_rate": 0.0,
-"score": 0.9,
+"score": 0.75,
 "yield": 9,
 "tier": "B"
 },
+"thehindu.com": {
+"n": 420,
+"ok_rate": 0.157,
+"lead_rate": 0.002,
+"score": 0.157,
+"yield": 66,
+"tier": "C"
+},
+"c7f.navy.mil": {
+"n": 5,
+"ok_rate": 1.0,
+"lead_rate": 1.0,
+"score": 1.0,
+"yield": 5,
+"tier": "A"
+},
 "china.kyodonews.net": {
-"n": 140,
+"n": 143,
 "ok_rate": 1.0,
 "lead_rate": 0.0,
 "score": 1.0,
-"yield": 140,
+"yield": 143,
 "tier": "B"
 },
 "mil.ifeng.com": {
@@ -1143,13 +751,21 @@
 "yield": 20,
 "tier": "B"
 },
+"cnbc.com": {
+"n": 29,
+"ok_rate": 0.207,
+"lead_rate": 0.172,
+"score": 0.207,
+"yield": 6,
+"tier": "C"
+},
 "punchng.com": {
-"n": 182,
-"ok_rate": 0.363,
-"lead_rate": 0.005,
-"score": 0.363,
-"yield": 66,
-"tier": "B"
+"n": 353,
+"ok_rate": 0.204,
+"lead_rate": 0.003,
+"score": 0.204,
+"yield": 72,
+"tier": "C"
 },
 "finance.sina.com.cn": {
 "n": 411,
@@ -1160,20 +776,60 @@
 "tier": "B"
 },
 "warontherocks.com": {
-"n": 7,
+"n": 8,
 "ok_rate": 1.0,
 "lead_rate": 0.0,
 "score": 1.0,
-"yield": 7,
+"yield": 8,
 "tier": "B"
 },
-"military.com": {
-"n": 19,
-"ok_rate": 0.947,
-"lead_rate": 0.053,
-"score": 0.947,
-"yield": 18,
+"technologyreview.com": {
+"n": 9,
+"ok_rate": 1.0,
+"lead_rate": 1.0,
+"score": 1.0,
+"yield": 9,
 "tier": "A"
+},
+"nationalinterest.org": {
+"n": 11,
+"ok_rate": 0.818,
+"lead_rate": 0.727,
+"score": 0.818,
+"yield": 9,
+"tier": "A"
+},
+"semiengineering.com": {
+"n": 8,
+"ok_rate": 0.875,
+"lead_rate": 0.125,
+"score": 0.875,
+"yield": 7,
+"tier": "A"
+},
+"allafrica.com": {
+"n": 16,
+"ok_rate": 1.0,
+"lead_rate": 1.0,
+"score": 1.0,
+"yield": 16,
+"tier": "A"
+},
+"military.com": {
+"n": 32,
+"ok_rate": 0.969,
+"lead_rate": 0.031,
+"score": 0.969,
+"yield": 31,
+"tier": "A"
+},
+"hellenicshippingnews.com": {
+"n": 26,
+"ok_rate": 0.115,
+"lead_rate": 0.077,
+"score": 0.115,
+"yield": 3,
+"tier": "C"
 },
 "war.gov": {
 "n": 6,
@@ -1191,6 +847,22 @@
 "yield": 17,
 "tier": "B"
 },
+"news.china.com.au": {
+"n": 302,
+"ok_rate": 0.136,
+"lead_rate": 0.017,
+"score": 0.136,
+"yield": 41,
+"tier": "C"
+},
+"news.ltn.com.tw": {
+"n": 94,
+"ok_rate": 0.574,
+"lead_rate": 0.064,
+"score": 0.574,
+"yield": 54,
+"tier": "A"
+},
 "rand.org": {
 "n": 6,
 "ok_rate": 1.0,
@@ -1199,20 +871,68 @@
 "yield": 6,
 "tier": "A"
 },
+"cn.yna.co.kr": {
+"n": 7,
+"ok_rate": 1.0,
+"lead_rate": 0.857,
+"score": 1.0,
+"yield": 7,
+"tier": "A"
+},
 "khaosodenglish.com": {
-"n": 12,
-"ok_rate": 0.083,
-"lead_rate": 0.083,
-"score": 0.083,
+"n": 27,
+"ok_rate": 0.037,
+"lead_rate": 0.037,
+"score": 0.037,
 "yield": 1,
 "tier": "D"
 },
+"theinitium.com": {
+"n": 7,
+"ok_rate": 0.857,
+"lead_rate": 0.429,
+"score": 0.857,
+"yield": 6,
+"tier": "A"
+},
+"aerotime.aero": {
+"n": 7,
+"ok_rate": 0.286,
+"lead_rate": 0.286,
+"score": 0.286,
+"yield": 2,
+"tier": "B"
+},
+"rappler.com": {
+"n": 34,
+"ok_rate": 0.912,
+"lead_rate": 0.088,
+"score": 0.912,
+"yield": 31,
+"tier": "A"
+},
+"spiegel.de": {
+"n": 6,
+"ok_rate": 0.333,
+"lead_rate": 0.167,
+"score": 0.333,
+"yield": 2,
+"tier": "B"
+},
 "newtalk.tw": {
-"n": 164,
+"n": 225,
 "ok_rate": 1.0,
-"lead_rate": 0.079,
+"lead_rate": 0.067,
 "score": 1.0,
-"yield": 164,
+"yield": 225,
+"tier": "A"
+},
+"siliconangle.com": {
+"n": 15,
+"ok_rate": 0.6,
+"lead_rate": 0.133,
+"score": 0.6,
+"yield": 9,
 "tier": "A"
 },
 "jiemian.com": {
@@ -1224,11 +944,11 @@
 "tier": "B"
 },
 "sputniknews.cn": {
-"n": 114,
-"ok_rate": 0.325,
+"n": 160,
+"ok_rate": 0.531,
 "lead_rate": 0.0,
-"score": 0.325,
-"yield": 37,
+"score": 0.531,
+"yield": 85,
 "tier": "B"
 },
 "secrss.com": {
@@ -1270,6 +990,14 @@
 "score": 1.0,
 "yield": 23,
 "tier": "B"
+},
+"militarytimes.com": {
+"n": 12,
+"ok_rate": 0.667,
+"lead_rate": 0.083,
+"score": 0.667,
+"yield": 8,
+"tier": "A"
 },
 "chinanews.com.cn": {
 "n": 70,
@@ -1463,6 +1191,22 @@
 "yield": 24,
 "tier": "B"
 },
+"globaltaiwan.org": {
+"n": 5,
+"ok_rate": 1.0,
+"lead_rate": 1.0,
+"score": 1.0,
+"yield": 5,
+"tier": "A"
+},
+"airforcetimes.com": {
+"n": 24,
+"ok_rate": 0.75,
+"lead_rate": 0.042,
+"score": 0.75,
+"yield": 18,
+"tier": "A"
+},
 "gelonghui.com": {
 "n": 44,
 "ok_rate": 0.864,
@@ -1488,11 +1232,11 @@
 "tier": "B"
 },
 "news.mongabay.com": {
-"n": 46,
-"ok_rate": 0.978,
+"n": 57,
+"ok_rate": 0.842,
 "lead_rate": 0.0,
-"score": 0.978,
-"yield": 45,
+"score": 0.842,
+"yield": 48,
 "tier": "B"
 },
 "qingdaonews.com": {
@@ -1559,6 +1303,14 @@
 "yield": 14,
 "tier": "B"
 },
+"dw.com": {
+"n": 26,
+"ok_rate": 0.731,
+"lead_rate": 0.0,
+"score": 0.731,
+"yield": 19,
+"tier": "B"
+},
 "ftchinese.com": {
 "n": 96,
 "ok_rate": 0.656,
@@ -1568,11 +1320,19 @@
 "tier": "B"
 },
 "backchina.com": {
-"n": 43,
+"n": 48,
 "ok_rate": 1.0,
 "lead_rate": 0.0,
 "score": 1.0,
-"yield": 43,
+"yield": 48,
+"tier": "B"
+},
+"hk01.com": {
+"n": 12,
+"ok_rate": 0.917,
+"lead_rate": 0.0,
+"score": 0.917,
+"yield": 11,
 "tier": "B"
 },
 "blog.creaders.net": {
@@ -1584,11 +1344,11 @@
 "tier": "D"
 },
 "yomiuri.co.jp": {
-"n": 75,
-"ok_rate": 0.987,
+"n": 101,
+"ok_rate": 0.99,
 "lead_rate": 0.0,
-"score": 0.987,
-"yield": 74,
+"score": 0.99,
+"yield": 100,
 "tier": "B"
 },
 "qianxin.com": {
@@ -1647,32 +1407,48 @@
 "yield": 10,
 "tier": "A"
 },
+"balkaninsight.com": {
+"n": 5,
+"ok_rate": 0.2,
+"lead_rate": 0.2,
+"score": 0.2,
+"yield": 1,
+"tier": "C"
+},
+"nzz.ch": {
+"n": 7,
+"ok_rate": 1.0,
+"lead_rate": 1.0,
+"score": 1.0,
+"yield": 7,
+"tier": "A"
+},
 "mastodon.social": {
-"n": 279,
-"ok_rate": 0.036,
+"n": 422,
+"ok_rate": 0.026,
 "lead_rate": 0.014,
-"score": 0.036,
-"yield": 10,
+"score": 0.026,
+"yield": 11,
 "tier": "D"
 },
 "infosec.exchange": {
-"n": 16,
+"n": 19,
 "ok_rate": 0.0,
-"lead_rate": 0.062,
+"lead_rate": 0.053,
 "score": 0.0,
 "yield": 0,
 "tier": "D"
 },
 "rssfeed.media": {
-"n": 6,
-"ok_rate": 0.333,
+"n": 9,
+"ok_rate": 0.222,
 "lead_rate": 0.0,
-"score": 0.333,
+"score": 0.222,
 "yield": 2,
-"tier": "B"
+"tier": "C"
 },
 "mastodon.ozioso.online": {
-"n": 62,
+"n": 83,
 "ok_rate": 0.0,
 "lead_rate": 0.0,
 "score": 0.0,
@@ -1680,7 +1456,7 @@
 "tier": "D"
 },
 "pixelfed.social": {
-"n": 11,
+"n": 12,
 "ok_rate": 0.0,
 "lead_rate": 0.0,
 "score": 0.0,
@@ -1688,55 +1464,55 @@
 "tier": "D"
 },
 "pbs.idv.tw": {
-"n": 106,
+"n": 155,
 "ok_rate": 0.0,
-"lead_rate": 0.0,
+"lead_rate": 0.013,
 "score": 0.0,
 "yield": 0,
 "tier": "D"
 },
 "mastodon.world": {
-"n": 59,
-"ok_rate": 0.017,
-"lead_rate": 0.051,
-"score": 0.017,
+"n": 74,
+"ok_rate": 0.014,
+"lead_rate": 0.014,
+"score": 0.014,
 "yield": 1,
 "tier": "D"
 },
 "mstdn.business": {
-"n": 96,
-"ok_rate": 0.052,
-"lead_rate": 0.031,
-"score": 0.052,
+"n": 125,
+"ok_rate": 0.04,
+"lead_rate": 0.016,
+"score": 0.04,
 "yield": 5,
 "tier": "D"
 },
 "pubeurope.com": {
-"n": 336,
-"ok_rate": 0.384,
-"lead_rate": 0.024,
-"score": 0.384,
-"yield": 129,
+"n": 470,
+"ok_rate": 0.362,
+"lead_rate": 0.026,
+"score": 0.362,
+"yield": 170,
 "tier": "B"
 },
 "mstdn.social": {
-"n": 24,
-"ok_rate": 0.042,
-"lead_rate": 0.0,
-"score": 0.042,
+"n": 31,
+"ok_rate": 0.032,
+"lead_rate": 0.032,
+"score": 0.032,
 "yield": 1,
 "tier": "D"
 },
 "wakoka.com": {
 "n": 30,
 "ok_rate": 0.0,
-"lead_rate": 0.1,
+"lead_rate": 0.033,
 "score": 0.0,
 "yield": 0,
 "tier": "D"
 },
 "social.vivaldi.net": {
-"n": 7,
+"n": 8,
 "ok_rate": 0.0,
 "lead_rate": 0.0,
 "score": 0.0,
@@ -1744,23 +1520,23 @@
 "tier": "D"
 },
 "vive.im": {
-"n": 12,
-"ok_rate": 0.417,
+"n": 13,
+"ok_rate": 0.385,
 "lead_rate": 0.0,
-"score": 0.417,
+"score": 0.385,
 "yield": 5,
 "tier": "B"
 },
 "channels.im": {
-"n": 8,
-"ok_rate": 0.5,
+"n": 10,
+"ok_rate": 0.6,
 "lead_rate": 0.0,
-"score": 0.5,
-"yield": 4,
+"score": 0.6,
+"yield": 6,
 "tier": "B"
 },
 "vernissage.photos": {
-"n": 8,
+"n": 10,
 "ok_rate": 0.0,
 "lead_rate": 0.0,
 "score": 0.0,
@@ -1776,10 +1552,10 @@
 "tier": "B"
 },
 "universeodon.com": {
-"n": 28,
-"ok_rate": 0.214,
+"n": 41,
+"ok_rate": 0.146,
 "lead_rate": 0.0,
-"score": 0.214,
+"score": 0.146,
 "yield": 6,
 "tier": "C"
 },
@@ -1792,15 +1568,15 @@
 "tier": "C"
 },
 "newsbeep.org": {
-"n": 25,
-"ok_rate": 0.68,
-"lead_rate": 0.04,
-"score": 0.68,
-"yield": 17,
-"tier": "A"
+"n": 33,
+"ok_rate": 0.636,
+"lead_rate": 0.0,
+"score": 0.636,
+"yield": 21,
+"tier": "B"
 },
 "g0v.social": {
-"n": 6,
+"n": 9,
 "ok_rate": 0.0,
 "lead_rate": 0.0,
 "score": 0.0,
@@ -1808,15 +1584,15 @@
 "tier": "D"
 },
 "mastodon.cl": {
-"n": 9,
-"ok_rate": 0.111,
-"lead_rate": 0.0,
-"score": 0.111,
+"n": 12,
+"ok_rate": 0.083,
+"lead_rate": 0.083,
+"score": 0.083,
 "yield": 1,
-"tier": "C"
+"tier": "D"
 },
 "c.im": {
-"n": 6,
+"n": 7,
 "ok_rate": 0.0,
 "lead_rate": 0.0,
 "score": 0.0,
@@ -1824,19 +1600,19 @@
 "tier": "D"
 },
 "halo.nu": {
-"n": 7,
-"ok_rate": 0.143,
-"lead_rate": 0.143,
-"score": 0.143,
+"n": 8,
+"ok_rate": 0.125,
+"lead_rate": 0.0,
+"score": 0.125,
 "yield": 1,
 "tier": "C"
 },
 "fed.brid.gy": {
-"n": 211,
-"ok_rate": 0.005,
-"lead_rate": 0.024,
-"score": 0.005,
-"yield": 1,
+"n": 292,
+"ok_rate": 0.007,
+"lead_rate": 0.01,
+"score": 0.007,
+"yield": 2,
 "tier": "D"
 },
 "mstdn.science": {
@@ -1847,10 +1623,18 @@
 "yield": 1,
 "tier": "C"
 },
+"mastodon.trueten.de": {
+"n": 6,
+"ok_rate": 0.0,
+"lead_rate": 0.0,
+"score": 0.0,
+"yield": 0,
+"tier": "D"
+},
 "social.kyiv.dcomm.net.ua": {
 "n": 8,
 "ok_rate": 0.0,
-"lead_rate": 0.125,
+"lead_rate": 0.0,
 "score": 0.0,
 "yield": 0,
 "tier": "D"
@@ -1863,8 +1647,16 @@
 "yield": 1,
 "tier": "D"
 },
+"social.i47i.cc": {
+"n": 5,
+"ok_rate": 0.0,
+"lead_rate": 0.0,
+"score": 0.0,
+"yield": 0,
+"tier": "D"
+},
 "twitoot.com": {
-"n": 9,
+"n": 12,
 "ok_rate": 0.0,
 "lead_rate": 0.0,
 "score": 0.0,
@@ -1879,8 +1671,16 @@
 "yield": 23,
 "tier": "B"
 },
+"mas.to": {
+"n": 6,
+"ok_rate": 0.333,
+"lead_rate": 0.0,
+"score": 0.333,
+"yield": 2,
+"tier": "B"
+},
 "cascarilla.social": {
-"n": 10,
+"n": 11,
 "ok_rate": 0.0,
 "lead_rate": 0.0,
 "score": 0.0,
@@ -1888,12 +1688,12 @@
 "tier": "D"
 },
 "news.abolish.capital": {
-"n": 194,
-"ok_rate": 0.845,
-"lead_rate": 0.0,
-"score": 0.845,
-"yield": 164,
-"tier": "B"
+"n": 239,
+"ok_rate": 0.828,
+"lead_rate": 0.004,
+"score": 0.828,
+"yield": 198,
+"tier": "A"
 },
 "libertysculpturepark.com": {
 "n": 9,
@@ -1903,16 +1703,40 @@
 "yield": 0,
 "tier": "D"
 },
-"lemmy.ml": {
-"n": 37,
-"ok_rate": 0.73,
+"na.social": {
+"n": 6,
+"ok_rate": 0.0,
 "lead_rate": 0.0,
-"score": 0.73,
-"yield": 27,
+"score": 0.0,
+"yield": 0,
+"tier": "D"
+},
+"masto.pt": {
+"n": 6,
+"ok_rate": 0.0,
+"lead_rate": 0.0,
+"score": 0.0,
+"yield": 0,
+"tier": "D"
+},
+"tardigram.com": {
+"n": 5,
+"ok_rate": 0.0,
+"lead_rate": 0.0,
+"score": 0.0,
+"yield": 0,
+"tier": "D"
+},
+"lemmy.ml": {
+"n": 52,
+"ok_rate": 0.731,
+"lead_rate": 0.0,
+"score": 0.731,
+"yield": 38,
 "tier": "B"
 },
 "feedsin.space": {
-"n": 28,
+"n": 41,
 "ok_rate": 0.0,
 "lead_rate": 0.0,
 "score": 0.0,
@@ -1952,19 +1776,35 @@
 "tier": "B"
 },
 "b92.net": {
-"n": 47,
-"ok_rate": 0.0,
+"n": 63,
+"ok_rate": 0.048,
 "lead_rate": 0.0,
-"score": 0.0,
-"yield": 0,
+"score": 0.048,
+"yield": 3,
 "tier": "D"
 },
-"koreaherald.com": {
-"n": 59,
-"ok_rate": 0.068,
+"marinecorpstimes.com": {
+"n": 8,
+"ok_rate": 0.125,
 "lead_rate": 0.0,
-"score": 0.068,
-"yield": 4,
+"score": 0.125,
+"yield": 1,
+"tier": "C"
+},
+"en.yna.co.kr": {
+"n": 70,
+"ok_rate": 0.214,
+"lead_rate": 0.0,
+"score": 0.214,
+"yield": 15,
+"tier": "C"
+},
+"koreaherald.com": {
+"n": 125,
+"ok_rate": 0.096,
+"lead_rate": 0.0,
+"score": 0.096,
+"yield": 12,
 "tier": "D"
 },
 "arabnews.com": {
@@ -1975,6 +1815,14 @@
 "yield": 1,
 "tier": "C"
 },
+"cbsnews.com": {
+"n": 43,
+"ok_rate": 0.07,
+"lead_rate": 0.0,
+"score": 0.07,
+"yield": 3,
+"tier": "D"
+},
 "bangkokpost.com": {
 "n": 14,
 "ok_rate": 0.429,
@@ -1984,11 +1832,11 @@
 "tier": "B"
 },
 "archive.org": {
-"n": 3694,
+"n": 4293,
 "ok_rate": 1.0,
 "lead_rate": 0.0,
 "score": 1.0,
-"yield": 3694,
+"yield": 4292,
 "tier": "B"
 },
 "nsarchive2.gwu.edu": {
@@ -1999,115 +1847,123 @@
 "yield": 29,
 "tier": "B"
 },
+"elcomercio.pe": {
+"n": 45,
+"ok_rate": 0.067,
+"lead_rate": 0.0,
+"score": 0.067,
+"yield": 3,
+"tier": "D"
+},
 "scribe.disroot.org": {
-"n": 74,
+"n": 76,
 "ok_rate": 1.0,
 "lead_rate": 0.0,
 "score": 1.0,
-"yield": 74,
+"yield": 76,
 "tier": "B"
 },
 "discuss.tchncs.de": {
-"n": 6,
-"ok_rate": 0.833,
+"n": 8,
+"ok_rate": 0.75,
 "lead_rate": 0.0,
-"score": 0.833,
-"yield": 5,
-"tier": "B"
-},
-"sh.itjust.works": {
-"n": 35,
-"ok_rate": 0.914,
-"lead_rate": 0.0,
-"score": 0.914,
-"yield": 32,
-"tier": "B"
-},
-"hexbear.net": {
-"n": 30,
-"ok_rate": 0.9,
-"lead_rate": 0.0,
-"score": 0.9,
-"yield": 27,
-"tier": "B"
-},
-"lemmygrad.ml": {
-"n": 17,
-"ok_rate": 0.647,
-"lead_rate": 0.0,
-"score": 0.647,
-"yield": 11,
-"tier": "B"
-},
-"lemmy.world": {
-"n": 96,
-"ok_rate": 0.927,
-"lead_rate": 0.0,
-"score": 0.927,
-"yield": 89,
-"tier": "B"
-},
-"lemmy.blahaj.zone": {
-"n": 6,
-"ok_rate": 1.0,
-"lead_rate": 0.0,
-"score": 1.0,
+"score": 0.75,
 "yield": 6,
 "tier": "B"
 },
-"lemmy.dbzer0.com": {
-"n": 8,
+"sh.itjust.works": {
+"n": 41,
+"ok_rate": 0.927,
+"lead_rate": 0.0,
+"score": 0.927,
+"yield": 38,
+"tier": "B"
+},
+"hexbear.net": {
+"n": 32,
+"ok_rate": 0.906,
+"lead_rate": 0.0,
+"score": 0.906,
+"yield": 29,
+"tier": "B"
+},
+"lemmygrad.ml": {
+"n": 22,
+"ok_rate": 0.727,
+"lead_rate": 0.0,
+"score": 0.727,
+"yield": 16,
+"tier": "B"
+},
+"lemmy.world": {
+"n": 131,
+"ok_rate": 0.901,
+"lead_rate": 0.0,
+"score": 0.901,
+"yield": 118,
+"tier": "B"
+},
+"lemmy.blahaj.zone": {
+"n": 10,
 "ok_rate": 1.0,
 "lead_rate": 0.0,
 "score": 1.0,
-"yield": 8,
+"yield": 10,
+"tier": "B"
+},
+"lemmy.dbzer0.com": {
+"n": 10,
+"ok_rate": 0.9,
+"lead_rate": 0.0,
+"score": 0.9,
+"yield": 9,
 "tier": "B"
 },
 "lemmy.sdf.org": {
-"n": 17,
-"ok_rate": 0.882,
+"n": 18,
+"ok_rate": 0.889,
 "lead_rate": 0.0,
-"score": 0.882,
-"yield": 15,
+"score": 0.889,
+"yield": 16,
 "tier": "B"
 },
 "reddthat.com": {
-"n": 38,
+"n": 39,
 "ok_rate": 0.974,
 "lead_rate": 0.0,
 "score": 0.974,
-"yield": 37,
+"yield": 38,
 "tier": "B"
 },
 "sopuli.xyz": {
+"n": 14,
+"ok_rate": 0.786,
+"lead_rate": 0.0,
+"score": 0.786,
+"yield": 11,
+"tier": "B"
+},
+"lemmy.zip": {
+"n": 16,
+"ok_rate": 0.812,
+"lead_rate": 0.0,
+"score": 0.812,
+"yield": 13,
+"tier": "B"
+},
+"lemmy.org": {
+"n": 16,
+"ok_rate": 0.938,
+"lead_rate": 0.0,
+"score": 0.938,
+"yield": 15,
+"tier": "B"
+},
+"lemmy.ca": {
 "n": 12,
 "ok_rate": 0.75,
 "lead_rate": 0.0,
 "score": 0.75,
-"yield": 9,
-"tier": "B"
-},
-"lemmy.zip": {
-"n": 15,
-"ok_rate": 0.8,
-"lead_rate": 0.0,
-"score": 0.8,
-"yield": 12,
-"tier": "B"
-},
-"lemmy.org": {
-"n": 13,
-"ok_rate": 0.923,
-"lead_rate": 0.0,
-"score": 0.923,
-"yield": 12,
-"tier": "B"
-},
-"lemmy.ca": {
-"n": 11,
-"ok_rate": 0.818,
-"lead_rate": 0.0,
-"score": 0.818,
 "yield": 9,
 "tier": "B"
 },
@@ -2120,28 +1976,28 @@
 "tier": "B"
 },
 "lemy.nl": {
-"n": 5,
-"ok_rate": 0.4,
+"n": 6,
+"ok_rate": 0.333,
 "lead_rate": 0.0,
-"score": 0.4,
+"score": 0.333,
 "yield": 2,
 "tier": "B"
 },
 "bsky.app": {
-"n": 336,
-"ok_rate": 0.068,
+"n": 416,
+"ok_rate": 0.082,
 "lead_rate": 0.0,
-"score": 0.068,
-"yield": 23,
+"score": 0.082,
+"yield": 34,
 "tier": "D"
 },
 "ttrpg.network": {
 "n": 5,
-"ok_rate": 1.0,
+"ok_rate": 0.2,
 "lead_rate": 0.0,
-"score": 1.0,
-"yield": 5,
-"tier": "B"
+"score": 0.2,
+"yield": 1,
+"tier": "C"
 },
 "thestar.com.my": {
 "n": 8,
@@ -2149,6 +2005,14 @@
 "lead_rate": 0.0,
 "score": 1.0,
 "yield": 8,
+"tier": "B"
+},
+"thequantuminsider.com": {
+"n": 5,
+"ok_rate": 0.4,
+"lead_rate": 0.2,
+"score": 0.4,
+"yield": 2,
 "tier": "B"
 },
 "crisisgroup.org": {
@@ -2160,19 +2024,19 @@
 "tier": "D"
 },
 "jpost.com": {
-"n": 62,
-"ok_rate": 0.871,
+"n": 84,
+"ok_rate": 0.905,
 "lead_rate": 0.0,
-"score": 0.871,
-"yield": 54,
+"score": 0.905,
+"yield": 76,
 "tier": "B"
 },
 "kitco.com": {
-"n": 22,
+"n": 27,
 "ok_rate": 1.0,
 "lead_rate": 0.0,
 "score": 1.0,
-"yield": 22,
+"yield": 27,
 "tier": "B"
 },
 "rivieramm.com": {
@@ -2184,27 +2048,27 @@
 "tier": "B"
 },
 "npr.org": {
-"n": 9,
-"ok_rate": 0.111,
+"n": 12,
+"ok_rate": 0.0,
 "lead_rate": 0.0,
-"score": 0.111,
-"yield": 1,
-"tier": "C"
+"score": 0.0,
+"yield": 0,
+"tier": "D"
 },
 "eluniversal.com.mx": {
-"n": 25,
+"n": 29,
 "ok_rate": 1.0,
 "lead_rate": 0.0,
 "score": 1.0,
-"yield": 25,
+"yield": 29,
 "tier": "B"
 },
 "orfonline.org": {
-"n": 12,
-"ok_rate": 0.917,
+"n": 20,
+"ok_rate": 0.95,
 "lead_rate": 0.0,
-"score": 0.917,
-"yield": 11,
+"score": 0.95,
+"yield": 19,
 "tier": "B"
 },
 "fas.org": {
@@ -2216,10 +2080,10 @@
 "tier": "B"
 },
 "irrawaddy.com": {
-"n": 8,
-"ok_rate": 1.0,
+"n": 12,
+"ok_rate": 0.667,
 "lead_rate": 0.0,
-"score": 1.0,
+"score": 0.667,
 "yield": 8,
 "tier": "B"
 },
@@ -2232,55 +2096,55 @@
 "tier": "B"
 },
 "thinkchina.sg": {
-"n": 8,
+"n": 9,
 "ok_rate": 1.0,
 "lead_rate": 0.0,
 "score": 1.0,
-"yield": 8,
+"yield": 9,
 "tier": "B"
 },
 "kyivindependent.com": {
-"n": 28,
-"ok_rate": 0.893,
+"n": 47,
+"ok_rate": 0.872,
 "lead_rate": 0.0,
-"score": 0.893,
-"yield": 25,
-"tier": "B"
-},
-"irishtimes.com": {
-"n": 44,
-"ok_rate": 0.932,
-"lead_rate": 0.0,
-"score": 0.932,
+"score": 0.872,
 "yield": 41,
 "tier": "B"
 },
-"scroll.in": {
-"n": 33,
-"ok_rate": 0.788,
+"irishtimes.com": {
+"n": 67,
+"ok_rate": 0.94,
 "lead_rate": 0.0,
-"score": 0.788,
-"yield": 26,
+"score": 0.94,
+"yield": 63,
+"tier": "B"
+},
+"scroll.in": {
+"n": 49,
+"ok_rate": 0.837,
+"lead_rate": 0.0,
+"score": 0.837,
+"yield": 41,
 "tier": "B"
 },
 "thecipherbrief.com": {
-"n": 15,
+"n": 19,
 "ok_rate": 1.0,
 "lead_rate": 0.0,
 "score": 1.0,
-"yield": 15,
+"yield": 19,
 "tier": "B"
 },
 "dhs.gov": {
-"n": 15,
+"n": 18,
 "ok_rate": 1.0,
 "lead_rate": 0.0,
 "score": 1.0,
-"yield": 15,
+"yield": 18,
 "tier": "B"
 },
 "cybersecurity-insiders.com": {
-"n": 21,
+"n": 33,
 "ok_rate": 0.0,
 "lead_rate": 0.0,
 "score": 0.0,
@@ -2288,51 +2152,51 @@
 "tier": "D"
 },
 "nationthailand.com": {
-"n": 24,
+"n": 36,
 "ok_rate": 1.0,
 "lead_rate": 0.0,
 "score": 1.0,
-"yield": 24,
+"yield": 36,
 "tier": "B"
 },
 "nbcnews.com": {
-"n": 30,
-"ok_rate": 0.8,
+"n": 54,
+"ok_rate": 0.611,
 "lead_rate": 0.0,
-"score": 0.8,
-"yield": 24,
+"score": 0.611,
+"yield": 33,
 "tier": "B"
 },
 "cisa.gov": {
-"n": 8,
+"n": 19,
 "ok_rate": 1.0,
 "lead_rate": 0.0,
 "score": 1.0,
-"yield": 8,
+"yield": 19,
 "tier": "B"
 },
 "securityweek.com": {
-"n": 21,
+"n": 27,
 "ok_rate": 1.0,
 "lead_rate": 0.0,
 "score": 1.0,
-"yield": 21,
+"yield": 27,
 "tier": "B"
 },
 "taipeitimes.com": {
-"n": 24,
-"ok_rate": 0.0,
+"n": 36,
+"ok_rate": 0.333,
 "lead_rate": 0.0,
-"score": 0.0,
-"yield": 0,
-"tier": "D"
+"score": 0.333,
+"yield": 12,
+"tier": "B"
 },
 "theprint.in": {
-"n": 54,
-"ok_rate": 0.778,
+"n": 66,
+"ok_rate": 0.818,
 "lead_rate": 0.0,
-"score": 0.778,
-"yield": 42,
+"score": 0.818,
+"yield": 54,
 "tier": "B"
 },
 "fedscoop.com": {
@@ -2351,12 +2215,20 @@
 "yield": 15,
 "tier": "B"
 },
-"thedefensepost.com": {
-"n": 63,
-"ok_rate": 0.54,
+"mfa.gov.sg": {
+"n": 15,
+"ok_rate": 1.0,
 "lead_rate": 0.0,
-"score": 0.54,
-"yield": 34,
+"score": 1.0,
+"yield": 15,
+"tier": "B"
+},
+"thedefensepost.com": {
+"n": 105,
+"ok_rate": 0.448,
+"lead_rate": 0.0,
+"score": 0.448,
+"yield": 47,
 "tier": "B"
 },
 "carnegiecouncil.org": {
@@ -2368,51 +2240,91 @@
 "tier": "B"
 },
 "nation.africa": {
-"n": 30,
-"ok_rate": 0.0,
+"n": 45,
+"ok_rate": 0.089,
 "lead_rate": 0.0,
-"score": 0.0,
-"yield": 0,
+"score": 0.089,
+"yield": 4,
 "tier": "D"
 },
 "infosec.pub": {
-"n": 8,
-"ok_rate": 1.0,
-"lead_rate": 0.0,
-"score": 1.0,
-"yield": 8,
-"tier": "B"
-},
-"eenewseurope.com": {
-"n": 7,
-"ok_rate": 1.0,
-"lead_rate": 0.0,
-"score": 1.0,
-"yield": 7,
-"tier": "B"
-},
-"upi.com": {
-"n": 12,
-"ok_rate": 0.25,
-"lead_rate": 0.0,
-"score": 0.25,
-"yield": 3,
-"tier": "B"
-},
-"defensedaily.com": {
-"n": 5,
-"ok_rate": 1.0,
-"lead_rate": 0.0,
-"score": 1.0,
-"yield": 5,
-"tier": "B"
-},
-"english.kyodonews.net": {
 "n": 14,
 "ok_rate": 1.0,
 "lead_rate": 0.0,
 "score": 1.0,
 "yield": 14,
+"tier": "B"
+},
+"eenewseurope.com": {
+"n": 9,
+"ok_rate": 1.0,
+"lead_rate": 0.0,
+"score": 1.0,
+"yield": 9,
+"tier": "B"
+},
+"navytimes.com": {
+"n": 7,
+"ok_rate": 0.143,
+"lead_rate": 0.0,
+"score": 0.143,
+"yield": 1,
+"tier": "C"
+},
+"armytimes.com": {
+"n": 7,
+"ok_rate": 0.143,
+"lead_rate": 0.0,
+"score": 0.143,
+"yield": 1,
+"tier": "C"
+},
+"upi.com": {
+"n": 32,
+"ok_rate": 0.094,
+"lead_rate": 0.0,
+"score": 0.094,
+"yield": 3,
+"tier": "D"
+},
+"defensedaily.com": {
+"n": 6,
+"ok_rate": 1.0,
+"lead_rate": 0.0,
+"score": 1.0,
+"yield": 6,
+"tier": "B"
+},
+"setn.com": {
+"n": 6,
+"ok_rate": 0.5,
+"lead_rate": 0.0,
+"score": 0.5,
+"yield": 3,
+"tier": "B"
+},
+"english.kyodonews.net": {
+"n": 17,
+"ok_rate": 1.0,
+"lead_rate": 0.0,
+"score": 1.0,
+"yield": 17,
+"tier": "B"
+},
+"mastodon.uno": {
+"n": 9,
+"ok_rate": 0.333,
+"lead_rate": 0.0,
+"score": 0.333,
+"yield": 3,
+"tier": "B"
+},
+"slrpnk.net": {
+"n": 5,
+"ok_rate": 0.4,
+"lead_rate": 0.0,
+"score": 0.4,
+"yield": 2,
 "tier": "B"
 },
 "fraserinstitute.org": {
@@ -2424,7 +2336,7 @@
 "tier": "D"
 },
 "troet.cafe": {
-"n": 6,
+"n": 9,
 "ok_rate": 0.0,
 "lead_rate": 0.0,
 "score": 0.0,
@@ -2448,7 +2360,15 @@
 "tier": "B"
 },
 "defenseworld.net": {
-"n": 179,
+"n": 228,
+"ok_rate": 0.0,
+"lead_rate": 0.0,
+"score": 0.0,
+"yield": 0,
+"tier": "D"
+},
+"cato.org": {
+"n": 5,
 "ok_rate": 0.0,
 "lead_rate": 0.0,
 "score": 0.0,
@@ -2456,7 +2376,7 @@
 "tier": "D"
 },
 "jforo.com": {
-"n": 15,
+"n": 23,
 "ok_rate": 0.0,
 "lead_rate": 0.0,
 "score": 0.0,
@@ -2466,7 +2386,15 @@
 "mastodon.sayzard.org": {
 "n": 5,
 "ok_rate": 0.0,
-"lead_rate": 0.2,
+"lead_rate": 0.0,
+"score": 0.0,
+"yield": 0,
+"tier": "D"
+},
+"index.hu": {
+"n": 7,
+"ok_rate": 0.0,
+"lead_rate": 0.0,
 "score": 0.0,
 "yield": 0,
 "tier": "D"
@@ -2479,24 +2407,32 @@
 "yield": 0,
 "tier": "D"
 },
-"foxsports.com": {
-"n": 28,
-"ok_rate": 0.0,
+"truthout.org": {
+"n": 13,
+"ok_rate": 0.308,
 "lead_rate": 0.0,
-"score": 0.0,
-"yield": 0,
+"score": 0.308,
+"yield": 4,
+"tier": "B"
+},
+"foxsports.com": {
+"n": 40,
+"ok_rate": 0.05,
+"lead_rate": 0.0,
+"score": 0.05,
+"yield": 2,
 "tier": "D"
 },
 "idahostatejournal.com": {
-"n": 30,
-"ok_rate": 0.267,
+"n": 67,
+"ok_rate": 0.104,
 "lead_rate": 0.0,
-"score": 0.267,
-"yield": 8,
-"tier": "B"
+"score": 0.104,
+"yield": 7,
+"tier": "C"
 },
 "tvline.com": {
-"n": 16,
+"n": 22,
 "ok_rate": 0.0,
 "lead_rate": 0.0,
 "score": 0.0,
@@ -2504,70 +2440,22 @@
 "tier": "D"
 },
 "koreatimes.co.kr": {
-"n": 55,
-"ok_rate": 0.255,
+"n": 146,
+"ok_rate": 0.24,
 "lead_rate": 0.0,
-"score": 0.255,
-"yield": 14,
-"tier": "B"
+"score": 0.24,
+"yield": 35,
+"tier": "C"
 },
 "nypost.com": {
-"n": 73,
-"ok_rate": 0.178,
+"n": 150,
+"ok_rate": 0.207,
 "lead_rate": 0.0,
-"score": 0.178,
-"yield": 13,
+"score": 0.207,
+"yield": 31,
 "tier": "C"
 },
 "screenrant.com": {
-"n": 16,
-"ok_rate": 0.375,
-"lead_rate": 0.0,
-"score": 0.375,
-"yield": 6,
-"tier": "B"
-},
-"thestar.com": {
-"n": 41,
-"ok_rate": 0.293,
-"lead_rate": 0.0,
-"score": 0.293,
-"yield": 12,
-"tier": "B"
-},
-"dukagjini.com": {
-"n": 110,
-"ok_rate": 0.073,
-"lead_rate": 0.0,
-"score": 0.073,
-"yield": 8,
-"tier": "D"
-},
-"mprnews.org": {
-"n": 5,
-"ok_rate": 0.0,
-"lead_rate": 0.0,
-"score": 0.0,
-"yield": 0,
-"tier": "D"
-},
-"hoodline.com": {
-"n": 464,
-"ok_rate": 0.015,
-"lead_rate": 0.0,
-"score": 0.015,
-"yield": 7,
-"tier": "D"
-},
-"ms.now": {
-"n": 8,
-"ok_rate": 0.25,
-"lead_rate": 0.0,
-"score": 0.25,
-"yield": 2,
-"tier": "B"
-},
-"thespec.com": {
 "n": 36,
 "ok_rate": 0.167,
 "lead_rate": 0.0,
@@ -2575,16 +2463,72 @@
 "yield": 6,
 "tier": "C"
 },
-"leadership.ng": {
-"n": 16,
+"ekonomi.republika.co.id": {
+"n": 14,
+"ok_rate": 0.071,
+"lead_rate": 0.0,
+"score": 0.071,
+"yield": 1,
+"tier": "D"
+},
+"thestar.com": {
+"n": 81,
+"ok_rate": 0.074,
+"lead_rate": 0.0,
+"score": 0.074,
+"yield": 6,
+"tier": "D"
+},
+"dukagjini.com": {
+"n": 169,
+"ok_rate": 0.059,
+"lead_rate": 0.0,
+"score": 0.059,
+"yield": 10,
+"tier": "D"
+},
+"mprnews.org": {
+"n": 11,
 "ok_rate": 0.0,
 "lead_rate": 0.0,
 "score": 0.0,
 "yield": 0,
 "tier": "D"
 },
+"hoodline.com": {
+"n": 580,
+"ok_rate": 0.052,
+"lead_rate": 0.0,
+"score": 0.052,
+"yield": 30,
+"tier": "D"
+},
+"ms.now": {
+"n": 29,
+"ok_rate": 0.31,
+"lead_rate": 0.0,
+"score": 0.31,
+"yield": 9,
+"tier": "B"
+},
+"thespec.com": {
+"n": 77,
+"ok_rate": 0.091,
+"lead_rate": 0.0,
+"score": 0.091,
+"yield": 7,
+"tier": "D"
+},
+"leadership.ng": {
+"n": 37,
+"ok_rate": 0.027,
+"lead_rate": 0.0,
+"score": 0.027,
+"yield": 1,
+"tier": "D"
+},
 "news.republika.co.id": {
-"n": 16,
+"n": 23,
 "ok_rate": 0.0,
 "lead_rate": 0.0,
 "score": 0.0,
@@ -2592,51 +2536,59 @@
 "tier": "D"
 },
 "ameera.republika.co.id": {
-"n": 10,
-"ok_rate": 0.1,
-"lead_rate": 0.0,
-"score": 0.1,
-"yield": 1,
-"tier": "C"
-},
-"latintimes.com": {
-"n": 37,
+"n": 12,
 "ok_rate": 0.0,
 "lead_rate": 0.0,
 "score": 0.0,
 "yield": 0,
 "tier": "D"
 },
-"themedialine.org": {
-"n": 16,
-"ok_rate": 0.125,
+"latintimes.com": {
+"n": 74,
+"ok_rate": 0.162,
 "lead_rate": 0.0,
-"score": 0.125,
-"yield": 2,
+"score": 0.162,
+"yield": 12,
 "tier": "C"
 },
-"abc7chicago.com": {
-"n": 8,
-"ok_rate": 0.25,
+"themedialine.org": {
+"n": 27,
+"ok_rate": 0.074,
 "lead_rate": 0.0,
-"score": 0.25,
+"score": 0.074,
 "yield": 2,
+"tier": "D"
+},
+"abc7chicago.com": {
+"n": 18,
+"ok_rate": 0.278,
+"lead_rate": 0.0,
+"score": 0.278,
+"yield": 5,
 "tier": "B"
+},
+"thewhistler.ng": {
+"n": 7,
+"ok_rate": 0.0,
+"lead_rate": 0.0,
+"score": 0.0,
+"yield": 0,
+"tier": "D"
 },
 "euromaidanpress.com": {
-"n": 6,
-"ok_rate": 0.333,
+"n": 13,
+"ok_rate": 0.0,
 "lead_rate": 0.0,
-"score": 0.333,
-"yield": 2,
-"tier": "B"
+"score": 0.0,
+"yield": 0,
+"tier": "D"
 },
 "abs-cbn.com": {
-"n": 28,
-"ok_rate": 0.214,
+"n": 91,
+"ok_rate": 0.143,
 "lead_rate": 0.0,
-"score": 0.214,
-"yield": 6,
+"score": 0.143,
+"yield": 13,
 "tier": "C"
 },
 "visual.republika.co.id": {
@@ -2647,141 +2599,165 @@
 "yield": 0,
 "tier": "D"
 },
-"qazinform.com": {
-"n": 18,
-"ok_rate": 0.111,
+"invenglobal.com": {
+"n": 17,
+"ok_rate": 0.353,
 "lead_rate": 0.0,
-"score": 0.111,
-"yield": 2,
-"tier": "C"
+"score": 0.353,
+"yield": 6,
+"tier": "B"
+},
+"qazinform.com": {
+"n": 60,
+"ok_rate": 0.067,
+"lead_rate": 0.0,
+"score": 0.067,
+"yield": 4,
+"tier": "D"
 },
 "seekingalpha.com": {
-"n": 38,
-"ok_rate": 0.0,
+"n": 86,
+"ok_rate": 0.081,
 "lead_rate": 0.0,
-"score": 0.0,
-"yield": 0,
+"score": 0.081,
+"yield": 7,
 "tier": "D"
 },
 "globalnews.ca": {
-"n": 11,
-"ok_rate": 0.182,
+"n": 21,
+"ok_rate": 0.048,
 "lead_rate": 0.0,
-"score": 0.182,
-"yield": 2,
-"tier": "C"
+"score": 0.048,
+"yield": 1,
+"tier": "D"
 },
 "galvnews.com": {
-"n": 25,
-"ok_rate": 0.12,
+"n": 100,
+"ok_rate": 0.25,
 "lead_rate": 0.0,
-"score": 0.12,
-"yield": 3,
-"tier": "C"
+"score": 0.25,
+"yield": 25,
+"tier": "B"
 },
-"ceoeconomy.com": {
-"n": 7,
-"ok_rate": 0.143,
+"kstp.com": {
+"n": 19,
+"ok_rate": 0.211,
 "lead_rate": 0.0,
-"score": 0.143,
-"yield": 1,
-"tier": "C"
-},
-"nextgendefense.com": {
-"n": 17,
-"ok_rate": 0.235,
-"lead_rate": 0.0,
-"score": 0.235,
+"score": 0.211,
 "yield": 4,
 "tier": "C"
 },
-"kohenavocats.com": {
-"n": 28,
-"ok_rate": 0.214,
+"9to5mac.com": {
+"n": 11,
+"ok_rate": 0.091,
 "lead_rate": 0.0,
-"score": 0.214,
-"yield": 6,
-"tier": "C"
+"score": 0.091,
+"yield": 1,
+"tier": "D"
 },
-"foxnews.com": {
-"n": 68,
-"ok_rate": 0.147,
-"lead_rate": 0.0,
-"score": 0.147,
-"yield": 10,
-"tier": "C"
-},
-"indianmasterminds.com": {
-"n": 29,
+"ceoeconomy.com": {
+"n": 7,
 "ok_rate": 0.0,
 "lead_rate": 0.0,
 "score": 0.0,
 "yield": 0,
 "tier": "D"
 },
-"keyt.com": {
-"n": 21,
-"ok_rate": 0.429,
+"nextgendefense.com": {
+"n": 37,
+"ok_rate": 0.324,
 "lead_rate": 0.0,
-"score": 0.429,
-"yield": 9,
+"score": 0.324,
+"yield": 12,
+"tier": "B"
+},
+"kohenavocats.com": {
+"n": 56,
+"ok_rate": 0.143,
+"lead_rate": 0.0,
+"score": 0.143,
+"yield": 8,
+"tier": "C"
+},
+"foxnews.com": {
+"n": 153,
+"ok_rate": 0.085,
+"lead_rate": 0.0,
+"score": 0.085,
+"yield": 13,
+"tier": "D"
+},
+"indianmasterminds.com": {
+"n": 75,
+"ok_rate": 0.053,
+"lead_rate": 0.0,
+"score": 0.053,
+"yield": 4,
+"tier": "D"
+},
+"keyt.com": {
+"n": 76,
+"ok_rate": 0.421,
+"lead_rate": 0.0,
+"score": 0.421,
+"yield": 32,
 "tier": "B"
 },
 "deccanchronicle.com": {
-"n": 60,
-"ok_rate": 0.033,
+"n": 108,
+"ok_rate": 0.056,
 "lead_rate": 0.0,
-"score": 0.033,
-"yield": 2,
+"score": 0.056,
+"yield": 6,
 "tier": "D"
 },
 "comicbook.com": {
-"n": 24,
-"ok_rate": 0.125,
+"n": 47,
+"ok_rate": 0.191,
 "lead_rate": 0.0,
-"score": 0.125,
-"yield": 3,
+"score": 0.191,
+"yield": 9,
 "tier": "C"
 },
 "toronto.citynews.ca": {
-"n": 17,
-"ok_rate": 0.118,
+"n": 32,
+"ok_rate": 0.219,
 "lead_rate": 0.0,
-"score": 0.118,
-"yield": 2,
+"score": 0.219,
+"yield": 7,
 "tier": "C"
 },
 "washingtonexaminer.com": {
-"n": 18,
-"ok_rate": 0.222,
+"n": 59,
+"ok_rate": 0.085,
 "lead_rate": 0.0,
-"score": 0.222,
-"yield": 4,
-"tier": "C"
-},
-"fox9.com": {
-"n": 5,
-"ok_rate": 0.2,
-"lead_rate": 0.0,
-"score": 0.2,
-"yield": 1,
-"tier": "C"
-},
-"shattered.io": {
-"n": 24,
-"ok_rate": 0.083,
-"lead_rate": 0.0,
-"score": 0.083,
-"yield": 2,
+"score": 0.085,
+"yield": 5,
 "tier": "D"
 },
-"pressenza.com": {
+"fox9.com": {
 "n": 8,
 "ok_rate": 0.125,
 "lead_rate": 0.0,
 "score": 0.125,
 "yield": 1,
 "tier": "C"
+},
+"shattered.io": {
+"n": 51,
+"ok_rate": 0.078,
+"lead_rate": 0.0,
+"score": 0.078,
+"yield": 4,
+"tier": "D"
+},
+"pressenza.com": {
+"n": 17,
+"ok_rate": 0.294,
+"lead_rate": 0.0,
+"score": 0.294,
+"yield": 5,
+"tier": "B"
 },
 "rescana.com": {
 "n": 9,
@@ -2792,7 +2768,7 @@
 "tier": "D"
 },
 "mirrorspectator.com": {
-"n": 6,
+"n": 7,
 "ok_rate": 0.0,
 "lead_rate": 0.0,
 "score": 0.0,
@@ -2800,342 +2776,110 @@
 "tier": "D"
 },
 "wxow.com": {
-"n": 19,
-"ok_rate": 0.211,
+"n": 37,
+"ok_rate": 0.162,
 "lead_rate": 0.0,
-"score": 0.211,
-"yield": 4,
+"score": 0.162,
+"yield": 6,
 "tier": "C"
 },
 "nacionale.com": {
-"n": 161,
-"ok_rate": 0.174,
+"n": 348,
+"ok_rate": 0.141,
 "lead_rate": 0.0,
-"score": 0.174,
-"yield": 28,
+"score": 0.141,
+"yield": 49,
 "tier": "C"
 },
 "turkiyetoday.com": {
-"n": 32,
+"n": 64,
 "ok_rate": 0.031,
 "lead_rate": 0.0,
 "score": 0.031,
-"yield": 1,
+"yield": 2,
 "tier": "D"
 },
 "staradvertiser.com": {
-"n": 15,
-"ok_rate": 0.133,
+"n": 31,
+"ok_rate": 0.129,
 "lead_rate": 0.0,
-"score": 0.133,
-"yield": 2,
+"score": 0.129,
+"yield": 4,
+"tier": "C"
+},
+"startupfortune.com": {
+"n": 15,
+"ok_rate": 0.2,
+"lead_rate": 0.0,
+"score": 0.2,
+"yield": 3,
 "tier": "C"
 },
 "wtop.com": {
-"n": 27,
-"ok_rate": 0.185,
+"n": 65,
+"ok_rate": 0.092,
 "lead_rate": 0.0,
-"score": 0.185,
-"yield": 5,
+"score": 0.092,
+"yield": 6,
+"tier": "D"
+},
+"securityaffairs.com": {
+"n": 8,
+"ok_rate": 0.125,
+"lead_rate": 0.125,
+"score": 0.125,
+"yield": 1,
 "tier": "C"
 },
 "tradingview.com": {
-"n": 166,
-"ok_rate": 0.12,
+"n": 362,
+"ok_rate": 0.135,
 "lead_rate": 0.0,
-"score": 0.12,
-"yield": 20,
+"score": 0.135,
+"yield": 49,
 "tier": "C"
 },
 "trtworld.com": {
-"n": 18,
-"ok_rate": 0.167,
+"n": 36,
+"ok_rate": 0.083,
 "lead_rate": 0.0,
-"score": 0.167,
+"score": 0.083,
 "yield": 3,
-"tier": "C"
+"tier": "D"
 },
 "myrepublica.nagariknetwork.com": {
-"n": 55,
+"n": 110,
 "ok_rate": 0.0,
 "lead_rate": 0.0,
 "score": 0.0,
 "yield": 0,
 "tier": "D"
 },
-"businesstimes.com.sg": {
-"n": 34,
-"ok_rate": 0.324,
+"axios.com": {
+"n": 6,
+"ok_rate": 0.167,
 "lead_rate": 0.0,
-"score": 0.324,
-"yield": 11,
-"tier": "B"
+"score": 0.167,
+"yield": 1,
+"tier": "C"
+},
+"businesstimes.com.sg": {
+"n": 90,
+"ok_rate": 0.156,
+"lead_rate": 0.0,
+"score": 0.156,
+"yield": 14,
+"tier": "C"
 },
 "pasqualepillitteri.it": {
-"n": 19,
-"ok_rate": 0.0,
+"n": 49,
+"ok_rate": 0.041,
 "lead_rate": 0.0,
-"score": 0.0,
-"yield": 0,
+"score": 0.041,
+"yield": 2,
 "tier": "D"
 },
 "superpowerdaily.com": {
-"n": 6,
-"ok_rate": 0.167,
-"lead_rate": 0.0,
-"score": 0.167,
-"yield": 1,
-"tier": "C"
-},
-"en.chessbase.com": {
-"n": 7,
-"ok_rate": 0.143,
-"lead_rate": 0.0,
-"score": 0.143,
-"yield": 1,
-"tier": "C"
-},
-"wwd.com": {
-"n": 17,
-"ok_rate": 0.118,
-"lead_rate": 0.0,
-"score": 0.118,
-"yield": 2,
-"tier": "C"
-},
-"clashreport.com": {
-"n": 61,
-"ok_rate": 0.148,
-"lead_rate": 0.0,
-"score": 0.148,
-"yield": 9,
-"tier": "C"
-},
-"engadget.com": {
-"n": 19,
-"ok_rate": 0.0,
-"lead_rate": 0.0,
-"score": 0.0,
-"yield": 0,
-"tier": "D"
-},
-"cbr.com": {
-"n": 19,
-"ok_rate": 0.316,
-"lead_rate": 0.0,
-"score": 0.316,
-"yield": 6,
-"tier": "B"
-},
-"asahi.com": {
-"n": 18,
-"ok_rate": 0.5,
-"lead_rate": 0.0,
-"score": 0.5,
-"yield": 9,
-"tier": "B"
-},
-"israelnationalnews.com": {
-"n": 53,
-"ok_rate": 0.075,
-"lead_rate": 0.0,
-"score": 0.075,
-"yield": 4,
-"tier": "D"
-},
-"kdhnews.com": {
-"n": 144,
-"ok_rate": 0.069,
-"lead_rate": 0.0,
-"score": 0.069,
-"yield": 10,
-"tier": "D"
-},
-"business-standard.com": {
-"n": 15,
-"ok_rate": 0.0,
-"lead_rate": 0.0,
-"score": 0.0,
-"yield": 0,
-"tier": "D"
-},
-"en.sedaily.com": {
-"n": 259,
-"ok_rate": 0.247,
-"lead_rate": 0.0,
-"score": 0.247,
-"yield": 64,
-"tier": "C"
-},
-"newindianexpress.com": {
-"n": 44,
-"ok_rate": 0.023,
-"lead_rate": 0.0,
-"score": 0.023,
-"yield": 1,
-"tier": "D"
-},
-"freepressjournal.in": {
-"n": 21,
-"ok_rate": 0.048,
-"lead_rate": 0.0,
-"score": 0.048,
-"yield": 1,
-"tier": "D"
-},
-"rferl.org": {
-"n": 7,
-"ok_rate": 0.143,
-"lead_rate": 0.0,
-"score": 0.143,
-"yield": 1,
-"tier": "C"
-},
-"mereja.com": {
-"n": 12,
-"ok_rate": 0.167,
-"lead_rate": 0.0,
-"score": 0.167,
-"yield": 2,
-"tier": "C"
-},
-"billboard.com": {
-"n": 12,
-"ok_rate": 0.25,
-"lead_rate": 0.0,
-"score": 0.25,
-"yield": 3,
-"tier": "B"
-},
-"globalnation.inquirer.net": {
-"n": 25,
-"ok_rate": 0.16,
-"lead_rate": 0.0,
-"score": 0.16,
-"yield": 4,
-"tier": "C"
-},
-"livenowfox.com": {
-"n": 12,
-"ok_rate": 0.333,
-"lead_rate": 0.0,
-"score": 0.333,
-"yield": 4,
-"tier": "B"
-},
-"thehindubusinessline.com": {
-"n": 56,
-"ok_rate": 0.036,
-"lead_rate": 0.0,
-"score": 0.036,
-"yield": 2,
-"tier": "D"
-},
-"foreignpolicyjournal.com": {
-"n": 18,
-"ok_rate": 0.278,
-"lead_rate": 0.0,
-"score": 0.278,
-"yield": 5,
-"tier": "B"
-},
-"trend.az": {
-"n": 17,
-"ok_rate": 0.059,
-"lead_rate": 0.0,
-"score": 0.059,
-"yield": 1,
-"tier": "D"
-},
-"pratidintime.com": {
-"n": 12,
-"ok_rate": 0.0,
-"lead_rate": 0.0,
-"score": 0.0,
-"yield": 0,
-"tier": "D"
-},
-"iol.co.za": {
-"n": 22,
-"ok_rate": 0.0,
-"lead_rate": 0.0,
-"score": 0.0,
-"yield": 0,
-"tier": "D"
-},
-"wsvn.com": {
-"n": 6,
-"ok_rate": 0.167,
-"lead_rate": 0.0,
-"score": 0.167,
-"yield": 1,
-"tier": "C"
-},
-"citizen.co.za": {
-"n": 18,
-"ok_rate": 0.0,
-"lead_rate": 0.0,
-"score": 0.0,
-"yield": 0,
-"tier": "D"
-},
-"en.bloomingbit.io": {
-"n": 36,
-"ok_rate": 0.306,
-"lead_rate": 0.0,
-"score": 0.306,
-"yield": 11,
-"tier": "B"
-},
-"bozemandailychronicle.com": {
-"n": 33,
-"ok_rate": 0.152,
-"lead_rate": 0.0,
-"score": 0.152,
-"yield": 5,
-"tier": "C"
-},
-"azernews.az": {
-"n": 23,
-"ok_rate": 0.0,
-"lead_rate": 0.0,
-"score": 0.0,
-"yield": 0,
-"tier": "D"
-},
-"riotimesonline.com": {
-"n": 31,
-"ok_rate": 0.161,
-"lead_rate": 0.0,
-"score": 0.161,
-"yield": 5,
-"tier": "C"
-},
-"ibtimes.com": {
-"n": 16,
-"ok_rate": 0.0,
-"lead_rate": 0.0,
-"score": 0.0,
-"yield": 0,
-"tier": "D"
-},
-"lawcommentary.com": {
-"n": 9,
-"ok_rate": 0.111,
-"lead_rate": 0.0,
-"score": 0.111,
-"yield": 1,
-"tier": "C"
-},
-"casrai.org": {
-"n": 38,
-"ok_rate": 0.237,
-"lead_rate": 0.0,
-"score": 0.237,
-"yield": 9,
-"tier": "C"
-},
-"economictimes.indiatimes.com": {
 "n": 12,
 "ok_rate": 0.417,
 "lead_rate": 0.0,
@@ -3143,15 +2887,103 @@
 "yield": 5,
 "tier": "B"
 },
-"swarajyamag.com": {
-"n": 8,
+"en.chessbase.com": {
+"n": 11,
+"ok_rate": 0.091,
+"lead_rate": 0.0,
+"score": 0.091,
+"yield": 1,
+"tier": "D"
+},
+"wwd.com": {
+"n": 50,
+"ok_rate": 0.04,
+"lead_rate": 0.0,
+"score": 0.04,
+"yield": 2,
+"tier": "D"
+},
+"clashreport.com": {
+"n": 111,
+"ok_rate": 0.054,
+"lead_rate": 0.0,
+"score": 0.054,
+"yield": 6,
+"tier": "D"
+},
+"engadget.com": {
+"n": 24,
 "ok_rate": 0.0,
 "lead_rate": 0.0,
 "score": 0.0,
 "yield": 0,
 "tier": "D"
 },
-"moderndiplomacy.eu": {
+"cbr.com": {
+"n": 36,
+"ok_rate": 0.306,
+"lead_rate": 0.0,
+"score": 0.306,
+"yield": 11,
+"tier": "B"
+},
+"asahi.com": {
+"n": 28,
+"ok_rate": 0.25,
+"lead_rate": 0.0,
+"score": 0.25,
+"yield": 7,
+"tier": "B"
+},
+"israelnationalnews.com": {
+"n": 80,
+"ok_rate": 0.05,
+"lead_rate": 0.0,
+"score": 0.05,
+"yield": 4,
+"tier": "D"
+},
+"kdhnews.com": {
+"n": 298,
+"ok_rate": 0.151,
+"lead_rate": 0.0,
+"score": 0.151,
+"yield": 45,
+"tier": "C"
+},
+"business-standard.com": {
+"n": 43,
+"ok_rate": 0.023,
+"lead_rate": 0.0,
+"score": 0.023,
+"yield": 1,
+"tier": "D"
+},
+"en.sedaily.com": {
+"n": 534,
+"ok_rate": 0.15,
+"lead_rate": 0.0,
+"score": 0.15,
+"yield": 80,
+"tier": "C"
+},
+"newindianexpress.com": {
+"n": 53,
+"ok_rate": 0.113,
+"lead_rate": 0.0,
+"score": 0.113,
+"yield": 6,
+"tier": "C"
+},
+"freepressjournal.in": {
+"n": 25,
+"ok_rate": 0.0,
+"lead_rate": 0.0,
+"score": 0.0,
+"yield": 0,
+"tier": "D"
+},
+"rferl.org": {
 "n": 10,
 "ok_rate": 0.1,
 "lead_rate": 0.0,
@@ -3159,31 +2991,95 @@
 "yield": 1,
 "tier": "C"
 },
-"elpais.com": {
-"n": 17,
-"ok_rate": 0.0,
+"mereja.com": {
+"n": 19,
+"ok_rate": 0.158,
 "lead_rate": 0.0,
-"score": 0.0,
-"yield": 0,
-"tier": "D"
-},
-"en.abna24.com": {
-"n": 32,
-"ok_rate": 0.0,
-"lead_rate": 0.0,
-"score": 0.0,
-"yield": 0,
-"tier": "D"
-},
-"santamariatimes.com": {
-"n": 46,
-"ok_rate": 0.065,
-"lead_rate": 0.0,
-"score": 0.065,
+"score": 0.158,
 "yield": 3,
+"tier": "C"
+},
+"billboard.com": {
+"n": 34,
+"ok_rate": 0.147,
+"lead_rate": 0.0,
+"score": 0.147,
+"yield": 5,
+"tier": "C"
+},
+"globalnation.inquirer.net": {
+"n": 38,
+"ok_rate": 0.105,
+"lead_rate": 0.0,
+"score": 0.105,
+"yield": 4,
+"tier": "C"
+},
+"gephardtdaily.com": {
+"n": 7,
+"ok_rate": 0.143,
+"lead_rate": 0.0,
+"score": 0.143,
+"yield": 1,
+"tier": "C"
+},
+"gigazine.net": {
+"n": 5,
+"ok_rate": 0.4,
+"lead_rate": 0.0,
+"score": 0.4,
+"yield": 2,
+"tier": "B"
+},
+"livenowfox.com": {
+"n": 23,
+"ok_rate": 0.174,
+"lead_rate": 0.0,
+"score": 0.174,
+"yield": 4,
+"tier": "C"
+},
+"thehindubusinessline.com": {
+"n": 136,
+"ok_rate": 0.044,
+"lead_rate": 0.0,
+"score": 0.044,
+"yield": 6,
 "tier": "D"
 },
-"pagesix.com": {
+"foreignpolicyjournal.com": {
+"n": 40,
+"ok_rate": 0.175,
+"lead_rate": 0.0,
+"score": 0.175,
+"yield": 7,
+"tier": "C"
+},
+"deccanherald.com": {
+"n": 13,
+"ok_rate": 0.154,
+"lead_rate": 0.0,
+"score": 0.154,
+"yield": 2,
+"tier": "C"
+},
+"trend.az": {
+"n": 41,
+"ok_rate": 0.049,
+"lead_rate": 0.0,
+"score": 0.049,
+"yield": 2,
+"tier": "D"
+},
+"pratidintime.com": {
+"n": 36,
+"ok_rate": 0.0,
+"lead_rate": 0.0,
+"score": 0.0,
+"yield": 0,
+"tier": "D"
+},
+"news.clearancejobs.com": {
 "n": 6,
 "ok_rate": 0.167,
 "lead_rate": 0.0,
@@ -3191,31 +3087,71 @@
 "yield": 1,
 "tier": "C"
 },
-"santafenewmexican.com": {
-"n": 18,
+"iol.co.za": {
+"n": 51,
+"ok_rate": 0.0,
+"lead_rate": 0.0,
+"score": 0.0,
+"yield": 0,
+"tier": "D"
+},
+"wsvn.com": {
+"n": 14,
+"ok_rate": 0.143,
+"lead_rate": 0.0,
+"score": 0.143,
+"yield": 2,
+"tier": "C"
+},
+"citizen.co.za": {
+"n": 40,
+"ok_rate": 0.0,
+"lead_rate": 0.0,
+"score": 0.0,
+"yield": 0,
+"tier": "D"
+},
+"wirtualnemedia.pl": {
+"n": 5,
+"ok_rate": 0.8,
+"lead_rate": 0.0,
+"score": 0.8,
+"yield": 4,
+"tier": "B"
+},
+"en.bloomingbit.io": {
+"n": 99,
+"ok_rate": 0.162,
+"lead_rate": 0.0,
+"score": 0.162,
+"yield": 16,
+"tier": "C"
+},
+"bozemandailychronicle.com": {
+"n": 107,
+"ok_rate": 0.15,
+"lead_rate": 0.0,
+"score": 0.15,
+"yield": 16,
+"tier": "C"
+},
+"azernews.az": {
+"n": 61,
+"ok_rate": 0.0,
+"lead_rate": 0.0,
+"score": 0.0,
+"yield": 0,
+"tier": "D"
+},
+"riotimesonline.com": {
+"n": 99,
 "ok_rate": 0.222,
 "lead_rate": 0.0,
 "score": 0.222,
-"yield": 4,
+"yield": 22,
 "tier": "C"
 },
-"jns.org": {
-"n": 38,
-"ok_rate": 0.026,
-"lead_rate": 0.0,
-"score": 0.026,
-"yield": 1,
-"tier": "D"
-},
-"abc7ny.com": {
-"n": 8,
-"ok_rate": 0.25,
-"lead_rate": 0.0,
-"score": 0.25,
-"yield": 2,
-"tier": "B"
-},
-"6abc.com": {
+"newatlas.com": {
 "n": 6,
 "ok_rate": 0.333,
 "lead_rate": 0.0,
@@ -3223,95 +3159,79 @@
 "yield": 2,
 "tier": "B"
 },
-"dailypioneer.com": {
-"n": 19,
-"ok_rate": 0.947,
-"lead_rate": 0.0,
-"score": 0.947,
-"yield": 18,
-"tier": "B"
-},
-"premiumtimesng.com": {
-"n": 41,
-"ok_rate": 0.073,
-"lead_rate": 0.0,
-"score": 0.073,
-"yield": 3,
-"tier": "D"
-},
-"argusmedia.com": {
-"n": 12,
-"ok_rate": 1.0,
-"lead_rate": 0.0,
-"score": 1.0,
-"yield": 12,
-"tier": "B"
-},
-"en.mehrnews.com": {
+"foxbusiness.com": {
 "n": 11,
-"ok_rate": 0.0,
+"ok_rate": 0.273,
 "lead_rate": 0.0,
-"score": 0.0,
-"yield": 0,
-"tier": "D"
+"score": 0.273,
+"yield": 3,
+"tier": "B"
 },
-"euronews.com": {
-"n": 21,
-"ok_rate": 0.0,
+"ibtimes.com": {
+"n": 27,
+"ok_rate": 0.037,
 "lead_rate": 0.0,
-"score": 0.0,
-"yield": 0,
-"tier": "D"
-},
-"tribuneonlineng.com": {
-"n": 20,
-"ok_rate": 0.1,
-"lead_rate": 0.0,
-"score": 0.1,
-"yield": 2,
-"tier": "C"
-},
-"thesouthafrican.com": {
-"n": 15,
-"ok_rate": 0.0,
-"lead_rate": 0.0,
-"score": 0.0,
-"yield": 0,
-"tier": "D"
-},
-"english.aawsat.com": {
-"n": 38,
-"ok_rate": 0.053,
-"lead_rate": 0.0,
-"score": 0.053,
-"yield": 2,
-"tier": "D"
-},
-"keeptrack.space": {
-"n": 6,
-"ok_rate": 0.0,
-"lead_rate": 0.0,
-"score": 0.0,
-"yield": 0,
-"tier": "D"
-},
-"letemps.ch": {
-"n": 16,
-"ok_rate": 0.062,
-"lead_rate": 0.0,
-"score": 0.062,
+"score": 0.037,
 "yield": 1,
 "tier": "D"
 },
-"thenextweb.com": {
-"n": 20,
+"lawcommentary.com": {
+"n": 46,
+"ok_rate": 0.217,
+"lead_rate": 0.0,
+"score": 0.217,
+"yield": 10,
+"tier": "C"
+},
+"casrai.org": {
+"n": 102,
+"ok_rate": 0.186,
+"lead_rate": 0.0,
+"score": 0.186,
+"yield": 19,
+"tier": "C"
+},
+"economictimes.indiatimes.com": {
+"n": 31,
+"ok_rate": 0.226,
+"lead_rate": 0.0,
+"score": 0.226,
+"yield": 7,
+"tier": "C"
+},
+"elestrechodigital.com": {
+"n": 10,
 "ok_rate": 0.0,
 "lead_rate": 0.0,
 "score": 0.0,
 "yield": 0,
 "tier": "D"
 },
-"ssbulten.com.tr": {
+"swarajyamag.com": {
+"n": 13,
+"ok_rate": 0.0,
+"lead_rate": 0.0,
+"score": 0.0,
+"yield": 0,
+"tier": "D"
+},
+"moderndiplomacy.eu": {
+"n": 27,
+"ok_rate": 0.037,
+"lead_rate": 0.0,
+"score": 0.037,
+"yield": 1,
+"tier": "D"
+},
+"elpais.com": {
+"n": 22,
+"ok_rate": 0.0,
+"lead_rate": 0.0,
+"score": 0.0,
+"yield": 0,
+"tier": "D"
+},
+"county10.com": {
 "n": 5,
 "ok_rate": 0.0,
 "lead_rate": 0.0,
@@ -3319,7 +3239,31 @@
 "yield": 0,
 "tier": "D"
 },
-"kyivpost.com": {
+"en.abna24.com": {
+"n": 66,
+"ok_rate": 0.0,
+"lead_rate": 0.0,
+"score": 0.0,
+"yield": 0,
+"tier": "D"
+},
+"santamariatimes.com": {
+"n": 87,
+"ok_rate": 0.046,
+"lead_rate": 0.0,
+"score": 0.046,
+"yield": 4,
+"tier": "D"
+},
+"pagesix.com": {
+"n": 14,
+"ok_rate": 0.143,
+"lead_rate": 0.0,
+"score": 0.143,
+"yield": 2,
+"tier": "C"
+},
+"defence24.com": {
 "n": 17,
 "ok_rate": 0.0,
 "lead_rate": 0.0,
@@ -3327,87 +3271,23 @@
 "yield": 0,
 "tier": "D"
 },
-"tennews.in": {
-"n": 6,
-"ok_rate": 0.0,
-"lead_rate": 0.0,
-"score": 0.0,
-"yield": 0,
-"tier": "D"
-},
-"tovima.com": {
-"n": 13,
-"ok_rate": 0.0,
-"lead_rate": 0.0,
-"score": 0.0,
-"yield": 0,
-"tier": "D"
-},
-"egyptoil-gas.com": {
-"n": 8,
-"ok_rate": 0.0,
-"lead_rate": 0.0,
-"score": 0.0,
-"yield": 0,
-"tier": "D"
-},
-"eyeradio.org": {
-"n": 9,
-"ok_rate": 0.0,
-"lead_rate": 0.0,
-"score": 0.0,
-"yield": 0,
-"tier": "D"
-},
-"radiotamazuj.org": {
-"n": 5,
-"ok_rate": 0.0,
-"lead_rate": 0.0,
-"score": 0.0,
-"yield": 0,
-"tier": "D"
-},
-"channelstv.com": {
-"n": 13,
-"ok_rate": 0.077,
-"lead_rate": 0.0,
-"score": 0.077,
-"yield": 1,
-"tier": "D"
-},
-"bworldonline.com": {
-"n": 48,
-"ok_rate": 0.0,
-"lead_rate": 0.0,
-"score": 0.0,
-"yield": 0,
-"tier": "D"
-},
-"247wallst.com": {
-"n": 70,
+"santafenewmexican.com": {
+"n": 59,
 "ok_rate": 0.186,
 "lead_rate": 0.0,
 "score": 0.186,
-"yield": 13,
+"yield": 11,
 "tier": "C"
 },
-"interestingengineering.com": {
-"n": 15,
-"ok_rate": 0.067,
-"lead_rate": 0.0,
-"score": 0.067,
-"yield": 1,
-"tier": "D"
-},
-"tehrantimes.com": {
-"n": 18,
+"escudodigital.com": {
+"n": 7,
 "ok_rate": 0.0,
 "lead_rate": 0.0,
 "score": 0.0,
 "yield": 0,
 "tier": "D"
 },
-"diplomacyandlaw.com": {
+"savageminds.co": {
 "n": 6,
 "ok_rate": 0.167,
 "lead_rate": 0.0,
@@ -3415,15 +3295,239 @@
 "yield": 1,
 "tier": "C"
 },
-"cryptonews.net": {
-"n": 89,
-"ok_rate": 0.416,
+"tribunnews.com": {
+"n": 8,
+"ok_rate": 0.125,
 "lead_rate": 0.0,
-"score": 0.416,
-"yield": 37,
+"score": 0.125,
+"yield": 1,
+"tier": "C"
+},
+"jns.org": {
+"n": 81,
+"ok_rate": 0.062,
+"lead_rate": 0.0,
+"score": 0.062,
+"yield": 5,
+"tier": "D"
+},
+"abc7ny.com": {
+"n": 14,
+"ok_rate": 0.143,
+"lead_rate": 0.0,
+"score": 0.143,
+"yield": 2,
+"tier": "C"
+},
+"6abc.com": {
+"n": 19,
+"ok_rate": 0.263,
+"lead_rate": 0.0,
+"score": 0.263,
+"yield": 5,
 "tier": "B"
 },
-"see.news": {
+"dailypioneer.com": {
+"n": 49,
+"ok_rate": 0.551,
+"lead_rate": 0.0,
+"score": 0.551,
+"yield": 27,
+"tier": "B"
+},
+"premiumtimesng.com": {
+"n": 80,
+"ok_rate": 0.05,
+"lead_rate": 0.0,
+"score": 0.05,
+"yield": 4,
+"tier": "D"
+},
+"argusmedia.com": {
+"n": 13,
+"ok_rate": 1.0,
+"lead_rate": 0.0,
+"score": 1.0,
+"yield": 13,
+"tier": "B"
+},
+"en.mehrnews.com": {
+"n": 21,
+"ok_rate": 0.0,
+"lead_rate": 0.0,
+"score": 0.0,
+"yield": 0,
+"tier": "D"
+},
+"www3.nhk.or.jp": {
+"n": 5,
+"ok_rate": 0.6,
+"lead_rate": 0.0,
+"score": 0.6,
+"yield": 3,
+"tier": "B"
+},
+"euronews.com": {
+"n": 56,
+"ok_rate": 0.018,
+"lead_rate": 0.0,
+"score": 0.018,
+"yield": 1,
+"tier": "D"
+},
+"tribuneonlineng.com": {
+"n": 35,
+"ok_rate": 0.086,
+"lead_rate": 0.0,
+"score": 0.086,
+"yield": 3,
+"tier": "D"
+},
+"digitimes.com": {
+"n": 44,
+"ok_rate": 0.364,
+"lead_rate": 0.0,
+"score": 0.364,
+"yield": 16,
+"tier": "B"
+},
+"thesouthafrican.com": {
+"n": 33,
+"ok_rate": 0.0,
+"lead_rate": 0.0,
+"score": 0.0,
+"yield": 0,
+"tier": "D"
+},
+"english.aawsat.com": {
+"n": 92,
+"ok_rate": 0.0,
+"lead_rate": 0.0,
+"score": 0.0,
+"yield": 0,
+"tier": "D"
+},
+"keeptrack.space": {
+"n": 10,
+"ok_rate": 0.0,
+"lead_rate": 0.0,
+"score": 0.0,
+"yield": 0,
+"tier": "D"
+},
+"southfloridareporter.com": {
+"n": 9,
+"ok_rate": 0.0,
+"lead_rate": 0.0,
+"score": 0.0,
+"yield": 0,
+"tier": "D"
+},
+"letemps.ch": {
+"n": 39,
+"ok_rate": 0.0,
+"lead_rate": 0.0,
+"score": 0.0,
+"yield": 0,
+"tier": "D"
+},
+"sofrep.com": {
+"n": 6,
+"ok_rate": 0.167,
+"lead_rate": 0.0,
+"score": 0.167,
+"yield": 1,
+"tier": "C"
+},
+"thenextweb.com": {
+"n": 54,
+"ok_rate": 0.037,
+"lead_rate": 0.0,
+"score": 0.037,
+"yield": 2,
+"tier": "D"
+},
+"ssbulten.com.tr": {
+"n": 6,
+"ok_rate": 0.167,
+"lead_rate": 0.0,
+"score": 0.167,
+"yield": 1,
+"tier": "C"
+},
+"kyivpost.com": {
+"n": 37,
+"ok_rate": 0.027,
+"lead_rate": 0.0,
+"score": 0.027,
+"yield": 1,
+"tier": "D"
+},
+"tennews.in": {
+"n": 12,
+"ok_rate": 0.0,
+"lead_rate": 0.0,
+"score": 0.0,
+"yield": 0,
+"tier": "D"
+},
+"tovima.com": {
+"n": 37,
+"ok_rate": 0.081,
+"lead_rate": 0.0,
+"score": 0.081,
+"yield": 3,
+"tier": "D"
+},
+"africa.businessinsider.com": {
+"n": 8,
+"ok_rate": 0.0,
+"lead_rate": 0.0,
+"score": 0.0,
+"yield": 0,
+"tier": "D"
+},
+"euobserver.com": {
+"n": 7,
+"ok_rate": 0.0,
+"lead_rate": 0.0,
+"score": 0.0,
+"yield": 0,
+"tier": "D"
+},
+"news.err.ee": {
+"n": 19,
+"ok_rate": 0.0,
+"lead_rate": 0.0,
+"score": 0.0,
+"yield": 0,
+"tier": "D"
+},
+"egyptoil-gas.com": {
+"n": 9,
+"ok_rate": 0.0,
+"lead_rate": 0.0,
+"score": 0.0,
+"yield": 0,
+"tier": "D"
+},
+"trailtimes.ca": {
+"n": 7,
+"ok_rate": 0.0,
+"lead_rate": 0.0,
+"score": 0.0,
+"yield": 0,
+"tier": "D"
+},
+"eutoday.net": {
+"n": 6,
+"ok_rate": 0.167,
+"lead_rate": 0.0,
+"score": 0.167,
+"yield": 1,
+"tier": "C"
+},
+"srnnews.com": {
 "n": 6,
 "ok_rate": 0.0,
 "lead_rate": 0.0,
@@ -3431,16 +3535,160 @@
 "yield": 0,
 "tier": "D"
 },
-"oncodaily.com": {
-"n": 40,
-"ok_rate": 0.25,
+"eyeradio.org": {
+"n": 17,
+"ok_rate": 0.0,
 "lead_rate": 0.0,
-"score": 0.25,
-"yield": 10,
-"tier": "B"
+"score": 0.0,
+"yield": 0,
+"tier": "D"
+},
+"radiotamazuj.org": {
+"n": 6,
+"ok_rate": 0.0,
+"lead_rate": 0.0,
+"score": 0.0,
+"yield": 0,
+"tier": "D"
+},
+"inspenet.com": {
+"n": 12,
+"ok_rate": 0.0,
+"lead_rate": 0.0,
+"score": 0.0,
+"yield": 0,
+"tier": "D"
+},
+"channelstv.com": {
+"n": 36,
+"ok_rate": 0.028,
+"lead_rate": 0.0,
+"score": 0.028,
+"yield": 1,
+"tier": "D"
+},
+"bworldonline.com": {
+"n": 78,
+"ok_rate": 0.038,
+"lead_rate": 0.0,
+"score": 0.038,
+"yield": 3,
+"tier": "D"
+},
+"social.tchncs.de": {
+"n": 5,
+"ok_rate": 0.0,
+"lead_rate": 0.0,
+"score": 0.0,
+"yield": 0,
+"tier": "D"
+},
+"247wallst.com": {
+"n": 210,
+"ok_rate": 0.114,
+"lead_rate": 0.0,
+"score": 0.114,
+"yield": 24,
+"tier": "C"
+},
+"interestingengineering.com": {
+"n": 43,
+"ok_rate": 0.116,
+"lead_rate": 0.0,
+"score": 0.116,
+"yield": 5,
+"tier": "C"
+},
+"tehrantimes.com": {
+"n": 30,
+"ok_rate": 0.0,
+"lead_rate": 0.0,
+"score": 0.0,
+"yield": 0,
+"tier": "D"
+},
+"crypto.news": {
+"n": 14,
+"ok_rate": 0.0,
+"lead_rate": 0.0,
+"score": 0.0,
+"yield": 0,
+"tier": "D"
+},
+"social.heise.de": {
+"n": 6,
+"ok_rate": 0.167,
+"lead_rate": 0.0,
+"score": 0.167,
+"yield": 1,
+"tier": "C"
+},
+"diplomacyandlaw.com": {
+"n": 15,
+"ok_rate": 0.0,
+"lead_rate": 0.0,
+"score": 0.0,
+"yield": 0,
+"tier": "D"
+},
+"cryptonews.net": {
+"n": 234,
+"ok_rate": 0.12,
+"lead_rate": 0.0,
+"score": 0.12,
+"yield": 28,
+"tier": "C"
+},
+"aerospaceglobalnews.com": {
+"n": 10,
+"ok_rate": 0.0,
+"lead_rate": 0.0,
+"score": 0.0,
+"yield": 0,
+"tier": "D"
+},
+"see.news": {
+"n": 21,
+"ok_rate": 0.0,
+"lead_rate": 0.0,
+"score": 0.0,
+"yield": 0,
+"tier": "D"
+},
+"insideclimatenews.org": {
+"n": 6,
+"ok_rate": 0.0,
+"lead_rate": 0.0,
+"score": 0.0,
+"yield": 0,
+"tier": "D"
+},
+"nationalreview.com": {
+"n": 5,
+"ok_rate": 0.0,
+"lead_rate": 0.0,
+"score": 0.0,
+"yield": 0,
+"tier": "D"
+},
+"africanews.com": {
+"n": 13,
+"ok_rate": 0.0,
+"lead_rate": 0.0,
+"score": 0.0,
+"yield": 0,
+"tier": "D"
+},
+"oncodaily.com": {
+"n": 61,
+"ok_rate": 0.082,
+"lead_rate": 0.0,
+"score": 0.082,
+"yield": 5,
+"tier": "D"
 },
 "kiplinger.com": {
-"n": 11,
+"n": 17,
 "ok_rate": 0.0,
 "lead_rate": 0.0,
 "score": 0.0,
@@ -3448,19 +3696,27 @@
 "tier": "D"
 },
 "rollingstone.com": {
-"n": 9,
-"ok_rate": 0.222,
+"n": 27,
+"ok_rate": 0.148,
 "lead_rate": 0.0,
-"score": 0.222,
-"yield": 2,
+"score": 0.148,
+"yield": 4,
 "tier": "C"
 },
 "ibtimes.co.uk": {
-"n": 42,
-"ok_rate": 0.095,
+"n": 103,
+"ok_rate": 0.039,
 "lead_rate": 0.0,
-"score": 0.095,
+"score": 0.039,
 "yield": 4,
+"tier": "D"
+},
+"belloflostsouls.net": {
+"n": 5,
+"ok_rate": 0.0,
+"lead_rate": 0.0,
+"score": 0.0,
+"yield": 0,
 "tier": "D"
 },
 "thelemmy.club": {
@@ -3471,31 +3727,39 @@
 "yield": 7,
 "tier": "B"
 },
+"jta.org": {
+"n": 8,
+"ok_rate": 0.375,
+"lead_rate": 0.0,
+"score": 0.375,
+"yield": 3,
+"tier": "B"
+},
 "middleeastmonitor.com": {
-"n": 13,
+"n": 23,
 "ok_rate": 0.0,
 "lead_rate": 0.0,
 "score": 0.0,
 "yield": 0,
 "tier": "D"
 },
-"mx.ibtimes.com": {
-"n": 39,
-"ok_rate": 0.641,
+"newsweek.com": {
+"n": 10,
+"ok_rate": 0.0,
 "lead_rate": 0.0,
-"score": 0.641,
-"yield": 25,
-"tier": "B"
+"score": 0.0,
+"yield": 0,
+"tier": "D"
 },
-"energynewsbeat.co": {
-"n": 6,
-"ok_rate": 0.167,
+"thedeepdive.ca": {
+"n": 10,
+"ok_rate": 0.0,
 "lead_rate": 0.0,
-"score": 0.167,
-"yield": 1,
-"tier": "C"
+"score": 0.0,
+"yield": 0,
+"tier": "D"
 },
-"kob.com": {
+"fox35orlando.com": {
 "n": 5,
 "ok_rate": 0.2,
 "lead_rate": 0.0,
@@ -3503,7 +3767,63 @@
 "yield": 1,
 "tier": "C"
 },
-"dailycountrytodaybd.com": {
+"mx.ibtimes.com": {
+"n": 110,
+"ok_rate": 0.218,
+"lead_rate": 0.0,
+"score": 0.218,
+"yield": 24,
+"tier": "C"
+},
+"signalscv.com": {
+"n": 13,
+"ok_rate": 0.0,
+"lead_rate": 0.0,
+"score": 0.0,
+"yield": 0,
+"tier": "D"
+},
+"mashable.com": {
+"n": 19,
+"ok_rate": 0.0,
+"lead_rate": 0.0,
+"score": 0.0,
+"yield": 0,
+"tier": "D"
+},
+"energynewsbeat.co": {
+"n": 10,
+"ok_rate": 0.1,
+"lead_rate": 0.0,
+"score": 0.1,
+"yield": 1,
+"tier": "C"
+},
+"zona-militar.com": {
+"n": 9,
+"ok_rate": 0.111,
+"lead_rate": 0.0,
+"score": 0.111,
+"yield": 1,
+"tier": "C"
+},
+"benzinga.com": {
+"n": 35,
+"ok_rate": 0.114,
+"lead_rate": 0.0,
+"score": 0.114,
+"yield": 4,
+"tier": "C"
+},
+"sciencedaily.com": {
+"n": 6,
+"ok_rate": 0.0,
+"lead_rate": 0.0,
+"score": 0.0,
+"yield": 0,
+"tier": "D"
+},
+"jewishinsider.com": {
 "n": 7,
 "ok_rate": 0.0,
 "lead_rate": 0.0,
@@ -3511,13 +3831,445 @@
 "yield": 0,
 "tier": "D"
 },
-"techtimes.com": {
+"kob.com": {
+"n": 19,
+"ok_rate": 0.316,
+"lead_rate": 0.0,
+"score": 0.316,
+"yield": 6,
+"tier": "B"
+},
+"dailycountrytodaybd.com": {
 "n": 9,
+"ok_rate": 0.0,
+"lead_rate": 0.0,
+"score": 0.0,
+"yield": 0,
+"tier": "D"
+},
+"ksby.com": {
+"n": 10,
+"ok_rate": 0.1,
+"lead_rate": 0.0,
+"score": 0.1,
+"yield": 1,
+"tier": "C"
+},
+"iranfocus.com": {
+"n": 5,
+"ok_rate": 0.0,
+"lead_rate": 0.0,
+"score": 0.0,
+"yield": 0,
+"tier": "D"
+},
+"english.enabbaladi.net": {
+"n": 5,
+"ok_rate": 0.0,
+"lead_rate": 0.0,
+"score": 0.0,
+"yield": 0,
+"tier": "D"
+},
+"cpr.org": {
+"n": 9,
+"ok_rate": 0.111,
+"lead_rate": 0.0,
+"score": 0.111,
+"yield": 1,
+"tier": "C"
+},
+"techtimes.com": {
+"n": 47,
+"ok_rate": 0.617,
+"lead_rate": 0.0,
+"score": 0.617,
+"yield": 29,
+"tier": "B"
+},
+"federalnewsnetwork.com": {
+"n": 7,
+"ok_rate": 0.571,
+"lead_rate": 0.0,
+"score": 0.571,
+"yield": 4,
+"tier": "B"
+},
+"nation.com.pk": {
+"n": 10,
+"ok_rate": 0.6,
+"lead_rate": 0.0,
+"score": 0.6,
+"yield": 6,
+"tier": "B"
+},
+"dvidshub.net": {
+"n": 36,
+"ok_rate": 0.167,
+"lead_rate": 0.0,
+"score": 0.167,
+"yield": 6,
+"tier": "C"
+},
+"hpj.com": {
+"n": 6,
+"ok_rate": 0.667,
+"lead_rate": 0.0,
+"score": 0.667,
+"yield": 4,
+"tier": "B"
+},
+"semafor.com": {
+"n": 6,
+"ok_rate": 0.167,
+"lead_rate": 0.0,
+"score": 0.167,
+"yield": 1,
+"tier": "C"
+},
+"electronicsmedia.info": {
+"n": 6,
+"ok_rate": 0.0,
+"lead_rate": 0.0,
+"score": 0.0,
+"yield": 0,
+"tier": "D"
+},
+"3newsnow.com": {
+"n": 8,
+"ok_rate": 0.375,
+"lead_rate": 0.0,
+"score": 0.375,
+"yield": 3,
+"tier": "B"
+},
+"insurancejournal.com": {
+"n": 25,
+"ok_rate": 0.0,
+"lead_rate": 0.0,
+"score": 0.0,
+"yield": 0,
+"tier": "D"
+},
+"nknews.org": {
+"n": 5,
+"ok_rate": 0.0,
+"lead_rate": 0.0,
+"score": 0.0,
+"yield": 0,
+"tier": "D"
+},
+"defensemirror.com": {
+"n": 5,
+"ok_rate": 0.0,
+"lead_rate": 0.0,
+"score": 0.0,
+"yield": 0,
+"tier": "D"
+},
+"thelocal.es": {
+"n": 5,
+"ok_rate": 0.0,
+"lead_rate": 0.0,
+"score": 0.0,
+"yield": 0,
+"tier": "D"
+},
+"africa.com": {
+"n": 11,
+"ok_rate": 0.0,
+"lead_rate": 0.0,
+"score": 0.0,
+"yield": 0,
+"tier": "D"
+},
+"clubofmozambique.com": {
+"n": 12,
+"ok_rate": 0.0,
+"lead_rate": 0.0,
+"score": 0.0,
+"yield": 0,
+"tier": "D"
+},
+"californiaglobe.com": {
+"n": 8,
+"ok_rate": 0.375,
+"lead_rate": 0.0,
+"score": 0.375,
+"yield": 3,
+"tier": "B"
+},
+"defensie.nl": {
+"n": 5,
 "ok_rate": 1.0,
 "lead_rate": 0.0,
 "score": 1.0,
-"yield": 9,
+"yield": 5,
 "tier": "B"
+},
+"eureporter.co": {
+"n": 5,
+"ok_rate": 0.0,
+"lead_rate": 0.0,
+"score": 0.0,
+"yield": 0,
+"tier": "D"
+},
+"popularmechanics.com": {
+"n": 6,
+"ok_rate": 0.0,
+"lead_rate": 0.0,
+"score": 0.0,
+"yield": 0,
+"tier": "D"
+},
+"goldsilver.com": {
+"n": 7,
+"ok_rate": 0.143,
+"lead_rate": 0.0,
+"score": 0.143,
+"yield": 1,
+"tier": "C"
+},
+"investors.com": {
+"n": 9,
+"ok_rate": 0.0,
+"lead_rate": 0.0,
+"score": 0.0,
+"yield": 0,
+"tier": "D"
+},
+"ems1.com": {
+"n": 5,
+"ok_rate": 0.2,
+"lead_rate": 0.0,
+"score": 0.2,
+"yield": 1,
+"tier": "C"
+},
+"legis1.com": {
+"n": 32,
+"ok_rate": 0.25,
+"lead_rate": 0.0,
+"score": 0.25,
+"yield": 8,
+"tier": "B"
+},
+"ieu-monitoring.com": {
+"n": 5,
+"ok_rate": 0.2,
+"lead_rate": 0.0,
+"score": 0.2,
+"yield": 1,
+"tier": "C"
+},
+"wbur.org": {
+"n": 5,
+"ok_rate": 0.0,
+"lead_rate": 0.0,
+"score": 0.0,
+"yield": 0,
+"tier": "D"
+},
+"nasaspaceflight.com": {
+"n": 5,
+"ok_rate": 1.0,
+"lead_rate": 1.0,
+"score": 1.0,
+"yield": 5,
+"tier": "A"
+},
+"jamestown.org": {
+"n": 13,
+"ok_rate": 1.0,
+"lead_rate": 1.0,
+"score": 1.0,
+"yield": 13,
+"tier": "A"
+},
+"ustr.gov": {
+"n": 6,
+"ok_rate": 1.0,
+"lead_rate": 0.667,
+"score": 1.0,
+"yield": 6,
+"tier": "A"
+},
+"pacom.mil": {
+"n": 12,
+"ok_rate": 1.0,
+"lead_rate": 1.0,
+"score": 1.0,
+"yield": 12,
+"tier": "A"
+},
+"prospect.org": {
+"n": 6,
+"ok_rate": 1.0,
+"lead_rate": 1.0,
+"score": 1.0,
+"yield": 6,
+"tier": "A"
+},
+"lowyinstitute.org": {
+"n": 7,
+"ok_rate": 1.0,
+"lead_rate": 1.0,
+"score": 1.0,
+"yield": 7,
+"tier": "A"
+},
+"chinademocrats.org": {
+"n": 8,
+"ok_rate": 1.0,
+"lead_rate": 1.0,
+"score": 1.0,
+"yield": 8,
+"tier": "A"
+},
+"miningweekly.com": {
+"n": 20,
+"ok_rate": 1.0,
+"lead_rate": 1.0,
+"score": 1.0,
+"yield": 20,
+"tier": "A"
+},
+"med.navy.mil": {
+"n": 7,
+"ok_rate": 1.0,
+"lead_rate": 1.0,
+"score": 1.0,
+"yield": 7,
+"tier": "A"
+},
+"space.com": {
+"n": 6,
+"ok_rate": 1.0,
+"lead_rate": 1.0,
+"score": 1.0,
+"yield": 6,
+"tier": "A"
+},
+"cdpweb.org": {
+"n": 7,
+"ok_rate": 0.857,
+"lead_rate": 1.0,
+"score": 0.857,
+"yield": 6,
+"tier": "A"
+},
+"theaviationist.com": {
+"n": 6,
+"ok_rate": 0.667,
+"lead_rate": 1.0,
+"score": 0.667,
+"yield": 4,
+"tier": "A"
+},
+"motherjones.com": {
+"n": 5,
+"ok_rate": 1.0,
+"lead_rate": 1.0,
+"score": 1.0,
+"yield": 5,
+"tier": "A"
+},
+"im-mining.com": {
+"n": 5,
+"ok_rate": 1.0,
+"lead_rate": 1.0,
+"score": 1.0,
+"yield": 5,
+"tier": "A"
+},
+"pv6.ltn.com.tw": {
+"n": 5,
+"ok_rate": 1.0,
+"lead_rate": 1.0,
+"score": 1.0,
+"yield": 5,
+"tier": "A"
+},
+"reason.com": {
+"n": 7,
+"ok_rate": 1.0,
+"lead_rate": 1.0,
+"score": 1.0,
+"yield": 7,
+"tier": "A"
+},
+"fastcompany.com": {
+"n": 11,
+"ok_rate": 1.0,
+"lead_rate": 1.0,
+"score": 1.0,
+"yield": 11,
+"tier": "A"
+},
+"gulfnews.com": {
+"n": 14,
+"ok_rate": 1.0,
+"lead_rate": 1.0,
+"score": 1.0,
+"yield": 14,
+"tier": "A"
+},
+"hindustantimes.com": {
+"n": 5,
+"ok_rate": 1.0,
+"lead_rate": 1.0,
+"score": 1.0,
+"yield": 5,
+"tier": "A"
+},
+"cn.nikkei.com": {
+"n": 10,
+"ok_rate": 1.0,
+"lead_rate": 1.0,
+"score": 1.0,
+"yield": 10,
+"tier": "A"
+},
+"responsiblestatecraft.org": {
+"n": 11,
+"ok_rate": 1.0,
+"lead_rate": 1.0,
+"score": 1.0,
+"yield": 11,
+"tier": "A"
+},
+"timesca.com": {
+"n": 6,
+"ok_rate": 1.0,
+"lead_rate": 1.0,
+"score": 1.0,
+"yield": 6,
+"tier": "A"
+},
+"dialogo-americas.com": {
+"n": 6,
+"ok_rate": 1.0,
+"lead_rate": 1.0,
+"score": 1.0,
+"yield": 6,
+"tier": "A"
+},
+"navy.mil": {
+"n": 5,
+"ok_rate": 1.0,
+"lead_rate": 1.0,
+"score": 1.0,
+"yield": 5,
+"tier": "A"
+},
+"freedomhouse.org": {
+"n": 5,
+"ok_rate": 0.8,
+"lead_rate": 0.8,
+"score": 0.8,
+"yield": 4,
+"tier": "A"
 },
 "amwaj.media": {
 "n": 0,
