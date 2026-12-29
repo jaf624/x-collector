@@ -4,22 +4,11 @@
  "domains": [
   {
    "host": "ganjingworld.com",
-   "channels": 5,
-   "by": [
-    "djynews",
-    "ntdbreakingnews",
-    "ntdchinese",
-    "roc1912",
-    "xinjiyuan9"
-   ]
-  },
-  {
-   "host": "telegra.ph",
    "channels": 3,
    "by": [
+    "ntdbreakingnews",
     "roc1912",
-    "times001",
-    "youarenotalonehk"
+    "xinjiyuan9"
    ]
   },
   {
@@ -29,6 +18,22 @@
     "britonshk",
     "hk_schedule",
     "hkposter777"
+   ]
+  },
+  {
+   "host": "epochtimes.com",
+   "channels": 2,
+   "by": [
+    "djynews",
+    "xinjiyuan9"
+   ]
+  },
+  {
+   "host": "ntdtv.com",
+   "channels": 2,
+   "by": [
+    "ntdchinese",
+    "xinjiyuan9"
    ]
   },
   {
@@ -72,17 +77,32 @@
    ]
   },
   {
-   "host": "rfi.fr",
-   "channels": 1,
+   "host": "telegra.ph",
+   "channels": 2,
    "by": [
-    "times001"
+    "roc1912",
+    "youarenotalonehk"
    ]
   },
   {
-   "host": "ntdtv.com",
+   "host": "a.devs.today",
    "channels": 1,
    "by": [
-    "ntdchinese"
+    "xinjiyuan9"
+   ]
+  },
+  {
+   "host": "minghui.org",
+   "channels": 1,
+   "by": [
+    "xinjiyuan9"
+   ]
+  },
+  {
+   "host": "%e6%9b%b4%e5%a4%9a%ef%bc%9avoachinese.com",
+   "channels": 1,
+   "by": [
+    "voachinese"
    ]
   },
   {
@@ -93,17 +113,10 @@
    ]
   },
   {
-   "host": "cabinetko.itch.io",
+   "host": "stlin256.github.io",
    "channels": 1,
    "by": [
     "xuexi_china"
-   ]
-  },
-  {
-   "host": "epochtimes.com",
-   "channels": 1,
-   "by": [
-    "djynews"
    ]
   },
   {
@@ -143,13 +156,6 @@
   },
   {
    "host": "change.org",
-   "channels": 1,
-   "by": [
-    "hk_schedule"
-   ]
-  },
-  {
-   "host": "e-services.judiciary.hk",
    "channels": 1,
    "by": [
     "hk_schedule"
@@ -198,13 +204,6 @@
    ]
   },
   {
-   "host": "reuters.com",
-   "channels": 1,
-   "by": [
-    "britonshk"
-   ]
-  },
-  {
    "host": "threads.com",
    "channels": 1,
    "by": [
@@ -212,7 +211,7 @@
    ]
   },
   {
-   "host": "bbs.youxiake.com",
+   "host": "cntraveler.com",
    "channels": 1,
    "by": [
     "zhuyis"
@@ -401,13 +400,6 @@
    ]
   },
   {
-   "host": "my.ohserver.com",
-   "channels": 1,
-   "by": [
-    "zhujiwiki_info"
-   ]
-  },
-  {
    "host": "zhujiwiki.com",
    "channels": 1,
    "by": [
@@ -426,28 +418,27 @@
  "raw": {
   "domains": {
    "xinjiyuan9": [
-    "ganjingworld.com"
-   ],
-   "times001": [
-    "rfi.fr",
-    "telegra.ph"
+    "a.devs.today",
+    "epochtimes.com",
+    "ganjingworld.com",
+    "minghui.org",
+    "ntdtv.com"
    ],
    "ntdchinese": [
-    "ganjingworld.com",
     "ntdtv.com"
    ],
    "voachinese": [
+    "%e6%9b%b4%e5%a4%9a%ef%bc%9avoachinese.com",
     "voachinese.com"
    ],
    "xuexi_china": [
-    "cabinetko.itch.io"
+    "stlin256.github.io"
    ],
    "ntdbreakingnews": [
     "ganjingworld.com"
    ],
    "djynews": [
-    "epochtimes.com",
-    "ganjingworld.com"
+    "epochtimes.com"
    ],
    "aliyun_4k_movies": [
     "alipan.com",
@@ -460,7 +451,6 @@
    "hk_schedule": [
     "call4hk.us",
     "change.org",
-    "e-services.judiciary.hk",
     "fb.com",
     "gofund.me",
     "instagr.am",
@@ -475,11 +465,10 @@
     "indexoncensorship.org",
     "patreon.com",
     "payme.hsbc",
-    "reuters.com",
     "threads.com"
    ],
    "zhuyis": [
-    "bbs.youxiake.com",
+    "cntraveler.com",
     "cntraveller.com",
     "outsideonline.com",
     "smh.com.au",
@@ -538,7 +527,6 @@
     "jzbk.net",
     "lowendtalk.com",
     "mkcloud.net",
-    "my.ohserver.com",
     "zhujiwiki.com"
    ],
    "zozokun": [
