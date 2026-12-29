@@ -310,7 +310,7 @@
    "politics": 1,
    "separatism": 1,
    "mobilization": 2,
-   "orgfunding": 2,
+   "orgfunding": 1,
    "economy": 1,
    "misc": 12
   },
@@ -886,8 +886,7 @@
   "posts_in_page": 20,
   "cat_hits": {
    "activity": 7,
-   "mobilization": 2,
-   "orgfunding": 1
+   "mobilization": 2
   },
   "zh_ratio": 0.0409,
   "zh_text": 0.3778,
@@ -1065,8 +1064,8 @@
    "orgfunding": 1,
    "misc": 4
   },
-  "zh_ratio": 0.0251,
-  "zh_text": 0.4578,
+  "zh_ratio": 0.0265,
+  "zh_text": 0.4675,
   "score": 26,
   "source": "lyzem",
   "status": "pending_review",
@@ -1123,18 +1122,17 @@
    "activity": 7,
    "politics": 1,
    "mobilization": 1,
-   "orgfunding": 1,
    "misc": 6
   },
-  "zh_ratio": 0.0314,
-  "score": 26,
+  "zh_ratio": 0.0313,
+  "score": 25,
   "status": "pending_review",
   "discovered_at": "2026-12-08T20:50:58Z",
   "source": "own_feed",
   "from_file": "intel_brief.json",
   "latest": "2024-07-18",
   "probed_at": "2026-12-29",
-  "zh_text": 0.5579
+  "zh_text": 0.5575
  },
  {
   "name": "policr_blacklist_voting",
@@ -1142,12 +1140,11 @@
   "posts_in_page": 20,
   "cat_hits": {
    "group": 3,
-   "orgfunding": 1,
    "misc": 1
   },
   "zh_ratio": 0.0164,
   "zh_text": 0.4315,
-  "score": 25,
+  "score": 24,
   "source": "lyzem",
   "status": "pending_review",
   "discovered_at": "2026-12-10T08:25:19Z",
@@ -1182,8 +1179,8 @@
    "economy": 1,
    "misc": 3
   },
-  "zh_ratio": 0.0154,
-  "zh_text": 0.2803,
+  "zh_ratio": 0.0156,
+  "zh_text": 0.2822,
   "score": 24,
   "source": "lyzem",
   "status": "pending_review",
@@ -2172,8 +2169,7 @@
   "cat_hits": {
    "group": 1,
    "activity": 1,
-   "politics": 1,
-   "orgfunding": 1
+   "politics": 1
   },
   "zh_ratio": 0.0134,
   "zh_text": 0.4121,
@@ -2371,7 +2367,6 @@
   "posts_in_page": 9,
   "cat_hits": {
    "group": 1,
-   "orgfunding": 1,
    "misc": 3
   },
   "zh_ratio": 0.0268,
@@ -2454,11 +2449,12 @@
   "cat_hits": {
    "group": 1,
    "activity": 1,
+   "orgfunding": 1,
    "misc": 1
   },
   "zh_ratio": 0.0213,
   "zh_text": 0.482,
-  "score": 12,
+  "score": 13,
   "source": "lyzem",
   "status": "pending_review",
   "discovered_at": "2026-12-10T08:25:19Z",
