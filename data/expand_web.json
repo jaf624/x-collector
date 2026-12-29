@@ -1,33 +1,33 @@
 {
- "generated_at": "2026-12-28T12:04:30.782499Z",
+ "generated_at": "2026-12-29T11:30:56.580692Z",
  "topics": {
   "export_control": {
    "gdelt": 0,
-   "news": 61
+   "news": 62
   },
   "rare_earth": {
    "gdelt": 0,
-   "news": 52
+   "news": 63
   },
   "critical_minerals": {
    "gdelt": 0,
-   "news": 80
+   "news": 85
   },
   "semiconductor": {
    "gdelt": 0,
-   "news": 63
+   "news": 64
   },
   "chip_ban": {
    "gdelt": 0,
-   "news": 75
+   "news": 74
   },
   "sanctions": {
    "gdelt": 0,
-   "news": 82
+   "news": 81
   },
   "mil_exercise": {
    "gdelt": 0,
-   "news": 74
+   "news": 77
   },
   "defense_contract": {
    "gdelt": 0,
@@ -35,51 +35,51 @@
   },
   "arms_transfer": {
    "gdelt": 0,
-   "news": 62
+   "news": 64
   },
   "cyber_espionage": {
    "gdelt": 0,
-   "news": 52
+   "news": 54
   },
   "infra_attack": {
    "gdelt": 0,
-   "news": 69
+   "news": 66
   },
   "drone_war": {
    "gdelt": 0,
-   "news": 56
+   "news": 58
   },
   "hypersonic": {
    "gdelt": 0,
-   "news": 68
+   "news": 69
   },
   "maritime": {
    "gdelt": 0,
-   "news": 67
+   "news": 70
   },
   "south_china_sea": {
    "gdelt": 0,
-   "news": 55
+   "news": 58
   },
   "taiwan_strait": {
    "gdelt": 0,
-   "news": 61
+   "news": 62
   },
   "nuclear": {
    "gdelt": 0,
-   "news": 71
+   "news": 72
   },
   "iaea": {
    "gdelt": 0,
-   "news": 65
+   "news": 68
   },
   "intel_report": {
    "gdelt": 0,
-   "news": 88
+   "news": 85
   },
   "coup": {
    "gdelt": 0,
-   "news": 58
+   "news": 63
   },
   "protest": {
    "gdelt": 0,
@@ -87,19 +87,19 @@
   },
   "terror": {
    "gdelt": 0,
-   "news": 63
+   "news": 60
   },
   "migration": {
    "gdelt": 0,
-   "news": 71
+   "news": 69
   },
   "energy_security": {
    "gdelt": 0,
-   "news": 75
+   "news": 79
   },
   "lng": {
    "gdelt": 0,
-   "news": 67
+   "news": 71
   },
   "grain": {
    "gdelt": 0,
@@ -107,114 +107,141 @@
   },
   "supply_chain": {
    "gdelt": 0,
-   "news": 84
+   "news": 73
   },
   "chokepoint": {
    "gdelt": 0,
-   "news": 82
+   "news": 79
   },
   "belt_road": {
    "gdelt": 0,
-   "news": 55
+   "news": 54
   },
   "debt": {
    "gdelt": 0,
-   "news": 76
+   "news": 74
   },
   "currency": {
    "gdelt": 0,
-   "news": 63
+   "news": 66
   },
   "disinfo": {
    "gdelt": 0,
-   "news": 73
+   "news": 72
   },
   "election": {
    "gdelt": 0,
-   "news": 63
+   "news": 62
   },
   "data_leak": {
    "gdelt": 0,
-   "news": 69
+   "news": 73
   },
   "ransomware": {
    "gdelt": 0,
-   "news": 72
+   "news": 0
   },
   "space_mil": {
    "gdelt": 0,
-   "news": 68
+   "news": 74
   },
   "hypersonic_test": {
    "gdelt": 0,
-   "news": 66
+   "news": 67
   },
   "wargame": {
    "gdelt": 0,
-   "news": 77
+   "news": 75
   },
   "border_tension": {
    "gdelt": 0,
-   "news": 76
+   "news": 78
   },
   "coup_belt": {
    "gdelt": 0,
-   "news": 52
+   "news": 57
   }
  },
- "domains_seen": 1446,
- "domains_probed": 792,
- "feeds_found": 124,
- "elapsed_sec": 653.1,
+ "domains_seen": 1440,
+ "domains_probed": 822,
+ "feeds_found": 179,
+ "elapsed_sec": 620.4,
  "feeds": {
-  "canadianinquirer.net": {
-   "feed": "https://canadianinquirer.net/feed/",
-   "items": 10,
-   "hits": 2,
-   "topics": [
-    "export_control",
-    "semiconductor"
-   ]
-  },
-  "insights.trendforce.com": {
-   "feed": "https://insights.trendforce.com/feed",
-   "items": 20,
+  "nbcboston.com": {
+   "feed": "https://www.nbcboston.com/?rss=y",
+   "items": 34,
    "hits": 1,
    "topics": [
     "export_control"
    ]
   },
-  "abc13.com": {
-   "feed": "https://abc13.com/feed/",
-   "items": 20,
+  "wthr.com": {
+   "feed": "https://www.wthr.com/feeds/syndication/rss/news",
+   "items": 40,
    "hits": 1,
    "topics": [
     "export_control"
    ]
   },
-  "kaohooninternational.com": {
-   "feed": "https://www.kaohooninternational.com/feed",
+  "taylorvilledailynews.com": {
+   "feed": "https://www.taylorvilledailynews.com/feed/",
    "items": 10,
-   "hits": 2,
+   "hits": 1,
    "topics": [
-    "export_control",
-    "supply_chain"
+    "export_control"
    ]
   },
-  "businesskorea.co.kr": {
-   "feed": "https://www.businesskorea.co.kr/rss/gns_allArticle.xml",
-   "items": 50,
-   "hits": 4,
+  "monvalleyindependent.com": {
+   "feed": "https://monvalleyindependent.com/feed",
+   "items": 17,
+   "hits": 1,
    "topics": [
-    "data_leak",
-    "export_control",
-    "sanctions",
-    "semiconductor"
+    "export_control"
    ]
   },
-  "immigration-analytics.com": {
-   "feed": "https://immigration-analytics.com/feed/",
+  "okenergytoday.com": {
+   "feed": "https://okenergytoday.com/feed/",
    "items": 10,
+   "hits": 1,
+   "topics": [
+    "rare_earth"
+   ]
+  },
+  "denvergazette.com": {
+   "feed": "https://denvergazette.com/feed",
+   "items": 10,
+   "hits": 1,
+   "topics": [
+    "rare_earth"
+   ]
+  },
+  "zeihan.com": {
+   "feed": "https://zeihan.com/feed",
+   "items": 10,
+   "hits": 1,
+   "topics": [
+    "rare_earth"
+   ]
+  },
+  "fulcrum.sg": {
+   "feed": "https://fulcrum.sg/feed/",
+   "items": 10,
+   "hits": 1,
+   "topics": [
+    "rare_earth"
+   ]
+  },
+  "chartmill.com": {
+   "feed": "https://chartmill.com/rss.xml",
+   "items": 45,
+   "hits": 1,
+   "topics": [
+    "rare_earth"
+   ]
+  },
+  "brownstoneresearch.com": {
+   "feed": "https://brownstoneresearch.com/feed",
+   "items": 6,
    "hits": 1,
    "topics": [
     "rare_earth"
@@ -228,38 +255,36 @@
     "rare_earth"
    ]
   },
-  "sarawaktribune.com": {
-   "feed": "https://www.sarawaktribune.com/feed/",
-   "items": 10,
-   "hits": 3,
-   "topics": [
-    "energy_security",
-    "rare_earth",
-    "supply_chain"
-   ]
-  },
-  "nam.org": {
-   "feed": "https://nam.org/feed/",
+  "internationalfinance.com": {
+   "feed": "https://internationalfinance.com/feed/",
    "items": 10,
    "hits": 1,
    "topics": [
-    "critical_minerals"
+    "rare_earth"
    ]
   },
-  "sentinelassam.com": {
-   "feed": "https://sentinelassam.com/feed",
-   "items": 33,
+  "beincrypto.com": {
+   "feed": "https://beincrypto.com/feed",
+   "items": 12,
    "hits": 1,
    "topics": [
-    "critical_minerals"
+    "rare_earth"
    ]
   },
-  "policymagazine.ca": {
-   "feed": "https://www.policymagazine.ca/feed/",
+  "sciencealert.com": {
+   "feed": "https://www.sciencealert.com/feed/gn/",
    "items": 10,
    "hits": 1,
    "topics": [
-    "critical_minerals"
+    "rare_earth"
+   ]
+  },
+  "waste360.com": {
+   "feed": "https://waste360.com/rss.xml",
+   "items": 50,
+   "hits": 1,
+   "topics": [
+    "rare_earth"
    ]
   },
   "fpif.org": {
@@ -270,8 +295,66 @@
     "critical_minerals"
    ]
   },
+  "esgnews.com": {
+   "feed": "https://esgnews.com/feed/",
+   "items": 50,
+   "hits": 2,
+   "topics": [
+    "critical_minerals",
+    "supply_chain"
+   ]
+  },
+  "decode39.com": {
+   "feed": "https://decode39.com/feed/",
+   "items": 10,
+   "hits": 2,
+   "topics": [
+    "critical_minerals",
+    "energy_security"
+   ]
+  },
+  "businesstoday.in": {
+   "feed": "https://businesstoday.in/feed",
+   "items": 119,
+   "hits": 1,
+   "topics": [
+    "critical_minerals"
+   ]
+  },
   "fii-institute.org": {
    "feed": "https://fii-institute.org/feed",
+   "items": 10,
+   "hits": 1,
+   "topics": [
+    "critical_minerals"
+   ]
+  },
+  "emeraldbook.org": {
+   "feed": "https://emeraldbook.org/rss.xml",
+   "items": 50,
+   "hits": 1,
+   "topics": [
+    "critical_minerals"
+   ]
+  },
+  "isignal.in": {
+   "feed": "https://www.isignal.in/google_feeds.xml",
+   "items": 2,
+   "hits": 1,
+   "topics": [
+    "critical_minerals"
+   ]
+  },
+  "metaltechnews.com": {
+   "feed": "https://metaltechnews.com/rss",
+   "items": 18,
+   "hits": 1,
+   "topics": [
+    "critical_minerals"
+   ]
+  },
+  "nam.org": {
+   "feed": "https://nam.org/feed/",
    "items": 10,
    "hits": 1,
    "topics": [
@@ -286,11 +369,37 @@
     "semiconductor"
    ]
   },
-  "news.jkn.co.kr": {
-   "feed": "https://www.jkn.co.kr/rss.xml",
-   "items": 30,
+  "quantumcomputingreport.com": {
+   "feed": "https://quantumcomputingreport.com/feed",
+   "items": 10,
    "hits": 1,
    "topics": [
+    "semiconductor"
+   ]
+  },
+  "biz.heraldcorp.com": {
+   "feed": "https://biz.heraldcorp.com/rss/google/newsAll",
+   "items": 274,
+   "hits": 1,
+   "topics": [
+    "semiconductor"
+   ]
+  },
+  "businesskorea.co.kr": {
+   "feed": "https://www.businesskorea.co.kr/rss/gns_allArticle.xml",
+   "items": 50,
+   "hits": 2,
+   "topics": [
+    "sanctions",
+    "semiconductor"
+   ]
+  },
+  "kfgo.com": {
+   "feed": "https://kfgo.com/feed",
+   "items": 10,
+   "hits": 2,
+   "topics": [
+    "data_leak",
     "semiconductor"
    ]
   },
@@ -302,23 +411,6 @@
     "semiconductor"
    ]
   },
-  "news.kalshi.com": {
-   "feed": "https://rss.beehiiv.com/feeds/35PHHnl72x.xml",
-   "items": 20,
-   "hits": 1,
-   "topics": [
-    "semiconductor"
-   ]
-  },
-  "asiae.co.kr": {
-   "feed": "https://www.asiae.co.kr/news/rss/asia_rss.htm",
-   "items": 30,
-   "hits": 2,
-   "topics": [
-    "hypersonic_test",
-    "semiconductor"
-   ]
-  },
   "wccftech.com": {
    "feed": "https://wccftech.com/feed",
    "items": 20,
@@ -327,28 +419,44 @@
     "chip_ban"
    ]
   },
-  "jbhe.com": {
-   "feed": "https://jbhe.com/feed/",
+  "americanbazaaronline.com": {
+   "feed": "https://americanbazaaronline.com/feed/",
    "items": 10,
    "hits": 1,
    "topics": [
-    "sanctions"
+    "chip_ban"
    ]
   },
-  "costa.house.gov": {
-   "feed": "https://costa.house.gov/rss.xml",
-   "items": 10,
+  "blog.adafruit.com": {
+   "feed": "https://blog.adafruit.com/feed/",
+   "items": 50,
    "hits": 1,
    "topics": [
-    "sanctions"
+    "chip_ban"
    ]
   },
-  "nola.com": {
-   "feed": "http://www.nola.com/search/?f=rss&amp;t=article&amp;l=50&amp;s=start_time&amp;sd=desc&amp;k%5B%5D=%23topstory",
+  "b2bnews.co.nz": {
+   "feed": "https://b2bnews.co.nz/feed/",
    "items": 10,
    "hits": 1,
    "topics": [
-    "sanctions"
+    "chip_ban"
+   ]
+  },
+  "ibtimes.com.au": {
+   "feed": "https://ibtimes.com.au/rss",
+   "items": 25,
+   "hits": 1,
+   "topics": [
+    "chip_ban"
+   ]
+  },
+  "marketwise.com": {
+   "feed": "https://marketwise.com/feed",
+   "items": 10,
+   "hits": 1,
+   "topics": [
+    "critical_minerals"
    ]
   },
   "hbcubuzz.com": {
@@ -359,25 +467,93 @@
     "sanctions"
    ]
   },
-  "yen.com.gh": {
-   "feed": "https://yen.com.gh/rss/all.rss",
-   "items": 30,
+  "yemenonline.info": {
+   "feed": "https://yemenonline.info/feed",
+   "items": 20,
+   "hits": 1,
+   "topics": [
+    "sanctions"
+   ]
+  },
+  "lrt.lt": {
+   "feed": "https://lrt.lt/?rss",
+   "items": 100,
+   "hits": 1,
+   "topics": [
+    "sanctions"
+   ]
+  },
+  "openthemagazine.com": {
+   "feed": "https://openthemagazine.com/feed",
+   "items": 5,
+   "hits": 3,
+   "topics": [
+    "border_tension",
+    "mil_exercise",
+    "sanctions"
+   ]
+  },
+  "redlakenationnews.com": {
+   "feed": "https://redlakenationnews.com/rss",
+   "items": 35,
+   "hits": 1,
+   "topics": [
+    "sanctions"
+   ]
+  },
+  "timesca.com": {
+   "feed": "https://timesca.com/feed/",
+   "items": 10,
+   "hits": 2,
+   "topics": [
+    "belt_road",
+    "sanctions"
+   ]
+  },
+  "thehansindia.com": {
+   "feed": "https://www.thehansindia.com/google_feeds.xml",
+   "items": 60,
+   "hits": 2,
+   "topics": [
+    "border_tension",
+    "sanctions"
+   ]
+  },
+  "updf.go.ug": {
+   "feed": "https://www.updf.go.ug/feed/",
+   "items": 10,
    "hits": 1,
    "topics": [
     "mil_exercise"
    ]
   },
-  "openthemagazine.com": {
-   "feed": "https://openthemagazine.com/feed",
-   "items": 26,
-   "hits": 2,
+  "gazeta.uz": {
+   "feed": "https://www.gazeta.uz/oz/rss/",
+   "items": 20,
+   "hits": 1,
    "topics": [
-    "border_tension",
     "mil_exercise"
    ]
   },
-  "dailypress.net": {
-   "feed": "https://dailypress.net/feed",
+  "taskandpurpose.com": {
+   "feed": "https://taskandpurpose.com/feed/",
+   "items": 12,
+   "hits": 2,
+   "topics": [
+    "mil_exercise",
+    "terror"
+   ]
+  },
+  "defensearabia.com": {
+   "feed": "https://defensearabia.com/feed/",
+   "items": 10,
+   "hits": 1,
+   "topics": [
+    "defense_contract"
+   ]
+  },
+  "overtdefense.com": {
+   "feed": "https://overtdefense.com/feed",
    "items": 10,
    "hits": 1,
    "topics": [
@@ -392,6 +568,14 @@
     "arms_transfer"
    ]
   },
+  "thefulcrum.us": {
+   "feed": "https://thefulcrum.us/feeds/feed.rss",
+   "items": 30,
+   "hits": 1,
+   "topics": [
+    "arms_transfer"
+   ]
+  },
   "nolabels.org": {
    "feed": "https://nolabels.org/feed/",
    "items": 10,
@@ -400,25 +584,9 @@
     "arms_transfer"
    ]
   },
-  "forward.com": {
-   "feed": "https://forward.com/feed",
-   "items": 20,
-   "hits": 1,
-   "topics": [
-    "arms_transfer"
-   ]
-  },
-  "collider.com": {
-   "feed": "https://collider.com/feed",
-   "items": 10,
-   "hits": 1,
-   "topics": [
-    "cyber_espionage"
-   ]
-  },
   "sbr.com.sg": {
    "feed": "https://sbr.com.sg/rss.xml",
-   "items": 50,
+   "items": 49,
    "hits": 1,
    "topics": [
     "cyber_espionage"
@@ -440,13 +608,28 @@
     "cyber_espionage"
    ]
   },
-  "gulfnews.com": {
-   "feed": "https://gulfnews.com/feed",
-   "items": 47,
-   "hits": 2,
+  "collider.com": {
+   "feed": "https://collider.com/feed",
+   "items": 10,
+   "hits": 1,
    "topics": [
-    "infra_attack",
-    "maritime"
+    "cyber_espionage"
+   ]
+  },
+  "forklog.com": {
+   "feed": "https://forklog.com/feed",
+   "items": 30,
+   "hits": 1,
+   "topics": [
+    "cyber_espionage"
+   ]
+  },
+  "texasscorecard.com": {
+   "feed": "https://texasscorecard.com/feed/",
+   "items": 100,
+   "hits": 1,
+   "topics": [
+    "infra_attack"
    ]
   },
   "cxtoday.com": {
@@ -457,65 +640,74 @@
     "infra_attack"
    ]
   },
-  "everettpost.com": {
-   "feed": "https://www.everettpost.com/feed/",
+  "tmz.com": {
+   "feed": "https://www.tmz.com/rss.xml",
+   "items": 20,
+   "hits": 1,
+   "topics": [
+    "drone_war"
+   ]
+  },
+  "jam-news.net": {
+   "feed": "https://jam-news.net/feed",
    "items": 10,
    "hits": 1,
    "topics": [
     "drone_war"
    ]
   },
-  "ktla.com": {
-   "feed": "https://ktla.com/feed",
-   "items": 19,
-   "hits": 1,
-   "topics": [
-    "drone_war"
-   ]
-  },
-  "wthr.com": {
-   "feed": "https://www.wthr.com/feeds/syndication/rss/news",
+  "tribune.net.ph": {
+   "feed": "https://tribune.net.ph/rss.xml",
    "items": 40,
    "hits": 1,
    "topics": [
-    "drone_war"
+    "maritime"
    ]
   },
-  "samoaglobalnews.com": {
-   "feed": "https://samoaglobalnews.com/feed/",
+  "indiashippingnews.com": {
+   "feed": "https://indiashippingnews.com/feed/",
    "items": 10,
    "hits": 1,
    "topics": [
-    "drone_war"
+    "maritime"
    ]
   },
-  "karlobag.eu": {
-   "feed": "https://karlobag.eu/rss.xml",
+  "islandsbusiness.com": {
+   "feed": "https://islandsbusiness.com/feed",
+   "items": 12,
+   "hits": 1,
+   "topics": [
+    "maritime"
+   ]
+  },
+  "wwltv.com": {
+   "feed": "https://www.wwltv.com/feeds/syndication/rss/news",
+   "items": 40,
+   "hits": 1,
+   "topics": [
+    "maritime"
+   ]
+  },
+  "shipsandports.com.ng": {
+   "feed": "https://shipsandports.com.ng/feed/",
+   "items": 10,
+   "hits": 1,
+   "topics": [
+    "maritime"
+   ]
+  },
+  "gulfnews.com": {
+   "feed": "https://gulfnews.com/feed",
    "items": 50,
-   "hits": 1,
+   "hits": 2,
    "topics": [
+    "intel_report",
     "maritime"
    ]
   },
-  "dynamitenews.com": {
-   "feed": "https://www.dynamitenews.com/news-feed",
-   "items": 58,
-   "hits": 1,
-   "topics": [
-    "maritime"
-   ]
-  },
-  "siasat.com": {
-   "feed": "https://www.siasat.com/feed/",
-   "items": 40,
-   "hits": 1,
-   "topics": [
-    "maritime"
-   ]
-  },
-  "romania-insider.com": {
-   "feed": "https://romania-insider.com/feed",
-   "items": 100,
+  "defence.in": {
+   "feed": "https://defence.in/news/index.rss",
+   "items": 20,
    "hits": 1,
    "topics": [
     "maritime"
@@ -529,22 +721,6 @@
     "south_china_sea"
    ]
   },
-  "carnewschina.com": {
-   "feed": "https://carnewschina.com/feed",
-   "items": 10,
-   "hits": 1,
-   "topics": [
-    "nuclear"
-   ]
-  },
-  "bdglobaltimes.com": {
-   "feed": "https://bdglobaltimes.com/feed/",
-   "items": 30,
-   "hits": 1,
-   "topics": [
-    "nuclear"
-   ]
-  },
   "sabq.org": {
    "feed": "https://sabq.org/api/rss/articles",
    "items": 50,
@@ -553,8 +729,64 @@
     "nuclear"
    ]
   },
+  "voennoedelo.com": {
+   "feed": "https://voennoedelo.com/rss.xml",
+   "items": 83,
+   "hits": 1,
+   "topics": [
+    "nuclear"
+   ]
+  },
+  "carnewschina.com": {
+   "feed": "https://carnewschina.com/feed",
+   "items": 10,
+   "hits": 1,
+   "topics": [
+    "nuclear"
+   ]
+  },
+  "sbmatters.stonybrook.edu": {
+   "feed": "https://sbmatters.stonybrook.edu/feed/",
+   "items": 10,
+   "hits": 1,
+   "topics": [
+    "nuclear"
+   ]
+  },
+  "israel-alma.org": {
+   "feed": "https://israel-alma.org/feed/",
+   "items": 8,
+   "hits": 1,
+   "topics": [
+    "nuclear"
+   ]
+  },
+  "lamag.com": {
+   "feed": "https://lamag.com/feed/",
+   "items": 10,
+   "hits": 1,
+   "topics": [
+    "nuclear"
+   ]
+  },
+  "asiae.co.kr": {
+   "feed": "https://www.asiae.co.kr/news/rss/asia_rss.htm",
+   "items": 30,
+   "hits": 1,
+   "topics": [
+    "nuclear"
+   ]
+  },
   "idnfinancials.com": {
    "feed": "https://idnfinancials.com/id/feed",
+   "items": 30,
+   "hits": 1,
+   "topics": [
+    "nuclear"
+   ]
+  },
+  "bdglobaltimes.com": {
+   "feed": "https://bdglobaltimes.com/feed/",
    "items": 30,
    "hits": 1,
    "topics": [
@@ -569,24 +801,40 @@
     "nuclear"
    ]
   },
-  "usrtk.org": {
-   "feed": "https://usrtk.org/feed/",
-   "items": 7,
+  "abovethelaw.com": {
+   "feed": "https://abovethelaw.com/feed/",
+   "items": 30,
+   "hits": 1,
+   "topics": [
+    "nuclear"
+   ]
+  },
+  "wkzo.com": {
+   "feed": "https://wkzo.com/feed",
+   "items": 10,
+   "hits": 1,
+   "topics": [
+    "iaea"
+   ]
+  },
+  "gadgetreview.com": {
+   "feed": "https://gadgetreview.com/feed",
+   "items": 40,
    "hits": 1,
    "topics": [
     "intel_report"
    ]
   },
-  "iris-france.org": {
-   "feed": "https://iris-france.org/feed",
+  "pubaffairsbruxelles.eu": {
+   "feed": "https://pubaffairsbruxelles.eu/feed",
    "items": 10,
    "hits": 1,
    "topics": [
     "coup"
    ]
   },
-  "en.majalla.com": {
-   "feed": "https://en.majalla.com/rss.xml",
+  "iris-france.org": {
+   "feed": "https://iris-france.org/feed",
    "items": 10,
    "hits": 1,
    "topics": [
@@ -601,6 +849,30 @@
     "coup"
    ]
   },
+  "stuff.co.nz": {
+   "feed": "https://stuff.co.nz/feed",
+   "items": 66,
+   "hits": 1,
+   "topics": [
+    "coup"
+   ]
+  },
+  "citizen.digital": {
+   "feed": "https://citizen.digital/feed.xml",
+   "items": 50,
+   "hits": 1,
+   "topics": [
+    "coup"
+   ]
+  },
+  "iqna.ir": {
+   "feed": "https://iqna.ir/fa/rss/allnews",
+   "items": 100,
+   "hits": 1,
+   "topics": [
+    "protest"
+   ]
+  },
   "politicalviolenceataglance.org": {
    "feed": "https://politicalviolenceataglance.org/feed/",
    "items": 10,
@@ -609,9 +881,9 @@
     "protest"
    ]
   },
-  "nigerianeye.com": {
-   "feed": "https://nigerianeye.com/rss.xml",
-   "items": 25,
+  "socialistalternative.org": {
+   "feed": "https://www.socialistalternative.org/feed/",
+   "items": 10,
    "hits": 1,
    "topics": [
     "protest"
@@ -625,12 +897,28 @@
     "protest"
    ]
   },
-  "theartnewspaper.com": {
-   "feed": "https://www.theartnewspaper.com/rss.xml",
-   "items": 61,
+  "nigerianeye.com": {
+   "feed": "https://www.nigerianeye.com/feeds/posts/default",
+   "items": 25,
+   "hits": 1,
+   "topics": [
+    "protest"
+   ]
+  },
+  "news10.com": {
+   "feed": "https://news10.com/feed",
+   "items": 50,
    "hits": 1,
    "topics": [
     "terror"
+   ]
+  },
+  "spotmedia.ro": {
+   "feed": "https://spotmedia.ro/feed",
+   "items": 10,
+   "hits": 1,
+   "topics": [
+    "migration"
    ]
   },
   "townpress.co.za": {
@@ -641,17 +929,76 @@
     "migration"
    ]
   },
-  "trendsnafrica.com": {
-   "feed": "https://trendsnafrica.com/feed/",
+  "middle-east-online.com": {
+   "feed": "https://middle-east-online.com/rss",
    "items": 10,
+   "hits": 2,
+   "topics": [
+    "border_tension",
+    "migration"
+   ]
+  },
+  "mg.co.za": {
+   "feed": "https://mg.co.za/atom/",
+   "items": 50,
    "hits": 1,
    "topics": [
     "energy_security"
    ]
   },
-  "newsroom.co.nz": {
-   "feed": "https://newsroom.co.nz/feed/",
-   "items": 15,
+  "news.am": {
+   "feed": "https://news.am/hy/rss",
+   "items": 100,
+   "hits": 1,
+   "topics": [
+    "energy_security"
+   ]
+  },
+  "greencentralbanking.com": {
+   "feed": "https://greencentralbanking.com/feed",
+   "items": 10,
+   "hits": 2,
+   "topics": [
+    "debt",
+    "energy_security"
+   ]
+  },
+  "bicmagazine.com": {
+   "feed": "https://www.bicmagazine.com/api/rss/content.rss",
+   "items": 30,
+   "hits": 1,
+   "topics": [
+    "lng"
+   ]
+  },
+  "marinelink.com": {
+   "feed": "https://www.marinelink.com/news/rss ",
+   "items": 10,
+   "hits": 2,
+   "topics": [
+    "grain",
+    "lng"
+   ]
+  },
+  "sanjuandailystar.com": {
+   "feed": "https://www.sanjuandailystar.com/blog-feed.xml",
+   "items": 20,
+   "hits": 1,
+   "topics": [
+    "lng"
+   ]
+  },
+  "seanews.co.uk": {
+   "feed": "https://seanews.co.uk/rss",
+   "items": 50,
+   "hits": 1,
+   "topics": [
+    "lng"
+   ]
+  },
+  "prnewswire.com": {
+   "feed": "https://prnewswire.com/feed",
+   "items": 20,
    "hits": 1,
    "topics": [
     "lng"
@@ -665,21 +1012,21 @@
     "lng"
    ]
   },
-  "millenniumpost.in": {
-   "feed": "https://www.millenniumpost.in/google_feeds.xml",
-   "items": 60,
-   "hits": 1,
-   "topics": [
-    "energy_security"
-   ]
-  },
-  "prnewswire.com": {
-   "feed": "https://prnewswire.com/feed",
-   "items": 20,
+  "news.mongabay.com": {
+   "feed": "https://news.mongabay.com/feed",
+   "items": 32,
    "hits": 2,
    "topics": [
     "lng",
     "supply_chain"
+   ]
+  },
+  "newsroom.co.nz": {
+   "feed": "https://newsroom.co.nz/feed/",
+   "items": 15,
+   "hits": 1,
+   "topics": [
+    "lng"
    ]
   },
   "civilbeat.org": {
@@ -690,41 +1037,17 @@
     "lng"
    ]
   },
-  "sanjuandailystar.com": {
-   "feed": "https://www.sanjuandailystar.com/blog-feed.xml",
-   "items": 20,
+  "oedigital.com": {
+   "feed": "https://www.oedigital.com/news/latest?format=feed",
+   "items": 15,
    "hits": 1,
    "topics": [
     "lng"
    ]
   },
-  "marinelink.com": {
-   "feed": "https://www.marinelink.com/news/rss ",
+  "mexico-now.com": {
+   "feed": "https://mexico-now.com/feed/",
    "items": 10,
-   "hits": 1,
-   "topics": [
-    "lng"
-   ]
-  },
-  "en.baochinhphu.vn": {
-   "feed": "https://en.baochinhphu.vn/rss",
-   "items": 50,
-   "hits": 1,
-   "topics": [
-    "lng"
-   ]
-  },
-  "bairdmaritime.com": {
-   "feed": "https://bairdmaritime.com/feed",
-   "items": 12,
-   "hits": 1,
-   "topics": [
-    "lng"
-   ]
-  },
-  "worldatlas.com": {
-   "feed": "https://worldatlas.com/rss/",
-   "items": 30,
    "hits": 1,
    "topics": [
     "grain"
@@ -738,57 +1061,42 @@
     "grain"
    ]
   },
-  "queenslandcountrylife.com.au": {
-   "feed": "https://queenslandcountrylife.com.au/rss.xml",
-   "items": 20,
+  "en.baochinhphu.vn": {
+   "feed": "https://en.baochinhphu.vn/rss",
+   "items": 50,
+   "hits": 1,
+   "topics": [
+    "lng"
+   ]
+  },
+  "thepigsite.com": {
+   "feed": "https://www.thepigsite.com/all.rss",
+   "items": 500,
    "hits": 1,
    "topics": [
     "grain"
    ]
   },
-  "eurasiabusinessnews.com": {
-   "feed": "https://eurasiabusinessnews.com/feed/",
-   "items": 15,
-   "hits": 1,
-   "topics": [
-    "grain"
-   ]
-  },
-  "farmonline.com.au": {
-   "feed": "https://farmonline.com.au/rss.xml",
-   "items": 20,
-   "hits": 1,
-   "topics": [
-    "grain"
-   ]
-  },
-  "stockjournal.com.au": {
-   "feed": "https://stockjournal.com.au/rss.xml",
-   "items": 20,
-   "hits": 1,
-   "topics": [
-    "grain"
-   ]
-  },
-  "arcweb.com": {
-   "feed": "https://arcweb.com/feed",
+  "datamarnews.com": {
+   "feed": "https://datamarnews.com/feed/",
    "items": 10,
    "hits": 1,
    "topics": [
-    "supply_chain"
+    "grain"
    ]
   },
-  "ess-news.com": {
-   "feed": "https://www.ess-news.com/feed/",
-   "items": 10,
-   "hits": 1,
+  "ppc.land": {
+   "feed": "https://ppc.land/rss",
+   "items": 100,
+   "hits": 2,
    "topics": [
+    "data_leak",
     "supply_chain"
    ]
   },
-  "mmh.com": {
-   "feed": "https://feeds.feedburner.com/mmh/latest",
-   "items": 74,
+  "cnevpost.com": {
+   "feed": "https://cnevpost.com/feed/",
+   "items": 50,
    "hits": 1,
    "topics": [
     "supply_chain"
@@ -802,41 +1110,33 @@
     "supply_chain"
    ]
   },
-  "foodbev.com": {
-   "feed": "https://www.foodbev.com/blog-feed.xml",
-   "items": 20,
+  "esmmagazine.com": {
+   "feed": "https://www.esmmagazine.com/feed",
+   "items": 90,
    "hits": 1,
    "topics": [
     "supply_chain"
    ]
   },
-  "dairynews.today": {
-   "feed": "https://dairynews.today/rss",
-   "items": 50,
+  "osw.waw.pl": {
+   "feed": "https://osw.waw.pl/rss.xml",
+   "items": 10,
    "hits": 1,
    "topics": [
     "grain"
    ]
   },
-  "foley.com": {
-   "feed": "https://foley.com/feed",
+  "arcweb.com": {
+   "feed": "https://arcweb.com/feed",
    "items": 10,
    "hits": 1,
    "topics": [
     "supply_chain"
    ]
   },
-  "indepthnews.net": {
-   "feed": "https://indepthnews.net/feed/",
+  "kaohooninternational.com": {
+   "feed": "https://www.kaohooninternational.com/feed",
    "items": 10,
-   "hits": 1,
-   "topics": [
-    "supply_chain"
-   ]
-  },
-  "ppc.land": {
-   "feed": "https://ppc.land/rss",
-   "items": 100,
    "hits": 1,
    "topics": [
     "supply_chain"
@@ -850,6 +1150,14 @@
     "supply_chain"
    ]
   },
+  "joc.com": {
+   "feed": "https://joc.com/rss.xml",
+   "items": 40,
+   "hits": 1,
+   "topics": [
+    "supply_chain"
+   ]
+  },
   "pharmaceuticalcommerce.com": {
    "feed": "https://pharmaceuticalcommerce.com/rss",
    "items": 30,
@@ -858,24 +1166,64 @@
     "chokepoint"
    ]
   },
-  "varindia.com": {
-   "feed": "https://varindia.com/rss",
-   "items": 50,
+  "jstribune.com": {
+   "feed": "https://jstribune.com/feed",
+   "items": 10,
    "hits": 1,
    "topics": [
-    "supply_chain"
+    "belt_road"
    ]
   },
-  "downtoearth.org.in": {
-   "feed": "https://downtoearth.org.in/feed",
-   "items": 3,
+  "bipartisanpolicy.org": {
+   "feed": "https://bipartisanpolicy.org/feed/",
+   "items": 10,
    "hits": 1,
    "topics": [
-    "chokepoint"
+    "debt"
    ]
   },
-  "bitcoinmagazine.com": {
-   "feed": "https://bitcoinmagazine.com/feed",
+  "eco-business.com": {
+   "feed": "https://eco-business.com/feeds/all/",
+   "items": 40,
+   "hits": 1,
+   "topics": [
+    "belt_road"
+   ]
+  },
+  "bankruptcyroundtable.law.harvard.edu": {
+   "feed": "https://bankruptcyroundtable.law.harvard.edu/feed/",
+   "items": 10,
+   "hits": 1,
+   "topics": [
+    "debt"
+   ]
+  },
+  "jobcreatorsnetwork.com": {
+   "feed": "https://jobcreatorsnetwork.com/feed",
+   "items": 10,
+   "hits": 1,
+   "topics": [
+    "belt_road"
+   ]
+  },
+  "bakerinstitute.org": {
+   "feed": "https://bakerinstitute.org/rss.xml",
+   "items": 10,
+   "hits": 1,
+   "topics": [
+    "debt"
+   ]
+  },
+  "manoa.hawaii.edu": {
+   "feed": "https://manoa.hawaii.edu/feed/",
+   "items": 7,
+   "hits": 1,
+   "topics": [
+    "belt_road"
+   ]
+  },
+  "crowdfundinsider.com": {
+   "feed": "https://crowdfundinsider.com/feed",
    "items": 10,
    "hits": 1,
    "topics": [
@@ -890,46 +1238,6 @@
     "debt"
    ]
   },
-  "bipartisanpolicy.org": {
-   "feed": "https://bipartisanpolicy.org/feed/",
-   "items": 10,
-   "hits": 1,
-   "topics": [
-    "debt"
-   ]
-  },
-  "aier.org": {
-   "feed": "https://aier.org/feed/",
-   "items": 20,
-   "hits": 1,
-   "topics": [
-    "debt"
-   ]
-  },
-  "think.ing.com": {
-   "feed": "https://think.ing.com/rss",
-   "items": 10,
-   "hits": 1,
-   "topics": [
-    "debt"
-   ]
-  },
-  "greencentralbanking.com": {
-   "feed": "https://greencentralbanking.com/feed",
-   "items": 10,
-   "hits": 1,
-   "topics": [
-    "debt"
-   ]
-  },
-  "latinlawyer.com": {
-   "feed": "https://latinlawyer.com/rss",
-   "items": 100,
-   "hits": 1,
-   "topics": [
-    "debt"
-   ]
-  },
   "internationalaffairs.org.au": {
    "feed": "https://www.internationalaffairs.org.au/feed/",
    "items": 4,
@@ -938,32 +1246,16 @@
     "debt"
    ]
   },
-  "bakerinstitute.org": {
-   "feed": "https://bakerinstitute.org/rss.xml",
-   "items": 10,
+  "newswise.com": {
+   "feed": "https://feeds.feedburner.com/NewswiseLatestNews",
+   "items": 25,
    "hits": 1,
    "topics": [
     "debt"
    ]
   },
-  "bankruptcyroundtable.law.harvard.edu": {
-   "feed": "https://bankruptcyroundtable.law.harvard.edu/feed/",
-   "items": 10,
-   "hits": 1,
-   "topics": [
-    "debt"
-   ]
-  },
-  "jacobin.com": {
-   "feed": "https://jacobin.com/feed",
-   "items": 20,
-   "hits": 1,
-   "topics": [
-    "debt"
-   ]
-  },
-  "crowdfundinsider.com": {
-   "feed": "https://crowdfundinsider.com/feed",
+  "bitcoinmagazine.com": {
+   "feed": "https://bitcoinmagazine.com/feed",
    "items": 10,
    "hits": 1,
    "topics": [
@@ -978,20 +1270,52 @@
     "debt"
    ]
   },
-  "gsplus.hu": {
-   "feed": "https://www.gsplus.hu/site/rss/rss.xml",
-   "items": 25,
+  "aier.org": {
+   "feed": "https://aier.org/feed/",
+   "items": 20,
    "hits": 1,
    "topics": [
     "debt"
    ]
   },
-  "newswise.com": {
-   "feed": "https://feeds.feedburner.com/NewswiseLatestNews",
-   "items": 25,
+  "cityam.com": {
+   "feed": "https://www.cityam.com/feed/",
+   "items": 30,
    "hits": 1,
    "topics": [
     "debt"
+   ]
+  },
+  "think.ing.com": {
+   "feed": "https://think.ing.com/rss",
+   "items": 10,
+   "hits": 1,
+   "topics": [
+    "debt"
+   ]
+  },
+  "latinlawyer.com": {
+   "feed": "https://latinlawyer.com/rss",
+   "items": 100,
+   "hits": 1,
+   "topics": [
+    "debt"
+   ]
+  },
+  "sudanhorizon.com": {
+   "feed": "https://sudanhorizon.com/feed/",
+   "items": 10,
+   "hits": 1,
+   "topics": [
+    "currency"
+   ]
+  },
+  "buenosairesherald.com": {
+   "feed": "https://buenosairesherald.com/feed",
+   "items": 10,
+   "hits": 1,
+   "topics": [
+    "currency"
    ]
   },
   "genocidewatch.com": {
@@ -1003,12 +1327,12 @@
     "disinfo"
    ]
   },
-  "justsecurity.org": {
-   "feed": "https://www.justsecurity.org/feed/",
-   "items": 5,
+  "civilnet.am": {
+   "feed": "https://civilnet.am/hy/rss",
+   "items": 100,
    "hits": 1,
    "topics": [
-    "election"
+    "disinfo"
    ]
   },
   "michiganpublic.org": {
@@ -1027,14 +1351,6 @@
     "election"
    ]
   },
-  "thedefiant.io": {
-   "feed": "https://thedefiant.io/feed",
-   "items": 100,
-   "hits": 1,
-   "topics": [
-    "data_leak"
-   ]
-  },
   "adigitalboom.com": {
    "feed": "https://adigitalboom.com/feed/",
    "items": 50,
@@ -1043,64 +1359,144 @@
     "data_leak"
    ]
   },
-  "meteoraweb.com": {
-   "feed": "https://meteoraweb.com/feed",
+  "greenwichfreepress.com": {
+   "feed": "https://greenwichfreepress.com/feed/",
+   "items": 10,
+   "hits": 1,
+   "topics": [
+    "data_leak"
+   ]
+  },
+  "wyomingnews.com": {
+   "feed": "http://www.wyomingnews.com/search/?f=rss&amp;t=article&amp;l=50&amp;s=start_time&amp;sd=desc&amp;k%5B%5D=%23topstory",
+   "items": 10,
+   "hits": 1,
+   "topics": [
+    "data_leak"
+   ]
+  },
+  "kvnutalk.com": {
+   "feed": "https://kvnutalk.com/feed/",
+   "items": 10,
+   "hits": 1,
+   "topics": [
+    "data_leak"
+   ]
+  },
+  "yonkerstimes.com": {
+   "feed": "https://yonkerstimes.com/feed/",
+   "items": 50,
+   "hits": 1,
+   "topics": [
+    "data_leak"
+   ]
+  },
+  "theindianalawyer.com": {
+   "feed": "https://www.theindianalawyer.com/feed",
+   "items": 4,
+   "hits": 1,
+   "topics": [
+    "data_leak"
+   ]
+  },
+  "thenews.coop": {
+   "feed": "https://thenews.coop/feed",
+   "items": 12,
+   "hits": 1,
+   "topics": [
+    "data_leak"
+   ]
+  },
+  "powder.com": {
+   "feed": "https://powder.com/feed",
+   "items": 44,
+   "hits": 1,
+   "topics": [
+    "data_leak"
+   ]
+  },
+  "fingerlakes1.com": {
+   "feed": "https://fingerlakes1.com/feed",
    "items": 30,
    "hits": 1,
    "topics": [
     "data_leak"
    ]
   },
-  "fox13news.com": {
-   "feed": "https://www.fox13news.com/rss.xml",
+  "wbir.com": {
+   "feed": "https://www.wbir.com/feeds/syndication/rss/news",
+   "items": 40,
+   "hits": 1,
+   "topics": [
+    "data_leak"
+   ]
+  },
+  "hartfordbusiness.com": {
+   "feed": "https://hartfordbusiness.com/feed/",
+   "items": 10,
+   "hits": 1,
+   "topics": [
+    "data_leak"
+   ]
+  },
+  "huntingtonnow.com": {
+   "feed": "https://huntingtonnow.com/feed/",
+   "items": 12,
+   "hits": 1,
+   "topics": [
+    "data_leak"
+   ]
+  },
+  "3bmedianews.com": {
+   "feed": "https://3bmedianews.com/feed/",
+   "items": 10,
+   "hits": 1,
+   "topics": [
+    "data_leak"
+   ]
+  },
+  "asianhospitality.com": {
+   "feed": "https://asianhospitality.com/feeds/feed.rss",
+   "items": 30,
+   "hits": 1,
+   "topics": [
+    "data_leak"
+   ]
+  },
+  "wtnh.com": {
+   "feed": "https://wtnh.com/feed",
+   "items": 9,
+   "hits": 1,
+   "topics": [
+    "data_leak"
+   ]
+  },
+  "straussborrelli.com": {
+   "feed": "https://straussborrelli.com/feed/",
+   "items": 10,
+   "hits": 1,
+   "topics": [
+    "data_leak"
+   ]
+  },
+  "medicaldaily.com": {
+   "feed": "https://medicaldaily.com/rss",
    "items": 25,
    "hits": 1,
    "topics": [
     "data_leak"
    ]
   },
-  "11thframe.com": {
-   "feed": "https://11thframe.com/api/news/rss",
-   "items": 25,
-   "hits": 1,
-   "topics": [
-    "ransomware"
-   ]
-  },
-  "nashvillescene.com": {
-   "feed": "http://www.nashvillescene.com/search/?f=rss&amp;t=article&amp;l=50&amp;s=start_time&amp;sd=desc&amp;k%5B%5D=%23topstory",
+  "wrganews.com": {
+   "feed": "https://wrganews.com/feed",
    "items": 10,
    "hits": 1,
    "topics": [
-    "ransomware"
-   ]
-  },
-  "fortuneindia.com": {
-   "feed": "https://fortuneindia.com/feed",
-   "items": 14,
-   "hits": 1,
-   "topics": [
-    "ransomware"
-   ]
-  },
-  "campustechnology.com": {
-   "feed": "https://campustechnology.com/rss",
-   "items": 50,
-   "hits": 1,
-   "topics": [
-    "ransomware"
-   ]
-  },
-  "cxodigitalpulse.com": {
-   "feed": "https://www.cxodigitalpulse.com/feed/",
-   "items": 10,
-   "hits": 1,
-   "topics": [
-    "ransomware"
+    "space_mil"
    ]
   },
   "satellitetoday.com": {
-   "feed": "https://satellitetoday.com/feed",
+   "feed": "https://satellitetoday.com/feed/",
    "items": 10,
    "hits": 1,
    "topics": [
@@ -1115,17 +1511,57 @@
     "space_mil"
    ]
   },
-  "on3.com": {
-   "feed": "https://on3.com/feed",
-   "items": 30,
+  "businessinsider.com": {
+   "feed": "https://feeds.businessinsider.com/custom/all",
+   "items": 20,
    "hits": 1,
    "topics": [
-    "wargame"
+    "space_mil"
    ]
   },
-  "nbcsports.com": {
-   "feed": "https://www.nbcsports.com/index.atom",
-   "items": 4,
+  "bharatshakti.in": {
+   "feed": "https://bharatshakti.in/feed/",
+   "items": 10,
+   "hits": 1,
+   "topics": [
+    "space_mil"
+   ]
+  },
+  "br.boell.org": {
+   "feed": "https://br.boell.org/rss.xml",
+   "items": 10,
+   "hits": 1,
+   "topics": [
+    "election"
+   ]
+  },
+  "shoredailynews.com": {
+   "feed": "https://shoredailynews.com/feed/",
+   "items": 10,
+   "hits": 1,
+   "topics": [
+    "hypersonic_test"
+   ]
+  },
+  "mundoamerica.com": {
+   "feed": "https://e00-mundoamerica.uecdn.es/rss/portada.xml",
+   "items": 43,
+   "hits": 1,
+   "topics": [
+    "hypersonic_test"
+   ]
+  },
+  "gwaramedia.com": {
+   "feed": "https://gwaramedia.com/feed",
+   "items": 12,
+   "hits": 1,
+   "topics": [
+    "space_mil"
+   ]
+  },
+  "throughthephog.com": {
+   "feed": "https://throughthephog.com/feed",
+   "items": 90,
    "hits": 1,
    "topics": [
     "wargame"
@@ -1139,14 +1575,6 @@
     "wargame"
    ]
   },
-  "throughthephog.com": {
-   "feed": "https://throughthephog.com/feed",
-   "items": 90,
-   "hits": 1,
-   "topics": [
-    "wargame"
-   ]
-  },
   "timeextension.com": {
    "feed": "https://timeextension.com/feed",
    "items": 25,
@@ -1155,20 +1583,36 @@
     "wargame"
    ]
   },
-  "thehansindia.com": {
-   "feed": "https://www.thehansindia.com/google_feeds.xml",
-   "items": 60,
+  "en.prothomalo.com": {
+   "feed": "https://en.prothomalo.com/feed",
+   "items": 16,
    "hits": 1,
    "topics": [
     "border_tension"
    ]
   },
-  "en.prothomalo.com": {
-   "feed": "https://en.prothomalo.com/feed",
-   "items": 12,
+  "thewaveandaman.com": {
+   "feed": "https://thewaveandaman.com/feed/",
+   "items": 10,
    "hits": 1,
    "topics": [
     "border_tension"
+   ]
+  },
+  "tdtnews.com": {
+   "feed": "http://www.tdtnews.com/search/?f=rss&amp;t=article&amp;l=50&amp;s=start_time&amp;sd=desc&amp;k%5B%5D=%23topstory",
+   "items": 10,
+   "hits": 1,
+   "topics": [
+    "coup_belt"
+   ]
+  },
+  "ddindia.co.in": {
+   "feed": "https://ddindia.co.in/rss/",
+   "items": 10,
+   "hits": 1,
+   "topics": [
+    "energy_security"
    ]
   }
  }
