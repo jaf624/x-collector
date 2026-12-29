@@ -3,11 +3,22 @@
  "alive": 35,
  "domains": [
   {
+   "host": "ganjingworld.com",
+   "channels": 5,
+   "by": [
+    "djynews",
+    "ntdbreakingnews",
+    "ntdchinese",
+    "roc1912",
+    "xinjiyuan9"
+   ]
+  },
+  {
    "host": "telegra.ph",
    "channels": 3,
    "by": [
     "roc1912",
-    "xinjiyuan9",
+    "times001",
     "youarenotalonehk"
    ]
   },
@@ -18,30 +29,6 @@
     "britonshk",
     "hk_schedule",
     "hkposter777"
-   ]
-  },
-  {
-   "host": "epochtimes.com",
-   "channels": 2,
-   "by": [
-    "djynews",
-    "xinjiyuan9"
-   ]
-  },
-  {
-   "host": "ganjingworld.com",
-   "channels": 2,
-   "by": [
-    "roc1912",
-    "xinjiyuan9"
-   ]
-  },
-  {
-   "host": "ntdtv.com",
-   "channels": 2,
-   "by": [
-    "ntdchinese",
-    "xinjiyuan9"
    ]
   },
   {
@@ -85,38 +72,17 @@
    ]
   },
   {
-   "host": "%e4%b8%89%e9%80%80%e9%82%ae%e7%ae%b1%ef%bc%9asantui@tuidang.org",
-   "channels": 1,
-   "by": [
-    "xinjiyuan9"
-   ]
-  },
-  {
-   "host": "aboluowang.com",
-   "channels": 1,
-   "by": [
-    "xinjiyuan9"
-   ]
-  },
-  {
-   "host": "tuidang.epochtimes.com",
-   "channels": 1,
-   "by": [
-    "xinjiyuan9"
-   ]
-  },
-  {
-   "host": "cn.nytimes.com",
-   "channels": 1,
-   "by": [
-    "times001"
-   ]
-  },
-  {
    "host": "rfi.fr",
    "channels": 1,
    "by": [
     "times001"
+   ]
+  },
+  {
+   "host": "ntdtv.com",
+   "channels": 1,
+   "by": [
+    "ntdchinese"
    ]
   },
   {
@@ -127,10 +93,17 @@
    ]
   },
   {
-   "host": "rfi.my",
+   "host": "cabinetko.itch.io",
    "channels": 1,
    "by": [
     "xuexi_china"
+   ]
+  },
+  {
+   "host": "epochtimes.com",
+   "channels": 1,
+   "by": [
+    "djynews"
    ]
   },
   {
@@ -453,29 +426,28 @@
  "raw": {
   "domains": {
    "xinjiyuan9": [
-    "%e4%b8%89%e9%80%80%e9%82%ae%e7%ae%b1%ef%bc%9asantui@tuidang.org",
-    "aboluowang.com",
-    "epochtimes.com",
-    "ganjingworld.com",
-    "ntdtv.com",
-    "telegra.ph",
-    "tuidang.epochtimes.com"
+    "ganjingworld.com"
    ],
    "times001": [
-    "cn.nytimes.com",
-    "rfi.fr"
+    "rfi.fr",
+    "telegra.ph"
    ],
    "ntdchinese": [
+    "ganjingworld.com",
     "ntdtv.com"
    ],
    "voachinese": [
     "voachinese.com"
    ],
    "xuexi_china": [
-    "rfi.my"
+    "cabinetko.itch.io"
+   ],
+   "ntdbreakingnews": [
+    "ganjingworld.com"
    ],
    "djynews": [
-    "epochtimes.com"
+    "epochtimes.com",
+    "ganjingworld.com"
    ],
    "aliyun_4k_movies": [
     "alipan.com",
