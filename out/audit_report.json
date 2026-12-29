@@ -1,22 +1,22 @@
 {
- "ts": "2026-12-29T07:15:37+00:00Z",
+ "ts": "2026-12-29T20:01:50+00:00Z",
  "sitemap": {
-  "gen": "2026-12-28T22:39:21.011319+00:00",
-  "age_h": 8.6,
-  "items": 901,
+  "gen": "2026-12-29T17:28:34.326588+00:00",
+  "age_h": 2.6,
+  "items": 913,
   "sites_cfg": 163,
-  "urls": 2234,
-  "body_ok": 901,
-  "drop_short": 318,
-  "img_ok": 810,
-  "dup_title": 44,
-  "stale": 306,
-  "topic_avg": 0.5525,
-  "dup_ratio": 0.0466,
-  "img_ratio": 0.899,
+  "urls": 2281,
+  "body_ok": 913,
+  "drop_short": 324,
+  "img_ok": 808,
+  "dup_title": 40,
+  "stale": 320,
+  "topic_avg": 0.5441,
+  "dup_ratio": 0.042,
+  "img_ratio": 0.885,
   "quota": 2390,
-  "pool_fill": 0.935,
-  "short_ratio": 0.2609,
+  "pool_fill": 0.954,
+  "short_ratio": 0.2619,
   "sites_zero": [
    "www.gov.uk",
    "www.manilatimes.net",
@@ -37,7 +37,6 @@
    "www.themoscowtimes.com",
    "thehackernews.com",
    "www.defenseone.com",
-   "rand.org",
    "www.hindustantimes.com",
    "fpri.org",
    "www.worldoil.com",
@@ -46,6 +45,7 @@
    "www.nikkei.com",
    "www.militaryaerospace.com",
    "www.woodmac.com",
+   "www.infosecurity-magazine.com",
    "oilprice.com",
    "www.state.gov",
    "cepa.org",
@@ -56,12 +56,10 @@
    "argusmedia.com",
    "ucdp.uu.se",
    "thediplomat.com",
-   "www.dw.com",
    "www.rigzone.com",
    "www.bellingcat.com",
    "www.al-monitor.com",
    "usali.org",
-   "www.rivieramm.com",
    "www.axios.com",
    "policy.trade.ec.europa.eu",
    "thehill.com",
@@ -69,6 +67,7 @@
    "www.hk01.com",
    "www.cia.gov",
    "foreignpolicy.com",
+   "www.straitstimes.com",
    "edition.cnn.com",
    "www.icij.org",
    "techcrunch.com",
@@ -92,19 +91,23 @@
  "feed": {
   "feeds_active": 91,
   "probe_n": 91,
-  "ok": 89,
-  "dead_n": 1,
+  "ok": 88,
+  "dead_n": 2,
   "suspect_n": 1,
   "dead": [
    [
     "ofac.treasury.gov",
     "HTTP 404"
+   ],
+   [
+    "nation.africa",
+    "HTTP 404"
    ]
   ],
   "suspect": [
    [
-    "www.nature.com",
-    "HTTP 503"
+    "www.usip.org",
+    "HTTP 403"
    ]
   ]
  },
@@ -115,22 +118,22 @@
   {
    "level": "P1",
    "code": "IMG_LOW",
-   "detail": "配图率 89.9% 低于 90%"
+   "detail": "配图率 88.5% 低于 90%"
   },
   {
    "level": "P2",
    "code": "SITE_ZERO",
-   "detail": "69/163 站本轮零产出（需区分窗口内无稿 / 解析坏）：www.gov.uk,www.manilatimes.net,aviationweek.com,www.nist.gov,news.un.org,wilsoncenter.org,www.voanews.com,www.chinatimes.com,www.fbi.gov,www.nato.int"
+   "detail": "68/163 站本轮零产出（需区分窗口内无稿 / 解析坏）：www.gov.uk,www.manilatimes.net,aviationweek.com,www.nist.gov,news.un.org,wilsoncenter.org,www.voanews.com,www.chinatimes.com,www.fbi.gov,www.nato.int"
   },
   {
    "level": "P1",
    "code": "FEED_DEAD",
-   "detail": "1/91 个活跃 feed 真死（404/410/空）：ofac.treasury.gov(HTTP 404)"
+   "detail": "2/91 个活跃 feed 真死（404/410/空）：ofac.treasury.gov(HTTP 404),nation.africa(HTTP 404)"
   }
  ],
  "score": 81,
  "review": {
-  "prev_ts": "2026-12-28T22:33:36+00:00Z",
+  "prev_ts": "2026-12-29T07:15:37+00:00Z",
   "prev_score": 81,
   "carried_over": [
    "FEED_DEAD",
@@ -143,7 +146,7 @@
  "fix_actions": [
   {
    "action": "mark_dead_candidate",
-   "target": "1/91 个活跃 feed 真死（404/410/空）：ofac.treasury.gov(HTTP 404)",
+   "target": "2/91 个活跃 feed 真死（404/410/空）：ofac.treasury.gov(HTTP 404),nation.africa(HTTP 404)",
    "note": "写 out/dead_sources.json 候选；连续两轮复现才改 sources.json 的 status"
   }
  ]
