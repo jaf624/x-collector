@@ -1,75 +1,455 @@
 {
- "probed_at": "2026-12-30T16:17:15.703630Z",
+ "probed_at": "2026-12-30T21:52:36.534427Z",
  "results": [
   {
    "name": "GNEWS-路透",
    "url": "https://news.google.com/rss/search?q=site%3Areuters.com%20%28china%20OR%20chinese%29&hl=en-US&gl=US&ceid=US:en",
-   "status": 503,
-   "items": 0,
-   "is_feed": false
+   "status": 200,
+   "items": 100,
+   "is_feed": true,
+   "sample": "Musk's Tesla set to end delivery slump as Europe gains offset China, US declines - Reuters",
+   "diag": [
+    {
+     "title": "Musk's Tesla set to end delivery slump as Europe gains offse",
+     "date": "2026-12-30",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSnBQdlBvT0xnVzNOd",
+     "real": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSnBQdlBvT0xnVzNOdjlESjBDcUxYRzl5cHBIT",
+     "resolved": false
+    },
+    {
+     "title": "China blames Taiwan for betraying its own interests over US ",
+     "date": "2026-12-30",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR200ZXh0TmVaWmZxb",
+     "real": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR200ZXh0TmVaWmZxbW9nbE5FcXN1bEJyUUhIS",
+     "resolved": false
+    },
+    {
+     "title": "Ford names new China president to accelerate transformation ",
+     "date": "2026-12-30",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOblZXT3o2MmtmZWQ0U",
+     "real": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOblZXT3o2MmtmZWQ0UExLWGFlYWxIVjVhcHl4e",
+     "resolved": false
+    },
+    {
+     "title": "China joins global condemnation of US attack as Trump vows a",
+     "date": "2026-12-30",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNXk2VGtpWkRqOW9Gb",
+     "real": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNXk2VGtpWkRqOW9GbTItMDdfRXB5cmFsVVcxM",
+     "resolved": false
+    },
+    {
+     "title": "Chinese banks tighten payment controls after AI-powered cybe",
+     "date": "2026-12-30",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOR0NmMFBDM1RTOXhBV",
+     "real": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOR0NmMFBDM1RTOXhBVzdDWF9tMXg4cUpyNEF5Z",
+     "resolved": false
+    }
+   ]
   },
   {
    "name": "GNEWS-AP",
    "url": "https://news.google.com/rss/search?q=site%3Aapnews.com%20%28china%20OR%20chinese%29&hl=en-US&gl=US&ceid=US:en",
-   "status": 503,
-   "items": 0,
-   "is_feed": false
+   "status": 200,
+   "items": 100,
+   "is_feed": true,
+   "sample": "Pentagon says China has advanced its military capabilities as concerns grow over Taiwan - AP News",
+   "diag": [
+    {
+     "title": "Pentagon says China has advanced its military capabilities a",
+     "date": "2026-12-30",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY2thcmVLNmwtZTRPT",
+     "real": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY2thcmVLNmwtZTRPTTFzWFhEYlc3OWpNdjZSM",
+     "resolved": false
+    },
+    {
+     "title": "Taiwan pushes back against Trump’s repeated suggestions the ",
+     "date": "2026-12-29",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQjIyd0hFV3FNLUtyU",
+     "real": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQjIyd0hFV3FNLUtyUlVGMWwxbXpfdzh5a3RLe",
+     "resolved": false
+    },
+    {
+     "title": "Mongolia enthrones an 11-year-old boy as its new spiritual l",
+     "date": "2026-12-29",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ21Nb1ZMakRjQUIxe",
+     "real": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ21Nb1ZMakRjQUIxenNReDJiWmRmbkNBUVJaQ",
+     "resolved": false
+    },
+    {
+     "title": "Trump says he won’t sign chips export control bill but it wi",
+     "date": "2026-12-27",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa3RMaS1tNHR6NmJWe",
+     "real": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa3RMaS1tNHR6NmJWeVp1WGo2SXlDZ2hLcGZCa",
+     "resolved": false
+    },
+    {
+     "title": "What to know about how new US chip export curbs would impact",
+     "date": "2026-12-28",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcTQwa0FVWFBuR2tyZ",
+     "real": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcTQwa0FVWFBuR2tyZWNGYjlxSWNiaW8zTFJmb",
+     "resolved": false
+    }
+   ]
   },
   {
    "name": "GNEWS-AFP",
    "url": "https://news.google.com/rss/search?q=site%3Afrance24.com%20%28china%20OR%20chinese%29&hl=en-US&gl=US&ceid=US:en",
-   "status": 503,
-   "items": 0,
-   "is_feed": false
+   "status": 200,
+   "items": 100,
+   "is_feed": true,
+   "sample": "Cuba’s UN envoy says island has no offensive weapons to attack the US - France 24",
+   "diag": [
+    {
+     "title": "Cuba’s UN envoy says island has no offensive weapons to atta",
+     "date": "2026-12-29",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWldaM01jMXNzVXpva",
+     "real": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWldaM01jMXNzVXpvaXZCbVI0YU03NzJtdk9Ue",
+     "resolved": false
+    },
+    {
+     "title": "Trump says he will not sign bill tightening AI chip export r",
+     "date": "2026-12-27",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVzYyYWVlUWlwUUc1N",
+     "real": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVzYyYWVlUWlwUUc1NW9PSURqcXdsMFd1c3ViM",
+     "resolved": false
+    },
+    {
+     "title": "Taiwan rejects reported Trump remarks on 'inevitable' Chines",
+     "date": "2026-12-28",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaEFZOWYzTjRNS3NXM",
+     "real": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaEFZOWYzTjRNS3NXMGdzaUJoQUU0LTZ6OXlyc",
+     "resolved": false
+    },
+    {
+     "title": "China urges US to 'cease threats of force' against Cuba as T",
+     "date": "2026-12-25",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSE5ZczV1OEhyeVB1O",
+     "real": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSE5ZczV1OEhyeVB1OFFhbExTZFU3S1p2N1NIZ",
+     "resolved": false
+    },
+    {
+     "title": "North Korea's Kim opens ski resort as daughter hits slopes -",
+     "date": "2026-12-26",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcUFxdEQ0RmVhbWtJR",
+     "real": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcUFxdEQ0RmVhbWtJRUxLUy1tc1ZUR2J2Y2pOd",
+     "resolved": false
+    }
+   ]
   },
   {
    "name": "GNEWS-彭博",
    "url": "https://news.google.com/rss/search?q=site%3Abloomberg.com%20%28china%20OR%20chinese%29&hl=en-US&gl=US&ceid=US:en",
-   "status": 503,
-   "items": 0,
-   "is_feed": false
+   "status": 200,
+   "items": 100,
+   "is_feed": true,
+   "sample": "China Set to Start With Measured Retaliation Over US Chip Curbs - Bloomberg",
+   "diag": [
+    {
+     "title": "China Set to Start With Measured Retaliation Over US Chip Cu",
+     "date": "2026-12-30",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeWVVdElkV1JNRU4td",
+     "real": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeWVVdElkV1JNRU4tdnVzWGtFaTFQanAtV1JFX",
+     "resolved": false
+    },
+    {
+     "title": "China Curbs ‘Cash-for-Clunkers’ Subsidy, Showing Stimulus Li",
+     "date": "2026-12-30",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbndQajVXemEtWmlHa",
+     "real": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbndQajVXemEtWmlHa1dZUE05NnJwWmhuQlYwd",
+     "resolved": false
+    },
+    {
+     "title": "China to Subsidize New Electric Cars and Pickups to Boost Sa",
+     "date": "2026-12-30",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRVFZNi1CbGwwb2dGZ",
+     "real": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRVFZNi1CbGwwb2dGZ1NsdC02U1RuZThwWlFya",
+     "resolved": false
+    },
+    {
+     "title": "US Faces Broad Criticism Over Cuba at UN, Leaving Trump Isol",
+     "date": "2026-12-29",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPXzQ5YlN4VnBWYThiX",
+     "real": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPXzQ5YlN4VnBWYThiX2piTGhXbHg3MHpVUFdUS",
+     "resolved": false
+    },
+    {
+     "title": "Pentagon Says China’s Military Skills Advance Amid Taiwan Fe",
+     "date": "2026-12-30",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbDhwMmhIel91WEN0e",
+     "real": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbDhwMmhIel91WEN0emFWX0tESHA3XzVKQVl4O",
+     "resolved": false
+    }
+   ]
   },
   {
    "name": "GNEWS-日经",
    "url": "https://news.google.com/rss/search?q=site%3Aasia.nikkei.com%20%28china%20OR%20chinese%29&hl=en-US&gl=US&ceid=US:en",
-   "status": 503,
-   "items": 0,
-   "is_feed": false
+   "status": 200,
+   "items": 100,
+   "is_feed": true,
+   "sample": "Japan automakers set to sell more cars in India than China for 1st time - Nikkei Asia",
+   "diag": [
+    {
+     "title": "Japan automakers set to sell more cars in India than China f",
+     "date": "2026-12-29",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQVJRUHhiS0VWZW5Ed",
+     "real": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQVJRUHhiS0VWZW5EdzJWdWtoZkZIZVotdDVPd",
+     "resolved": false
+    },
+    {
+     "title": "China's role in Russia-inflicted chaos in Europe: 4 things t",
+     "date": "2026-12-30",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdG1ORUhReEZMWnhqc",
+     "real": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdG1ORUhReEZMWnhqcTZRb0x6LVFFalNtbEdld",
+     "resolved": false
+    },
+    {
+     "title": "China's GDP growth to decelerate to 4.4% in 2027, economists",
+     "date": "2026-12-30",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMXZ4TG9hWHQxSGY3M",
+     "real": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMXZ4TG9hWHQxSGY3MmVfb2hDcU9Hb0dYWmRIO",
+     "resolved": false
+    },
+    {
+     "title": "BYD and Chinese EV stocks rally on Beijing's new subsidies -",
+     "date": "2026-12-30",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOWZvZjBENjVIN0hCT",
+     "real": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOWZvZjBENjVIN0hCTkRJX0FqcUthWXhjcDZJa",
+     "resolved": false
+    },
+    {
+     "title": "China's DeepSeek, Moonshot AI adopt Huawei chips to cut Nvid",
+     "date": "2026-12-27",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPa2lhanE4QkpCbm1vc",
+     "real": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPa2lhanE4QkpCbm1vc3BnQ09yY1I5RGxtOHBHN",
+     "resolved": false
+    }
+   ]
   },
   {
    "name": "GNEWS-金融时报",
    "url": "https://news.google.com/rss/search?q=site%3Aft.com%20%28china%20OR%20chinese%29&hl=en-US&gl=US&ceid=US:en",
-   "status": 429,
-   "items": 0,
-   "is_feed": false
+   "status": 200,
+   "items": 100,
+   "is_feed": true,
+   "sample": "Law firm fired lawyer accused of targeting US diplomats for China - Financial Times",
+   "diag": [
+    {
+     "title": "Law firm fired lawyer accused of targeting US diplomats for ",
+     "date": "2026-12-30",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOenE0QlRrTzlmZk5NO",
+     "real": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOenE0QlRrTzlmZk5NOUJ2WXhoT2tQVXJZQ0VwU",
+     "resolved": false
+    },
+    {
+     "title": "China advanced options to assault Taiwan, says Pentagon - Fi",
+     "date": "2026-12-30",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVmZDbndNZl9NcmZiQ",
+     "real": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVmZDbndNZl9NcmZiQ3lUb3hhMXc3bVJPQ1RIN",
+     "resolved": false
+    },
+    {
+     "title": "China warns Mongolia over 11-year-old’s elevation as Buddhis",
+     "date": "2026-12-30",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVGlyNXpHcXYzVXBFZ",
+     "real": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVGlyNXpHcXYzVXBFZmJWMmRHZDlRUDFBUHBkM",
+     "resolved": false
+    },
+    {
+     "title": "How China’s illicit Nvidia chip trade intersects with its AI",
+     "date": "2026-12-30",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZWtkOHJwSEowNWpXT",
+     "real": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZWtkOHJwSEowNWpXT2pwMWtubENRM2dpb0t4e",
+     "resolved": false
+    },
+    {
+     "title": "Russia and China condemn US strikes on Cuba - Financial Time",
+     "date": "2026-12-29",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPc2hQcHp0UkpWRFlXX",
+     "real": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPc2hQcHp0UkpWRFlXXzU3ek5EcUpxS2xwT2tyO",
+     "resolved": false
+    }
+   ]
   },
   {
    "name": "GNEWS-华尔街日报",
    "url": "https://news.google.com/rss/search?q=site%3Awsj.com%20%28china%20OR%20chinese%29&hl=en-US&gl=US&ceid=US:en",
-   "status": 503,
-   "items": 0,
-   "is_feed": false
+   "status": 200,
+   "items": 100,
+   "is_feed": true,
+   "sample": "China Unveils Fresh Subsidies for Electric Vehicle Buyers - WSJ",
+   "diag": [
+    {
+     "title": "China Unveils Fresh Subsidies for Electric Vehicle Buyers - ",
+     "date": "2026-12-30",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUG05aUtzMzRjTzQ3b",
+     "real": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUG05aUtzMzRjTzQ3b0l6MEhJaC00eXBtUC1GQ",
+     "resolved": false
+    },
+    {
+     "title": "How Chinese Carmakers Are Avoiding Europe’s Tariffs: Buildin",
+     "date": "2026-12-29",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUWk0TGFpT3VzeFVrT",
+     "real": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUWk0TGFpT3VzeFVrTGZKQk5mb0puZGxhdDRkU",
+     "resolved": false
+    },
+    {
+     "title": "With Trump Criticism, U.S. Chip Bill Strikes Nerves in China",
+     "date": "2026-12-28",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORGEtcERZd1FEX2Zvc",
+     "real": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORGEtcERZd1FEX2ZvckttN2FyNDBUcEF0cXNkN",
+     "resolved": false
+    },
+    {
+     "title": "China Has Edge Over U.S. as It Races to Bring Robots to Batt",
+     "date": "2026-12-28",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaWc1R3FfZ2V4M05RV",
+     "real": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaWc1R3FfZ2V4M05RVG1WNkU0NWd5UFQ4aWJ3Z",
+     "resolved": false
+    },
+    {
+     "title": "Trump Warns Chinese Attack on Taiwan ‘Inevitable’ Due to Chi",
+     "date": "2026-12-28",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOREJRNHRtRFUtZlJPO",
+     "real": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOREJRNHRtRFUtZlJPOUI0YUxTTzFaU1RuRkgxQ",
+     "resolved": false
+    }
+   ]
   },
   {
    "name": "GNEWS-纽约时报",
    "url": "https://news.google.com/rss/search?q=site%3Anytimes.com%20%28china%20OR%20chinese%29&hl=en-US&gl=US&ceid=US:en",
-   "status": 503,
-   "items": 0,
-   "is_feed": false
+   "status": 200,
+   "items": 100,
+   "is_feed": true,
+   "sample": "Chinese Intelligence Used WilmerHale Lawyer to Target U.S. Diplomats With Sex - The New York Times",
+   "diag": [
+    {
+     "title": "Chinese Intelligence Used WilmerHale Lawyer to Target U.S. D",
+     "date": "2026-12-30",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQX2x5T1hHVUZtSjh0S",
+     "real": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQX2x5T1hHVUZtSjh0SkhhenVtTGIxc2tReUNiS",
+     "resolved": false
+    },
+    {
+     "title": "U.S. Cites Cuba’s Ties to Russia and China, but Trump Befrie",
+     "date": "2026-12-30",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSWJSLUc2cFBPTVZVV",
+     "real": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSWJSLUc2cFBPTVZVVFpvbEE3bk5SbXpEX1V6c",
+     "resolved": false
+    },
+    {
+     "title": "Opinion | Xi Jinping Is Creating a Succession Crisis for Chi",
+     "date": "2026-12-30",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9uV0ttYU5aVGJqOWRaN",
+     "real": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9uV0ttYU5aVGJqOWRaNzhEaTgzOUttamtnNk1LQ",
+     "resolved": false
+    },
+    {
+     "title": "Ripple Effects From the Cuba Strikes - The New York Times",
+     "date": "2026-12-30",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWlM2ajNvNVVLYlVUM",
+     "real": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWlM2ajNvNVVLYlVUMUtzQU9tSHRHNWdVc1FNQ",
+     "resolved": false
+    },
+    {
+     "title": "Trump’s Strike on Cuba Could Embolden China on Taiwan - The ",
+     "date": "2026-12-29",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRS2hLNHFobzJLYXY0W",
+     "real": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRS2hLNHFobzJLYXY0WUplR0dyOWFHZ2tSQkFMW",
+     "resolved": false
+    }
+   ]
   },
   {
    "name": "GNEWS-经济学人",
    "url": "https://news.google.com/rss/search?q=site%3Aeconomist.com%20%28china%20OR%20chinese%29&hl=en-US&gl=US&ceid=US:en",
-   "status": 503,
-   "items": 0,
-   "is_feed": false
+   "status": 200,
+   "items": 100,
+   "is_feed": true,
+   "sample": "Taxing is hard. Even in China - The Economist",
+   "diag": [
+    {
+     "title": "Taxing is hard. Even in China - The Economist",
+     "date": "2026-12-30",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBuV2htejVzWVNxQkhNe",
+     "real": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBuV2htejVzWVNxQkhNemczdGo3eVNPOUtZNzRqe",
+     "resolved": false
+    },
+    {
+     "title": "China’s modest tax reform reveals a worrying lack of fiscal ",
+     "date": "2026-12-30",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNy0yWjY1X1BQaU5US",
+     "real": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNy0yWjY1X1BQaU5USHVPLXVhS0ZhczYtd3Y2e",
+     "resolved": false
+    },
+    {
+     "title": "China scoffs at America’s new chip controls - The Economist",
+     "date": "2026-12-28",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTUczcDUzRFJ6RlRMS",
+     "real": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTUczcDUzRFJ6RlRMS3VPSGc1MXY3YXVrSkhMe",
+     "resolved": false
+    },
+    {
+     "title": "China has a snitch problem - The Economist",
+     "date": "2026-12-30",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE15cDlhRF9SYXBwbW5DL",
+     "real": "https://news.google.com/rss/articles/CBMieEFVX3lxTE15cDlhRF9SYXBwbW5DLVRXTjZOb0xMUE5fTU85c",
+     "resolved": false
+    },
+    {
+     "title": "The chip war has entered a dangerous new phase - The Economi",
+     "date": "2026-12-29",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOM0hHZkF1SGZLRUR0S",
+     "real": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOM0hHZkF1SGZLRUR0STZaMUhRQmNEYmV5MkM4W",
+     "resolved": false
+    }
+   ]
   },
   {
    "name": "GNEWS-路透-China",
    "url": "https://news.google.com/rss/search?q=reuters.com%20china%20technology%20OR%20rare%20earth%20OR%20tariff%20OR%20military&hl=en-US&gl=US&ceid=US:en",
-   "status": 503,
-   "items": 0,
-   "is_feed": false
+   "status": 200,
+   "items": 100,
+   "is_feed": true,
+   "sample": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say - Reuters",
+   "diag": [
+    {
+     "title": "EXCLUSIVE: China weighs broader rare earth export curbs in s",
+     "date": "2026-12-24",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOc",
+     "real": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluS",
+     "resolved": false
+    },
+    {
+     "title": "US rare earth miners rally after Reuters report on China exp",
+     "date": "2026-12-23",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS21PdS0zUDRIelFtY",
+     "real": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS21PdS0zUDRIelFtYjdkTHN3eWhfT09qVTc5S",
+     "resolved": false
+    },
+    {
+     "title": "US removes CXMT from Pentagon's list of Chinese military com",
+     "date": "2026-12-28",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXFnSzlNNDFHM3p1W",
+     "real": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXFnSzlNNDFHM3p1WWEzd28tNlFRQndXX1ItT",
+     "resolved": false
+    },
+    {
+     "title": "Trump to sign bill restricting China's access to AI chips; B",
+     "date": "2026-12-24",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQ",
+     "real": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR",
+     "resolved": false
+    },
+    {
+     "title": "Key mineral exports from Cuba - Reuters",
+     "date": "2026-12-28",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTTdYM3hPbThqV242e",
+     "real": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTTdYM3hPbThqV242eENrRENZVGNFRHMydldrM",
+     "resolved": false
+    }
+   ]
   },
   {
    "name": "AP直接feed",
@@ -96,9 +476,10 @@
   {
    "name": "日经中文",
    "url": "https://cn.nikkei.com/rss/rss.xml",
-   "status": 504,
+   "status": 202,
    "items": 0,
-   "is_feed": false
+   "is_feed": false,
+   "sample": ""
   },
   {
    "name": "BBC中文",
@@ -122,7 +503,7 @@
    "status": 200,
    "items": 20,
    "is_feed": true,
-   "sample": "DLA Weapons Support’s Top 10 highlights of 2026"
+   "sample": "Fabrics, textiles, embroidery industry expert leads America’s flag makers"
   },
   {
    "name": "商务部新闻",
@@ -141,10 +522,9 @@
   {
    "name": "能源部FE",
    "url": "https://www.energy.gov/fe/newsroom/rss.xml",
-   "status": -1,
+   "status": 404,
    "items": 0,
-   "is_feed": false,
-   "err": "The read operation timed out"
+   "is_feed": false
   },
   {
    "name": "NATO",
@@ -180,7 +560,7 @@
    "status": 200,
    "items": 30,
    "is_feed": true,
-   "sample": "Pentagon Annual Report on Chinese Military and Security Developments"
+   "sample": "Inside the Navy&#8217;s New Expeditionary Forces Command"
   },
   {
    "name": "DefenseNews",
@@ -196,7 +576,7 @@
    "status": 200,
    "items": 36,
    "is_feed": true,
-   "sample": "Anglo American commits $100 million to urgent Chile relief"
+   "sample": "Op-Ed: Reko Diq exposes the limits of mineral wealth"
   },
   {
    "name": "OilPrice",
@@ -204,7 +584,7 @@
    "status": 200,
    "items": 15,
    "is_feed": true,
-   "sample": "US Petroleum Inventories See Major Growth As Year Ends"
+   "sample": "China’s Diesel Exports Set for 40% Jump in January"
   },
   {
    "name": "IMF",
@@ -248,7 +628,7 @@
    "status": 200,
    "items": 24,
    "is_feed": true,
-   "sample": "French PM Lecornu blames AI for 'wave' of cyberattacks after parliament site hit"
+   "sample": "A look back at those we lost in 2026, from Dolly Parton to Jesse Jackson and Clint Eastwood"
   },
   {
    "name": "JapanTimes",
@@ -299,7 +679,7 @@
    "status": 200,
    "items": 15,
    "is_feed": true,
-   "sample": "Turkey says Russian S-400s have left the country, paving the way for F-35?"
+   "sample": "Trump&#8217;s National Space Security Strategy aims to protect commercial efforts on Moon, Mars and beyond"
   },
   {
    "name": "MiningWeekly",
