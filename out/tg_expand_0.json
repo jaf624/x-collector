@@ -21,22 +21,6 @@
    ]
   },
   {
-   "host": "epochtimes.com",
-   "channels": 2,
-   "by": [
-    "djynews",
-    "xinjiyuan9"
-   ]
-  },
-  {
-   "host": "ntdtv.com",
-   "channels": 2,
-   "by": [
-    "ntdchinese",
-    "xinjiyuan9"
-   ]
-  },
-  {
    "host": "petition.parliament.uk",
    "channels": 2,
    "by": [
@@ -85,20 +69,6 @@
    ]
   },
   {
-   "host": "a.devs.today",
-   "channels": 1,
-   "by": [
-    "xinjiyuan9"
-   ]
-  },
-  {
-   "host": "minghui.org",
-   "channels": 1,
-   "by": [
-    "xinjiyuan9"
-   ]
-  },
-  {
    "host": "%e6%9b%b4%e5%a4%9a%ef%bc%9avoachinese.com",
    "channels": 1,
    "by": [
@@ -110,6 +80,34 @@
    "channels": 1,
    "by": [
     "voachinese"
+   ]
+  },
+  {
+   "host": "bbc.com",
+   "channels": 1,
+   "by": [
+    "xuexi_china"
+   ]
+  },
+  {
+   "host": "beijingspring.com",
+   "channels": 1,
+   "by": [
+    "xuexi_china"
+   ]
+  },
+  {
+   "host": "m.creaders.net",
+   "channels": 1,
+   "by": [
+    "xuexi_china"
+   ]
+  },
+  {
+   "host": "openai.com",
+   "channels": 1,
+   "by": [
+    "xuexi_china"
    ]
   },
   {
@@ -198,6 +196,13 @@
   },
   {
    "host": "indexoncensorship.org",
+   "channels": 1,
+   "by": [
+    "britonshk"
+   ]
+  },
+  {
+   "host": "liberal.org.uk",
    "channels": 1,
    "by": [
     "britonshk"
@@ -418,27 +423,21 @@
  "raw": {
   "domains": {
    "xinjiyuan9": [
-    "a.devs.today",
-    "epochtimes.com",
-    "ganjingworld.com",
-    "minghui.org",
-    "ntdtv.com"
-   ],
-   "ntdchinese": [
-    "ntdtv.com"
+    "ganjingworld.com"
    ],
    "voachinese": [
     "%e6%9b%b4%e5%a4%9a%ef%bc%9avoachinese.com",
     "voachinese.com"
    ],
    "xuexi_china": [
+    "bbc.com",
+    "beijingspring.com",
+    "m.creaders.net",
+    "openai.com",
     "stlin256.github.io"
    ],
    "ntdbreakingnews": [
     "ganjingworld.com"
-   ],
-   "djynews": [
-    "epochtimes.com"
    ],
    "aliyun_4k_movies": [
     "alipan.com",
@@ -463,6 +462,7 @@
     "dan-solidarity.sumupstore.com",
     "gofund.me",
     "indexoncensorship.org",
+    "liberal.org.uk",
     "patreon.com",
     "payme.hsbc",
     "threads.com"
