@@ -12,12 +12,45 @@
    ]
   },
   {
+   "host": "telegra.ph",
+   "channels": 3,
+   "by": [
+    "roc1912",
+    "times001",
+    "youarenotalonehk"
+   ]
+  },
+  {
    "host": "gofund.me",
    "channels": 3,
    "by": [
     "britonshk",
     "hk_schedule",
     "hkposter777"
+   ]
+  },
+  {
+   "host": "bbc.com",
+   "channels": 2,
+   "by": [
+    "times001",
+    "xuexi_china"
+   ]
+  },
+  {
+   "host": "amazon.com",
+   "channels": 2,
+   "by": [
+    "djynews",
+    "ntdchinese"
+   ]
+  },
+  {
+   "host": "donorbox.org",
+   "channels": 2,
+   "by": [
+    "djynews",
+    "ntdchinese"
    ]
   },
   {
@@ -61,18 +94,45 @@
    ]
   },
   {
-   "host": "telegra.ph",
-   "channels": 2,
+   "host": "minghui.org",
+   "channels": 1,
    "by": [
-    "roc1912",
-    "youarenotalonehk"
+    "xinjiyuan9"
    ]
   },
   {
-   "host": "%e6%9b%b4%e5%a4%9a%ef%bc%9avoachinese.com",
+   "host": "soundofhope.org",
    "channels": 1,
    "by": [
-    "voachinese"
+    "xinjiyuan9"
+   ]
+  },
+  {
+   "host": "landian.news",
+   "channels": 1,
+   "by": [
+    "times001"
+   ]
+  },
+  {
+   "host": "news.creaders.net",
+   "channels": 1,
+   "by": [
+    "times001"
+   ]
+  },
+  {
+   "host": "rfi.fr",
+   "channels": 1,
+   "by": [
+    "times001"
+   ]
+  },
+  {
+   "host": "ntdtv.com",
+   "channels": 1,
+   "by": [
+    "ntdchinese"
    ]
   },
   {
@@ -80,13 +140,6 @@
    "channels": 1,
    "by": [
     "voachinese"
-   ]
-  },
-  {
-   "host": "bbc.com",
-   "channels": 1,
-   "by": [
-    "xuexi_china"
    ]
   },
   {
@@ -111,10 +164,10 @@
    ]
   },
   {
-   "host": "stlin256.github.io",
+   "host": "epochtimes.com",
    "channels": 1,
    "by": [
-    "xuexi_china"
+    "djynews"
    ]
   },
   {
@@ -196,6 +249,13 @@
   },
   {
    "host": "indexoncensorship.org",
+   "channels": 1,
+   "by": [
+    "britonshk"
+   ]
+  },
+  {
+   "host": "inme.cc",
    "channels": 1,
    "by": [
     "britonshk"
@@ -423,21 +483,38 @@
  "raw": {
   "domains": {
    "xinjiyuan9": [
-    "ganjingworld.com"
+    "ganjingworld.com",
+    "minghui.org",
+    "soundofhope.org"
+   ],
+   "times001": [
+    "bbc.com",
+    "landian.news",
+    "news.creaders.net",
+    "rfi.fr",
+    "telegra.ph"
+   ],
+   "ntdchinese": [
+    "amazon.com",
+    "donorbox.org",
+    "ntdtv.com"
    ],
    "voachinese": [
-    "%e6%9b%b4%e5%a4%9a%ef%bc%9avoachinese.com",
     "voachinese.com"
    ],
    "xuexi_china": [
     "bbc.com",
     "beijingspring.com",
     "m.creaders.net",
-    "openai.com",
-    "stlin256.github.io"
+    "openai.com"
    ],
    "ntdbreakingnews": [
     "ganjingworld.com"
+   ],
+   "djynews": [
+    "amazon.com",
+    "donorbox.org",
+    "epochtimes.com"
    ],
    "aliyun_4k_movies": [
     "alipan.com",
@@ -462,6 +539,7 @@
     "dan-solidarity.sumupstore.com",
     "gofund.me",
     "indexoncensorship.org",
+    "inme.cc",
     "liberal.org.uk",
     "patreon.com",
     "payme.hsbc",
