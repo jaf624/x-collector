@@ -1,16 +1,17 @@
 {
- "probed_at": "2026-12-23T12:52:26Z",
+ "probed_at": "2026-12-30T13:20:33Z",
  "window_days": 30,
- "probed": 252,
- "covered": 182,
- "cover_rate": 0.722,
- "with_5plus": 156,
+ "probed": 251,
+ "covered": 173,
+ "cover_rate": 0.689,
+ "with_5plus": 151,
  "results": [
   {
    "host": "rand.org",
-   "ok": true,
-   "n": 100,
-   "recent": 100
+   "ok": false,
+   "n": 0,
+   "recent": 0,
+   "err": "fetch_fail"
   },
   {
    "host": "dni.gov",
@@ -27,8 +28,8 @@
   {
    "host": "uscc.gov",
    "ok": true,
-   "n": 9,
-   "recent": 9
+   "n": 7,
+   "recent": 7
   },
   {
    "host": "dhs.gov",
@@ -45,14 +46,14 @@
   {
    "host": "foreign.senate.gov",
    "ok": true,
-   "n": 33,
-   "recent": 33
+   "n": 32,
+   "recent": 32
   },
   {
    "host": "international.gc.ca",
    "ok": true,
-   "n": 100,
-   "recent": 100
+   "n": 97,
+   "recent": 97
   },
   {
    "host": "asd.gov.au",
@@ -68,39 +69,40 @@
   },
   {
    "host": "gchq.gov.uk",
-   "ok": true,
-   "n": 11,
-   "recent": 11
+   "ok": false,
+   "n": 0,
+   "recent": 0,
+   "err": "fetch_fail"
   },
   {
    "host": "nsa.gov",
    "ok": true,
-   "n": 20,
-   "recent": 20
+   "n": 13,
+   "recent": 13
   },
   {
    "host": "homeaffairs.gov.au",
    "ok": true,
-   "n": 72,
-   "recent": 72
+   "n": 51,
+   "recent": 51
   },
   {
    "host": "mac.gov.tw",
    "ok": true,
-   "n": 5,
-   "recent": 5
+   "n": 4,
+   "recent": 4
   },
   {
    "host": "mnd.gov.tw",
    "ok": true,
-   "n": 82,
-   "recent": 82
+   "n": 73,
+   "recent": 73
   },
   {
    "host": "rfa.org",
    "ok": true,
-   "n": 38,
-   "recent": 38
+   "n": 40,
+   "recent": 40
   },
   {
    "host": "zaobao.com.sg",
@@ -123,8 +125,8 @@
   {
    "host": "backchina.com",
    "ok": true,
-   "n": 7,
-   "recent": 7
+   "n": 8,
+   "recent": 8
   },
   {
    "host": "wenxuecity.com",
@@ -147,14 +149,14 @@
   {
    "host": "ftchinese.com",
    "ok": true,
-   "n": 4,
-   "recent": 4
+   "n": 0,
+   "recent": 0
   },
   {
    "host": "66.ca",
    "ok": true,
-   "n": 12,
-   "recent": 12
+   "n": 100,
+   "recent": 100
   },
   {
    "host": "boxun.com",
@@ -218,9 +220,10 @@
   },
   {
    "host": "blog.creaders.net",
-   "ok": true,
-   "n": 4,
-   "recent": 4
+   "ok": false,
+   "n": 0,
+   "recent": 0,
+   "err": "fetch_fail"
   },
   {
    "host": "understandingwar.org",
@@ -231,8 +234,8 @@
   {
    "host": "thecfhk.org",
    "ok": true,
-   "n": 16,
-   "recent": 16
+   "n": 10,
+   "recent": 10
   },
   {
    "host": "rfi.fr",
@@ -249,14 +252,14 @@
   {
    "host": "shahit.biz",
    "ok": true,
-   "n": 52,
-   "recent": 52
+   "n": 90,
+   "recent": 90
   },
   {
    "host": "recordedfuture.com",
    "ok": true,
-   "n": 23,
-   "recent": 23
+   "n": 17,
+   "recent": 17
   },
   {
    "host": "intelligenceonline.com",
@@ -279,14 +282,14 @@
   {
    "host": "csri.global",
    "ok": true,
-   "n": 2,
-   "recent": 2
+   "n": 1,
+   "recent": 1
   },
   {
    "host": "endtransplantabuse.org",
    "ok": true,
-   "n": 0,
-   "recent": 0
+   "n": 1,
+   "recent": 1
   },
   {
    "host": "tenchu.org",
@@ -303,8 +306,8 @@
   {
    "host": "indsr.org.tw",
    "ok": true,
-   "n": 10,
-   "recent": 10
+   "n": 7,
+   "recent": 7
   },
   {
    "host": "asiasociety.org",
@@ -314,15 +317,16 @@
   },
   {
    "host": "smhric.org",
-   "ok": true,
-   "n": 2,
-   "recent": 2
+   "ok": false,
+   "n": 0,
+   "recent": 0,
+   "err": "fetch_fail"
   },
   {
    "host": "reaganfoundation.org",
    "ok": true,
-   "n": 23,
-   "recent": 23
+   "n": 28,
+   "recent": 28
   },
   {
    "host": "features.csis.org",
@@ -333,8 +337,8 @@
   {
    "host": "cnas.org",
    "ok": true,
-   "n": 50,
-   "recent": 50
+   "n": 47,
+   "recent": 47
   },
   {
    "host": "sipri.org",
@@ -345,8 +349,8 @@
   {
    "host": "hinrichfoundation.com",
    "ok": true,
-   "n": 20,
-   "recent": 20
+   "n": 17,
+   "recent": 17
   },
   {
    "host": "crsreports.congress.gov",
@@ -381,26 +385,26 @@
   {
    "host": "crisisgroup.org",
    "ok": true,
-   "n": 37,
-   "recent": 37
+   "n": 32,
+   "recent": 32
   },
   {
    "host": "carnegieendowment.org",
    "ok": true,
-   "n": 100,
-   "recent": 100
+   "n": 91,
+   "recent": 91
   },
   {
    "host": "heritage.org",
    "ok": true,
-   "n": 92,
-   "recent": 92
+   "n": 65,
+   "recent": 65
   },
   {
    "host": "piie.com",
    "ok": true,
-   "n": 33,
-   "recent": 33
+   "n": 35,
+   "recent": 35
   },
   {
    "host": "theoutlawocean.com",
@@ -411,20 +415,20 @@
   {
    "host": "jiia.or.jp",
    "ok": true,
-   "n": 17,
-   "recent": 17
+   "n": 8,
+   "recent": 8
   },
   {
    "host": "sejong.org",
    "ok": true,
-   "n": 5,
-   "recent": 5
+   "n": 2,
+   "recent": 2
   },
   {
    "host": "ifw-kiel.de",
    "ok": true,
-   "n": 1,
-   "recent": 1
+   "n": 0,
+   "recent": 0
   },
   {
    "host": "ipsos.com",
@@ -435,8 +439,8 @@
   {
    "host": "ejfoundation.org",
    "ok": true,
-   "n": 20,
-   "recent": 20
+   "n": 12,
+   "recent": 12
   },
   {
    "host": "pori.hk",
@@ -451,22 +455,16 @@
    "recent": 0
   },
   {
-   "host": "ipac.global",
-   "ok": true,
-   "n": 0,
-   "recent": 0
-  },
-  {
    "host": "usali.org",
    "ok": true,
-   "n": 2,
-   "recent": 2
+   "n": 5,
+   "recent": 5
   },
   {
    "host": "opensocietyfoundations.org",
    "ok": true,
-   "n": 8,
-   "recent": 8
+   "n": 6,
+   "recent": 6
   },
   {
    "host": "youthforhumanrights.org",
@@ -507,14 +505,14 @@
   {
    "host": "doublethinklab.org",
    "ok": true,
-   "n": 1,
-   "recent": 1
+   "n": 0,
+   "recent": 0
   },
   {
    "host": "rsf.org",
    "ok": true,
-   "n": 60,
-   "recent": 60
+   "n": 36,
+   "recent": 36
   },
   {
    "host": "counterhate.com",
@@ -525,14 +523,14 @@
   {
    "host": "westca.com",
    "ok": true,
-   "n": 4,
-   "recent": 4
+   "n": 0,
+   "recent": 0
   },
   {
    "host": "globalhand.org",
    "ok": true,
-   "n": 4,
-   "recent": 4
+   "n": 6,
+   "recent": 6
   },
   {
    "host": "chinadem.org",
@@ -542,9 +540,10 @@
   },
   {
    "host": "chinatechthreat.com",
-   "ok": true,
+   "ok": false,
    "n": 0,
-   "recent": 0
+   "recent": 0,
+   "err": "fetch_fail"
   },
   {
    "host": "govtribe.com",
@@ -573,8 +572,8 @@
   {
    "host": "hkers.org.uk",
    "ok": true,
-   "n": 1,
-   "recent": 1
+   "n": 3,
+   "recent": 3
   },
   {
    "host": "freechinablog.com",
@@ -591,8 +590,8 @@
   {
    "host": "ijm.org",
    "ok": true,
-   "n": 7,
-   "recent": 7
+   "n": 5,
+   "recent": 5
   },
   {
    "host": "iom.int",
@@ -615,8 +614,8 @@
   {
    "host": "cryptome.org",
    "ok": true,
-   "n": 1,
-   "recent": 1
+   "n": 0,
+   "recent": 0
   },
   {
    "host": "opensecrets.org",
@@ -633,14 +632,14 @@
   {
    "host": "wikileaks.org",
    "ok": true,
-   "n": 1,
-   "recent": 1
+   "n": 0,
+   "recent": 0
   },
   {
    "host": "muckrock.com",
    "ok": true,
-   "n": 56,
-   "recent": 56
+   "n": 100,
+   "recent": 100
   },
   {
    "host": "hkja.org.hk",
@@ -675,8 +674,8 @@
   {
    "host": "thebureauinvestigates.com",
    "ok": true,
-   "n": 18,
-   "recent": 18
+   "n": 10,
+   "recent": 10
   },
   {
    "host": "hkaccountability.org",
@@ -699,14 +698,14 @@
   {
    "host": "www.cna.com.tw",
    "ok": true,
-   "n": 3,
-   "recent": 3
+   "n": 1,
+   "recent": 1
   },
   {
    "host": "www.rfa.org",
    "ok": true,
-   "n": 38,
-   "recent": 38
+   "n": 40,
+   "recent": 40
   },
   {
    "host": "www.abc.net.au",
@@ -735,26 +734,26 @@
   {
    "host": "www.storm.mg",
    "ok": true,
-   "n": 15,
-   "recent": 15
+   "n": 13,
+   "recent": 13
   },
   {
    "host": "www.hk01.com",
-   "ok": true,
-   "n": 0,
-   "recent": 0
-  },
-  {
-   "host": "news.mingpao.com",
    "ok": true,
    "n": 4,
    "recent": 4
   },
   {
+   "host": "news.mingpao.com",
+   "ok": true,
+   "n": 2,
+   "recent": 2
+  },
+  {
    "host": "cnnews.chosun.com",
    "ok": true,
-   "n": 0,
-   "recent": 0
+   "n": 1,
+   "recent": 1
   },
   {
    "host": "chinese.joins.com",
@@ -795,20 +794,20 @@
   {
    "host": "www.commerce.gov",
    "ok": true,
-   "n": 13,
-   "recent": 13
+   "n": 12,
+   "recent": 12
   },
   {
    "host": "www.nato.int",
    "ok": true,
-   "n": 100,
-   "recent": 100
+   "n": 76,
+   "recent": 76
   },
   {
    "host": "www.meti.go.jp",
    "ok": true,
-   "n": 50,
-   "recent": 50
+   "n": 34,
+   "recent": 34
   },
   {
    "host": "www.mofa.go.jp",
@@ -819,8 +818,8 @@
   {
    "host": "iiss.org",
    "ok": true,
-   "n": 76,
-   "recent": 76
+   "n": 26,
+   "recent": 26
   },
   {
    "host": "rigzone.com",
@@ -843,20 +842,20 @@
   {
    "host": "rystadenergy.com",
    "ok": true,
-   "n": 18,
-   "recent": 18
+   "n": 13,
+   "recent": 13
   },
   {
    "host": "benchmarkminerals.com",
    "ok": true,
-   "n": 43,
-   "recent": 43
+   "n": 33,
+   "recent": 33
   },
   {
    "host": "fatf-gafi.org",
    "ok": true,
-   "n": 11,
-   "recent": 11
+   "n": 12,
+   "recent": 12
   },
   {
    "host": "imf.org",
@@ -867,8 +866,8 @@
   {
    "host": "semi.org",
    "ok": true,
-   "n": 72,
-   "recent": 72
+   "n": 50,
+   "recent": 50
   },
   {
    "host": "federalregister.gov",
@@ -879,14 +878,14 @@
   {
    "host": "nbr.org",
    "ok": true,
-   "n": 11,
-   "recent": 11
+   "n": 7,
+   "recent": 7
   },
   {
    "host": "cset.georgetown.edu",
    "ok": true,
-   "n": 9,
-   "recent": 9
+   "n": 11,
+   "recent": 11
   },
   {
    "host": "carnegieeurope.eu",
@@ -896,15 +895,16 @@
   },
   {
    "host": "carnegieindia.org",
-   "ok": true,
+   "ok": false,
    "n": 0,
-   "recent": 0
+   "recent": 0,
+   "err": "fetch_fail"
   },
   {
    "host": "washingtoninstitute.org",
    "ok": true,
-   "n": 34,
-   "recent": 34
+   "n": 32,
+   "recent": 32
   },
   {
    "host": "orfonline.org",
@@ -915,26 +915,26 @@
   {
    "host": "issafrica.org",
    "ok": true,
-   "n": 34,
-   "recent": 34
+   "n": 29,
+   "recent": 29
   },
   {
    "host": "css.ethz.ch",
    "ok": true,
-   "n": 4,
-   "recent": 4
+   "n": 3,
+   "recent": 3
   },
   {
    "host": "ifri.org",
    "ok": true,
-   "n": 31,
-   "recent": 31
+   "n": 20,
+   "recent": 20
   },
   {
    "host": "clingendael.org",
    "ok": true,
-   "n": 23,
-   "recent": 23
+   "n": 24,
+   "recent": 24
   },
   {
    "host": "prio.no",
@@ -951,26 +951,26 @@
   {
    "host": "naval-technology.com",
    "ok": true,
-   "n": 51,
-   "recent": 51
+   "n": 41,
+   "recent": 41
   },
   {
    "host": "army-technology.com",
    "ok": true,
-   "n": 60,
-   "recent": 60
+   "n": 44,
+   "recent": 44
   },
   {
    "host": "airforce-technology.com",
    "ok": true,
-   "n": 49,
-   "recent": 49
+   "n": 43,
+   "recent": 43
   },
   {
    "host": "shephardmedia.com",
    "ok": true,
-   "n": 91,
-   "recent": 91
+   "n": 100,
+   "recent": 100
   },
   {
    "host": "trendforce.com",
@@ -981,8 +981,8 @@
   {
    "host": "globalwitness.org",
    "ok": true,
-   "n": 13,
-   "recent": 13
+   "n": 7,
+   "recent": 7
   },
   {
    "host": "taiwannews.com.tw",
@@ -1029,20 +1029,20 @@
   {
    "host": "bruegel.org",
    "ok": true,
-   "n": 100,
-   "recent": 100
+   "n": 93,
+   "recent": 93
   },
   {
    "host": "cigionline.org",
    "ok": true,
-   "n": 42,
-   "recent": 42
+   "n": 36,
+   "recent": 36
   },
   {
    "host": "takshashila.org.in",
    "ok": true,
-   "n": 5,
-   "recent": 5
+   "n": 4,
+   "recent": 4
   },
   {
    "host": "lawfaremedia.org",
@@ -1053,14 +1053,14 @@
   {
    "host": "oryxspioenkop.com",
    "ok": true,
-   "n": 14,
-   "recent": 14
+   "n": 12,
+   "recent": 12
   },
   {
    "host": "moonofalabama.org",
    "ok": true,
-   "n": 42,
-   "recent": 42
+   "n": 37,
+   "recent": 37
   },
   {
    "host": "metalbulletin.com",
@@ -1071,8 +1071,8 @@
   {
    "host": "utilitydive.com",
    "ok": true,
-   "n": 71,
-   "recent": 71
+   "n": 61,
+   "recent": 61
   },
   {
    "host": "cloud.google.com",
@@ -1088,21 +1088,22 @@
   },
   {
    "host": "sophos.com",
-   "ok": true,
-   "n": 100,
-   "recent": 100
+   "ok": false,
+   "n": 0,
+   "recent": 0,
+   "err": "fetch_fail"
   },
   {
    "host": "sans.org",
    "ok": true,
-   "n": 72,
-   "recent": 72
+   "n": 57,
+   "recent": 57
   },
   {
    "host": "ncsc.gov.uk",
    "ok": true,
-   "n": 8,
-   "recent": 8
+   "n": 9,
+   "recent": 9
   },
   {
    "host": "enisa.europa.eu",
@@ -1137,8 +1138,8 @@
   {
    "host": "cna.com.tw",
    "ok": true,
-   "n": 4,
-   "recent": 4
+   "n": 1,
+   "recent": 1
   },
   {
    "host": "thestar.com.my",
@@ -1185,8 +1186,8 @@
   {
    "host": "xinhuanet.com",
    "ok": true,
-   "n": 30,
-   "recent": 30
+   "n": 32,
+   "recent": 32
   },
   {
    "host": "chinadaily.com.cn",
@@ -1215,8 +1216,8 @@
   {
    "host": "omdia.tech.informa.com",
    "ok": true,
-   "n": 34,
-   "recent": 34
+   "n": 32,
+   "recent": 32
   },
   {
    "host": "gao.gov",
@@ -1245,26 +1246,26 @@
   {
    "host": "bundesregierung.de",
    "ok": true,
-   "n": 15,
-   "recent": 15
+   "n": 12,
+   "recent": 12
   },
   {
    "host": "mfa.gov.cn",
    "ok": true,
-   "n": 79,
-   "recent": 79
+   "n": 59,
+   "recent": 59
   },
   {
    "host": "mod.gov.cn",
    "ok": true,
-   "n": 96,
-   "recent": 96
+   "n": 76,
+   "recent": 76
   },
   {
    "host": "ndrc.gov.cn",
    "ok": true,
-   "n": 6,
-   "recent": 6
+   "n": 4,
+   "recent": 4
   },
   {
    "host": "miit.gov.cn",
@@ -1275,14 +1276,14 @@
   {
    "host": "stats.gov.cn",
    "ok": true,
-   "n": 30,
-   "recent": 30
+   "n": 36,
+   "recent": 36
   },
   {
    "host": "customs.gov.cn",
    "ok": true,
-   "n": 7,
-   "recent": 7
+   "n": 16,
+   "recent": 16
   },
   {
    "host": "koreajoongangdaily.joins.com",
@@ -1311,8 +1312,8 @@
   {
    "host": "any.run",
    "ok": true,
-   "n": 13,
-   "recent": 13
+   "n": 11,
+   "recent": 11
   },
   {
    "host": "huntress.com",
@@ -1341,8 +1342,8 @@
   {
    "host": "cameroon-tribune.cm",
    "ok": true,
-   "n": 55,
-   "recent": 55
+   "n": 44,
+   "recent": 44
   },
   {
    "host": "herald.co.zw",
@@ -1353,8 +1354,8 @@
   {
    "host": "angop.ao",
    "ok": true,
-   "n": 76,
-   "recent": 76
+   "n": 58,
+   "recent": 58
   },
   {
    "host": "shafaqna.com",
@@ -1370,9 +1371,10 @@
   },
   {
    "host": "gulf-daily-news.com",
-   "ok": true,
+   "ok": false,
    "n": 0,
-   "recent": 0
+   "recent": 0,
+   "err": "fetch_fail"
   },
   {
    "host": "omanobserver.om",
@@ -1388,9 +1390,10 @@
   },
   {
    "host": "newsmaker.md",
-   "ok": true,
-   "n": 2,
-   "recent": 2
+   "ok": false,
+   "n": 0,
+   "recent": 0,
+   "err": "fetch_fail"
   },
   {
    "host": "n1info.com",
@@ -1425,8 +1428,8 @@
   {
    "host": "politiken.dk",
    "ok": true,
-   "n": 70,
-   "recent": 70
+   "n": 54,
+   "recent": 54
   },
   {
    "host": "swissinfo.ch",
@@ -1449,14 +1452,14 @@
   {
    "host": "elfaro.net",
    "ok": true,
-   "n": 11,
-   "recent": 11
+   "n": 7,
+   "recent": 7
   },
   {
    "host": "laestrella.com.pa",
    "ok": true,
-   "n": 8,
-   "recent": 8
+   "n": 9,
+   "recent": 9
   },
   {
    "host": "dailymirror.lk",
@@ -1479,8 +1482,8 @@
   {
    "host": "phnompenhpost.com",
    "ok": true,
-   "n": 100,
-   "recent": 100
+   "n": 82,
+   "recent": 82
   },
   {
    "host": "tempo.co",
@@ -1515,8 +1518,8 @@
   {
    "host": "militantwire.com",
    "ok": true,
-   "n": 13,
-   "recent": 13
+   "n": 9,
+   "recent": 9
   }
  ]
 }
