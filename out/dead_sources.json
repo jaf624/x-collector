@@ -1,19 +1,31 @@
 {
- "ts": "2026-12-29T20:01:50+00:00Z",
+ "ts": "2026-12-30T06:36:41+00:00Z",
  "dead": [
   [
    "ofac.treasury.gov",
-   "HTTP 404"
-  ],
-  [
-   "nation.africa",
    "HTTP 404"
   ]
  ],
  "suspect": [
   [
+   "energyandcleanair.org",
+   "HTTP 415"
+  ],
+  [
    "www.usip.org",
    "HTTP 403"
+  ],
+  [
+   "hackread.com",
+   "HTTP 415"
+  ],
+  [
+   "navalnews.com",
+   "HTTP 503"
+  ],
+  [
+   "19fortyfive.com",
+   "HTTP 415"
   ]
  ]
 }
