@@ -12,21 +12,28 @@
    ]
   },
   {
-   "host": "telegra.ph",
-   "channels": 3,
-   "by": [
-    "roc1912",
-    "times001",
-    "youarenotalonehk"
-   ]
-  },
-  {
    "host": "gofund.me",
    "channels": 3,
    "by": [
     "britonshk",
     "hk_schedule",
     "hkposter777"
+   ]
+  },
+  {
+   "host": "epochtimes.com",
+   "channels": 2,
+   "by": [
+    "djynews",
+    "xinjiyuan9"
+   ]
+  },
+  {
+   "host": "ntdtv.com",
+   "channels": 2,
+   "by": [
+    "ntdchinese",
+    "xinjiyuan9"
    ]
   },
   {
@@ -62,27 +69,33 @@
    ]
   },
   {
-   "host": "patreon.com",
-   "channels": 2,
-   "by": [
-    "britonshk",
-    "hkposter777"
-   ]
-  },
-  {
-   "host": "payme.hsbc",
-   "channels": 2,
-   "by": [
-    "britonshk",
-    "hkposter777"
-   ]
-  },
-  {
    "host": "points-media.com",
    "channels": 2,
    "by": [
     "hkaiduk",
     "thepointsglobal"
+   ]
+  },
+  {
+   "host": "telegra.ph",
+   "channels": 2,
+   "by": [
+    "roc1912",
+    "youarenotalonehk"
+   ]
+  },
+  {
+   "host": "aboluowang.com",
+   "channels": 1,
+   "by": [
+    "xinjiyuan9"
+   ]
+  },
+  {
+   "host": "rfi.fr",
+   "channels": 1,
+   "by": [
+    "times001"
    ]
   },
   {
@@ -93,7 +106,7 @@
    ]
   },
   {
-   "host": "bililibi.net",
+   "host": "congress.gov",
    "channels": 1,
    "by": [
     "xuexi_china"
@@ -118,6 +131,13 @@
    "channels": 1,
    "by": [
     "aliyun_4k_movies"
+   ]
+  },
+  {
+   "host": "renminbao.com",
+   "channels": 1,
+   "by": [
+    "renminbao1"
    ]
   },
   {
@@ -261,6 +281,20 @@
    ]
   },
   {
+   "host": "patreon.com",
+   "channels": 1,
+   "by": [
+    "hkposter777"
+   ]
+  },
+  {
+   "host": "payme.hsbc",
+   "channels": 1,
+   "by": [
+    "hkposter777"
+   ]
+  },
+  {
    "host": "bilibili.com",
    "channels": 1,
    "by": [
@@ -282,13 +316,6 @@
    ]
   },
   {
-   "host": "undp.org",
-   "channels": 1,
-   "by": [
-    "chinesenationalsocialism"
-   ]
-  },
-  {
    "host": "solidot.org",
    "channels": 1,
    "by": [
@@ -304,6 +331,13 @@
   },
   {
    "host": "iyouport.notion.site",
+   "channels": 1,
+   "by": [
+    "iyouport"
+   ]
+  },
+  {
+   "host": "mega.nz",
    "channels": 1,
    "by": [
     "iyouport"
@@ -419,32 +453,40 @@
  "raw": {
   "domains": {
    "xinjiyuan9": [
-    "ganjingworld.com"
+    "aboluowang.com",
+    "epochtimes.com",
+    "ganjingworld.com",
+    "ntdtv.com"
    ],
    "times001": [
-    "telegra.ph"
+    "rfi.fr"
    ],
    "ntdchinese": [
     "amazon.com",
-    "donorbox.org"
+    "donorbox.org",
+    "ntdtv.com"
    ],
    "voachinese": [
     "voachinese.com"
    ],
    "xuexi_china": [
-    "bililibi.net"
+    "congress.gov"
    ],
    "ntdbreakingnews": [
     "ganjingworld.com"
    ],
    "djynews": [
     "amazon.com",
-    "donorbox.org"
+    "donorbox.org",
+    "epochtimes.com"
    ],
    "aliyun_4k_movies": [
     "alipan.com",
     "pan.baidu.com",
     "pan.quark.cn"
+   ],
+   "renminbao1": [
+    "renminbao.com"
    ],
    "hk_schedule": [
     "call4hk.us",
@@ -464,8 +506,6 @@
     "indexoncensorship.org",
     "inme.cc",
     "liberal.org.uk",
-    "patreon.com",
-    "payme.hsbc",
     "threads.com"
    ],
    "zhuyis": [
@@ -489,8 +529,7 @@
    "chinesenationalsocialism": [
     "bilibili.com",
     "cn.wsj.com",
-    "m.thepaper.cn",
-    "undp.org"
+    "m.thepaper.cn"
    ],
    "roc1912": [
     "ganjingworld.com",
@@ -501,7 +540,8 @@
    ],
    "iyouport": [
     "github.com",
-    "iyouport.notion.site"
+    "iyouport.notion.site",
+    "mega.nz"
    ],
    "youarenotalonehk": [
     "telegra.ph"
