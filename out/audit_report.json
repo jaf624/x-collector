@@ -1,22 +1,22 @@
 {
- "ts": "2026-12-30T19:37:47+00:00Z",
+ "ts": "2026-12-31T06:29:30+00:00Z",
  "sitemap": {
-  "gen": "2026-12-30T14:28:10.357618+00:00",
-  "age_h": 5.2,
-  "items": 915,
+  "gen": "2026-12-31T06:22:51.448618+00:00",
+  "age_h": 0.1,
+  "items": 909,
   "sites_cfg": 163,
-  "urls": 2353,
-  "body_ok": 915,
-  "drop_short": 335,
-  "img_ok": 808,
-  "dup_title": 49,
-  "stale": 329,
-  "topic_avg": 0.5482,
-  "dup_ratio": 0.0508,
-  "img_ratio": 0.8831,
+  "urls": 2322,
+  "body_ok": 909,
+  "drop_short": 307,
+  "img_ok": 796,
+  "dup_title": 44,
+  "stale": 341,
+  "topic_avg": 0.5452,
+  "dup_ratio": 0.0462,
+  "img_ratio": 0.8757,
   "quota": 2390,
-  "pool_fill": 0.985,
-  "short_ratio": 0.268,
+  "pool_fill": 0.972,
+  "short_ratio": 0.2525,
   "sites_zero": [
    "www.manilatimes.net",
    "aviationweek.com",
@@ -54,7 +54,6 @@
    "argusmedia.com",
    "ucdp.uu.se",
    "thediplomat.com",
-   "www.dw.com",
    "www.rigzone.com",
    "www.bellingcat.com",
    "www.mofa.gov.vn",
@@ -66,7 +65,6 @@
    "thehill.com",
    "intelnews.org",
    "www.hk01.com",
-   "theprint.in",
    "www.cia.gov",
    "foreignpolicy.com",
    "www.straitstimes.com",
@@ -93,9 +91,9 @@
  "feed": {
   "feeds_active": 91,
   "probe_n": 91,
-  "ok": 88,
+  "ok": 89,
   "dead_n": 1,
-  "suspect_n": 2,
+  "suspect_n": 1,
   "dead": [
    [
     "ofac.treasury.gov",
@@ -103,10 +101,6 @@
    ]
   ],
   "suspect": [
-   [
-    "breakingdefense.com",
-    "HTTP 403"
-   ],
    [
     "www.usip.org",
     "HTTP 403"
@@ -120,12 +114,12 @@
   {
    "level": "P1",
    "code": "IMG_LOW",
-   "detail": "配图率 88.3% 低于 90%"
+   "detail": "配图率 87.6% 低于 90%"
   },
   {
    "level": "P2",
    "code": "SITE_ZERO",
-   "detail": "70/163 站本轮零产出（需区分窗口内无稿 / 解析坏）：www.manilatimes.net,aviationweek.com,www.nist.gov,news.un.org,wilsoncenter.org,www.voanews.com,www.chinatimes.com,www.fbi.gov,www.nato.int,www.bbc.com"
+   "detail": "68/163 站本轮零产出（需区分窗口内无稿 / 解析坏）：www.manilatimes.net,aviationweek.com,www.nist.gov,news.un.org,wilsoncenter.org,www.voanews.com,www.chinatimes.com,www.fbi.gov,www.nato.int,www.bbc.com"
   },
   {
    "level": "P1",
@@ -135,7 +129,7 @@
  ],
  "score": 81,
  "review": {
-  "prev_ts": "2026-12-30T06:36:41+00:00Z",
+  "prev_ts": "2026-12-30T19:37:47+00:00Z",
   "prev_score": 81,
   "carried_over": [
    "FEED_DEAD",
