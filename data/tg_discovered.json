@@ -317,7 +317,7 @@
    "misc": 12
   },
   "zh_ratio": 0.0553,
-  "score": 49,
+  "score": 50,
   "status": "pending_review",
   "discovered_at": "2026-12-10T01:20:01Z",
   "source": "lyzem",
@@ -1085,7 +1085,7 @@
    "misc": 4
   },
   "zh_ratio": 0.0265,
-  "zh_text": 0.4675,
+  "zh_text": 0.4673,
   "score": 26,
   "source": "lyzem",
   "status": "pending_review",
@@ -1142,7 +1142,7 @@
    "mobilization": 1,
    "misc": 6
   },
-  "zh_ratio": 0.0313,
+  "zh_ratio": 0.0314,
   "score": 25,
   "status": "pending_review",
   "discovered_at": "2026-12-08T20:50:58Z",
@@ -1150,7 +1150,7 @@
   "from_file": "intel_brief.json",
   "latest": "2024-07-18",
   "probed_at": "2026-12-31",
-  "zh_text": 0.5575
+  "zh_text": 0.5579
  },
  {
   "name": "realzalmaymk",
@@ -1177,7 +1177,6 @@
   "posts_in_page": 20,
   "cat_hits": {
    "group": 3,
-   "orgfunding": 1,
    "misc": 1
   },
   "zh_ratio": 0.0164,
@@ -1198,7 +1197,7 @@
    "misc": 3
   },
   "zh_ratio": 0.0156,
-  "zh_text": 0.2822,
+  "zh_text": 0.2821,
   "score": 24,
   "source": "lyzem",
   "status": "pending_review",
@@ -2304,11 +2303,12 @@
   "cat_hits": {
    "group": 1,
    "activity": 1,
-   "politics": 1
+   "politics": 1,
+   "orgfunding": 1
   },
   "zh_ratio": 0.0134,
   "zh_text": 0.4121,
-  "score": 16,
+  "score": 17,
   "source": "lyzem",
   "status": "pending_review",
   "discovered_at": "2026-12-10T08:25:19Z",
@@ -2556,11 +2556,12 @@
   "posts_in_page": 9,
   "cat_hits": {
    "group": 1,
+   "orgfunding": 1,
    "misc": 3
   },
   "zh_ratio": 0.0268,
   "zh_text": 0.4877,
-  "score": 13,
+  "score": 14,
   "source": "lyzem",
   "status": "pending_review",
   "discovered_at": "2026-12-10T08:25:19Z",
@@ -2655,11 +2656,10 @@
   "url": "https://t.me/s/xpanelshop",
   "posts_in_page": 11,
   "cat_hits": {
-   "group": 1,
-   "orgfunding": 1
+   "group": 1
   },
   "zh_ratio": 0.0042,
-  "zh_text": 0.2543,
+  "zh_text": 0.2547,
   "score": 12,
   "source": "lyzem",
   "status": "pending_review",
@@ -3256,7 +3256,7 @@
    "orgfunding": 1
   },
   "zh_ratio": 0.0042,
-  "zh_text": 0.127,
+  "zh_text": 0.1269,
   "score": 6,
   "source": "lyzem",
   "status": "pending_review",
