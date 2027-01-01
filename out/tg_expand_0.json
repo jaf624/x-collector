@@ -3,15 +3,6 @@
  "alive": 35,
  "domains": [
   {
-   "host": "ganjingworld.com",
-   "channels": 3,
-   "by": [
-    "ntdbreakingnews",
-    "roc1912",
-    "xinjiyuan9"
-   ]
-  },
-  {
    "host": "gofund.me",
    "channels": 3,
    "by": [
@@ -21,35 +12,11 @@
    ]
   },
   {
-   "host": "epochtimes.com",
+   "host": "ganjingworld.com",
    "channels": 2,
    "by": [
-    "djynews",
+    "roc1912",
     "xinjiyuan9"
-   ]
-  },
-  {
-   "host": "ntdtv.com",
-   "channels": 2,
-   "by": [
-    "ntdchinese",
-    "xinjiyuan9"
-   ]
-  },
-  {
-   "host": "amazon.com",
-   "channels": 2,
-   "by": [
-    "djynews",
-    "ntdchinese"
-   ]
-  },
-  {
-   "host": "donorbox.org",
-   "channels": 2,
-   "by": [
-    "djynews",
-    "ntdchinese"
    ]
   },
   {
@@ -82,13 +49,6 @@
    "by": [
     "roc1912",
     "youarenotalonehk"
-   ]
-  },
-  {
-   "host": "aboluowang.com",
-   "channels": 1,
-   "by": [
-    "xinjiyuan9"
    ]
   },
   {
@@ -131,13 +91,6 @@
    "channels": 1,
    "by": [
     "aliyun_4k_movies"
-   ]
-  },
-  {
-   "host": "renminbao.com",
-   "channels": 1,
-   "by": [
-    "renminbao1"
    ]
   },
   {
@@ -435,6 +388,13 @@
    ]
   },
   {
+   "host": "my.xhosts.uk",
+   "channels": 1,
+   "by": [
+    "zhujiwiki_info"
+   ]
+  },
+  {
    "host": "zhujiwiki.com",
    "channels": 1,
    "by": [
@@ -453,18 +413,10 @@
  "raw": {
   "domains": {
    "xinjiyuan9": [
-    "aboluowang.com",
-    "epochtimes.com",
-    "ganjingworld.com",
-    "ntdtv.com"
+    "ganjingworld.com"
    ],
    "times001": [
     "rfi.fr"
-   ],
-   "ntdchinese": [
-    "amazon.com",
-    "donorbox.org",
-    "ntdtv.com"
    ],
    "voachinese": [
     "voachinese.com"
@@ -472,21 +424,10 @@
    "xuexi_china": [
     "congress.gov"
    ],
-   "ntdbreakingnews": [
-    "ganjingworld.com"
-   ],
-   "djynews": [
-    "amazon.com",
-    "donorbox.org",
-    "epochtimes.com"
-   ],
    "aliyun_4k_movies": [
     "alipan.com",
     "pan.baidu.com",
     "pan.quark.cn"
-   ],
-   "renminbao1": [
-    "renminbao.com"
    ],
    "hk_schedule": [
     "call4hk.us",
@@ -569,6 +510,7 @@
     "jzbk.net",
     "lowendtalk.com",
     "mkcloud.net",
+    "my.xhosts.uk",
     "zhujiwiki.com"
    ],
    "zozokun": [
