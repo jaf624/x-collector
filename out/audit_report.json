@@ -1,22 +1,22 @@
 {
- "ts": "2027-01-01T07:00:56+00:00Z",
+ "ts": "2027-01-01T19:57:13+00:00Z",
  "sitemap": {
-  "gen": "2027-01-01T06:55:11.267907+00:00",
-  "age_h": 0.1,
-  "items": 902,
+  "gen": "2027-01-01T17:32:59.773185+00:00",
+  "age_h": 2.4,
+  "items": 946,
   "sites_cfg": 163,
-  "urls": 2372,
-  "body_ok": 902,
-  "drop_short": 306,
-  "img_ok": 779,
-  "dup_title": 53,
-  "stale": 361,
-  "topic_avg": 0.5482,
-  "dup_ratio": 0.0555,
-  "img_ratio": 0.8636,
+  "urls": 2399,
+  "body_ok": 946,
+  "drop_short": 302,
+  "img_ok": 819,
+  "dup_title": 52,
+  "stale": 350,
+  "topic_avg": 0.5441,
+  "dup_ratio": 0.0521,
+  "img_ratio": 0.8658,
   "quota": 2390,
-  "pool_fill": 0.992,
-  "short_ratio": 0.2533,
+  "pool_fill": 1.004,
+  "short_ratio": 0.242,
   "sites_zero": [
    "www.manilatimes.net",
    "aviationweek.com",
@@ -40,7 +40,6 @@
    "www.worldoil.com",
    "www.dfat.gov.au",
    "www.middleeasteye.net",
-   "dhs.gov",
    "www.nikkei.com",
    "www.militaryaerospace.com",
    "www.woodmac.com",
@@ -48,7 +47,6 @@
    "www.state.gov",
    "cepa.org",
    "foreignaffairs.com",
-   "www.19fortyfive.com",
    "eastasiaforum.org",
    "www.navalnews.com",
    "argusmedia.com",
@@ -57,7 +55,6 @@
    "www.rigzone.com",
    "www.bellingcat.com",
    "www.mofa.gov.vn",
-   "www.dhs.gov",
    "www.al-monitor.com",
    "usali.org",
    "www.axios.com",
@@ -114,12 +111,17 @@
   {
    "level": "P1",
    "code": "IMG_LOW",
-   "detail": "配图率 86.4% 低于 90%"
+   "detail": "配图率 86.6% 低于 90%"
+  },
+  {
+   "level": "P1",
+   "code": "TOPIC_ZERO",
+   "detail": "有 1 条主题分为 0"
   },
   {
    "level": "P2",
    "code": "SITE_ZERO",
-   "detail": "68/163 站本轮零产出（需区分窗口内无稿 / 解析坏）：www.manilatimes.net,aviationweek.com,www.nist.gov,news.un.org,wilsoncenter.org,www.voanews.com,www.chinatimes.com,www.fbi.gov,www.nato.int,www.bbc.com"
+   "detail": "65/163 站本轮零产出（需区分窗口内无稿 / 解析坏）：www.manilatimes.net,aviationweek.com,www.nist.gov,news.un.org,wilsoncenter.org,www.voanews.com,www.chinatimes.com,www.fbi.gov,www.nato.int,www.bbc.com"
   },
   {
    "level": "P1",
@@ -127,9 +129,9 @@
    "detail": "1/91 个活跃 feed 真死（404/410/空）：ofac.treasury.gov(HTTP 404)"
   }
  ],
- "score": 81,
+ "score": 73,
  "review": {
-  "prev_ts": "2026-12-31T19:56:44+00:00Z",
+  "prev_ts": "2027-01-01T07:00:56+00:00Z",
   "prev_score": 81,
   "carried_over": [
    "FEED_DEAD",
@@ -137,7 +139,9 @@
    "SITE_ZERO"
   ],
   "fixed_since_prev": [],
-  "new": []
+  "new": [
+   "TOPIC_ZERO"
+  ]
  },
  "fix_actions": [
   {
