@@ -16,7 +16,7 @@
    "politics": 1,
    "mobilization": 3,
    "cyber": 1,
-   "orgfunding": 2,
+   "orgfunding": 1,
    "economy": 1,
    "misc": 11
   },
@@ -45,7 +45,6 @@
    "politics": 2,
    "terror": 1,
    "mobilization": 5,
-   "orgfunding": 1,
    "economy": 1,
    "misc": 8
   },
@@ -69,6 +68,7 @@
   "china_hits": 33,
   "cat_hits": {
    "group": 1,
+   "orgfunding": 1,
    "misc": 2
   },
   "related_msgs": 5,
@@ -143,7 +143,8 @@
   "cat_hits": {
    "activity": 5,
    "politics": 2,
-   "mobilization": 1
+   "mobilization": 1,
+   "orgfunding": 1
   },
   "related_msgs": 5,
   "media_count_only": 0,
@@ -165,7 +166,6 @@
   "china_hits": 64,
   "cat_hits": {
    "activity": 1,
-   "orgfunding": 1,
    "economy": 1,
    "misc": 5
   },
@@ -288,7 +288,7 @@
    "politics": 1,
    "separatism": 1,
    "mobilization": 2,
-   "orgfunding": 1,
+   "orgfunding": 2,
    "economy": 1,
    "misc": 12
   },
@@ -314,7 +314,8 @@
   "china_hits": 9,
   "cat_hits": {
    "activity": 1,
-   "cyber": 1
+   "cyber": 1,
+   "orgfunding": 1
   },
   "related_msgs": 3,
   "media_count_only": 8,
@@ -334,7 +335,6 @@
    "politics": 2,
    "terror": 1,
    "mobilization": 5,
-   "orgfunding": 1,
    "economy": 1,
    "misc": 8
   },
@@ -365,7 +365,7 @@
    "activity": 4,
    "politics": 1,
    "mobilization": 3,
-   "orgfunding": 3,
+   "orgfunding": 2,
    "overseas": 1,
    "misc": 4
   },
@@ -412,6 +412,7 @@
   "china_hits": 53,
   "cat_hits": {
    "activity": 2,
+   "orgfunding": 1,
    "misc": 2
   },
   "related_msgs": 3,
@@ -559,6 +560,7 @@
   "cat_hits": {
    "leak": 1,
    "activity": 7,
+   "orgfunding": 1,
    "misc": 2
   },
   "related_msgs": 2,
@@ -670,7 +672,6 @@
   "cat_hits": {
    "group": 2,
    "activity": 2,
-   "politics": 1,
    "orgfunding": 1,
    "misc": 5
   },
@@ -682,7 +683,7 @@
   "discovered_at": "2026-12-10T08:25:19Z",
   "latest": "2027-01-01",
   "recent7": 20,
-  "recent3": 19,
+  "recent3": 20,
   "probed_at": "2027-01-01"
  },
  {
@@ -844,6 +845,7 @@
    "politics": 2,
    "espionage": 1,
    "cyber": 1,
+   "orgfunding": 1,
    "misc": 6
   },
   "zh_ratio": 0.015,
@@ -886,7 +888,6 @@
   "posts_in_page": 18,
   "cat_hits": {
    "mobilization": 1,
-   "orgfunding": 1,
    "misc": 8
   },
   "zh_ratio": 0.011,
@@ -942,7 +943,6 @@
   "url": "https://t.me/s/xinshiye",
   "posts_in_page": 20,
   "cat_hits": {
-   "orgfunding": 1,
    "misc": 2
   },
   "zh_ratio": 0.045,
@@ -970,7 +970,7 @@
   "source": "pool_own_feed",
   "status": "pending_review",
   "discovered_at": "2026-12-20T10:07:53Z",
-  "latest": "2026-12-31",
+  "latest": "2027-01-01",
   "recent7": 20,
   "recent3": 20,
   "probed_at": "2027-01-01"
@@ -1003,7 +1003,6 @@
   "cat_hits": {
    "group": 2,
    "activity": 2,
-   "orgfunding": 1,
    "misc": 2
   },
   "zh_ratio": 0.0158,
@@ -1014,7 +1013,7 @@
   "discovered_at": "2026-12-10T08:25:19Z",
   "latest": "2027-01-01",
   "recent7": 20,
-  "recent3": 15,
+  "recent3": 16,
   "probed_at": "2027-01-01"
  },
  {
@@ -1025,7 +1024,6 @@
    "leak": 1,
    "group": 2,
    "activity": 3,
-   "orgfunding": 1,
    "misc": 2
   },
   "zh_ratio": 0.0171,
@@ -1043,7 +1041,6 @@
   "posts_in_page": 20,
   "cat_hits": {
    "mobilization": 1,
-   "orgfunding": 1,
    "misc": 4
   },
   "zh_ratio": 0.053,
@@ -1100,6 +1097,7 @@
   "url": "https://t.me/s/gongxu00",
   "posts_in_page": 20,
   "cat_hits": {
+   "orgfunding": 1,
    "misc": 2
   },
   "zh_ratio": 0.0253,
@@ -1120,7 +1118,6 @@
   "cat_hits": {
    "group": 2,
    "activity": 2,
-   "orgfunding": 1,
    "misc": 1
   },
   "zh_ratio": 0.016,
@@ -1143,6 +1140,7 @@
    "activity": 7,
    "politics": 1,
    "mobilization": 1,
+   "orgfunding": 1,
    "misc": 6
   },
   "zh_ratio": 0.0314,
@@ -1180,7 +1178,8 @@
   "posts_in_page": 17,
   "cat_hits": {
    "leak": 1,
-   "activity": 1
+   "activity": 1,
+   "orgfunding": 1
   },
   "zh_ratio": 0.0,
   "score": 25,
@@ -1199,6 +1198,7 @@
   "posts_in_page": 20,
   "cat_hits": {
    "group": 3,
+   "orgfunding": 1,
    "misc": 1
   },
   "zh_ratio": 0.0164,
@@ -1311,7 +1311,6 @@
   "posts_in_page": 20,
   "cat_hits": {
    "activity": 2,
-   "orgfunding": 1,
    "misc": 1
   },
   "zh_ratio": 0.0194,
@@ -1348,7 +1347,6 @@
   "posts_in_page": 20,
   "cat_hits": {
    "leak": 1,
-   "orgfunding": 1,
    "misc": 1
   },
   "zh_ratio": 0.006,
@@ -1364,6 +1362,7 @@
   "url": "https://t.me/s/trafficaccidents",
   "posts_in_page": 20,
   "cat_hits": {
+   "orgfunding": 1,
    "misc": 2
   },
   "zh_ratio": 0.027,
@@ -1382,6 +1381,7 @@
   "posts_in_page": 20,
   "cat_hits": {
    "leak": 1,
+   "orgfunding": 1,
    "misc": 2
   },
   "zh_ratio": 0.029,
@@ -1456,8 +1456,7 @@
   "posts_in_page": 20,
   "cat_hits": {
    "activity": 1,
-   "mobilization": 1,
-   "orgfunding": 1
+   "mobilization": 1
   },
   "zh_ratio": 0.0,
   "score": 23,
@@ -1476,6 +1475,7 @@
   "posts_in_page": 20,
   "cat_hits": {
    "group": 1,
+   "orgfunding": 1,
    "misc": 1
   },
   "zh_ratio": 0.0113,
@@ -1495,7 +1495,7 @@
    "group": 1,
    "politics": 3,
    "mobilization": 1,
-   "orgfunding": 1,
+   "orgfunding": 2,
    "misc": 7
   },
   "zh_ratio": 0.035,
@@ -1514,7 +1514,6 @@
   "url": "https://t.me/s/clashreport",
   "posts_in_page": 20,
   "cat_hits": {
-   "leak": 1,
    "activity": 1,
    "mobilization": 1
   },
@@ -1535,6 +1534,7 @@
   "posts_in_page": 20,
   "cat_hits": {
    "group": 1,
+   "orgfunding": 1,
    "misc": 1
   },
   "zh_ratio": 0.006,
@@ -1550,7 +1550,6 @@
   "url": "https://t.me/s/hk_traffic_news",
   "posts_in_page": 20,
   "cat_hits": {
-   "orgfunding": 1,
    "misc": 1
   },
   "zh_ratio": 0.012,
@@ -1605,7 +1604,8 @@
   "posts_in_page": 20,
   "cat_hits": {
    "group": 1,
-   "activity": 1
+   "activity": 1,
+   "orgfunding": 1
   },
   "zh_ratio": 0.002,
   "score": 22,
@@ -1641,7 +1641,6 @@
   "url": "https://t.me/s/gongsineibu",
   "posts_in_page": 20,
   "cat_hits": {
-   "orgfunding": 1,
    "misc": 1
   },
   "zh_ratio": 0.0114,
@@ -1660,7 +1659,6 @@
   "cat_hits": {
    "group": 1,
    "activity": 1,
-   "orgfunding": 1,
    "misc": 1
   },
   "zh_ratio": 0.0183,
@@ -1768,7 +1766,8 @@
   "posts_in_page": 20,
   "cat_hits": {
    "cyber": 1,
-   "misc": 2
+   "orgfunding": 1,
+   "misc": 1
   },
   "zh_ratio": 0.0116,
   "zh_text": 0.2328,
@@ -1891,8 +1890,7 @@
   "desc": "Time is running out 時間正在倒數 79歲的壹傳媒創辦人黎智英，日前已送往港島瑪麗醫院接受治療。 79-year-old Jimmy Lai was hospitalized at Queen Mary Hospital ",
   "china_hits": 0,
   "cat_hits": {
-   "group": 1,
-   "orgfunding": 1
+   "group": 1
   },
   "score": 21,
   "status": "pending_review",
@@ -2210,7 +2208,6 @@
   "posts_in_page": 16,
   "cat_hits": {
    "activity": 1,
-   "orgfunding": 1,
    "misc": 5
   },
   "zh_ratio": 0.014,
@@ -2227,10 +2224,10 @@
  {
   "name": "wartranslated",
   "url": "https://t.me/s/wartranslated",
-  "posts_in_page": 14,
+  "posts_in_page": 16,
   "cat_hits": {
    "activity": 1,
-   "orgfunding": 2
+   "orgfunding": 1
   },
   "zh_ratio": 0.0,
   "score": 18,
@@ -2239,8 +2236,8 @@
   "source": "link",
   "from_file": "intel_brief.json",
   "latest": "2027-01-01",
-  "recent7": 14,
-  "recent3": 14,
+  "recent7": 16,
+  "recent3": 16,
   "probed_at": "2027-01-01"
  },
  {
@@ -2252,6 +2249,7 @@
    "politics": 1,
    "mobilization": 1,
    "cyber": 1,
+   "orgfunding": 1,
    "misc": 1
   },
   "zh_ratio": 0.036,
@@ -2341,10 +2339,10 @@
  {
   "name": "lilaoshibushinilaoshi",
   "url": "https://t.me/s/lilaoshibushinilaoshi",
-  "posts_in_page": 8,
+  "posts_in_page": 10,
   "cat_hits": {
-   "mobilization": 1,
-   "misc": 8
+   "mobilization": 2,
+   "misc": 9
   },
   "zh_ratio": 0.025,
   "zh_text": 0.606,
@@ -2353,8 +2351,8 @@
   "discovered_at": "2026-12-12T20:05:45Z",
   "source": "bulk_probe",
   "latest": "2027-01-01",
-  "recent7": 8,
-  "recent3": 8,
+  "recent7": 10,
+  "recent3": 10,
   "probed_at": "2027-01-01"
  },
  {
@@ -2604,8 +2602,7 @@
   "posts_in_page": 9,
   "cat_hits": {
    "leak": 2,
-   "cyber": 2,
-   "orgfunding": 1
+   "cyber": 2
   },
   "zh_ratio": 0.0,
   "score": 13,
@@ -2654,6 +2651,7 @@
   "cat_hits": {
    "group": 1,
    "activity": 1,
+   "orgfunding": 1,
    "misc": 1
   },
   "zh_ratio": 0.0213,
@@ -2687,7 +2685,7 @@
   "url": "https://t.me/s/vcdgf555",
   "posts_in_page": 11,
   "cat_hits": {
-   "orgfunding": 2
+   "orgfunding": 1
   },
   "zh_ratio": 0.0,
   "score": 12,
@@ -2950,7 +2948,6 @@
   "cat_hits": {
    "activity": 1,
    "politics": 1,
-   "orgfunding": 1,
    "economy": 1
   },
   "zh_ratio": 0.0,
@@ -3200,7 +3197,7 @@
   "cat_hits": {
    "group": 1,
    "activity": 1,
-   "orgfunding": 1
+   "orgfunding": 2
   },
   "zh_ratio": 0.0046,
   "zh_text": 0.2557,
@@ -3350,17 +3347,16 @@
   "url": "https://t.me/s/hkposter777",
   "cat_hits": {
    "activity": 2,
-   "politics": 1,
-   "misc": 3
+   "misc": 2
   },
   "score": 4,
   "status": "pending_review",
   "source": "cascade",
   "discovered_at": "2026-12-10T01:10:26Z",
-  "latest": "2026-12-31",
-  "recent7": 10,
-  "recent3": 2,
-  "posts_in_page": 12,
+  "latest": "2027-01-01",
+  "recent7": 8,
+  "recent3": 3,
+  "posts_in_page": 8,
   "probed_at": "2027-01-01"
  },
  {
@@ -3374,9 +3370,9 @@
   "status": "pending_review",
   "source": "cascade",
   "discovered_at": "2026-12-16T04:03:42Z",
-  "latest": "2026-12-30",
-  "recent7": 5,
-  "recent3": 2,
+  "latest": "2027-01-01",
+  "recent7": 6,
+  "recent3": 3,
   "posts_in_page": 20,
   "probed_at": "2027-01-01"
  },
@@ -3438,6 +3434,7 @@
   "url": "https://t.me/s/djynews",
   "cat_hits": {
    "group": 1,
+   "orgfunding": 1,
    "misc": 3
   },
   "score": 3,
@@ -3454,6 +3451,7 @@
   "name": "renminbao1",
   "url": "https://t.me/s/renminbao1",
   "cat_hits": {
+   "orgfunding": 2,
    "misc": 2
   },
   "score": 3,
@@ -3487,6 +3485,7 @@
   "url": "https://t.me/s/crossroad_tanghao",
   "cat_hits": {
    "activity": 1,
+   "orgfunding": 1,
    "economy": 1,
    "misc": 3
   },
@@ -3524,6 +3523,7 @@
    "leak": 1,
    "politics": 2,
    "mobilization": 1,
+   "orgfunding": 1,
    "misc": 5
   },
   "score": 3,
