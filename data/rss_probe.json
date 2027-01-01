@@ -1,5 +1,5 @@
 {
- "probed_at": "2027-01-01T19:04:59.780581Z",
+ "probed_at": "2027-01-01T20:39:20.867745Z",
  "results": [
   {
    "name": "GNEWS-路透",
@@ -24,17 +24,17 @@
      "resolved": false
     },
     {
-     "title": "China vows countermeasures over US law banning Chinese cars ",
-     "date": "2027-01-01",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR3JBQXFQTm9Cd1Jve",
-     "real": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR3JBQXFQTm9Cd1JvemdobEpzV05vQnZqdzZhN",
-     "resolved": false
-    },
-    {
      "title": "Sales of Chinese cars in Norway rise in 2026, despite some s",
      "date": "2027-01-01",
      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbnRUUXhiVk9ZYzNEV",
      "real": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbnRUUXhiVk9ZYzNEV0wtQ1FVdFlDai12X1hMZ",
+     "resolved": false
+    },
+    {
+     "title": "China vows countermeasures over US law banning Chinese cars ",
+     "date": "2027-01-01",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR3JBQXFQTm9Cd1Jve",
+     "real": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR3JBQXFQTm9Cd1JvemdobEpzV05vQnZqdzZhN",
      "resolved": false
     },
     {
@@ -232,20 +232,20 @@
    "status": 200,
    "items": 100,
    "is_feed": true,
-   "sample": "China calls on AI developers to ‘control extreme risks’ - Financial Times",
+   "sample": "Chinese court declares Evergrande onshore unit bankrupt - Financial Times",
    "diag": [
-    {
-     "title": "China calls on AI developers to ‘control extreme risks’ - Fi",
-     "date": "2027-01-01",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPa3I2elpzLURqMEtoV",
-     "real": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPa3I2elpzLURqMEtoVlVheVF1V0hEME54VFlWR",
-     "resolved": false
-    },
     {
      "title": "Chinese court declares Evergrande onshore unit bankrupt - Fi",
      "date": "2027-01-01",
      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTkc5WVdVNE1aSFI2Z",
      "real": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTkc5WVdVNE1aSFI2ZVJkR3JtRW1yLXMyanJqZ",
+     "resolved": false
+    },
+    {
+     "title": "China calls on AI developers to ‘control extreme risks’ - Fi",
+     "date": "2027-01-01",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPa3I2elpzLURqMEtoV",
+     "real": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPa3I2elpzLURqMEtoVlVheVF1V0hEME54VFlWR",
      "resolved": false
     },
     {
@@ -287,17 +287,17 @@
      "resolved": false
     },
     {
-     "title": "Xi’s New Year Speech Projects Image of a Resilient, Innovati",
-     "date": "2026-12-31",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQak5CYU0zTVUxVE9hR",
-     "real": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQak5CYU0zTVUxVE9hR0dNOHZwLXBQNlRYMEtzY",
-     "resolved": false
-    },
-    {
      "title": "America’s Fight With Canada Has a Surprise Winner: China - W",
      "date": "2027-01-01",
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBzVmhHOWtxMWx2ZXlza",
      "real": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBzVmhHOWtxMWx2ZXlzaFhzeFcxOVI0eVh1RGlTY",
+     "resolved": false
+    },
+    {
+     "title": "Xi’s New Year Speech Projects Image of a Resilient, Innovati",
+     "date": "2026-12-31",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQak5CYU0zTVUxVE9hR",
+     "real": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQak5CYU0zTVUxVE9hR0dNOHZwLXBQNlRYMEtzY",
      "resolved": false
     },
     {
@@ -676,9 +676,10 @@
   {
    "name": "BreakingDefense",
    "url": "https://breakingdefense.com/feed/",
-   "status": 403,
-   "items": 0,
-   "is_feed": false
+   "status": 200,
+   "items": 15,
+   "is_feed": true,
+   "sample": "Democrats take the defense budget reins: 2027 preview"
   },
   {
    "name": "MiningWeekly",
