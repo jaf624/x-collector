@@ -1,75 +1,455 @@
 {
- "probed_at": "2027-01-01T12:35:49.219157Z",
+ "probed_at": "2027-01-01T19:04:59.780581Z",
  "results": [
   {
    "name": "GNEWS-路透",
    "url": "https://news.google.com/rss/search?q=site%3Areuters.com%20%28china%20OR%20chinese%29&hl=en-US&gl=US&ceid=US:en",
-   "status": 503,
-   "items": 0,
-   "is_feed": false
+   "status": 200,
+   "items": 100,
+   "is_feed": true,
+   "sample": "Cuba, Nicaragua depending on China for drone systems, US intelligence says - Reuters",
+   "diag": [
+    {
+     "title": "Cuba, Nicaragua depending on China for drone systems, US int",
+     "date": "2027-01-01",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ2tWeVpuNFNWWm5Dd",
+     "real": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ2tWeVpuNFNWWm5DdkFfcVZ3SmFQenNIdlZCS",
+     "resolved": false
+    },
+    {
+     "title": "US chip curbs on China set to become law, risking renewed tr",
+     "date": "2027-01-01",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d",
+     "real": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d01taGduM05ZVU9vS1M3Q",
+     "resolved": false
+    },
+    {
+     "title": "China vows countermeasures over US law banning Chinese cars ",
+     "date": "2027-01-01",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR3JBQXFQTm9Cd1Jve",
+     "real": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR3JBQXFQTm9Cd1JvemdobEpzV05vQnZqdzZhN",
+     "resolved": false
+    },
+    {
+     "title": "Sales of Chinese cars in Norway rise in 2026, despite some s",
+     "date": "2027-01-01",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbnRUUXhiVk9ZYzNEV",
+     "real": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbnRUUXhiVk9ZYzNEV0wtQ1FVdFlDai12X1hMZ",
+     "resolved": false
+    },
+    {
+     "title": "Taiwan president says 'Taiwan is Taiwan, China is China' aft",
+     "date": "2027-01-01",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTDZCcE5xVUNPV21kO",
+     "real": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTDZCcE5xVUNPV21kOU5SQTRNYi1iejhrTGhXb",
+     "resolved": false
+    }
+   ]
   },
   {
    "name": "GNEWS-AP",
    "url": "https://news.google.com/rss/search?q=site%3Aapnews.com%20%28china%20OR%20chinese%29&hl=en-US&gl=US&ceid=US:en",
-   "status": 503,
-   "items": 0,
-   "is_feed": false
+   "status": 200,
+   "items": 100,
+   "is_feed": true,
+   "sample": "China calls for strict controls on AI to curb ‘extreme risks’ in new draft law - AP News",
+   "diag": [
+    {
+     "title": "China calls for strict controls on AI to curb ‘extreme risks",
+     "date": "2027-01-01",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX3NLbXJndnN0amRPa",
+     "real": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX3NLbXJndnN0amRPa1poSF9CVDNNUHpJZmd1Z",
+     "resolved": false
+    },
+    {
+     "title": "Taiwan’s Lai calls for peace with China as Xi urges reunific",
+     "date": "2027-01-01",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWjE2YmpnZFBNNVdjX",
+     "real": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWjE2YmpnZFBNNVdjX3dtYjU2SVJUUjF0WFJjb",
+     "resolved": false
+    },
+    {
+     "title": "Trump signs bill banning Chinese autos from US for at least ",
+     "date": "2026-12-31",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZkpPdnl5NHUwTXJlQ",
+     "real": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZkpPdnl5NHUwTXJlQWpLNHdRSmV3bmxQR0h5M",
+     "resolved": false
+    },
+    {
+     "title": "Xi calls on more people in Taiwan to join the ‘reunification",
+     "date": "2026-12-31",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOT25wQU9WczMyZ2Y1U",
+     "real": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOT25wQU9WczMyZ2Y1U0NPaGJLeDNiNzdRdTJQR",
+     "resolved": false
+    },
+    {
+     "title": "Mongolia enthrones an 11-year-old boy as its new spiritual l",
+     "date": "2026-12-29",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ21Nb1ZMakRjQUIxe",
+     "real": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ21Nb1ZMakRjQUIxenNReDJiWmRmbkNBUVJaQ",
+     "resolved": false
+    }
+   ]
   },
   {
    "name": "GNEWS-AFP",
    "url": "https://news.google.com/rss/search?q=site%3Afrance24.com%20%28china%20OR%20chinese%29&hl=en-US&gl=US&ceid=US:en",
-   "status": 503,
-   "items": 0,
-   "is_feed": false
+   "status": 200,
+   "items": 100,
+   "is_feed": true,
+   "sample": "Beijing vows 'countermeasures' after Trump announces 15-year ban on Chinese car sales - France 24",
+   "diag": [
+    {
+     "title": "Beijing vows 'countermeasures' after Trump announces 15-year",
+     "date": "2027-01-01",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQy1iNjB1NmdjdVBNS",
+     "real": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQy1iNjB1NmdjdVBNSzgwTEtTQ1VHM2FiM3Q0d",
+     "resolved": false
+    },
+    {
+     "title": "Trump signs bill banning Chinese car sales in US for 15 year",
+     "date": "2026-12-31",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMm1wSVpKdmxkdjZBZ",
+     "real": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMm1wSVpKdmxkdjZBZ0J6TGtINlNhbjU4LVIzT",
+     "resolved": false
+    },
+    {
+     "title": "Cuba’s UN envoy says island has no offensive weapons to atta",
+     "date": "2026-12-29",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWldaM01jMXNzVXpva",
+     "real": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWldaM01jMXNzVXpvaXZCbVI0YU03NzJtdk9Ue",
+     "resolved": false
+    },
+    {
+     "title": "Mongolia enthrones boy as Buddhist leader, risking China ire",
+     "date": "2026-12-29",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVk1xaUx1bFhUVGhSZ",
+     "real": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVk1xaUx1bFhUVGhSZ1lxaFNMelctRmptU1lOQ",
+     "resolved": false
+    },
+    {
+     "title": "Kyrgyzstan moves to tighten laws as surrogacy scandal grips ",
+     "date": "2026-12-29",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ0pBLUFyZ0hFVTlxS",
+     "real": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ0pBLUFyZ0hFVTlxSm4xWGZWd1BZd2czeEsxY",
+     "resolved": false
+    }
+   ]
   },
   {
    "name": "GNEWS-彭博",
    "url": "https://news.google.com/rss/search?q=site%3Abloomberg.com%20%28china%20OR%20chinese%29&hl=en-US&gl=US&ceid=US:en",
-   "status": 503,
-   "items": 0,
-   "is_feed": false
+   "status": 200,
+   "items": 100,
+   "is_feed": true,
+   "sample": "Ghana Picks Chinese Firm to Build $3 Billion Expressway - Bloomberg",
+   "diag": [
+    {
+     "title": "Ghana Picks Chinese Firm to Build $3 Billion Expressway - Bl",
+     "date": "2027-01-01",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRlAwSldoWURKQXlsX",
+     "real": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRlAwSldoWURKQXlsX1JtWWRwXzRDMlFQZC0zR",
+     "resolved": false
+    },
+    {
+     "title": "China Stresses Safety, Vows to Counter Foreign Curbs in AI B",
+     "date": "2027-01-01",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWFBscll1TzJqanVPR",
+     "real": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWFBscll1TzJqanVPRVdNTWE4ZkMtRHhRWFc2U",
+     "resolved": false
+    },
+    {
+     "title": "China Sets Framework for Retaliation Against Financial Sanct",
+     "date": "2026-12-31",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNE1XYjNrenJIckgtY",
+     "real": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNE1XYjNrenJIckgtY0tnM2tZanNRQUxGS05oc",
+     "resolved": false
+    },
+    {
+     "title": "China Finds Signs of Possible MERS Coronavirus Spread Betwee",
+     "date": "2026-12-31",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdml2cHVPcl9LUE9HQ",
+     "real": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdml2cHVPcl9LUE9HQUh2WVk1X3RnNDJ5dllTN",
+     "resolved": false
+    },
+    {
+     "title": "China Extends Tariff Relief on Canada Under Deal With Carney",
+     "date": "2026-12-31",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRVJFTE5EdWg2NFZFY",
+     "real": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRVJFTE5EdWg2NFZFYnQzaTlCR1FjSGtlNUF3V",
+     "resolved": false
+    }
+   ]
   },
   {
    "name": "GNEWS-日经",
    "url": "https://news.google.com/rss/search?q=site%3Aasia.nikkei.com%20%28china%20OR%20chinese%29&hl=en-US&gl=US&ceid=US:en",
-   "status": 503,
-   "items": 0,
-   "is_feed": false
+   "status": 200,
+   "items": 100,
+   "is_feed": true,
+   "sample": "Japan automakers set to sell more cars in India than China for 1st time - Nikkei Asia",
+   "diag": [
+    {
+     "title": "Japan automakers set to sell more cars in India than China f",
+     "date": "2026-12-29",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQVJRUHhiS0VWZW5Ed",
+     "real": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQVJRUHhiS0VWZW5EdzJWdWtoZkZIZVotdDVPd",
+     "resolved": false
+    },
+    {
+     "title": "China's GDP growth to decelerate to 4.4% in 2027, economists",
+     "date": "2026-12-30",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMXZ4TG9hWHQxSGY3M",
+     "real": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMXZ4TG9hWHQxSGY3MmVfb2hDcU9Hb0dYWmRIO",
+     "resolved": false
+    },
+    {
+     "title": "Xi charts 'grand blueprint' in 2027 as China cancels New Yea",
+     "date": "2026-12-31",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeFBma2RmdUVPSGlnU",
+     "real": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeFBma2RmdUVPSGlnUTNlM1YzcE5xNTYxTGxTS",
+     "resolved": false
+    },
+    {
+     "title": "China's DeepSeek, Moonshot AI adopt Huawei chips to cut Nvid",
+     "date": "2026-12-27",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPa2lhanE4QkpCbm1vc",
+     "real": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPa2lhanE4QkpCbm1vc3BnQ09yY1I5RGxtOHBHN",
+     "resolved": false
+    },
+    {
+     "title": "Pakistan-China economic links falter as strategic ties flour",
+     "date": "2026-12-31",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUUROYm9OemJFZEtnS",
+     "real": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUUROYm9OemJFZEtnSkFlTmpZQkR4N0tGRWxJS",
+     "resolved": false
+    }
+   ]
   },
   {
    "name": "GNEWS-金融时报",
    "url": "https://news.google.com/rss/search?q=site%3Aft.com%20%28china%20OR%20chinese%29&hl=en-US&gl=US&ceid=US:en",
-   "status": 503,
-   "items": 0,
-   "is_feed": false
+   "status": 200,
+   "items": 100,
+   "is_feed": true,
+   "sample": "China calls on AI developers to ‘control extreme risks’ - Financial Times",
+   "diag": [
+    {
+     "title": "China calls on AI developers to ‘control extreme risks’ - Fi",
+     "date": "2027-01-01",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPa3I2elpzLURqMEtoV",
+     "real": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPa3I2elpzLURqMEtoVlVheVF1V0hEME54VFlWR",
+     "resolved": false
+    },
+    {
+     "title": "Chinese court declares Evergrande onshore unit bankrupt - Fi",
+     "date": "2027-01-01",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTkc5WVdVNE1aSFI2Z",
+     "real": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTkc5WVdVNE1aSFI2ZVJkR3JtRW1yLXMyanJqZ",
+     "resolved": false
+    },
+    {
+     "title": "Why China is worried about AI’s encryption threat - Financia",
+     "date": "2027-01-01",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcU5QRHJoUnZ2N3RZe",
+     "real": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcU5QRHJoUnZ2N3RZeGxTSHlTcTZHZnFDZjYyV",
+     "resolved": false
+    },
+    {
+     "title": "European consumers turn away from Chinese smartphones - Fina",
+     "date": "2026-12-31",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE13N0FzYmQ4WFpsRGl1b",
+     "real": "https://news.google.com/rss/articles/CBMicEFVX3lxTE13N0FzYmQ4WFpsRGl1bEVPaE9ONzl4TWl0bVRoM",
+     "resolved": false
+    },
+    {
+     "title": "China advanced options to assault Taiwan, says Pentagon - Fi",
+     "date": "2026-12-30",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVmZDbndNZl9NcmZiQ",
+     "real": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVmZDbndNZl9NcmZiQ3lUb3hhMXc3bVJPQ1RIN",
+     "resolved": false
+    }
+   ]
   },
   {
    "name": "GNEWS-华尔街日报",
    "url": "https://news.google.com/rss/search?q=site%3Awsj.com%20%28china%20OR%20chinese%29&hl=en-US&gl=US&ceid=US:en",
-   "status": 503,
-   "items": 0,
-   "is_feed": false
+   "status": 200,
+   "items": 100,
+   "is_feed": true,
+   "sample": "The U.S. Has Banned Chinese Cars. Here Are Five Things to Know. - WSJ",
+   "diag": [
+    {
+     "title": "The U.S. Has Banned Chinese Cars. Here Are Five Things to Kn",
+     "date": "2026-12-31",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORkRkYzZXbXNMSV81a",
+     "real": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORkRkYzZXbXNMSV81aWdoa0FNMEhIZ0I2ckoxW",
+     "resolved": false
+    },
+    {
+     "title": "Xi’s New Year Speech Projects Image of a Resilient, Innovati",
+     "date": "2026-12-31",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQak5CYU0zTVUxVE9hR",
+     "real": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQak5CYU0zTVUxVE9hR0dNOHZwLXBQNlRYMEtzY",
+     "resolved": false
+    },
+    {
+     "title": "America’s Fight With Canada Has a Surprise Winner: China - W",
+     "date": "2027-01-01",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBzVmhHOWtxMWx2ZXlza",
+     "real": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBzVmhHOWtxMWx2ZXlzaFhzeFcxOVI0eVh1RGlTY",
+     "resolved": false
+    },
+    {
+     "title": "How Chinese Carmakers Are Avoiding Europe’s Tariffs: Buildin",
+     "date": "2026-12-29",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUWk0TGFpT3VzeFVrT",
+     "real": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUWk0TGFpT3VzeFVrTGZKQk5mb0puZGxhdDRkU",
+     "resolved": false
+    },
+    {
+     "title": "China Has Edge Over U.S. as It Races to Bring Robots to Batt",
+     "date": "2026-12-28",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaWc1R3FfZ2V4M05RV",
+     "real": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaWc1R3FfZ2V4M05RVG1WNkU0NWd5UFQ4aWJ3Z",
+     "resolved": false
+    }
+   ]
   },
   {
    "name": "GNEWS-纽约时报",
    "url": "https://news.google.com/rss/search?q=site%3Anytimes.com%20%28china%20OR%20chinese%29&hl=en-US&gl=US&ceid=US:en",
-   "status": 503,
-   "items": 0,
-   "is_feed": false
+   "status": 200,
+   "items": 100,
+   "is_feed": true,
+   "sample": "Opinion | Banning Chinese E.V.s Won’t Help U.S. Automakers - The New York Times",
+   "diag": [
+    {
+     "title": "Opinion | Banning Chinese E.V.s Won’t Help U.S. Automakers -",
+     "date": "2027-01-01",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdlptNDdLeWFybzhCa",
+     "real": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdlptNDdLeWFybzhCajdORDR4SkdiZllBT1hvV",
+     "resolved": false
+    },
+    {
+     "title": "TingTing Liu, Lawyer Under Investigation as Chinese Spy, Ass",
+     "date": "2026-12-31",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdk1rTmp5al84a0dvM",
+     "real": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdk1rTmp5al84a0dvM2MyWXA0MTN6VnRvZ0Nwd",
+     "resolved": false
+    },
+    {
+     "title": "Trump Signs Bill Banning Chinese Cars From the U.S. for Next",
+     "date": "2026-12-31",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRHhhamJ2TmxmMUoxb",
+     "real": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRHhhamJ2TmxmMUoxbnVzY1lQak11ZHpoZGxsY",
+     "resolved": false
+    },
+    {
+     "title": "Lawyer Is Said to Have Used Sex to Target U.S. Diplomats for",
+     "date": "2026-12-30",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQX2x5T1hHVUZtSjh0S",
+     "real": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQX2x5T1hHVUZtSjh0SkhhenVtTGIxc2tReUNiS",
+     "resolved": false
+    },
+    {
+     "title": "The Start of the Affair: Jensen Huang, Alice Huang and China",
+     "date": "2026-12-30",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM3RvREZWSWxUa3czT",
+     "real": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM3RvREZWSWxUa3czTG81X2N6SVFQQ2VjZ0Fve",
+     "resolved": false
+    }
+   ]
   },
   {
    "name": "GNEWS-经济学人",
    "url": "https://news.google.com/rss/search?q=site%3Aeconomist.com%20%28china%20OR%20chinese%29&hl=en-US&gl=US&ceid=US:en",
-   "status": 503,
-   "items": 0,
-   "is_feed": false
+   "status": 200,
+   "items": 100,
+   "is_feed": true,
+   "sample": "Taxing is hard. Even in China - The Economist",
+   "diag": [
+    {
+     "title": "Taxing is hard. Even in China - The Economist",
+     "date": "2026-12-30",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBuV2htejVzWVNxQkhNe",
+     "real": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBuV2htejVzWVNxQkhNemczdGo3eVNPOUtZNzRqe",
+     "resolved": false
+    },
+    {
+     "title": "China has a snitch problem - The Economist",
+     "date": "2026-12-30",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE15cDlhRF9SYXBwbW5DL",
+     "real": "https://news.google.com/rss/articles/CBMieEFVX3lxTE15cDlhRF9SYXBwbW5DLVRXTjZOb0xMUE5fTU85c",
+     "resolved": false
+    },
+    {
+     "title": "China’s modest tax reform reveals a worrying lack of fiscal ",
+     "date": "2026-12-30",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNy0yWjY1X1BQaU5US",
+     "real": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNy0yWjY1X1BQaU5USHVPLXVhS0ZhczYtd3Y2e",
+     "resolved": false
+    },
+    {
+     "title": "The chip war has entered a dangerous new phase - The Economi",
+     "date": "2026-12-29",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOM0hHZkF1SGZLRUR0S",
+     "real": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOM0hHZkF1SGZLRUR0STZaMUhRQmNEYmV5MkM4W",
+     "resolved": false
+    },
+    {
+     "title": "China scoffs at America’s new chip controls - The Economist",
+     "date": "2026-12-28",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTUczcDUzRFJ6RlRMS",
+     "real": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTUczcDUzRFJ6RlRMS3VPSGc1MXY3YXVrSkhMe",
+     "resolved": false
+    }
+   ]
   },
   {
    "name": "GNEWS-路透-China",
    "url": "https://news.google.com/rss/search?q=reuters.com%20china%20technology%20OR%20rare%20earth%20OR%20tariff%20OR%20military&hl=en-US&gl=US&ceid=US:en",
-   "status": 503,
-   "items": 0,
-   "is_feed": false
+   "status": 200,
+   "items": 100,
+   "is_feed": true,
+   "sample": "US chip curbs on China set to become law, risking renewed trade tensions - Reuters",
+   "diag": [
+    {
+     "title": "US chip curbs on China set to become law, risking renewed tr",
+     "date": "2027-01-01",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d",
+     "real": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d01taGduM05ZVU9vS1M3Q",
+     "resolved": false
+    },
+    {
+     "title": "EXCLUSIVE: China weighs broader rare earth export curbs in s",
+     "date": "2026-12-24",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOc",
+     "real": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluS",
+     "resolved": false
+    },
+    {
+     "title": "US rare earth miners rally after Reuters report on China exp",
+     "date": "2026-12-23",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS21PdS0zUDRIelFtY",
+     "real": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS21PdS0zUDRIelFtYjdkTHN3eWhfT09qVTc5S",
+     "resolved": false
+    },
+    {
+     "title": "US removes CXMT from Pentagon's list of Chinese military com",
+     "date": "2026-12-29",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXFnSzlNNDFHM3p1W",
+     "real": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXFnSzlNNDFHM3p1WWEzd28tNlFRQndXX1ItT",
+     "resolved": false
+    },
+    {
+     "title": "Trump to sign bill restricting China's access to AI chips; B",
+     "date": "2026-12-24",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQ",
+     "real": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR",
+     "resolved": false
+    }
+   ]
   },
   {
    "name": "AP直接feed",
@@ -107,7 +487,7 @@
    "status": 200,
    "items": 38,
    "is_feed": true,
-   "sample": "<![CDATA[美國為何禁止銷售中國汽車？]]>"
+   "sample": "<![CDATA[賴清德稱「和平不能只靠一紙協定」 元旦演說能看到些什麼]]>"
   },
   {
    "name": "美国国务院",
@@ -180,7 +560,7 @@
    "status": 200,
    "items": 30,
    "is_feed": true,
-   "sample": "Report to Congress on China&#8217;s Presence in the Arctic and Antarctica"
+   "sample": "USNI News Western Pacific Pulse: Jan. 1, 2027"
   },
   {
    "name": "DefenseNews",
@@ -204,7 +584,7 @@
    "status": 200,
    "items": 15,
    "is_feed": true,
-   "sample": "Libya’s Oil Revival Faces a Crisis of Confidence"
+   "sample": "Mexico Bets Billions on Renewables After Years of Oil and Gas Dominance"
   },
   {
    "name": "IMF",
@@ -248,7 +628,7 @@
    "status": 200,
    "items": 24,
    "is_feed": true,
-   "sample": "Crans Montana: Swiss bar fire remembered one year on"
+   "sample": "At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days"
   },
   {
    "name": "JapanTimes",
@@ -296,10 +676,9 @@
   {
    "name": "BreakingDefense",
    "url": "https://breakingdefense.com/feed/",
-   "status": 200,
-   "items": 15,
-   "is_feed": true,
-   "sample": "Democrats take the defense budget reins: 2027 preview"
+   "status": 403,
+   "items": 0,
+   "is_feed": false
   },
   {
    "name": "MiningWeekly",
