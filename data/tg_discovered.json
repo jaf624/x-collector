@@ -288,18 +288,18 @@
    "politics": 1,
    "separatism": 1,
    "mobilization": 2,
-   "orgfunding": 2,
+   "orgfunding": 1,
    "economy": 1,
    "misc": 12
   },
   "zh_ratio": 0.0553,
-  "score": 50,
+  "score": 49,
   "status": "pending_review",
   "discovered_at": "2026-12-10T01:20:01Z",
   "source": "lyzem",
   "latest": "2022-01-22",
   "probed_at": "2027-01-01",
-  "zh_text": 0.6962
+  "zh_text": 0.6961
  },
  {
   "name": "arpsyndicate",
@@ -912,7 +912,7 @@
   },
   "zh_ratio": 0.0409,
   "zh_text": 0.3778,
-  "score": 29,
+  "score": 30,
   "source": "lyzem",
   "status": "pending_review",
   "discovered_at": "2026-12-10T08:25:19Z",
@@ -1024,11 +1024,12 @@
    "leak": 1,
    "group": 2,
    "activity": 3,
+   "orgfunding": 1,
    "misc": 2
   },
   "zh_ratio": 0.0171,
   "zh_text": 0.4722,
-  "score": 27,
+  "score": 28,
   "source": "lyzem",
   "status": "pending_review",
   "discovered_at": "2026-12-10T08:25:19Z",
@@ -1084,7 +1085,7 @@
    "misc": 4
   },
   "zh_ratio": 0.0265,
-  "zh_text": 0.4673,
+  "zh_text": 0.4677,
   "score": 26,
   "source": "lyzem",
   "status": "pending_review",
@@ -1140,7 +1141,6 @@
    "activity": 7,
    "politics": 1,
    "mobilization": 1,
-   "orgfunding": 1,
    "misc": 6
   },
   "zh_ratio": 0.0314,
@@ -1151,7 +1151,7 @@
   "from_file": "intel_brief.json",
   "latest": "2024-07-18",
   "probed_at": "2027-01-01",
-  "zh_text": 0.5579
+  "zh_text": 0.5575
  },
  {
   "name": "realzalmaymk",
@@ -1198,7 +1198,6 @@
   "posts_in_page": 20,
   "cat_hits": {
    "group": 3,
-   "orgfunding": 1,
    "misc": 1
   },
   "zh_ratio": 0.0164,
@@ -1221,7 +1220,7 @@
   },
   "zh_ratio": 0.0156,
   "zh_text": 0.2821,
-  "score": 24,
+  "score": 25,
   "source": "lyzem",
   "status": "pending_review",
   "discovered_at": "2026-12-10T08:25:19Z",
@@ -1311,11 +1310,12 @@
   "posts_in_page": 20,
   "cat_hits": {
    "activity": 2,
+   "orgfunding": 1,
    "misc": 1
   },
   "zh_ratio": 0.0194,
   "zh_text": 0.4228,
-  "score": 23,
+  "score": 24,
   "source": "lyzem",
   "status": "pending_review",
   "discovered_at": "2026-12-10T08:25:19Z",
@@ -2329,7 +2329,7 @@
   },
   "zh_ratio": 0.0134,
   "zh_text": 0.4121,
-  "score": 17,
+  "score": 16,
   "source": "lyzem",
   "status": "pending_review",
   "discovered_at": "2026-12-10T08:25:19Z",
@@ -2651,12 +2651,11 @@
   "cat_hits": {
    "group": 1,
    "activity": 1,
-   "orgfunding": 1,
    "misc": 1
   },
   "zh_ratio": 0.0213,
   "zh_text": 0.482,
-  "score": 13,
+  "score": 12,
   "source": "lyzem",
   "status": "pending_review",
   "discovered_at": "2026-12-10T08:25:19Z",
@@ -2672,8 +2671,8 @@
    "orgfunding": 1
   },
   "zh_ratio": 0.0042,
-  "zh_text": 0.2547,
-  "score": 12,
+  "zh_text": 0.2545,
+  "score": 13,
   "source": "lyzem",
   "status": "pending_review",
   "discovered_at": "2026-12-10T08:25:19Z",
