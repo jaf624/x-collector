@@ -1,7 +1,16 @@
 {
  "probed": 36,
- "alive": 35,
+ "alive": 34,
  "domains": [
+  {
+   "host": "telegra.ph",
+   "channels": 3,
+   "by": [
+    "roc1912",
+    "xinjiyuan9",
+    "youarenotalonehk"
+   ]
+  },
   {
    "host": "gofund.me",
    "channels": 3,
@@ -44,15 +53,42 @@
    ]
   },
   {
-   "host": "telegra.ph",
-   "channels": 2,
+   "host": "minghui.org",
+   "channels": 1,
    "by": [
-    "roc1912",
-    "youarenotalonehk"
+    "xinjiyuan9"
+   ]
+  },
+  {
+   "host": "bbc.com",
+   "channels": 1,
+   "by": [
+    "times001"
+   ]
+  },
+  {
+   "host": "chinadigitaltimes.net",
+   "channels": 1,
+   "by": [
+    "times001"
+   ]
+  },
+  {
+   "host": "news.creaders.net",
+   "channels": 1,
+   "by": [
+    "times001"
    ]
   },
   {
    "host": "rfi.fr",
+   "channels": 1,
+   "by": [
+    "times001"
+   ]
+  },
+  {
+   "host": "wenxuecity.com",
    "channels": 1,
    "by": [
     "times001"
@@ -66,7 +102,7 @@
    ]
   },
   {
-   "host": "congress.gov",
+   "host": "archive.today",
    "channels": 1,
    "by": [
     "xuexi_china"
@@ -150,13 +186,6 @@
    ]
   },
   {
-   "host": "indexoncensorship.org",
-   "channels": 1,
-   "by": [
-    "britonshk"
-   ]
-  },
-  {
    "host": "inme.cc",
    "channels": 1,
    "by": [
@@ -171,7 +200,7 @@
    ]
   },
   {
-   "host": "threads.com",
+   "host": "patreon.com",
    "channels": 1,
    "by": [
     "britonshk"
@@ -220,31 +249,10 @@
    ]
   },
   {
-   "host": "tgfind.io",
-   "channels": 1,
-   "by": [
-    "zhuyis"
-   ]
-  },
-  {
    "host": "youxiake.com",
    "channels": 1,
    "by": [
     "zhuyis"
-   ]
-  },
-  {
-   "host": "patreon.com",
-   "channels": 1,
-   "by": [
-    "hkposter777"
-   ]
-  },
-  {
-   "host": "payme.hsbc",
-   "channels": 1,
-   "by": [
-    "hkposter777"
    ]
   },
   {
@@ -308,13 +316,6 @@
    "channels": 1,
    "by": [
     "chinaworkerisa"
-   ]
-  },
-  {
-   "host": "denean.com",
-   "channels": 1,
-   "by": [
-    "dragonsden2k"
    ]
   },
   {
@@ -413,16 +414,22 @@
  "raw": {
   "domains": {
    "xinjiyuan9": [
-    "ganjingworld.com"
+    "ganjingworld.com",
+    "minghui.org",
+    "telegra.ph"
    ],
    "times001": [
-    "rfi.fr"
+    "bbc.com",
+    "chinadigitaltimes.net",
+    "news.creaders.net",
+    "rfi.fr",
+    "wenxuecity.com"
    ],
    "voachinese": [
     "voachinese.com"
    ],
    "xuexi_china": [
-    "congress.gov"
+    "archive.today"
    ],
    "aliyun_4k_movies": [
     "alipan.com",
@@ -444,10 +451,9 @@
     "dan-solidarity.sumupstore.com",
     "eventbrite.com",
     "gofund.me",
-    "indexoncensorship.org",
     "inme.cc",
     "liberal.org.uk",
-    "threads.com"
+    "patreon.com"
    ],
    "zhuyis": [
     "atlasobscura.com",
@@ -456,16 +462,13 @@
     "matadornetwork.com",
     "outsideonline.com",
     "smh.com.au",
-    "tgfind.io",
     "youxiake.com"
    ],
    "thepointsglobal": [
     "points-media.com"
    ],
    "hkposter777": [
-    "gofund.me",
-    "patreon.com",
-    "payme.hsbc"
+    "gofund.me"
    ],
    "chinesenationalsocialism": [
     "bilibili.com",
@@ -490,9 +493,6 @@
    "chinaworkerisa": [
     "%e5%a6%82%e6%9e%9c%e6%9c%89%e5%85%b4%e8%b6%a3%e8%ae%a2%e9%98%85%e3%80%8a%e7%a4%be%e4%bc%9a%e4%b8%bb%e4%b9%89%e8%80%85%e3%80%8b%e6%9d%82%e5%bf%97%ef%bc%8c%e5%8f%af%e5%8f%91%e7%94%b5%e9%82%ae%e8%87%b3%ef%bc%9achinaworker.isa@gmail.com",
     "chinaworker.info"
-   ],
-   "dragonsden2k": [
-    "denean.com"
    ],
    "hkaiduk": [
     "%e4%ba%86%e8%a7%a3%e8%a9%b3%e6%83%85%ef%bc%9ahkaid.org.uk",
